@@ -474,7 +474,7 @@
   "1429453570242845_122123101743497242": "2026-11-28T08:13:08+00:00",
   "1429453570242845_122123102745497242": "2026-11-28T11:13:23+00:00",
   "1429453570242845_122123103543497242": "2026-11-28T14:12:28+00:00",
-  "1429453570242845_122123104731497242": "2026-11-27T23:39:19+00:00",
+  "1429453570242845_122123104731497242": "2026-11-28T17:12:38+00:00",
   "1429453570242845_122123105823497242": "2026-11-27T23:42:41+00:00"
  },
  "slots": {
@@ -4865,21 +4865,25 @@
       },
       "1414792101710154": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126474565500430_1893318018780744",
        "error": null,
        "last_attempt": "2026-11-28T03:40:21+04:00",
        "mode": "schedule",
        "photo_id": "122126474535500430",
        "post_id": "1414792101710154_122126474565500430",
-       "status": "published"
+       "status": "done"
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123104731497242_1487000576770727",
        "error": null,
        "last_attempt": "2026-11-28T03:39:16+04:00",
        "mode": "schedule",
        "photo_id": "122123104695497242",
        "post_id": "1429453570242845_122123104731497242",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mio marito mi sussurrò di sorridere e basta, ma alla Casa Bianca un ammiraglio a quattro stelle mi accolse a nome del Presidente",
@@ -4930,7 +4934,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261128-2100-it.jpg"
    },
    "source_key": "post:61585117295331_122156953599170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
