@@ -4634,12 +4634,14 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123103543497242_4585960811671036",
        "error": null,
        "last_attempt": "2026-11-28T03:30:20+04:00",
        "mode": "schedule",
        "photo_id": "122123103513497242",
        "post_id": "1429453570242845_122123103543497242",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mia figlia è morta dando alla luce il suo bambino senza dirmi chi fosse il padre. Dieci anni dopo, una sconosciuta davanti alla sua tomba mi ha consegnato una busta",
@@ -4690,7 +4692,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261128-1800-it.jpg"
    },
    "source_key": "post:61585117295331_122157075093170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
