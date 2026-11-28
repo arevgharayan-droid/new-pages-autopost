@@ -5767,12 +5767,13 @@
       "1299659449898366": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122129321259456471_1423883286231561",
        "error": null,
        "last_attempt": "2026-11-28T03:23:33+04:00",
        "mode": "schedule",
        "photo_id": "122129321229456471",
        "post_id": "1299659449898366_122129321259456471",
-       "status": "published"
+       "status": "done"
       },
       "1300785143126297": {
        "attempts": 1,
