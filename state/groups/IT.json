@@ -5215,7 +5215,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-11-29T12:02:12+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      }
+     },
      "title": "Mentre eravamo in ospedale con il nostro neonato, suocera e cognata hanno dipinto di rosa la nostra casa: ho sorriso e fatto finta di niente, ma il giorno dopo erano loro a urlare in giardino",
      "warnings": [],
      "wp_error": null,
