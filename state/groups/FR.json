@@ -6582,12 +6582,14 @@
       },
       "1250958421438233": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131652703429922_1474651268088674",
        "error": null,
        "last_attempt": "2026-11-29T12:05:10+04:00",
        "mode": "immediate",
        "photo_id": "122131652679429922",
        "post_id": "1250958421438233_122131652703429922",
-       "status": "published"
+       "status": "done"
       },
       "1299659449898366": {
        "attempts": 1,
