@@ -25,6 +25,7 @@
   "7c844712d46011082463": "2026-11-26T06:45:45+00:00",
   "8018da255f19a4840354": "2026-11-25T11:40:40+00:00",
   "86b8b8b11163f3f24649": "2026-11-26T06:36:27+00:00",
+  "870215524ee73b2c73e0": "2026-11-29T08:15:23+00:00",
   "89edad4818bc5fbb8405": "2026-11-25T18:49:22+00:00",
   "943c0df6e5fc19ac0134": "2026-11-26T06:33:10+00:00",
   "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
@@ -7005,7 +7006,74 @@
    }
   },
   "2026-11-29 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis arrivée à la fête de famille avec mon bébé, ma mère m'a rappelé qu'on avait déjà assez de bouches à nourrir, puis le héros de la soirée a ignoré tout le monde pour venir droit vers moi",
+     "warnings": [
+      "длина статьи 1004 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 38732,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935860088_1730285615156797_2734833810077099686_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TlsrW1DpiBEQ7kNvwELmNoa&_nc_oc=Adq9xVj_OLRop6tWUErmzicvBegH9VyPkWCnWHIsdUSVInT3yIW8UvtFbDtVtRRDhFw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ITy55ltkLnHMibcD3yQWGQ&_nc_tpa=Q5bMBQKDKGKMl3WnvwPCJPCnZF7jIM46Wej5MOQPyYRF7JTIpTblYrC1J8jcgvWBqtMcEOmIFjTZOiNTYg&oh=00_AQUnP1dokfjnh5edh_ZXfS30BLc60bDa5I7L1lZ0Hzl9gw&oe=6B11A6B9",
@@ -7017,7 +7085,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1800-fr.jpg"
    },
    "source_key": "post:100045261260562_1730531281798897",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7213,7 +7281,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-29 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1570604038423941": {
    "fingerprint": "73a837777ff1db733fe5",
