@@ -1444,7 +1444,9 @@
      "pages": {},
      "title": "Ele tirou os filhos doentes do plano de saúde para me ver implorar, mas duas horas depois apareceu na minha porta aos gritos",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38725,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -1463,6 +1465,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935907166_1730125111839514_6397558912927819627_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=masba291SXgQ7kNvwE0OwdH&_nc_oc=AdovkwUJQtr-SYeOoEp5613dWVT6LCqOkw-o0u_Yu51XAwiNZyB4lf4KJpn0ASCNKYw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hNzLK7eeWThJeyIHumAqFg&_nc_tpa=Q5bMBQLZ6EL6JSwJqQIGZHUsI3ELAweTD8u3LwiRDseab9caPDLBvuo2dwB3LWoUmx-cuF2GUzVhGbfhfA&oh=00_AQWpVPANRlf36q4NfhJlV1_EzQulShLwv9IqFTwMWh38Uw&oe=6B119C50",
@@ -1474,7 +1477,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1500-pt.jpg"
    },
    "source_key": "post:100045261260562_1730125208506171",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -1764,7 +1767,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
