@@ -6071,7 +6071,9 @@
      "pages": {},
      "title": "My Ex Left Me His Father's Rusty Old Truck, Then a Stranger Offered Me $85,000 and Told Me to Look Beneath the Seat",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38747,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -6114,6 +6116,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/921481756_122217991034841094_5982092907801211853_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qHcI8-tZMlgQ7kNvwGJjPS4&_nc_oc=AdpiYj0C-WXtUf1-Fs9wiIJZRxqpFhPhylWLZ12bPos5KlkIt1xkCsoKUiToR0a-5vw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ghFTwmQvhVclkOrFj1lMCA&_nc_tpa=Q5bMBQJZz8vsAKrmk86QRAyI_aTmVOcSE2rb3i8kdSAjbrdQkUc04AhmqA3GXTzDCglaoFsYp3FvoN8Luw&oh=00_AQUUxtko-SfKbMwrsrC-lRZX1So1eSv-I6TUOGK8C804UA&oe=6B11C583",
@@ -6125,7 +6128,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1500-en.jpg"
    },
    "source_key": "post:61575232821594_122217991094841094",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6473,7 +6476,7 @@
    "origin": "manual",
    "page_id": "61575232821594",
    "slot": "2026-11-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122218049600841094": {
    "fingerprint": "0fccfc9177b93079ed91",
