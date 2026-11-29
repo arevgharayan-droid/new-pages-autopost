@@ -42,6 +42,7 @@
   "d815da09b0f433940a4b": "2026-11-27T23:34:19+00:00",
   "d96983c55ba1a21a29fb": "2026-11-25T07:42:06+00:00",
   "dd697413e14e28705c93": "2026-11-27T23:22:30+00:00",
+  "de9cc3bf97aca7a48361": "2026-11-29T08:10:54+00:00",
   "e16837a05fc114141862": "2026-11-25T17:28:05+00:00",
   "e1f10eafa6abebe44b6e": "2026-11-26T21:44:53+00:00",
   "e4857eb283396c15c6c2": "2026-11-26T21:44:53+00:00",
@@ -6741,7 +6742,69 @@
    }
   },
   "2026-11-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je l'ai envoyé acheter une dinde avec nos 30 derniers dollars, mais une heure plus tard, ma voisine m'appelait en criant : venez voir ce que votre fils a fait",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-11-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932943324_122217932942841094_8963151740085923482_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BQF2qtnmfu0Q7kNvwHtJJAb&_nc_oc=AdpSIgZQLJCaWmdDu37MZWF5LsfdG3yWRLqx-8kKev3P2baOBNGpFN3g_fSFFSOpfoc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Slnw5JTUwtkDTlS_wkFRmA&_nc_tpa=Q5bMBQIIpm8o_YAiDDyAgYcwXtQ77kLwC-OuwK-8yllKUn3HykRAGj87VOk3uWyTQjcd_zVGKgkGtktM1Q&oh=00_AQXmOHPI7Voit-LePdhfiIAsPWnLg8YW9xtCt8tPBtlS_Q&oe=6B11BE5A",
