@@ -6514,12 +6514,14 @@
       },
       "1056540504214867": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122115421082358526_948249301681950",
        "error": null,
        "last_attempt": "2026-11-29T12:03:22+04:00",
        "mode": "immediate",
        "photo_id": "122115421058358526",
        "post_id": "1056540504214867_122115421082358526",
-       "status": "published"
+       "status": "done"
       },
       "1123353334205600": {
        "attempts": 1,
@@ -6532,12 +6534,14 @@
       },
       "1148197895034656": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122105858210574430_2696194667564048",
        "error": null,
        "last_attempt": "2026-11-29T12:03:41+04:00",
        "mode": "immediate",
        "photo_id": "122105858186574430",
        "post_id": "1148197895034656_122105858210574430",
-       "status": "published"
+       "status": "done"
       },
       "1173998629131613": {
        "attempts": 1,
@@ -6646,12 +6650,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133353493478092_2170593553540881",
        "error": null,
        "last_attempt": "2026-11-29T12:03:06+04:00",
        "mode": "immediate",
        "photo_id": "122133353469478092",
        "post_id": "1359229170603183_122133353493478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari m'a quittée pour sa jeune assistante et m'a laissé la vieille camionnette de son père, mais le lendemain de Thanksgiving, un homme en costume m'a dit de regarder sous le siège",
