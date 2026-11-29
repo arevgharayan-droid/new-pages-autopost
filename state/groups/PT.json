@@ -1138,7 +1138,23 @@
   "2026-11-29 12:00": {
    "langs": {},
    "slot_iso": "2026-11-29T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936184080_1729976088521083_873106392272565263_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7pQdXPT0BKkQ7kNvwGcmwQP&_nc_oc=AdpCMZMB3V8azplxAnbnEZqY80_04FjwnCSuVawf-HwIMnjzgDpgfST288a908Nlryk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mMvHQlwIicqHKNxF5fp4Og&_nc_tpa=Q5bMBQK2mmM5hhC9gyqgzVFCsk4cixWtb6fuKvRuyZ2YSM_rrEmxgxQFSnY2caJjLDBBilPC6iOL2oezqg&oh=00_AQXAc4OUp4dV4Pr1Ym9NUmLuZzLLUA9xEZG1liQpqhPwOw&oe=6B11C782",
+    "link": "https://www.facebook.com/share/1BN2tHxqFS/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My Husband Kicked Our 18-Year-Old Daughter Out of the House on Thanksgiving While I Was Away on a Business Trip. Exactly One Year Later, She Appeared at Our Door Carrying a Newborn Baby and Whispered, \"\"You know nothing about your husband.\"\"\n\nMy daughter, Sarah, meant more to me than anything in the world.\n\nI loved my husband, Kevin, as well. But as Sarah grew older, the relationship between them became increasingly strained.\n\nKevin found fault with practically everything she did.\n\nHer clothing.\n\nThe friends she spent time with.\n\nEven the sound of her laughter seemed to irritate him.\n\n\"\"She’s eighteen, not eight,\"\" he often snapped. \"\"Stop treating her like a princess.\"\"\n\nLast Thanksgiving, my job required me to travel out of town.\n\nI felt awful about being away during the holiday, but Kevin assured me that he and Sarah would celebrate Thanksgiving together.\n\nThree days later, I returned home and noticed Sarah's bedroom door standing open.\n\nInside her closet, empty clothes hangers gently knocked against each other.\n\nHer belongings were gone.\n\n\"\"Where is she?\"\" I demanded.\n\nKevin was sitting at the kitchen counter, casually spreading butter across a slice of bread.\n\n\"\"I told her to leave on Thanksgiving.\"\"\n\nMy suitcase dropped from my hand.\n\n\"\"You did what?\"\"\n\n\"\"She’s an adult. I’m tired of her sitting around, eating our food, and living off my paycheck.\"\"\n\nI was so furious that I screamed until my throat ached.\n\nI hurled his plate against the wall and demanded to know where he'd sent our daughter.\n\nThat night, I wanted nothing more than to walk out on him.\n\nBut the house belonged to Kevin, my modest income was barely enough to pay for groceries, and he constantly reminded me that he was the one covering the mortgage.\n\nSo I remained in the house.\n\nAnd I began searching for Sarah.\n\nI called her phone hundreds of times.\n\nI reached out to her friends and contacted hospitals, homeless shelters, and the police.\n\nEvery attempt led nowhere.\n\nSarah never picked up.\n\nIt felt as though my daughter had simply vanished without leaving a trace.\n\nThen, exactly one year after she'd disappeared, someone knocked on our front door while Kevin was away at work.\n\nWhen I opened it, Sarah was standing on the porch.\n\nShe looked thinner than I remembered and wore a stained gray coat.\n\nCradled against her chest was a newborn baby wrapped in a hospital blanket.\n\n\"\"Don’t tell Kevin I’m here.\"\"\n\nMy eyes went straight to the infant in her arms.\n\n\"\"Don’t tell him what? That you came back after a year — with your baby?\"\"\n\nSarah recoiled as though my words had physically hurt her.\n\n\"\"My baby?\"\" she whispered. \"\"Mom, you know nothing about your husband.\"\"\n\nI stood motionless.\n\nSarah looked directly into my eyes.\n\n\"\"You need to know the whole truth before he comes home.\"\"\n\n**To be continued in C0mments 👇**",
+    "wp_media_id": 38708,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1200-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1729976201854405",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-11-29 15:00": {
    "langs": {},
@@ -1175,6 +1191,10 @@
    "link": "https://www.facebook.com/share/1EwZXar1Qn/",
    "resolved": "https://www.facebook.com/61585117295331/posts/122156953599170576/?rdid=vNz3hG88VUWxasUN&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EwZXar1Qn%2F"
   },
+  "link:4dbe5f9b3d0ef7183f9f": {
+   "link": "https://www.facebook.com/share/1BN2tHxqFS/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1729976201854405/?rdid=7Uj2Mhnj6nBoxGUg&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BN2tHxqFS%2F"
+  },
   "link:8bbe57c23ef63e799c66": {
    "link": "https://www.facebook.com/share/p/1KuzhenbEh/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122187359828727462&id=61571823878133"
@@ -1182,6 +1202,14 @@
   "link:b9a3cf828d5104c1a3cc": {
    "link": "https://www.facebook.com/share/18mFxvbvuh/",
    "resolved": "https://www.facebook.com/61585117295331/posts/122157075093170576/?rdid=eBy07uvgsPif9DTT&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18mFxvbvuh%2F"
+  },
+  "post:100045261260562_1729976201854405": {
+   "fingerprint": "73a5a08e5a3729f965b2",
+   "link": "https://www.facebook.com/share/1BN2tHxqFS/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-11-29 12:00",
+   "status": "reserved"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
