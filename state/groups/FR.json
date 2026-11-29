@@ -764,7 +764,7 @@
   "1359229170603183_122133355845478092": "2026-11-29T11:13:13+00:00",
   "1359229170603183_122133356541478092": "2026-11-29T14:13:44+00:00",
   "1359229170603183_122133357177478092": "2026-11-29T17:12:52+00:00",
-  "1359229170603183_122133358059478092": "2026-11-29T08:21:30+00:00",
+  "1359229170603183_122133358059478092": "2026-11-29T20:12:17+00:00",
   "1419259861265391_122117600403514001": "2026-11-25T11:43:27+00:00",
   "1419259861265391_122117618049514001": "2026-11-25T14:11:12+00:00",
   "1419259861265391_122117643705514001": "2026-11-25T15:41:28+00:00",
@@ -7851,21 +7851,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137972491427489_1202583282298774",
        "error": null,
        "last_attempt": "2026-11-29T12:22:35+04:00",
        "mode": "schedule",
        "photo_id": "122137972461427489",
        "post_id": "1349968994863034_122137972491427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133358059478092_2801629163641242",
        "error": null,
        "last_attempt": "2026-11-29T12:21:28+04:00",
        "mode": "schedule",
        "photo_id": "122133358029478092",
        "post_id": "1359229170603183_122133358059478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Il a retiré nos enfants malades de son assurance santé en me disant « Tu comprendras que tu as besoin de moi » – deux heures plus tard, il débarquait chez moi en hurlant",
@@ -7920,7 +7924,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-0000-fr.jpg"
    },
    "source_key": "post:100045261260562_1730125208506171",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

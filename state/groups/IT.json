@@ -626,7 +626,7 @@
   "1429453570242845_122123387085497242": "2026-11-29T11:12:51+00:00",
   "1429453570242845_122123387439497242": "2026-11-29T14:13:20+00:00",
   "1429453570242845_122123387895497242": "2026-11-29T17:12:33+00:00",
-  "1429453570242845_122123388531497242": "2026-11-29T08:29:13+00:00"
+  "1429453570242845_122123388531497242": "2026-11-29T20:12:23+00:00"
  },
  "slots": {
   "2026-11-24 12:00": {
@@ -6490,12 +6490,14 @@
       },
       "1414792101710154": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126839455500430_1501761668783933",
        "error": null,
        "last_attempt": "2026-11-29T12:29:56+04:00",
        "mode": "schedule",
        "photo_id": "122126839419500430",
        "post_id": "1414792101710154_122126839455500430",
-       "status": "published"
+       "status": "done"
       },
       "1429453570242845": {
        "attempts": 1,
@@ -6504,7 +6506,7 @@
        "mode": "schedule",
        "photo_id": "122123388501497242",
        "post_id": "1429453570242845_122123388531497242",
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "Mio marito mi disse di restare seduta per non farlo vergognare davanti a 400 ospiti, ma quando un leggendario maestro di tango si inginocchiò davanti a me, lui rimase senza parole",
