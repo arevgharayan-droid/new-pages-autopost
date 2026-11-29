@@ -9,7 +9,11 @@
 #   Ещё 7 его страниц Meta разрешит добавить после 03.12 ~15:00.
 # + 2 страницы, добавленные с профиля Lilit Minasyan 28.11 (La Page des Vies, Stories We Feel);
 #   у 9 страниц из списка полного доступа нет ни у Shiraz, ни у Lilit.
-# Группы с 28.11.2026 (одна история на группу в каждом выпуске): IT 14 · EN 12 · FR 16 · DE+PT+ES 9 — 4 ссылки на выпуск.
+# + 5 страниц, добавленных с профиля Susi Ghevondyan 29.11 (Quando la Vita Cambia, Mondo Parallelo,
+#   Hub Viral Story World, Stories Behind Tears, Histórias que ficam no coração).
+#   Ещё 4 её страницы Meta разрешит добавить после 30.11 23:06 (Momente, die Erzählen, Momenten van het Leven,
+#   Moments People Remember, Im Herzen des Lebens), Cuori in Rovina — после 03.12 03:36.
+# Группы с 29.11.2026 (одна история на группу в каждом выпуске): IT 16 · EN 14 · FR 16 · DE+PT+ES 10 — 4 ссылки на выпуск.
 
 languages:
   FR:
@@ -33,7 +37,7 @@ languages:
       - {page_id: "1327992080386870", name: "La Page des Vies", profile_id: "61592069460691"}
   IT:
     name: Italian
-    pages:   # 14
+    pages:   # 16
       - {page_id: "1278654352005636", name: "Nel Cuore dei Segreti", profile_id: "61594728091417"}
       - {page_id: "1096862213506417", name: "Storie che Toccanо", profile_id: "61563680941653"}
       - {page_id: "1183130064891004", name: "Emozioni in Vista", profile_id: "61592948811008"}
@@ -48,9 +52,11 @@ languages:
       - {page_id: "1177245925475914", name: "Voci dal Passato", profile_id: "61591261041505"}
       - {page_id: "1296226203580428", name: "Emozioni Senza Fine", profile_id: "61594567364915"}
       - {page_id: "1414792101710154", name: "Segreti di Ogni Cuore", profile_id: "61595012926160"}
+      - {page_id: "1116669934861292", name: "Quando la Vita Cambia", profile_id: "61589309012348"}
+      - {page_id: "1257144714139972", name: "Mondo Parallelo", profile_id: "61591671295508"}
   EN:
     name: English
-    pages:   # 12
+    pages:   # 14
       - {page_id: "1332465683280302", name: "Moments Behind Faces", profile_id: "61592586624706"}
       - {page_id: "1205426852659213", name: "Life Through Their Eyes", profile_id: "61592417413406"}
       - {page_id: "1103608806180416", name: "The Turning Point", profile_id: "61591231877377"}
@@ -63,6 +69,8 @@ languages:
       - {page_id: "1062496713623518", name: "Viral Cuties", profile_id: "61590170474326"}
       - {page_id: "1136304276242298", name: "The Life Edit", profile_id: "61591498847380"}
       - {page_id: "1305129636009664", name: "Stories We Feel", profile_id: "61591531937731"}
+      - {page_id: "1214063815112570", name: "Hub Viral Story World", profile_id: "61590897293360"}
+      - {page_id: "1146073351919490", name: "Stories Behind Tears", profile_id: "61589065002691"}
   DE:
     name: German
     pages:   # 4 — группа DE+PT+ES (ключ PT)
@@ -72,11 +80,12 @@ languages:
       - {page_id: "1174850269054562", name: "Nah am Leben", profile_id: "61592888859356", group: PT}
   PT:
     name: Portuguese
-    pages:   # 4 (Бразилия/Португалия) — группа DE+PT+ES (ключ PT)
+    pages:   # 5 (Бразилия/Португалия) — группа DE+PT+ES (ключ PT)
       - {page_id: "1419259861265391", name: "Segredos que a Vida Guarda", profile_id: "61595420035345", group: PT}
       - {page_id: "1493487907172332", name: "Além das Aparências", profile_id: "61595603060359", group: PT}
       - {page_id: "1415822921604354", name: "Vidas Cheias de Segredos", profile_id: "61595051018157", group: PT}
       - {page_id: "1302761819594789", name: "Histórias que Tocam a Alma", profile_id: "61595072497427", group: PT}
+      - {page_id: "1024244057448787", name: "Histórias que ficam no coração", profile_id: "61589157281134", group: PT}
   ES:
     name: Spanish
     pages:   # 1 — группа DE+PT+ES (ключ PT)

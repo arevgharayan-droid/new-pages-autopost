@@ -7,14 +7,14 @@ page tokens, WordPress site, queues and schedule.
 Each release = a post with a photo on every page of a group + an article on the website + the article link
 in the first comment. Releases run at 12:00, 15:00, 18:00, 21:00 and 00:00 (Yerevan).
 
-## Pages (51) and groups — one story per group in every release, 4 links per release
+## Pages (56) and groups — one story per group in every release, 4 links per release
 
 | Group | Key | Pages |
 |---|---|---|
-| IT | IT | 14 |
-| EN | EN | 12 |
+| IT | IT | 16 |
+| EN | EN | 14 |
 | FR | FR | 16 |
-| DE+PT+ES | PT | 4 DE + 4 PT + 1 ES |
+| DE+PT+ES | PT | 4 DE + 5 PT + 1 ES |
 
 Since 23.11.2026 (23:55): Anahit Markosyan's 22 pages from the owner's list, 4 more of her pages
 (Ce que ressent le cœur, Des histoires qui restent, Histoires à Travers la Vie, La vie, en vrai) and 4 pages
@@ -23,6 +23,9 @@ On 27.11.2026, 19 pages were added from the Shiraz Kirakosyan profile (the pages
 7 more of Shiraz's pages can be added after 03.12 ~15:00 (Meta's 7-day admin rule).
 On 28.11.2026, 2 more pages were added from the Lilit Minasyan profile (La Page des Vies, Stories We Feel);
 for 9 pages from the owner's list neither Shiraz nor Lilit has full control.
+On 29.11.2026, 5 more pages were added from the Susi Ghevondyan profile (Quando la Vita Cambia, Mondo Parallelo,
+Hub Viral Story World, Stories Behind Tears, Histórias que ficam no coração). 4 more of her pages can be added
+after 30.11 23:06 and Cuori in Rovina after 03.12 03:36 (Meta's 7-day admin rule).
 The other pages of the New Pages portfolio are in the portfolio but not automated.
 
 Pages are listed in `config/pages.yaml`; links for each group go to `queue/<key>.txt`.
@@ -35,6 +38,7 @@ Articles are published on **1tari.ru** (via the Make Connector plugin).
 - Schedule is **on**. Releases need links in `queue/IT.txt`, `queue/EN.txt`, `queue/FR.txt`, `queue/PT.txt`.
 - 25.11.2026: all 30 pages have tokens; the Meta app was switched to Live (in Development mode its posts were visible only to app admins).
 - 28.11.2026: 51 pages; the 2 PT pages moved from the FR group to the new DE+PT+ES group.
+- 29.11.2026: 56 pages.
 
 ## Still to connect
 
