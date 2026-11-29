@@ -4,6 +4,7 @@
   "0bd5434f72cebbd827cf": "2026-11-25T15:07:41+00:00",
   "11c20a8a9c2629709cfe": "2026-11-27T23:36:40+00:00",
   "152174f2192a80b4d6ea": "2026-11-27T23:27:32+00:00",
+  "3076459c186589f50d81": "2026-11-29T08:18:29+00:00",
   "3308dcdc06b7b2b05465": "2026-11-24T19:16:17+00:00",
   "3b64dc1f6fddc16e4c32": "2026-11-27T23:41:43+00:00",
   "4c31793235d188abfc61": "2026-11-26T21:31:50+00:00",
@@ -5456,7 +5457,72 @@
    }
   },
   "2026-11-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia madre mi disse che in famiglia c'erano già abbastanza parassiti, ma quando entrò il Navy SEAL decorato, fece qualcosa che zittì tutta la sala",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38736,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/928144364_122157244605170576_5709005443372327754_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0hZaW_CxxMIQ7kNvwGV4H-v&_nc_oc=Adph3hkM_BKR3GoxlwmFUXLD5Ozul7T-FfrogsNp4BqIjlxFtpA1b4SsdrZeEuttjag&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=NV0JFj-7_mFHDls7gJsFUg&_nc_tpa=Q5bMBQL-Sg3kdOswGZDVxyYomDkhgZR6e5rj4WqqZA-_F-K6mJxgwu-3Cs-OLq01WQfLHJbCwgSMLipT4A&oh=00_AQVNWj2NKi8__g-FqGiAFALCxqz83jjUf3sOdpugt7xkHA&oe=6B11AC19",
@@ -5468,7 +5534,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122157244995170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -5888,7 +5954,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157281259170576": {
    "fingerprint": "1aa5752d951b32dbb214",
