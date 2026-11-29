@@ -1424,6 +1424,12 @@
        "post_id": "1171031499435218_122135193099427262",
        "status": "scheduled"
       },
+      "1174850269054562": {
+       "attempts": 1,
+       "last_attempt": "2026-11-29T12:12:33+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      },
       "1177473045460010": {
        "attempts": 1,
        "error": null,
