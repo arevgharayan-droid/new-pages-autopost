@@ -6632,12 +6632,13 @@
       "1330594363471272": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122127789327483953_1189243786802514",
        "error": null,
        "last_attempt": "2026-11-29T12:05:28+04:00",
        "mode": "immediate",
        "photo_id": "122127789303483953",
        "post_id": "1330594363471272_122127789327483953",
-       "status": "published"
+       "status": "done"
       },
       "1345721248628713": {
        "attempts": 1,
