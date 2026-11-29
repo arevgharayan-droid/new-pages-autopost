@@ -7308,6 +7308,12 @@
        "photo_id": "122153568927389703",
        "post_id": "1173998629131613_122153568957389703",
        "status": "scheduled"
+      },
+      "1218326538024602": {
+       "attempts": 1,
+       "last_attempt": "2026-11-29T12:18:03+04:00",
+       "mode": "schedule",
+       "status": "sending"
       }
      },
      "title": "Je lui ai confié nos 30 derniers dollars pour la dinde de Thanksgiving, mais une heure plus tard, ma voisine m'a appelée en hurlant",
