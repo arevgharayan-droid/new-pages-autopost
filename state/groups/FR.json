@@ -6743,7 +6743,23 @@
   "2026-11-29 15:00": {
    "langs": {},
    "slot_iso": "2026-11-29T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932943324_122217932942841094_8963151740085923482_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BQF2qtnmfu0Q7kNvwHtJJAb&_nc_oc=AdpSIgZQLJCaWmdDu37MZWF5LsfdG3yWRLqx-8kKev3P2baOBNGpFN3g_fSFFSOpfoc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Slnw5JTUwtkDTlS_wkFRmA&_nc_tpa=Q5bMBQIIpm8o_YAiDDyAgYcwXtQ77kLwC-OuwK-8yllKUn3HykRAGj87VOk3uWyTQjcd_zVGKgkGtktM1Q&oh=00_AQXmOHPI7Voit-LePdhfiIAsPWnLg8YW9xtCt8tPBtlS_Q&oe=6B11BE5A",
+    "link": "https://www.facebook.com/share/1bnFHqnm3m/",
+    "origin": "manual",
+    "page_id": "61575232821594",
+    "text": "I sent my 12-year-old son to buy a Thanksgiving turkey with our last $30 — an hour later, my neighbor phoned me, shouting, \"You won't believe what your son has done!\"\n\nEver since my husband passed away, it has just been Noah and me holding onto each other.\n\nHis father had been a firefighter, and Thanksgiving was always the holiday the two of them loved most deeply.\n\nFour full years after losing him, Noah still wakes up more excited for Thanksgiving than he ever does for Christmas morning.\n\nI make our living cleaning houses, and after two longtime clients recently moved away, keeping food in our refrigerator had quietly become a daily struggle.\n\nEven so, I wanted with all my heart for Noah to have his favorite holiday.\n\nThat morning, I took the last $30 folded inside my wallet and placed it gently in his hand.\n\n\"Find us a little turkey, honey. Maybe some sweet potatoes, too.\"\n\n\"Don't worry, Mom! I'll find a good one!\"\n\nHe pressed a quick kiss to my cheek, slipped into his jacket, and headed happily out the door.\n\nThe neighborhood supermarket was just down the road, and he had walked there on his own countless times before.\n\nYet twenty minutes slipped into thirty, and then forty.\n\nI called him three times, listening each time as it rang without an answer.\n\nJust as I was tying my shoes to go out looking for him, my phone suddenly rang.\n\n\"Noah! Why aren't you answering me?\"\n\nIt wasn't my son's voice on the other end.\n\nIt was our neighbor, Linda. Her sweet daughter Ellie had been seriously sick for months, and Noah regularly walked over to keep her company playing board games.\n\n\"Come over here immediately!\" Linda cried out.\n\n\"What's happened? Is Ellie okay?\"\n\n\"It's Noah! You have absolutely no idea what your son has done!\"\n\n(I understand that you're eager to find out what happens in the next part, so please remain patient and continue reading in the comments below. Thank you for your patience and understanding regarding the inconvenience. Please leave a \"YES\" comment below and give us a \"Like\" to receive the complete story.) 👇",
+    "wp_media_id": 38723,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1500-fr.jpg"
+   },
+   "source_key": "post:61575232821594_122217933014841094",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-11-29 18:00": {
    "langs": {},
@@ -6862,6 +6878,10 @@
   "link:d3a1d29ac11c6b1179db": {
    "link": "https://www.facebook.com/share/1525tufdSJd/",
    "resolved": "https://www.facebook.com/100067526447776/posts/1463358422591692/?rdid=wpS6tLHHpuPfdwf5&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1525tufdSJd%2F"
+  },
+  "link:d4bb98d43d7aaeabecae": {
+   "link": "https://www.facebook.com/share/1bnFHqnm3m/",
+   "resolved": "https://www.facebook.com/61575232821594/posts/122217933014841094/?rdid=DLEzaJ5Q7WGyfFBI&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1bnFHqnm3m%2F"
   },
   "link:f4579d7689c5cb1a58ed": {
    "link": "https://www.facebook.com/share/1ChgSaUhVE/",
@@ -7066,6 +7086,14 @@
    "page_id": "61575232821594",
    "slot": "2026-11-28 12:00",
    "status": "used"
+  },
+  "post:61575232821594_122217933014841094": {
+   "fingerprint": "cf144c054b28233aaf31",
+   "link": "https://www.facebook.com/share/1bnFHqnm3m/",
+   "origin": "manual",
+   "page_id": "61575232821594",
+   "slot": "2026-11-29 15:00",
+   "status": "reserved"
   },
   "post:61575232821594_122217991094841094": {
    "fingerprint": "fbe0f17aef631f07088d",
