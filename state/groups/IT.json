@@ -8,6 +8,7 @@
   "3308dcdc06b7b2b05465": "2026-11-24T19:16:17+00:00",
   "3b64dc1f6fddc16e4c32": "2026-11-27T23:41:43+00:00",
   "4c31793235d188abfc61": "2026-11-26T21:31:50+00:00",
+  "51e759941434eb126f51": "2026-11-29T08:21:15+00:00",
   "5d20e2265371c71c0d77": "2026-11-23T22:29:12+00:00",
   "651cf77e21288ee162d4": "2026-11-25T07:42:15+00:00",
   "73076a33b78969917157": "2026-11-25T11:40:45+00:00",
@@ -5698,7 +5699,72 @@
    }
   },
   "2026-11-29 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A tredici anni mio padre mi lasciò con la valigia lungo una strada di campagna in Ohio: vent'anni dopo, l'invito al matrimonio di mio fratello nascondeva una lettera che ha cambiato tutto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38740,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-29T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/922779553_122157136473170576_2204542286449218794_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zDjrudMO4HYQ7kNvwH8LJVK&_nc_oc=AdqMDyI7AtURLbLKnI0k4Q8hmrs_nNyuDTW2Qoee9_gK7q8qd4BDB_kg2PC3wKtRrQM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tGAxviJFOkEggshmkeGmCw&_nc_tpa=Q5bMBQJ2Wj7jBGfFXCw-yogQ9-HhYZYpGHqfSgSjv-ZTBaMIJ7w5MphFioYNKi0UdMQ6omAlz3qrp3geTQ&oh=00_AQUaePh_Dl0F0cPFPhm2F1_ak2kyUyLK6jy2e6IegatcFw&oe=6B119F50",
@@ -5710,7 +5776,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1800-it.jpg"
    },
    "source_key": "post:61585117295331_122157136527170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6103,7 +6169,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-29 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157244995170576": {
    "fingerprint": "4202721cf6517b9a99ce",
