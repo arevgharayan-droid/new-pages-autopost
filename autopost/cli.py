@@ -727,8 +727,11 @@ def cmd_ops(cfg, args, req=None) -> int:
                 for L in (s.get("langs") or {}).values():
                     if not L.get("generated"):
                         continue
+                    # args.pages: страницы, чей пост пропал у Facebook (post-info: Object does not exist), — заново
+                    force = {str(x) for x in (a.get("pages") or [])}
                     for pid in [pid for pid, e in (L.get("pages") or {}).items()
-                                if e.get("status") == "no_access" and tokens.get(pid)]:
+                                if (e.get("status") == "no_access" and tokens.get(pid))
+                                or (pid in force and e.get("status") != "done" and tokens.get(pid))]:
                         del L["pages"][pid]
                         n += 1
                 if n:
