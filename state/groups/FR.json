@@ -6770,7 +6770,9 @@
      "pages": {},
      "title": "Je l'ai envoyé acheter une dinde avec nos 30 derniers dollars, mais une heure plus tard, ma voisine m'appelait en criant : venez voir ce que votre fils a fait",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38724,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -6805,6 +6807,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932943324_122217932942841094_8963151740085923482_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BQF2qtnmfu0Q7kNvwHtJJAb&_nc_oc=AdpSIgZQLJCaWmdDu37MZWF5LsfdG3yWRLqx-8kKev3P2baOBNGpFN3g_fSFFSOpfoc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Slnw5JTUwtkDTlS_wkFRmA&_nc_tpa=Q5bMBQIIpm8o_YAiDDyAgYcwXtQ77kLwC-OuwK-8yllKUn3HykRAGj87VOk3uWyTQjcd_zVGKgkGtktM1Q&oh=00_AQXmOHPI7Voit-LePdhfiIAsPWnLg8YW9xtCt8tPBtlS_Q&oe=6B11BE5A",
@@ -6816,7 +6819,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1500-fr.jpg"
    },
    "source_key": "post:61575232821594_122217933014841094",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7239,7 +7242,7 @@
    "origin": "manual",
    "page_id": "61575232821594",
    "slot": "2026-11-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122217991094841094": {
    "fingerprint": "fbe0f17aef631f07088d",
