@@ -6767,7 +6767,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "last_attempt": "2026-11-29T12:12:05+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Je l'ai envoyé acheter une dinde avec nos 30 derniers dollars, mais une heure plus tard, ma voisine m'appelait en criant : venez voir ce que votre fils a fait",
      "warnings": [],
      "wp_error": null,
