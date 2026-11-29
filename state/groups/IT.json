@@ -5855,15 +5855,6 @@
        "post_id": "1035164619687310_122141763104737943",
        "status": "done"
       },
-      "1075563472306859": {
-       "attempts": 1,
-       "error": "комментарий: FB 10/None: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details. ",
-       "last_attempt": "2026-11-29T12:21:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122113478528586586",
-       "post_id": "1075563472306859_122113478558586586",
-       "status": "scheduled"
-      },
       "1082025904991944": {
        "attempts": 1,
        "comment_attempts": 1,
