@@ -8,6 +8,7 @@
   "3076459c186589f50d81": "2026-11-29T08:18:29+00:00",
   "3308dcdc06b7b2b05465": "2026-11-24T19:16:17+00:00",
   "3b64dc1f6fddc16e4c32": "2026-11-27T23:41:43+00:00",
+  "3fa8666d4f51219f2391": "2026-11-29T08:27:20+00:00",
   "4c31793235d188abfc61": "2026-11-26T21:31:50+00:00",
   "51e759941434eb126f51": "2026-11-29T08:21:15+00:00",
   "5d20e2265371c71c0d77": "2026-11-23T22:29:12+00:00",
@@ -6182,7 +6183,74 @@
    }
   },
   "2026-11-30 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito mi disse di restare seduta per non farlo vergognare davanti a 400 ospiti, ma quando un leggendario maestro di tango si inginocchiò davanti a me, lui rimase senza parole",
+     "warnings": [
+      "длина текста FB 883 слов (исходник 1063, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 38746,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935859849_1464332825827585_5679218666955708394_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aSiN3NhHfmQQ7kNvwFwy9BV&_nc_oc=AdqP3VKmyna3-n40hJ_TNLvHo3dSNBvJLEu-Sr16RYP3GhnBUWvToU6bkQn0oJ85p8A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0OvtNO6Td3LeAk93M4R3sg&_nc_tpa=Q5bMBQJLIB1rhZCPqJG0D4IklOosz_MfmgOnan5fi0KyCrSk4RrKxhMJ36GNxZt_A_h2sp8uIRZ0_65nWA&oh=00_AQUPxN7vOPbhWDKBcSA1StYyjjBdH7Uw7_UtZ5p59tFizw&oe=6B11BA5C",
@@ -6194,7 +6262,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-0000-it.jpg"
    },
    "source_key": "post:100067526447776_1465125072415027",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6405,7 +6473,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-11-30 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
