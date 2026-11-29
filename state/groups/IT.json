@@ -6501,12 +6501,14 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123388531497242_4238978226362749",
        "error": null,
        "last_attempt": "2026-11-29T12:29:10+04:00",
        "mode": "schedule",
        "photo_id": "122123388501497242",
        "post_id": "1429453570242845_122123388531497242",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio marito mi disse di restare seduta per non farlo vergognare davanti a 400 ospiti, ma quando un leggendario maestro di tango si inginocchiò davanti a me, lui rimase senza parole",
@@ -6559,7 +6561,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-0000-it.jpg"
    },
    "source_key": "post:100067526447776_1465125072415027",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
