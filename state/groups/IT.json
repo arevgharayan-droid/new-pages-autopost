@@ -5279,12 +5279,14 @@
       },
       "1085252044675686": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127340881305013_1208909471707500",
        "error": null,
        "last_attempt": "2026-11-29T12:05:04+04:00",
        "mode": "immediate",
        "photo_id": "122127340857305013",
        "post_id": "1085252044675686_122127340881305013",
-       "status": "published"
+       "status": "done"
       },
       "1096862213506417": {
        "attempts": 1,
@@ -5299,12 +5301,14 @@
       },
       "1177245925475914": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135479101375368_2065141997533687",
        "error": null,
        "last_attempt": "2026-11-29T12:05:22+04:00",
        "mode": "immediate",
        "photo_id": "122135479077375368",
        "post_id": "1177245925475914_122135479101375368",
-       "status": "published"
+       "status": "done"
       },
       "1183130064891004": {
        "attempts": 1,
@@ -5341,12 +5345,14 @@
       },
       "1296226203580428": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129313783485578_1196378326676741",
        "error": null,
        "last_attempt": "2026-11-29T12:05:39+04:00",
        "mode": "immediate",
        "photo_id": "122129313759485578",
        "post_id": "1296226203580428_122129313783485578",
-       "status": "published"
+       "status": "done"
       },
       "1325095617363023": {
        "attempts": 1,
@@ -5381,12 +5387,14 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123384715497242_1170142685764169",
        "error": null,
        "last_attempt": "2026-11-29T12:04:46+04:00",
        "mode": "immediate",
        "photo_id": "122123384691497242",
        "post_id": "1429453570242845_122123384715497242",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mentre eravamo in ospedale con il nostro neonato, suocera e cognata hanno dipinto di rosa la nostra casa: ho sorriso e fatto finta di niente, ma il giorno dopo erano loro a urlare in giardino",
