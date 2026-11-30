@@ -7630,6 +7630,7 @@
       },
       "1257144714139972": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-11-30T15:11:48+04:00",
        "mode": "schedule",
