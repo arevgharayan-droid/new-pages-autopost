@@ -1,6 +1,6 @@
 ## Подключение Facebook
 
-✅ Получены токены страниц: **56 из 56**
+✅ Получены токены страниц: **64 из 64**
 Срок действия токенов страниц: бессрочно
 Разрешения: pages_show_list, business_management, pages_read_engagement, pages_read_user_content, pages_manage_posts, pages_manage_engagement, public_profile
 
