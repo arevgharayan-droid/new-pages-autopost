@@ -7169,12 +7169,13 @@
       "1429453570242845": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122123631117497242_1214243587929609",
        "error": null,
        "last_attempt": "2026-11-30T15:02:14+04:00",
        "mode": "schedule",
        "photo_id": "122123631087497242",
        "post_id": "1429453570242845_122123631117497242",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il milionario mi cacciò davanti ai suoi tre figli accusandomi di furto, ma al cancello i bambini mi corsero dietro con le mani insanguinate",
@@ -7225,7 +7226,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1800-it.jpg"
    },
    "source_key": "post:61585117295331_122157377061170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
