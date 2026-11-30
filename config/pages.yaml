@@ -13,12 +13,15 @@
 #   Hub Viral Story World, Stories Behind Tears, Histórias que ficam no coração).
 #   Ещё 4 её страницы Meta разрешит добавить после 30.11 23:06 (Momente, die Erzählen, Momenten van het Leven,
 #   Moments People Remember, Im Herzen des Lebens), Cuori in Rovina — после 03.12 03:36.
-# Группы с 29.11.2026 (одна история на группу в каждом выпуске): IT 16 · EN 14 · FR 16 · DE+PT+ES 10 — 4 ссылки на выпуск.
+# + 01.12 с профиля Susi Ghevondyan: Momente, die Erzählen, Im Herzen des Lebens, Momenten van het Leven (NL),
+#   Moments People Remember, Beautiful World, Informazioni interessanti, Información interesante;
+#   Secrets Dévoilés уже была в портфолио, подключена к автоматизации. Cuori in Rovina — после 03.12 03:36.
+# Группы с 01.12.2026 (одна история на группу в каждом выпуске): IT 17 · EN 16 · FR 17 · NL+DE+PT+ES 14 — 4 ссылки на выпуск.
 
 languages:
   FR:
     name: French
-    pages:   # 16
+    pages:   # 17
       - {page_id: "1173998629131613", name: "Néo Rêve", profile_id: "61591691094952"}
       - {page_id: "1218326538024602", name: "Monde Virtuel", profile_id: "61591052596903"}
       - {page_id: "1299659449898366", name: "Les Vies Cachées", profile_id: "61593694155739"}
@@ -35,9 +38,10 @@ languages:
       - {page_id: "1345721248628713", name: "Vies Pleines de Secrets", profile_id: "61595249486657"}
       - {page_id: "1300785143126297", name: "Histoires qui Touchent l’Âme", profile_id: "61595375241202"}
       - {page_id: "1327992080386870", name: "La Page des Vies", profile_id: "61592069460691"}
+      - {page_id: "1159900437209294", name: "Secrets Dévoilés", profile_id: "61591627827818"}
   IT:
     name: Italian
-    pages:   # 16
+    pages:   # 17
       - {page_id: "1278654352005636", name: "Nel Cuore dei Segreti", profile_id: "61594728091417"}
       - {page_id: "1096862213506417", name: "Storie che Toccanо", profile_id: "61563680941653"}
       - {page_id: "1183130064891004", name: "Emozioni in Vista", profile_id: "61592948811008"}
@@ -54,9 +58,10 @@ languages:
       - {page_id: "1414792101710154", name: "Segreti di Ogni Cuore", profile_id: "61595012926160"}
       - {page_id: "1116669934861292", name: "Quando la Vita Cambia", profile_id: "61589309012348"}
       - {page_id: "1257144714139972", name: "Mondo Parallelo", profile_id: "61591671295508"}
+      - {page_id: "522563040946534", name: "Informazioni interessanti", profile_id: "61572206127966"}
   EN:
     name: English
-    pages:   # 14
+    pages:   # 16
       - {page_id: "1332465683280302", name: "Moments Behind Faces", profile_id: "61592586624706"}
       - {page_id: "1205426852659213", name: "Life Through Their Eyes", profile_id: "61592417413406"}
       - {page_id: "1103608806180416", name: "The Turning Point", profile_id: "61591231877377"}
@@ -71,16 +76,24 @@ languages:
       - {page_id: "1305129636009664", name: "Stories We Feel", profile_id: "61591531937731"}
       - {page_id: "1214063815112570", name: "Hub Viral Story World", profile_id: "61590897293360"}
       - {page_id: "1146073351919490", name: "Stories Behind Tears", profile_id: "61589065002691"}
+      - {page_id: "1185639434640591", name: "Moments People Remember", profile_id: "61593019710309"}
+      - {page_id: "113000141906246", name: "Beautiful World", profile_id: "61552665825683"}
+  NL:
+    name: Dutch
+    pages:   # 1 — группа NL+DE+PT+ES (ключ PT)
+      - {page_id: "1244444885420265", name: "Momenten van het Leven", profile_id: "61592827861457", group: PT}
   DE:
     name: German
-    pages:   # 4 — группа DE+PT+ES (ключ PT)
+    pages:   # 6 — группа NL+DE+PT+ES (ключ PT)
       - {page_id: "1177473045460010", name: "Der Moment zählt", profile_id: "61592520879680", group: PT}
       - {page_id: "1152263657979221", name: "Spuren des Lebens", profile_id: "61592661542656", group: PT}
       - {page_id: "1171031499435218", name: "Das Leben Erzählt", profile_id: "61592817867120", group: PT}
       - {page_id: "1174850269054562", name: "Nah am Leben", profile_id: "61592888859356", group: PT}
+      - {page_id: "1235586376308601", name: "Momente, die Erzählen", profile_id: "61593154530284", group: PT}
+      - {page_id: "1173139019226829", name: "Im Herzen des Lebens", profile_id: "61593034535694", group: PT}
   PT:
     name: Portuguese
-    pages:   # 5 (Бразилия/Португалия) — группа DE+PT+ES (ключ PT)
+    pages:   # 5 (Бразилия/Португалия) — группа NL+DE+PT+ES (ключ PT)
       - {page_id: "1419259861265391", name: "Segredos que a Vida Guarda", profile_id: "61595420035345", group: PT}
       - {page_id: "1493487907172332", name: "Além das Aparências", profile_id: "61595603060359", group: PT}
       - {page_id: "1415822921604354", name: "Vidas Cheias de Segredos", profile_id: "61595051018157", group: PT}
@@ -88,7 +101,8 @@ languages:
       - {page_id: "1024244057448787", name: "Histórias que ficam no coração", profile_id: "61589157281134", group: PT}
   ES:
     name: Spanish
-    pages:   # 1 — группа DE+PT+ES (ключ PT)
+    pages:   # 2 — группа NL+DE+PT+ES (ключ PT)
       - {page_id: "1087024577829555", name: "La vida que conmueve", profile_id: "61589197059172", group: PT}
+      - {page_id: "580671671787911", name: "Información interesante", profile_id: "61571905447284", group: PT}
 
 fallback_source_page_id: ""
