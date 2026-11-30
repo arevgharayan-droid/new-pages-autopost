@@ -8293,7 +8293,23 @@
   "2026-11-30 21:00": {
    "langs": {},
    "slot_iso": "2026-11-30T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935788159_1465401705720697_4362421183592098668_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HVwqzzCuYxIQ7kNvwFCkEM2&_nc_oc=AdoKHy73KWREn7GgcV0q86HMTtXutkaMo-a3wO2CXS4OE2pA3I9o4otLa8k61z7Xnog&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=f50T3oR5qGVabrxuLcAK2g&_nc_tpa=Q5bMBQI7UORit7CZSPCNvD3A9So8ezspzJI6aoHW-gQTEgBlXq1D83UprWCjYRpharRMJTurxcKZssHwTw&oh=00_AQUCmPs_lqHN0JmXmiGNAJ9ESTUHXki3j4mY4UnXqXBUiA&oe=6B13170C",
+    "link": "https://www.facebook.com/share/1JUQFhdkKE/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My 9-year-old lost all her hair to chemo. At our family photo, my sister-in-law ripped off her wig in front of 22 people. \"\"Take that ugly thing off. It ruins my picture.\"\" My daughter stood there, bald and shaking. Then my niece walked over, picked up the wig, and turned to her mother. \"\"Mom, that's my hair.\"\"\n\nMy name is Margaret, and my family lives in Portland, Oregon.\n\nLast January, my nine-year-old daughter, Camille, was diagnosed with leukemia.\n\nShe endured eight months of chemo. She was brave about the needles. Brave about the hospital food. Brave about missing school.\n\nThe only time I saw her cry was when her hair started falling out.\n\nShe had long, thick, honey-colored curls. Everyone used to stop us to compliment them.\n\nOne morning in March, she woke up and half of it was on her pillow.\n\nShe did not leave her room for two days.\n\nIn May, a children's charity called and told us a custom wig had been made for her. Real hair. Long. Honey-colored. Curly.\n\nWhen she put it on, she looked in the mirror for a long time.\n\n\"\"I look like me again,\"\" she whispered.\n\nShe wore it every day after that.\n\nMy husband, Arthur, has a younger sister named Valerie. She owns a hair salon. She posts photos of her work online every day and has thirty thousand followers.\n\nShe has always been very particular about how things look.\n\nEvery November, Arthur's family takes a big family photo at his parents' farm in Vermont. Valerie organizes it. She picks the outfits. She hires the photographer.\n\nThis year, Camille was finally in remission. She was so excited to be in the picture.\n\nWe arrived in matching cream sweaters, just like Valerie asked.\n\nValerie looked at Camille and frowned.\n\n\"\"Is that a wig?\"\"\n\n\"\"Yes,\"\" I said quietly.\n\n\"\"It is too shiny. It looks fake on camera.\"\"\n\n\"\"It is real hair.\"\"\n\n\"\"Well, it does not look real.\"\"\n\nI let it go. I did not want a scene. Not today.\n\nThe photographer lined everyone up. Twenty-two people. Grandparents in the middle. Kids in front.\n\nValerie stood behind the photographer, checking the camera screen.\n\n\"\"Stop. Stop,\"\" she said. \"\"The kid in front. The wig is reflecting the light. It is ruining the whole shot.\"\"\n\nShe marched over to Camille.\n\nBefore I could move, she grabbed the wig and pulled it off.\n\nThe pins tore at my daughter's scalp. She cried out.\n\nCamille stood in front of twenty-two people, completely bald.\n\nThe whole family went quiet.\n\n\"\"Take that ugly thing off,\"\" Valerie said, holding the wig up like it was a dead animal. \"\"It ruins my picture. She can stand in the back or wear a hat.\"\"\n\nCamille covered her head with both hands. Her whole body was shaking.\n\nI ran to her and pulled her against me.\n\nI looked at Valerie and said, \"\"Okay.\"\"\n\nThat was all I said. Because I knew something she did not.\n\nBack in April, I had received a thank-you card from the wig charity. Inside was a short note from the person who had donated the hair.\n\nIt said: \"\"I hope this makes her feel brave. Please do not tell my mom. She will be so mad. Signed, B.\"\"\n\nThe hair had come from a 14-inch braid. A teenage girl in our family had cut off her long honey-colored hair last spring and told everyone she \"\"just wanted a change.\"\"\n\nHer mother had screamed at her for a week.\n\nHer mother was Valerie.\n\nValerie threw the wig on the grass.\n\n\"\"Can we please just get this done?\"\"\n\nThen a voice came from the back row.\n\n\"\"Mom. Stop.\"\"\n\nMy niece, Beatrice, fourteen years old, walked through the family. Her short hair blew in the wind.\n\nShe knelt down and picked up the wig. She brushed the grass off very gently.\n\nThen she stood up and turned to face her mother.\n\n\"\"Mom,\"\" she said, loud enough for everyone to hear. \"\"That's my hair.\"\"\n\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding. Please leave a 'CURLS' comment below and give us a \"\"Like\"\" to get the full story) 👇",
+    "wp_media_id": 38799,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-2100-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1465403015720566",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-01 00:00": {
    "langs": {},
@@ -8386,6 +8402,10 @@
   "link:acb85dcbee7d34104985": {
    "link": "https://www.facebook.com/share/1G9JViRzjN/",
    "resolved": "https://www.facebook.com/100067526447776/posts/1462470026013865/?rdid=2wM7VxsFw0RjMS9r&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1G9JViRzjN%2F"
+  },
+  "link:ace20ecbabedaa19d01d": {
+   "link": "https://www.facebook.com/share/1JUQFhdkKE/",
+   "resolved": "https://www.facebook.com/100067526447776/posts/1465403015720566/?rdid=EccaCKwV9HRXeDmn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1JUQFhdkKE%2F"
   },
   "link:af8c2fc4df853833945d": {
    "link": "https://www.facebook.com/share/1CHVGzzfrf/",
@@ -8591,6 +8611,14 @@
    "page_id": "100067526447776",
    "slot": "2026-11-27 12:00",
    "status": "used"
+  },
+  "post:100067526447776_1465403015720566": {
+   "fingerprint": "df6a25d0c047a37a562e",
+   "link": "https://www.facebook.com/share/1JUQFhdkKE/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-11-30 21:00",
+   "status": "reserved"
   },
   "post:100067526447776_1466987165562151": {
    "fingerprint": "88da0033678750bedca2",
