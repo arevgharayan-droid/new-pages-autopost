@@ -8143,12 +8143,13 @@
       "1250958421438233": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122131828965429922_1420466736529754",
        "error": null,
        "last_attempt": "2026-11-30T15:18:24+04:00",
        "mode": "immediate",
        "photo_id": "122131828941429922",
        "post_id": "1250958421438233_122131828965429922",
-       "status": "published"
+       "status": "done"
       },
       "1299659449898366": {
        "attempts": 1,
