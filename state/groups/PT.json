@@ -2,6 +2,8 @@
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
+  "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
+  "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
@@ -26,6 +28,7 @@
   "b2fd12d27ec02a5f4c41": "2026-11-29T08:02:22+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
+  "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
@@ -2267,9 +2270,104 @@
    }
   },
   "2026-11-30 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dich zu verlassen war ein Fehler“, grinste mein Ex-Mann in der First Class – bis drei Mädchen „Mama“ riefen und vier ungeöffnete Briefe alles verrieten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38794,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dejarme fue un error», se burló mi exmarido millonario en primera clase, hasta que tres niñas de cuatro años corrieron hacia mí llamándome «mami",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38796,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deixar-me Foi um Erro\", Ironizou o Ex-Marido Rico na Primeira Classe — Até Três Menininhas Correrem de um SUV Preto Chamando-me de \"Mamãe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38795,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935411580_1575524757931869_289854913844013071_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=t04VhL5YzSAQ7kNvwF4QpgV&_nc_oc=AdphxfINcU9q3kskaFJkie8LJGVf1CNiSio6baMi7DCfuvdzBkfpjOj1Ik3cNjoBQCg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9QN8kS-rk7sKH1pXOoInmA&_nc_tpa=Q5bMBQIfdBojM5-JmxIlpPLkPV4b8i0EBMHKYcQ5-eMVt3nK5HD1r7yo16lbj1s-GsIlPId0JS45Uqjtww&oh=00_AQXV273iMT5PiSxOY2-rLYiUiLclrI_gQ1SIavmkHo8trw&oe=6B131727",
+    "link": "https://www.facebook.com/share/19RUuGs4PM/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "\"“Leaving Me Was a Mistake,” My Wealthy Ex-Husband Smirked When We Met in First Class Five Years After Our Divorce. But When Three Four-Year-Old Girls Rushed From a Black SUV Calling Me “Mommy,” His Smile Vanished—and Four Unread Letters Would Soon Reveal Everything…\n\nFive years after our marriage ended, my wealthy former husband unexpectedly discovered that we had been assigned neighboring seats in first class.\n\nDuring the flight, he occasionally glanced at my ordinary clothing, modest handbag, and understated appearance.\n\nHis expression revealed the quiet satisfaction of someone who believed his former wife was finally experiencing the consequences of leaving him.\n\nHe was convinced that giving up his fortune had cost me everything.\n\nI saw no reason to correct his assumptions.\n\nHowever, when our airplane arrived in Charlotte, North Carolina, a black SUV was waiting near the airport's passenger pickup area.\n\nThree little girls excitedly stepped out and hurried toward me, their cheerful voices rising above the surrounding noise.\n\n“Mommy! Mommy, you're finally home!”\n\nMy former husband abruptly stopped.\n\nThe confident smile disappeared from his face as he carefully examined each of the girls.\n\nSomething about their appearance seemed unmistakably familiar to him.\n\nWith a troubled expression, he turned toward me and asked how old they were.\n\nFor the first time in nearly five years, he was beginning to realize just how much he had left behind.\n\nAn Unexpected Encounter at 35,000 Feet\n\nMy name is Tessa Whitaker, and before that particular morning, I hadn't spoken directly to my ex-husband, Preston Calloway, in almost five years.\n\nI was flying home to Charlotte following a productive business meeting in Boston.\n\nMy environmental consulting firm had recently secured another significant client, and I was eager to enjoy a relaxing weekend with my daughters.\n\nI had barely settled into my seat and opened my book when a remarkably familiar voice interrupted me.\n\n“Well, I certainly wasn't expecting this.”\n\nI raised my head.\n\nStanding beside me was Preston.\n\nHe looked practically unchanged from the man I remembered.\n\nHis perfectly tailored suit, luxurious watch, and self-assured expression suggested that he still believed everything in life operated according to his expectations.\n\nUnfortunately, his seat was directly beside mine.\n\n“You could always ask the flight attendant to move you,” I suggested politely.\n\nHe slid his briefcase beneath the seat and made himself comfortable.\n\n“Why would I do that? I've been curious about how you've managed since deciding you could live without me.”\n\n“Life has treated me very well, Preston.”\n\nHis eyes wandered over my navy blouse, simple trousers, and ordinary handbag.\n\nA self-satisfied smile slowly appeared on his face.\n\nThroughout our marriage, Preston had provided me with expensive clothing, designer accessories, and countless luxuries.\n\nHe considered material wealth the ultimate symbol of happiness.\n\nApparently, my modest appearance had already confirmed everything he wanted to believe about my circumstances.\n\nWhat he failed to understand was that I no longer measured my success by the price tags attached to my possessions.\n\nThe Luxurious Life I Willingly Left Behind\n\nPreston had built an enormously successful commercial real estate company, owning valuable properties across several states.\n\nFinancial security had never been a concern during our marriage.\n\nMutual trust, however, had gradually disappeared.\n\nWhen our relationship fell apart, his legal team offered me a generous divorce settlement.\n\nI turned it down.\n\nI wasn't interested in his luxurious apartment, investment portfolio, expensive vehicles, or the privileges associated with being Mrs. Calloway.\n\nWhat I truly wanted was the independence to build a future without constantly being reminded that everything surrounding me belonged to him.\n\nAround halfway through our journey, Preston closed his laptop and turned in my direction.\n\n“You know, I still believe rejecting that settlement was a serious mistake.”\n\nWithout looking away from my book, I answered calmly.\n\n“You're free to believe whatever you like.”\n\n“You could have enjoyed financial security for the rest of your life.”\n\n“Financial security isn't the only kind of comfort, Preston.”\n\nHe shook his head, looking thoroughly amused.\n\n“I suppose that's what people say when they can't afford much.”\n\nI smiled quietly and continued reading.\n\nFive years earlier, a comment like that might have left me feeling hurt or frustrated.\n\nNow, it hardly affected me.\n\nHe knew absolutely nothing about the life I had created, yet he remained completely convinced that he understood my situation better than I did.\n\nIt was that very attitude that had contributed to the collapse of our marriage.\n\nThe Wonderful News He Never Gave Me a Chance to Share\n\nShortly before our divorce, I received unexpected news that completely transformed everything I had imagined about my future.\n\nI wasn't simply expecting a baby.\n\nI was pregnant with triplets. Full story in 1st comment \"",
+    "wp_media_id": 38793,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-2100-pt.jpg"
+   },
+   "source_key": "post:100064230806326_1575524807931864",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-01 00:00": {
    "langs": {},
@@ -2302,6 +2400,10 @@
   "link:32eb9bb64d8f089fc023": {
    "link": "https://www.facebook.com/share/1EwZXar1Qn/",
    "resolved": "https://www.facebook.com/61585117295331/posts/122156953599170576/?rdid=vNz3hG88VUWxasUN&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EwZXar1Qn%2F"
+  },
+  "link:418038bd18e722368a2b": {
+   "link": "https://www.facebook.com/share/19RUuGs4PM/",
+   "resolved": "https://www.facebook.com/100064230806326/posts/1575524807931864/?rdid=z3lRgDc6yFESyVJr&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19RUuGs4PM%2F"
   },
   "link:4dbe5f9b3d0ef7183f9f": {
    "link": "https://www.facebook.com/share/1BN2tHxqFS/",
@@ -2353,6 +2455,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-11-29 15:00",
+   "status": "used"
+  },
+  "post:100064230806326_1575524807931864": {
+   "fingerprint": "7f83daf3cde2a00fa1bf",
+   "link": "https://www.facebook.com/share/19RUuGs4PM/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-11-30 21:00",
    "status": "used"
   },
   "post:100064230806326_1576007514550260": {
