@@ -8142,6 +8142,7 @@
       },
       "1250958421438233": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-11-30T15:18:24+04:00",
        "mode": "immediate",
