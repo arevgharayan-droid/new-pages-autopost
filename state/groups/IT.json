@@ -29,6 +29,7 @@
   "dd6a2e8668d59bc2c00f": "2026-11-27T23:22:04+00:00",
   "dfb4df94cb8729c0aa49": "2026-11-26T21:35:19+00:00",
   "e98c015a48b315dbeed6": "2026-11-26T06:36:00+00:00",
+  "f20488fdaa20f382b86a": "2026-11-30T10:58:27+00:00",
   "f253f2699f39a653a6d4": "2026-11-25T18:53:00+00:00",
   "f3ef25117706aee3dd6a": "2026-11-26T06:38:42+00:00"
  },
@@ -6575,7 +6576,72 @@
    "status": "missed"
   },
   "2026-11-30 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sono tornato a casa dalla riabilitazione dopo l'ictus e mio figlio con la sindrome di Down non c'era più: l'ho ritrovato sotto la pioggia, a scavare un fossato",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38782,
+     "wp_status": "publish"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/927595909_122157355305170576_2189691059208346667_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fm0LxKmTdcgQ7kNvwGdASI8&_nc_oc=AdpMsLVz6g8hEXaQdmVeFkXP_l5rtLPmQtVQB3LW6yp4b2pWNmPhjfMlzIar5aJDp54&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ojjCXif-EIxMrQDUIE_gTg&_nc_tpa=Q5bMBQIGmMoxMDLDu3OCuFsP2wH55T8JEL0PytwvJuXiwqFfmrQMn7AZB4zKxyVikvCSJbz35RPOvsBMpA&oh=00_AQWKMHI37Y_itUu9xW52TI0IMtcGcuEu-XrmHOxE3j2-xw&oe=6B13175D",
@@ -6587,7 +6653,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122157355461170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6980,7 +7046,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-30 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
