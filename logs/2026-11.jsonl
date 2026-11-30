@@ -2558,3 +2558,6 @@
 {"slot": "2026-11-30 18:00", "lang": "EN", "page": "1230681516788381", "action": "fb_schedule", "photo_id": "122137833351372596", "post_id": "1230681516788381_122137833381372596", "t": "2026-11-30T10:59:15+00:00", "group": "EN"}
 {"slot": "2026-11-30 18:00", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": ["в тексте упоминается AI/перевод — проверьте"], "t": "2026-11-30T10:59:18+00:00", "group": "FR"}
 {"slot": "2026-11-30 18:00", "lang": "FR", "action": "wp_post", "id": 38786, "status": "future", "t": "2026-11-30T10:59:19+00:00", "group": "FR"}
+{"slot": "2026-11-30 18:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-11-30T10:59:21+00:00", "group": "IT"}
+{"slot": "2026-11-30 18:00", "lang": "EN", "page": "1213920861800041", "action": "fb_schedule", "photo_id": "122147969073359314", "post_id": "1213920861800041_122147969115359314", "t": "2026-11-30T10:59:22+00:00", "group": "EN"}
+{"slot": "2026-11-30 18:00", "lang": "IT", "action": "wp_post", "id": 38787, "status": "future", "t": "2026-11-30T10:59:23+00:00", "group": "IT"}
