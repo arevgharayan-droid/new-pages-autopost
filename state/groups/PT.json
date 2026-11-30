@@ -2143,30 +2143,7 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
-     "gen_attempts": 1,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {
-      "1152263657979221": {
-       "attempts": 0,
-       "error": "DE: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-       "status": "failed_final"
-      },
-      "1171031499435218": {
-       "attempts": 0,
-       "error": "DE: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-       "status": "failed_final"
-      },
-      "1174850269054562": {
-       "attempts": 0,
-       "error": "DE: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-       "status": "failed_final"
-      },
-      "1177473045460010": {
-       "attempts": 0,
-       "error": "DE: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-       "status": "failed_final"
-      }
-     }
+     "pages": {}
     },
     "EN": {
      "pages": {},
@@ -2297,7 +2274,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
-   "prepared": true,
+   "prepared": false,
    "slot_iso": "2026-11-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937969566_1575233641294314_8095125341195811261_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EOx5CEaPvVgQ7kNvwFd8nUK&_nc_oc=Adr8A1Et33qtrznhlTUrI4rQLQ2Dgu_MV7sfznDeVdUmDLHXBqHixPwbyxyUBos55I8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=slY_ohD6ZQPiLNlW5jLZeQ&_nc_tpa=Q5bMBQJYa1CKTWebctyVg63mm-32LlsMBzf3qUxouXM3o03uW0YZu6PG6mtqpEPRyDhB5DW7BaiR2kbbpA&oh=00_AQVvkwdjqJkhph_7I0N7ZiU9KqaI-ZOHHiR_k_KylOAYHA&oe=6B133181",
@@ -2309,7 +2286,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1500-pt.jpg"
    },
    "source_key": "post:100064230806326_1576092357875109",
-   "status": "in_progress",
+   "status": "preparing",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
