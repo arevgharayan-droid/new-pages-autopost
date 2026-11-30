@@ -9057,12 +9057,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122133710787478092_1728158605542011",
        "error": null,
        "last_attempt": "2026-11-30T17:05:13+04:00",
        "mode": "schedule",
        "photo_id": "122133710757478092",
        "post_id": "1359229170603183_122133710787478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon frère a refusé de dépenser 30 dollars d'essence pour aller chercher notre mère le soir de Noël, alors j'ai pris le tracteur",
@@ -9117,7 +9119,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261201-0000-fr.jpg"
    },
    "source_key": "post:100044802900629_1686892512814163",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
