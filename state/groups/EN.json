@@ -19,6 +19,7 @@
   "7a0505ae27605e9f4fe2": "2026-11-23T22:28:28+00:00",
   "7cf19d3d9437666b2e88": "2026-11-25T18:49:05+00:00",
   "7d33e7ee5d60caf329ce": "2026-11-27T23:29:39+00:00",
+  "8372f5431675aae8d57d": "2026-11-30T10:58:52+00:00",
   "8a5aebeef53706f37e58": "2026-11-25T11:40:25+00:00",
   "938a971e60bfe70c6f62": "2026-11-23T22:29:59+00:00",
   "9a0a02d04e63bb024157": "2026-11-26T21:34:56+00:00",
@@ -7148,7 +7149,72 @@
    }
   },
   "2026-11-30 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Parents Sold My $85,000 Corvette for My Sister's Dream Cruise While I Was in Tokyo, But They Overlooked One Crucial Detail",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38785,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935880683_1575686407915704_1317093811394835298_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=InXtSXEWSe8Q7kNvwGPLOZy&_nc_oc=AdpF0Ugp7NkClRZ0n7SjvpDxMq12S5W8dOeD_gncXmEqGqnjtjO3wLMUjDciJbQGY3I&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=00OJDsvCSBWwkJgnYtQ6Qg&_nc_tpa=Q5bMBQIJUI49ah7Vzxyzu4H3v2pmjTXNh2MO5DPvQm_ucgzi0NxnqFrVvcoQn9vBq251gWy8yXwKCIR10w&oh=00_AQXuCAHjCtDaA1jzJpytSvLTRruPD0YxawQXH8jDi6dIGA&oe=6B131D68",
@@ -7160,7 +7226,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1800-en.jpg"
    },
    "source_key": "post:100064230806326_1576007514550260",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7336,7 +7402,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-30 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1576092357875109": {
    "fingerprint": "3d11d6e0b09fde37b820",
