@@ -1,13 +1,13 @@
 ## Проверка подключений
 
-- ✅ Конфигурация: 56 стр.: FR 16 · IT 16 · EN 14 · DE 4 · PT 5 · ES 1; все страницы на месте
+- ✅ Конфигурация: 64 стр.: FR 17 · IT 17 · EN 16 · NL 1 · DE 6 · PT 5 · ES 2; все страницы на месте
 - ✅ Часы публикаций (Asia/Yerevan): 00:00, 12:00, 15:00, 18:00, 21:00 · расписание ВКЛЮЧЕНО
 - ✅ Секрет FB_APP_ID задан
 - ✅ Секрет FB_APP_SECRET задан
-- ✅ WordPress https://1tari.ru (FR, IT, EN, DE+PT+ES): ключ Make Connector (WP_API_KEY) задан
+- ✅ WordPress https://1tari.ru (FR, IT, EN, NL+DE+PT+ES): ключ Make Connector (WP_API_KEY) задан
 - ✅ Секрет Claude (CLAUDE_CODE_OAUTH_TOKEN или ANTHROPIC_API_KEY) задан
-- ✅ Токены Facebook: расшифрованы, страниц: 56
-- ✅ Facebook: все 56 страниц доступны
+- ✅ Токены Facebook: расшифрованы, страниц: 64
+- ✅ Facebook: все 64 страниц доступны
 - ✅ Facebook: названия отличаются от Make (ID совпадают, это не ошибка): La Page des Vies → сейчас «La Page des Vies
 
 »; Momenti da Ricordare → сейчас « Momenti da Ricordare»; Verità Mai Confessate → сейчас « Verità Mai Confessate»; Storie Dietro gli Occhi → сейчас «Storie Dietro gli Occhi
