@@ -18,6 +18,7 @@
   "3aa9d22f50ed9f26ccbe": "2026-11-26T21:31:48+00:00",
   "3b8bd107706796309476": "2026-11-26T21:38:26+00:00",
   "3bb728fdb8209ddba91d": "2026-11-26T06:48:29+00:00",
+  "40be56e15ebccd2f2e18": "2026-11-30T10:58:14+00:00",
   "43b04edaa7c58f116abe": "2026-11-26T21:35:21+00:00",
   "452e1226246abc6505e7": "2026-11-23T22:31:50+00:00",
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
@@ -7938,7 +7939,72 @@
    "status": "missed"
   },
   "2026-11-30 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Rentré cinq jours plus tôt de ma rééducation après mon AVC, j'ai trouvé la chambre de mon fils trisomique vide, et ce que ma femme avait fait de lui m'a glacé le sang",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38781,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/927595909_122157355305170576_2189691059208346667_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fm0LxKmTdcgQ7kNvwGdASI8&_nc_oc=AdpMsLVz6g8hEXaQdmVeFkXP_l5rtLPmQtVQB3LW6yp4b2pWNmPhjfMlzIar5aJDp54&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jmJQ_3sk-HQo_X72l7jgSQ&_nc_tpa=Q5bMBQJLYtR52x6SE096XhzJOct3hmSzdZ6Hqg8A6qKDTQjRDMymPaxjuTS5C3OFvxQACEQAbcj9XBwdXw&oh=00_AQXk1gVw14jizClupz3mS1patdCnoJRCY1hqQ7u9a-nGvA&oe=6B13175D",
@@ -7950,7 +8016,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1500-fr.jpg"
    },
    "source_key": "post:61585117295331_122157355461170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -8346,7 +8412,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-30 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
