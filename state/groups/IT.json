@@ -33,7 +33,8 @@
   "e98c015a48b315dbeed6": "2026-11-26T06:36:00+00:00",
   "f20488fdaa20f382b86a": "2026-11-30T10:58:27+00:00",
   "f253f2699f39a653a6d4": "2026-11-25T18:53:00+00:00",
-  "f3ef25117706aee3dd6a": "2026-11-26T06:38:42+00:00"
+  "f3ef25117706aee3dd6a": "2026-11-26T06:38:42+00:00",
+  "f67da0fee903cbefe82b": "2026-11-30T11:10:20+00:00"
  },
  "outputs": {
   "1035164619687310_122141001758737943": "2026-11-24T10:02:42+00:00",
@@ -7190,7 +7191,72 @@
    }
   },
   "2026-12-01 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia zia mi ha regalato 500 dollari, mia nonna solo 5: ma sul retro della banconota c'era un segreto lungo diciott'anni",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38808,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/926566443_1686828566153891_1725704683100066334_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3YzvPA1kfZQQ7kNvwF854Ij&_nc_oc=Adptrx0fq9UcYrPEr2yVVm74bO2icGZvlk-V3GtFLozhr9Mh6jdApnsvDfn9NgWiKl4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=BvC3Je4xLv7msBIZpf4X9Q&_nc_tpa=Q5bMBQKahNkwYg7-K9nfugDY_Uwunp9kvNiJJVtTWfLXATP-JAXFcx9681_xdw2N_sT9jH7L65kLSvIuEQ&oh=00_AQXeBgWfvUf3G9U_-kidt_UYogEdn6YDxlH6hFBOtX2KLQ&oe=6B13376F",
@@ -7202,7 +7268,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261201-0000-it.jpg"
    },
    "source_key": "post:100044802900629_1686828669487214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7376,7 +7442,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-01 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1727146262137399": {
    "fingerprint": "a78aa9f35d092b32ba26",
