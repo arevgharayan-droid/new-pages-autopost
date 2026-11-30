@@ -2314,7 +2314,9 @@
      "pages": {},
      "title": "Während ich in Tokio war, verkauften meine Eltern meine Corvette für Heathers Traumkreuzfahrt – doch sie übersahen ein entscheidendes Detail",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38809,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -2375,6 +2377,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-11-30T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935880683_1575686407915704_1317093811394835298_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=InXtSXEWSe8Q7kNvwGPLOZy&_nc_oc=AdpF0Ugp7NkClRZ0n7SjvpDxMq12S5W8dOeD_gncXmEqGqnjtjO3wLMUjDciJbQGY3I&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=M0H1G9Ht9cZN-a9xnBfo_A&_nc_tpa=Q5bMBQLhiazsz-AkUdVJq7cGJbtVGQKvmIrD_oH1guonh3Cnry9w09Ze7tH_KlUxOA3D-rfDFlSS76xqZw&oh=00_AQW5E1IfC80ZD-_G89JxkNnjoqDX8HH7GS2vvejhZ5nkNA&oe=6B131D68",
@@ -2386,7 +2389,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1800-pt.jpg"
    },
    "source_key": "post:100064230806326_1576007514550260",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -2894,7 +2897,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-30 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1576092357875109": {
    "fingerprint": "3d11d6e0b09fde37b820",
