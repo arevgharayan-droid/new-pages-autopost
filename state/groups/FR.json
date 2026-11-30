@@ -8794,12 +8794,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122133688863478092_1153941840667722",
        "error": null,
        "last_attempt": "2026-11-30T15:06:20+04:00",
        "mode": "schedule",
        "photo_id": "122133688833478092",
        "post_id": "1359229170603183_122133688863478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle a arraché la perruque de ma fille de 9 ans devant toute la famille, puis sa propre fille a prononcé une phrase qui l'a glacée",
@@ -8854,7 +8855,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-2100-fr.jpg"
    },
    "source_key": "post:100067526447776_1465403015720566",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
