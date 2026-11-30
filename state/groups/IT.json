@@ -19,6 +19,7 @@
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
   "a1d3380c7d9769b0a98e": "2026-11-23T22:31:37+00:00",
+  "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
   "c2d05cdce76d465961ba": "2026-11-26T06:40:52+00:00",
   "cbf3abefcd4bed7bfea6": "2026-11-26T21:41:30+00:00",
   "cd26b8fa1ce322592f40": "2026-11-25T17:14:49+00:00",
@@ -6926,7 +6927,72 @@
    }
   },
   "2026-11-30 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia cognata ha lasciato accanto ai bidoni il baule che mio figlio di 15 anni aveva costruito per la nonna: non ho discusso, ma quello che abbiamo fatto dopo ha lasciato tutti senza parole",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38802,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-11-30T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932135529_122157386487170576_3646516506763032754_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MUlmd2StO9YQ7kNvwHfcW2G&_nc_oc=AdrYHAa-zRJmWIb2Whl4aDwgg54TyuDkAP-aGUOrLW-8u6-O5X-aT8WA1gN7mAsLT9Q&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=98iS3eJaSTs7xtpVZV5lIQ&_nc_tpa=Q5bMBQKAnkw0xTIDw9ObhU_iIYgkjmUTS-8ac4pe04mkXzs7GQxrZ1N0mmsDHUP5c-53cn8zipcLiYu32g&oh=00_AQU0qoE2yItNyBdT-vYQ1FmYZf7LT4TumnI-0pkJFog1mQ&oe=6B13243D",
@@ -6938,7 +7004,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-2100-it.jpg"
    },
    "source_key": "post:61585117295331_122157386643170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7345,7 +7411,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-11-30 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
