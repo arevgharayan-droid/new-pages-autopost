@@ -6772,12 +6772,14 @@
       },
       "1085252044675686": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127451809305013_1638761138026978",
        "error": null,
        "last_attempt": "2026-11-30T15:18:18+04:00",
        "mode": "immediate",
        "photo_id": "122127451785305013",
        "post_id": "1085252044675686_122127451809305013",
-       "status": "published"
+       "status": "done"
       },
       "1096862213506417": {
        "attempts": 1,
@@ -6821,12 +6823,14 @@
       },
       "1217618344768420": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122157132963389381_4566346656915375",
        "error": null,
        "last_attempt": "2026-11-30T15:16:47+04:00",
        "mode": "immediate",
        "photo_id": "122157132939389381",
        "post_id": "1217618344768420_122157132963389381",
-       "status": "published"
+       "status": "done"
       },
       "1257144714139972": {
        "attempts": 1,
@@ -6859,21 +6863,25 @@
       },
       "1325095617363023": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122121211791509673_1493439829354216",
        "error": null,
        "last_attempt": "2026-11-30T15:17:09+04:00",
        "mode": "immediate",
        "photo_id": "122121211767509673",
        "post_id": "1325095617363023_122121211791509673",
-       "status": "published"
+       "status": "done"
       },
       "1361001437097700": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125698291502871_2062466971012618",
        "error": null,
        "last_attempt": "2026-11-30T15:17:33+04:00",
        "mode": "immediate",
        "photo_id": "122125698261502871",
        "post_id": "1361001437097700_122125698291502871",
-       "status": "published"
+       "status": "done"
       },
       "1414792101710154": {
        "attempts": 1,
@@ -6886,12 +6894,14 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123634315497242_1409726681024516",
        "error": null,
        "last_attempt": "2026-11-30T15:17:56+04:00",
        "mode": "immediate",
        "photo_id": "122123634291497242",
        "post_id": "1429453570242845_122123634315497242",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Sono tornato a casa dalla riabilitazione dopo l'ictus e mio figlio con la sindrome di Down non c'era più: l'ho ritrovato sotto la pioggia, a scavare un fossato",

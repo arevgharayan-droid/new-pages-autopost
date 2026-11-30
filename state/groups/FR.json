@@ -8065,12 +8065,14 @@
      "pages": {
       "1005151039357476": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122117087618633559_2246391552980712",
        "error": null,
        "last_attempt": "2026-11-30T15:17:15+04:00",
        "mode": "immediate",
        "photo_id": "122117087594633559",
        "post_id": "1005151039357476_122117087618633559",
-       "status": "published"
+       "status": "done"
       },
       "1056540504214867": {
        "attempts": 1,
@@ -8085,21 +8087,25 @@
       },
       "1123353334205600": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151109797386335_1863555001502950",
        "error": null,
        "last_attempt": "2026-11-30T15:17:39+04:00",
        "mode": "immediate",
        "photo_id": "122151109773386335",
        "post_id": "1123353334205600_122151109797386335",
-       "status": "published"
+       "status": "done"
       },
       "1148197895034656": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122105889536574430_1148021884594161",
        "error": null,
        "last_attempt": "2026-11-30T15:16:30+04:00",
        "mode": "immediate",
        "photo_id": "122105889512574430",
        "post_id": "1148197895034656_122105889536574430",
-       "status": "published"
+       "status": "done"
       },
       "1173998629131613": {
        "attempts": 1,
@@ -8125,12 +8131,14 @@
       },
       "1235065833020810": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139855393395705_2446927942748119",
        "error": null,
        "last_attempt": "2026-11-30T15:16:53+04:00",
        "mode": "immediate",
        "photo_id": "122139855369395705",
        "post_id": "1235065833020810_122139855393395705",
-       "status": "published"
+       "status": "done"
       },
       "1250958421438233": {
        "attempts": 1,
@@ -8199,12 +8207,14 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138348523427489_1157687966750299",
        "error": null,
        "last_attempt": "2026-11-30T15:18:02+04:00",
        "mode": "immediate",
        "photo_id": "122138348499427489",
        "post_id": "1349968994863034_122138348523427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,

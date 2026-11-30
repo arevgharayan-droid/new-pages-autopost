@@ -7168,12 +7168,14 @@
      "pages": {
       "1062496713623518": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135354073339015_1690844525763506",
        "error": null,
        "last_attempt": "2026-11-30T15:17:45+04:00",
        "mode": "immediate",
        "photo_id": "122135354043339015",
        "post_id": "1062496713623518_122135354073339015",
-       "status": "published"
+       "status": "done"
       },
       "1103608806180416": {
        "attempts": 1,
@@ -7199,30 +7201,36 @@
       },
       "1126049690596224": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122161626237348009_2059841911328327",
        "error": null,
        "last_attempt": "2026-11-30T15:17:21+04:00",
        "mode": "immediate",
        "photo_id": "122161626213348009",
        "post_id": "1126049690596224_122161626237348009",
-       "status": "published"
+       "status": "done"
       },
       "1136304276242298": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146913343383294_1173520191837672",
        "error": null,
        "last_attempt": "2026-11-30T15:18:07+04:00",
        "mode": "immediate",
        "photo_id": "122146913319383294",
        "post_id": "1136304276242298_122146913343383294",
-       "status": "published"
+       "status": "done"
       },
       "1146073351919490": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127537123302166_4486690674882301",
        "error": null,
        "last_attempt": "2026-11-30T15:19:16+04:00",
        "mode": "immediate",
        "photo_id": "122127537099302166",
        "post_id": "1146073351919490_122127537123302166",
-       "status": "published"
+       "status": "done"
       },
       "1204255429433483": {
        "attempts": 1,
@@ -7270,12 +7278,14 @@
       },
       "1214063815112570": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140534839363243_1138332582514370",
        "error": null,
        "last_attempt": "2026-11-30T15:18:52+04:00",
        "mode": "immediate",
        "photo_id": "122140534815363243",
        "post_id": "1214063815112570_122140534839363243",
-       "status": "published"
+       "status": "done"
       },
       "1230681516788381": {
        "attempts": 1,
@@ -7290,12 +7300,14 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143959753384397_1133293445980234",
        "error": null,
        "last_attempt": "2026-11-30T15:18:30+04:00",
        "mode": "immediate",
        "photo_id": "122143959723384397",
        "post_id": "1305129636009664_122143959753384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
@@ -7369,7 +7381,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1500-en.jpg"
    },
    "source_key": "post:100064230806326_1576092357875109",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
