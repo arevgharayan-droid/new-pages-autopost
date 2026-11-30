@@ -8170,6 +8170,11 @@
    "link": "https://www.facebook.com/share/1ChgSaUhVE/",
    "resolved": "https://www.facebook.com/61575232821594/posts/122217692660841094/?rdid=zpsNn7ynUwIujdr4&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ChgSaUhVE%2F"
   },
+  "post:100044802900629_1688078869362194": {
+   "error": "не удалось прочитать пост: 100044802900629_1688078869362194: нет текста или фото | 1688078869362194: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher | 1688078869362194: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+   "link": "https://www.facebook.com/share/1TEKEVqXQQ/",
+   "status": "failed"
+  },
   "post:100045261260562_1730125208506171": {
    "fingerprint": "a018fd5abc9cf3282fcc",
    "link": "https://www.facebook.com/share/1D4Czu81YD/",
