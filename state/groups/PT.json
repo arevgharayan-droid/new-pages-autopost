@@ -4,6 +4,7 @@
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
+  "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
@@ -19,6 +20,7 @@
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
+  "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
@@ -27,6 +29,7 @@
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
+  "8e69396fafab848f825c": "2026-12-01T07:25:35+00:00",
   "8ecb02ce83789dc04ef5": "2026-11-27T23:24:39+00:00",
   "9018b60858693c349a16": "2026-11-27T23:32:28+00:00",
   "9371e3bca9bd4b653cf4": "2026-11-27T23:16:46+00:00",
@@ -42,6 +45,7 @@
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
+  "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
   "cf80f73d127cbad61505": "2026-11-29T08:08:17+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
@@ -3544,7 +3548,82 @@
    }
   },
   "2026-12-01 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Frau gab meinem 9-jährigen Sohn die Schuld am Notfall seiner kleinen Schwester – bis eine Krankenschwester eine einzige Frage stellte",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposa culpó a mi hijo de 9 años de la emergencia de nuestra bebé, pero una pregunta de una enfermera lo cambió todo",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vrouw beschuldigde mijn zoon van 9 van het noodgeval van onze baby, tot een verpleegster één simpele vraag stelde",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha esposa culpou meu filho de 9 anos pela emergência médica da nossa bebê, mas a pergunta de uma enfermeira revelou o que ela escondia",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-01T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/915042026_1456043006656567_1693869153151882113_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vF6ojhTSUM0Q7kNvwGPqjMn&_nc_oc=AdrPMhG--97D_5TuKOslYRGMvYx_einLt7HB9_RXsYjQHCBjmx6H-ghDGlCQ3dcg80Y&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tIrnoS6RlJTrMOU3OuZlAA&_nc_tpa=Q5bMBQJcH9gRMiB00RQv9zIEgJu9C2uZWwEbUVF-mlwwt_lFcc3986zP-2yNY2Z34Cj8Xyf50oUIVkpYkw&oh=00_AQXszmRamEFbWTVlWo9_zzZf6rCe6sEGHxGTbxoilMejeA&oe=6B1454D0",
