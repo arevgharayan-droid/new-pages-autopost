@@ -9782,12 +9782,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134006185478092_1204287395498296",
        "error": null,
        "last_attempt": "2026-12-01T11:20:34+04:00",
        "mode": "schedule",
        "photo_id": "122134006155478092",
        "post_id": "1359229170603183_122134006185478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle a donné 8 000 $ à son fils pour le Noël de ses petites-filles, puis elle a passé les fêtes seule pendant que sa belle-fille skiait à Vail avec ses parents",
@@ -9842,7 +9844,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1467553055505562",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
