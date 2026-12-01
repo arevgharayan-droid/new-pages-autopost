@@ -933,7 +933,7 @@
   "522563040946534_122195417636740204": "2026-12-01T11:13:52+00:00",
   "522563040946534_122195418200740204": "2026-12-01T14:16:05+00:00",
   "522563040946534_122195418806740204": "2026-12-01T17:14:12+00:00",
-  "522563040946534_122195419058740204": "2026-12-01T07:39:29+00:00"
+  "522563040946534_122195419058740204": "2026-12-01T20:14:09+00:00"
  },
  "slots": {
   "2026-11-24 12:00": {
@@ -9237,21 +9237,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123842449497242_2116339119062447",
        "error": null,
        "last_attempt": "2026-12-01T11:38:08+04:00",
        "mode": "schedule",
        "photo_id": "122123842419497242",
        "post_id": "1429453570242845_122123842449497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195419058740204_1146406864459114",
        "error": null,
        "last_attempt": "2026-12-01T11:39:27+04:00",
        "mode": "schedule",
        "photo_id": "122195419028740204",
        "post_id": "522563040946534_122195419058740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mio marito si è dimenticato di nostra figlia di 4 anni per organizzare il compleanno del suo primo amore: quando se n'è ricordato, era troppo tardi",
@@ -9302,7 +9306,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-0000-it.jpg"
    },
    "source_key": "post:100067526447776_1454911643436370",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
