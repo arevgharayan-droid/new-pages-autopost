@@ -10057,12 +10057,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134008183478092_1861196675327652",
        "error": null,
        "last_attempt": "2026-12-01T11:27:36+04:00",
        "mode": "schedule",
        "photo_id": "122134008111478092",
        "post_id": "1359229170603183_122134008183478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "La veille de mon opération du cœur, mon mari a levé sa coupe : « Demain à neuf heures, elle sera morte et ses 350 millions seront à nous ! » Je filmais tout en secret",
@@ -10117,7 +10119,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1459842752943259",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
