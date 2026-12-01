@@ -37,6 +37,7 @@
   "a4bfc56428eb21fd4bfd": "2026-11-26T06:45:45+00:00",
   "a811d961bc5a33bda5f4": "2026-11-26T06:39:33+00:00",
   "a886046a118d27ee18d9": "2026-11-23T22:26:29+00:00",
+  "aa238e002bc36e03900f": "2026-12-01T07:19:20+00:00",
   "aeb719ad1a91a2304dcb": "2026-11-24T19:15:45+00:00",
   "b340413f55143c639785": "2026-11-26T06:39:33+00:00",
   "b7ff965b2dba7092c0f2": "2026-11-26T06:48:29+00:00",
@@ -235,6 +236,7 @@
   "1173998629131613_122154133545389703": "2026-11-30T11:14:40+00:00",
   "1173998629131613_122154166917389703": "2026-11-30T20:10:00+00:00",
   "1173998629131613_122154398355389703": "2026-12-01T06:53:20+00:00",
+  "1173998629131613_122154401913389703": "2026-12-01T07:19:33+00:00",
   "1218326538024602_122126790099368419": "2026-11-24T11:08:36+00:00",
   "1218326538024602_122126790483368419": "2026-11-24T14:10:12+00:00",
   "1218326538024602_122126791023368419": "2026-11-24T17:08:32+00:00",
@@ -724,6 +726,7 @@
   "122154133521389703": "2026-11-30T11:14:40+00:00",
   "122154166881389703": "2026-11-30T13:04:59+00:00",
   "122154398325389703": "2026-12-01T06:53:20+00:00",
+  "122154401883389703": "2026-12-01T07:19:33+00:00",
   "122154942273387594": "2026-12-01T06:59:05+00:00",
   "1235065833020810_122138514069395705": "2026-11-24T11:08:52+00:00",
   "1235065833020810_122138514405395705": "2026-11-24T14:10:27+00:00",
@@ -9403,7 +9406,82 @@
    }
   },
   "2026-12-01 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-01T11:19:31+04:00",
+       "mode": "schedule",
+       "photo_id": "122154401883389703",
+       "post_id": "1173998629131613_122154401913389703",
+       "status": "scheduled"
+      }
+     },
+     "title": "Elle a donné 8 000 $ à son fils pour le Noël de ses petites-filles, puis elle a passé les fêtes seule pendant que sa belle-fille skiait à Vail avec ses parents",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38850,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939705031_1467552802172254_5011630823519031076_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7RQTz4y_dT4Q7kNvwEv_ojo&_nc_oc=AdqT1QRxyAG_hslrCwRCbrJkwfhD91rwFbUWn-jeNxZiZcg55aJgC0_fnzSf7JyR6ag&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bH4IM2inV-koroJVhheQKA&_nc_tpa=Q5bMBQLVPbT4T_Elbh99t5tOWfAnaWr8zI7_UN-Pp2zMnJ_ASSUV7_R-5vddzWQNzjQgvx2X1ZtDeXBq0Q&oh=00_AQWr4NiyuCmO26OSXUY3lIk8E5EJT22pCOVjPg7Fi3gWeQ&oe=6B145EE2",
@@ -9415,7 +9493,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1467553055505562",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -9796,7 +9874,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-01 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
