@@ -931,7 +931,7 @@
   "1429453570242845_122123842449497242": "2026-12-01T07:38:10+00:00",
   "522563040946534_122195416430740204": "2026-12-01T08:13:59+00:00",
   "522563040946534_122195417636740204": "2026-12-01T11:13:52+00:00",
-  "522563040946534_122195418200740204": "2026-12-01T07:30:58+00:00",
+  "522563040946534_122195418200740204": "2026-12-01T14:16:05+00:00",
   "522563040946534_122195418806740204": "2026-12-01T07:36:09+00:00",
   "522563040946534_122195419058740204": "2026-12-01T07:39:29+00:00"
  },
@@ -8685,21 +8685,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123840781497242_1479694020777396",
        "error": null,
        "last_attempt": "2026-12-01T11:28:21+04:00",
        "mode": "schedule",
        "photo_id": "122123840751497242",
        "post_id": "1429453570242845_122123840781497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195418200740204_2627739371044649",
        "error": null,
        "last_attempt": "2026-12-01T11:30:57+04:00",
        "mode": "schedule",
        "photo_id": "122195418170740204",
        "post_id": "522563040946534_122195418200740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Ho fermato un uomo che portava via una bimba in lacrime: mi ha fatta licenziare e portata in tribunale per 250.000 dollari, ma al processo una giovane donna si è alzata in piedi",
@@ -8750,7 +8754,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1800-it.jpg"
    },
    "source_key": "post:100067526447776_1456529816607886",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
