@@ -7795,7 +7795,10 @@
      "generated": true,
      "pages": {},
      "title": "Il padre disse alla figlia di 17 anni che non poteva permettersi un abito per il ballo, ma quella sera pubblicò con orgoglio la foto della figliastra in un vestito da 600 dollari",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38838,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -7826,6 +7829,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939650808_1732962434889115_238502345639251105_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wMY7FlrPY5MQ7kNvwFOrZ0_&_nc_oc=AdoGiwJdh_VOdzIVhT1aPO6AEfTpBfbMaxS9cLzFMO_Oojgpn7n4lS6qNXD_Z40gguo&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BvPzWw9rOTmh-sL_i5JW9Q&_nc_tpa=Q5bMBQJUiiPVoAi63tFBfz-M0RbvB0ubgQ0eGuLoqRVtnX-hBjKjY3iIzr44Iau09WAju4GjABLz7FcQxg&oh=00_AQXtilcXJ14WCxmIak1QiIDYev9yH6dIumDeXOO8DZn7QA&oe=6B14514E",
@@ -7837,7 +7841,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1732962691555756",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -8051,7 +8055,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-01 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1566120312205647": {
    "fingerprint": "781ce3d3309b68956450",

@@ -5,3 +5,4 @@
 {"slot": "2026-12-01 12:00", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-01T06:52:53+00:00", "group": "EN"}
 {"slot": "2026-12-01 12:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-01T06:52:53+00:00", "group": "IT"}
 {"slot": "2026-12-01 12:00", "lang": "EN", "action": "wp_post", "id": 38837, "status": "future", "t": "2026-12-01T06:52:54+00:00", "group": "EN"}
+{"slot": "2026-12-01 12:00", "lang": "IT", "action": "wp_post", "id": 38838, "status": "future", "t": "2026-12-01T06:52:54+00:00", "group": "IT"}
