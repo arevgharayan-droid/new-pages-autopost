@@ -9551,12 +9551,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127948657419554_1784462142631858",
        "error": null,
        "last_attempt": "2026-12-01T11:28:50+04:00",
        "mode": "schedule",
        "photo_id": "122127948627419554",
        "post_id": "1332465683280302_122127948657419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "She Rushed to Her Dying Mother's Side, Came Home to Changed Locks, and Quietly Sold the Condo They Thought Was Theirs",
@@ -9619,7 +9621,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-0000-en.jpg"
    },
    "source_key": "post:100067526447776_1454362120157989",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
