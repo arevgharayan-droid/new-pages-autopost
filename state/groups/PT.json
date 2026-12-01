@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
+  "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
@@ -41,11 +42,13 @@
   "9d83d0b74fed20418bf1": "2026-11-27T23:16:46+00:00",
   "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
   "a3076157af8e23195521": "2026-12-01T06:53:22+00:00",
+  "afebb70f0e9fbdfef05f": "2026-12-01T07:33:13+00:00",
   "b2fd12d27ec02a5f4c41": "2026-11-29T08:02:22+00:00",
   "b5b3737b9c892724ca07": "2026-12-01T07:26:40+00:00",
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
+  "bd93e03e5f8b24057844": "2026-12-01T07:33:13+00:00",
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
@@ -53,6 +56,7 @@
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
   "cf80f73d127cbad61505": "2026-11-29T08:08:17+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
+  "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
   "ec2dbc81831b6d8e8880": "2026-11-27T23:21:01+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00"
@@ -3921,7 +3925,97 @@
    }
   },
   "2026-12-02 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich sah, wie mein Mann in unserem Schlafzimmer den Reißverschluss am Kleid seiner Sekretärin zuzog – und verkaufte meine 69 % für 45 Millionen Dollar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38877,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vi a mi esposo subirle el cierre del vestido a su secretaria en nuestra habitación, vendí mi 69 % de la empresa por 45 millones y esperé a que el nuevo dueño entrara en su sala de juntas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38879,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik betrapte mijn man met de rits van de jurk van zijn secretaresse in onze slaapkamer, terwijl hij stiekem mijn bedrijf wilde inpikken: ik verkocht mijn 69% voor 45 miljoen dollar",
+     "warnings": [
+      "длина статьи 593 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 38876,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Flagrei meu marido fechando o zíper do vestido da secretária no nosso quarto — ele não sabia que eu venderia minha parte da empresa por 45 milhões de dólares",
+     "warnings": [
+      "длина текста FB 1608 слов (исходник 1905, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 38878,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/911670661_1452892146971653_2552855078341801964_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IHx17svLJToQ7kNvwHQN6CK&_nc_oc=AdogHWI7b_w4jlirxRX9yF1Re0e0uE-iAlRa1t5pdoMbj_-nl_fePArQwjawufvtSAg&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=G5Vyrxl6JHz_9zh4vYr5fw&_nc_tpa=Q5bMBQLq89-2MyJtsndyxu8xPlRh7XJ8z-URdk6YvlJug86nr1COqV5Ea4NjWvdMMGCCmUeHyf0Wn69gxw&oh=00_AQVAnDoNd3UhSMLj4nZNwsoSrGZ08vTap_QlMcLDnpsFFA&oe=6B143BD4",
@@ -3933,7 +4027,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-0000-pt.jpg"
    },
    "source_key": "post:100067526447776_1452930026967865",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -4094,7 +4188,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-02 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1454780740116127": {
    "fingerprint": "ee8d283bc09986414196",
