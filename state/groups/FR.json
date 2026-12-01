@@ -23,6 +23,7 @@
   "4162e99606788667662f": "2026-11-30T13:04:52+00:00",
   "43b04edaa7c58f116abe": "2026-11-26T21:35:21+00:00",
   "452e1226246abc6505e7": "2026-11-23T22:31:50+00:00",
+  "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
   "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
   "57d223b1c83684235f0d": "2026-11-24T19:15:45+00:00",
@@ -9678,7 +9679,72 @@
    }
   },
   "2026-12-01 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La veille de mon opération du cœur, mon mari a levé sa coupe : « Demain à neuf heures, elle sera morte et ses 350 millions seront à nous ! » Je filmais tout en secret",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38864,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/922763339_1459842579609943_2208041270997595800_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vmZ83-i4vkgQ7kNvwEUjtGh&_nc_oc=AdpxbPXp8x5GHY97etUQPQovfsAPbyPLUskWi47erbCAsg0SigJMV738OcsoWla3xE0&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=nvA-s4tMZ1lOsWMM590Kig&_nc_tpa=Q5bMBQK2MQuy3pJLuy2d9Gwh0sQ98ZtTxTozjzEJUzAPis-BtwuWxe1d_twIEbPdNKnsG4WekgD7BsiQRA&oh=00_AQXbvbnEKuA2hjaSaWJJ17-_53YpQb1zuK3WifmYFrWMOg&oe=6B1434BF",
@@ -9690,7 +9756,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1459842752943259",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -9970,7 +10036,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-01 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1460790392848495": {
    "fingerprint": "4b70358939ea45723219",
