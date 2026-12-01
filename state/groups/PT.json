@@ -3628,7 +3628,9 @@
      "pages": {},
      "title": "Meine Frau gab meinem 9-jährigen Sohn die Schuld am Notfall seiner kleinen Schwester – bis eine Krankenschwester eine einzige Frage stellte",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38885,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -3696,6 +3698,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-01T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/915042026_1456043006656567_1693869153151882113_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vF6ojhTSUM0Q7kNvwGPqjMn&_nc_oc=AdrPMhG--97D_5TuKOslYRGMvYx_einLt7HB9_RXsYjQHCBjmx6H-ghDGlCQ3dcg80Y&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tIrnoS6RlJTrMOU3OuZlAA&_nc_tpa=Q5bMBQJcH9gRMiB00RQv9zIEgJu9C2uZWwEbUVF-mlwwt_lFcc3986zP-2yNY2Z34Cj8Xyf50oUIVkpYkw&oh=00_AQXszmRamEFbWTVlWo9_zzZf6rCe6sEGHxGTbxoilMejeA&oe=6B1454D0",
@@ -3707,7 +3710,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1800-pt.jpg"
    },
    "source_key": "post:100067526447776_1456372886623579",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -4364,7 +4367,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-01 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1464980729096128": {
    "fingerprint": "c99b7390653630bdbe77",
