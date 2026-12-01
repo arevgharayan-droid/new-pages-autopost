@@ -9507,12 +9507,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134002477478092_1945648889932610",
        "error": null,
        "last_attempt": "2026-12-01T10:54:22+04:00",
        "mode": "schedule",
        "photo_id": "122134002447478092",
        "post_id": "1359229170603183_122134002477478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari a promis notre maison à ses parents sans me le dire, mais en les voyant faire leurs cartons, j'ai décidé de réagir",
@@ -9567,7 +9569,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1733032634882095",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
