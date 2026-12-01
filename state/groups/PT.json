@@ -11,9 +11,11 @@
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
   "3a0cc8856f7f718145cf": "2026-11-27T23:32:28+00:00",
+  "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
+  "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
@@ -26,8 +28,10 @@
   "9371e3bca9bd4b653cf4": "2026-11-27T23:16:46+00:00",
   "947365145b1329782f66": "2026-11-29T08:09:04+00:00",
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
+  "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d83d0b74fed20418bf1": "2026-11-27T23:16:46+00:00",
   "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
+  "a3076157af8e23195521": "2026-12-01T06:53:22+00:00",
   "b2fd12d27ec02a5f4c41": "2026-11-29T08:02:22+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
@@ -3006,7 +3010,93 @@
    }
   },
   "2026-12-01 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drei Wochen vor Weihnachten leerte mein Mann nach 34 Jahren Ehe mein Rentenkonto und flog mit seiner Geliebten nach Cabo – fünf Tage später stand er sonnenverbrannt vor meiner Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38841,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tres semanas antes de Navidad, mi marido vació mis ahorros de 34 años y se fue a Cabo con otra mujer, pero cinco días después lo vi en mi puerta, quemado por el sol y con una carta del banco",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38843,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drie weken voor Kerst leegde mijn man na 34 jaar huwelijk mijn pensioenrekening en vloog met zijn vriendin naar Mexico, maar vijf dagen later stond hij met een brief van mijn bank op mijn veranda",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38840,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Três semanas antes do Natal, meu marido esvaziou minha aposentadoria de 186 mil dólares e fugiu para Cabo com a amante. Cinco dias depois, bateu à minha porta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38842,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-01T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939721085_1732573548261337_5028091255281934730_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wup62HBnCZcQ7kNvwERG1XN&_nc_oc=AdqH8T9LgH82UuWYISRqaXLuUnr-RSddjHnwKJHGQbLi0W5_7ePKAD1K3VoVI3DBj30&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Ar4Ay8uKF2FloXu7TnblfQ&_nc_tpa=Q5bMBQKbKL6UkRaPIuRJ4sEPVTDqyuX8UJ2WOnBdTNA3vVyxJJv6fHSvClXNvBybUyhw7bOrYQE-8YUAgg&oh=00_AQVh3mEKzbGR00fzfGW2O7M6JXTyyjb0iyi-qL4OxX4v-Q&oe=6B1449EC",
@@ -3018,7 +3108,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1200-pt.jpg"
    },
    "source_key": "post:100045261260562_1732687058249986",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -3143,7 +3233,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-01 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1574334958050849": {
    "fingerprint": "cf0f16deeebf86bb729b",
