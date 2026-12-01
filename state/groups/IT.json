@@ -8146,12 +8146,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195416430740204_1153388273766157",
        "error": null,
        "last_attempt": "2026-12-01T10:58:50+04:00",
        "mode": "schedule",
        "photo_id": "122195416400740204",
        "post_id": "522563040946534_122195416430740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il padre disse alla figlia di 17 anni che non poteva permettersi un abito per il ballo, ma quella sera pubblicò con orgoglio la foto della figliastra in un vestito da 600 dollari",
@@ -8202,7 +8204,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261201-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1732962691555756",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
