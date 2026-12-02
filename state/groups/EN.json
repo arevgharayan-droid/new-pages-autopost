@@ -10870,7 +10870,10 @@
      "title": "You Don't Belong to This Family!\" My Ex-Mother-in-Law Screamed, Until I Asked Them to Open the Envelope My Late Father-in-Law Left Behind",
      "warnings": [
       "длина текста FB 1344 слов (исходник 1139, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 38971,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -10913,6 +10916,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-03T03:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/916955687_1504016698258513_9175226163800705567_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Rwp6iy6F5BMQ7kNvwFbnxVC&_nc_oc=Adpa7Ptj4iU1fnbIYa8ehT4ezn6O-hYIW5RCaSO3VLVemkduVRzH4Pg_IAMNyogO9bk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=G80JogzJ3CYxbQoAcssGWw&_nc_tpa=Q5bMBQK4vuZJSrfToKUL3reBKgITyHpm-cbX6yEMdA7OCd8F9JPiOay7N091Q8rLWD6HZRtAAgw4VLi_ng&oh=00_AQWhHMHZ4t6aKWq3FuBnWo9Kx_Tx5l7PLqRqAUymorYNQA&oe=6B165C4B",
@@ -10924,7 +10928,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0300-en.jpg"
    },
    "source_key": "post:100059505912199_1504016841591832",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -11161,7 +11165,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 03:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1516124960381020": {
    "fingerprint": "663d26a4a93423e0eb3e",
