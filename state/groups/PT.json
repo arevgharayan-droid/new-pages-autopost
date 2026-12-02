@@ -5444,12 +5444,108 @@
   "2026-12-02 21:00": {
    "langs": {},
    "slot_iso": "2026-12-02T21:00:00+04:00",
-   "status": "no_source"
+   "status": "missed"
   },
   "2026-12-03 00:00": {
    "langs": {},
    "slot_iso": "2026-12-03T00:00:00+04:00",
    "status": "no_source"
+  },
+  "2026-12-03 00:16": {
+   "adhoc": true,
+   "langs": {
+    "PT": {
+     "pages": {
+      "1024244057448787": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1302761819594789": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1415822921604354": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1419259861265391": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1493487907172332": {
+       "attempts": 0,
+       "status": "skipped_source"
+      }
+     },
+     "skipped": "по просьбе: PT получает другую историю (00:17)"
+    }
+   },
+   "slot_iso": "2026-12-03T00:16:00+04:00",
+   "status": "new"
+  },
+  "2026-12-03 00:17": {
+   "adhoc": true,
+   "langs": {
+    "DE": {
+     "pages": {
+      "1152263657979221": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1171031499435218": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1173139019226829": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1174850269054562": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1177473045460010": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "1235586376308601": {
+       "attempts": 0,
+       "status": "skipped_source"
+      }
+     },
+     "skipped": "по просьбе: DE/ES/NL получают другую историю (00:16)"
+    },
+    "ES": {
+     "pages": {
+      "1087024577829555": {
+       "attempts": 0,
+       "status": "skipped_source"
+      },
+      "580671671787911": {
+       "attempts": 0,
+       "status": "skipped_source"
+      }
+     },
+     "skipped": "по просьбе: DE/ES/NL получают другую историю (00:16)"
+    },
+    "NL": {
+     "pages": {
+      "1244444885420265": {
+       "attempts": 0,
+       "status": "skipped_source"
+      }
+     },
+     "skipped": "по просьбе: DE/ES/NL получают другую историю (00:16)"
+    }
+   },
+   "slot_iso": "2026-12-03T00:17:00+04:00",
+   "status": "new"
+  },
+  "2026-12-03 03:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-03T03:00:00+04:00",
+   "status": "new"
   },
   "2026-12-03 12:00": {
    "langs": {},
@@ -5465,102 +5561,6 @@
    "langs": {},
    "slot_iso": "2026-12-03T18:00:00+04:00",
    "status": "no_source"
-  },
-  "2026-12-03 00:16": {
-   "status": "new",
-   "langs": {
-    "PT": {
-     "pages": {
-      "1419259861265391": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1493487907172332": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1415822921604354": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1302761819594789": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1024244057448787": {
-       "status": "skipped_source",
-       "attempts": 0
-      }
-     },
-     "skipped": "по просьбе: PT получает другую историю (00:17)"
-    }
-   },
-   "slot_iso": "2026-12-03T00:16:00+04:00",
-   "adhoc": true
-  },
-  "2026-12-03 00:17": {
-   "status": "new",
-   "langs": {
-    "DE": {
-     "pages": {
-      "1177473045460010": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1152263657979221": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1171031499435218": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1174850269054562": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1235586376308601": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "1173139019226829": {
-       "status": "skipped_source",
-       "attempts": 0
-      }
-     },
-     "skipped": "по просьбе: DE/ES/NL получают другую историю (00:16)"
-    },
-    "ES": {
-     "pages": {
-      "1087024577829555": {
-       "status": "skipped_source",
-       "attempts": 0
-      },
-      "580671671787911": {
-       "status": "skipped_source",
-       "attempts": 0
-      }
-     },
-     "skipped": "по просьбе: DE/ES/NL получают другую историю (00:16)"
-    },
-    "NL": {
-     "pages": {
-      "1244444885420265": {
-       "status": "skipped_source",
-       "attempts": 0
-      }
-     },
-     "skipped": "по просьбе: DE/ES/NL получают другую историю (00:16)"
-    }
-   },
-   "slot_iso": "2026-12-03T00:17:00+04:00",
-   "adhoc": true
-  },
-  "2026-12-03 03:00": {
-   "status": "new",
-   "langs": {},
-   "slot_iso": "2026-12-03T03:00:00+04:00",
-   "adhoc": true
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
