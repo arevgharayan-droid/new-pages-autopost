@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
+  "0053ec3e497db9e561f1": "2026-12-02T20:29:21+00:00",
   "1bbcada051cf4ae49870": "2026-11-26T06:38:58+00:00",
   "208151f9e31501c9f3e4": "2026-11-26T06:32:56+00:00",
   "2195e7273feae9179406": "2026-11-27T23:16:37+00:00",
@@ -10848,7 +10849,70 @@
   },
   "2026-12-03 03:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "You Don't Belong to This Family!\" My Ex-Mother-in-Law Screamed, Until I Asked Them to Open the Envelope My Late Father-in-Law Left Behind",
+     "warnings": [
+      "длина текста FB 1344 слов (исходник 1139, цель ±10%)"
+     ]
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-03T03:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/916955687_1504016698258513_9175226163800705567_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Rwp6iy6F5BMQ7kNvwFbnxVC&_nc_oc=Adpa7Ptj4iU1fnbIYa8ehT4ezn6O-hYIW5RCaSO3VLVemkduVRzH4Pg_IAMNyogO9bk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=G80JogzJ3CYxbQoAcssGWw&_nc_tpa=Q5bMBQK4vuZJSrfToKUL3reBKgITyHpm-cbX6yEMdA7OCd8F9JPiOay7N091Q8rLWD6HZRtAAgw4VLi_ng&oh=00_AQWhHMHZ4t6aKWq3FuBnWo9Kx_Tx5l7PLqRqAUymorYNQA&oe=6B165C4B",
