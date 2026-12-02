@@ -11706,7 +11706,9 @@
      "pages": {},
      "title": "Je m'apprêtais à décoller en jet privé quand j'ai vu ma fiancée forcer la femme qui m'a élevé à s'agenouiller, et ce que j'ai découvert ensuite m'a glacé",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38976,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -11741,6 +11743,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-03T00:16:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/916953201_122144247560810046_6556837925328704437_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=sBvtGiWWGrUQ7kNvwGQCekm&_nc_oc=AdrXMo_3SwesJ9JLRKNFhLcbY3VsyYWl0R5QHHWffLKxkiDuEwN_2SumlCvjRkum91U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1qDKFGYPBr3Qr9nJzjGOWg&_nc_tpa=Q5bMBQIOBI7SCMGWzdYMYJAxRFaaXh_JsPckmDlh0eJVobJOi7nJAVP9zE4yzpnkxzrY8T_kCK0flt1cwg&oh=00_AQXBe-NyrQy0cJHu5GFZrmU2iTGkM3NCJDnyxHzOzwRksQ&oe=6B164177",
@@ -11752,7 +11755,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0016-fr.jpg"
    },
    "source_key": "post:61574301403224_122144247638810046",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12494,7 +12497,7 @@
    "origin": "manual",
    "page_id": "61574301403224",
    "slot": "2026-12-03 00:16",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122217692660841094": {
    "fingerprint": "9b9de6d45d22336edcde",
