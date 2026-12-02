@@ -4519,7 +4519,23 @@
   "2026-12-02 12:00": {
    "langs": {},
    "slot_iso": "2026-12-02T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/939741989_1690211012482313_5144044814811743289_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Khk1aFE5jaEQ7kNvwHVMa9U&_nc_oc=AdoXmy_eNVjVZeQIf2nNAcTLLtVhot8Ea5hjAPKGOsowNrDJ-EKnGHi6IeD8yS2PSSI&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aEUVLotlnYA3z2Q5a6R_9g&_nc_tpa=Q5bMBQKdmvav6TgInvO6t5nbWA750EqRv4HJrQNfZI3iV_yeBT7hxAG4rmvhpc-aW-gH-UyJFd6vIJbOJw&oh=00_AQVYCQEu38oB7BCnwK1lxsVlr374X8pG_Vi2BFgA7JIiIA&oe=6B15B19A",
+    "link": "https://www.facebook.com/share/1FwEczbnuR/",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "My husband ended our 35-year marriage when I became seriously ill — one year later, his closest friend arrived with a box and told me, \"He wanted you to see this only after you recovered.\"\n\nRandall and I had spent 35 years as husband and wife. Together, we raised two children and celebrated the arrival of our first grandchild. Our life was calm and filled with happiness.\n\nWe were getting ready for our first vacation by the ocean when my doctor informed me that I had cancer.\n\nRandall held my hand throughout the entire drive home.\n\nYet the evening before my first treatment, I discovered him filling a suitcase.\n\n\"Where are you going? My treatment is tomorrow.\"\n\nHe continued folding his shirts.\n\n\"You're sick, Meryl. I can't do this.\"\n\nOut of habit, I moved aside so he could open the closet. Only when he reached for another suitcase did I understand that he had no intention of returning.\n\n\"Thirty-five years… and you're leaving me now?\"\n\nHe couldn't even bring himself to meet my eyes.\n\nA week afterward, the divorce documents were delivered.\n\nNo explanation. No goodbye.\n\nOur daughter visited him and returned with mascara streaked down her face.\n\n\"He wouldn't even explain it to me, Mom.\"\n\nI endured my treatments while trying to figure out how to live without Randall for the first time since becoming an adult.\n\nMy daughter helped wash my hair in the sink while I still had some. My son prepared soup for me and silently removed the extra plate I continued placing on the table for Randall.\n\nRandall never once called.\n\nAlmost a year passed before my doctor confirmed that the treatments had been successful.\n\nThat night, I prepared my own dinner and finally arranged the table for just one person.\n\nHowever, the following morning, an unexpected knock interrupted my sleep.\n\nStanding outside was Wade, Randall's best friend, carrying a shoebox. Something about the expression on his face seemed unusual.\n\nUnlike Randall, Wade had continued checking on me regularly during my illness.\n\n\"If you've come to ask me to forgive him—\" I began.\n\n\"Meryl, this is why he did it. He wanted you to see this only after you recovered.\"\n\n…PART 2 👇👇👇",
+    "wp_media_id": 38926,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1200-pt.jpg"
+   },
+   "source_key": "post:100044802900629_1690211112482303",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-02 15:00": {
    "langs": {},
@@ -4592,6 +4608,10 @@
    "link": "https://www.facebook.com/share/1JQcu6Rzij/",
    "resolved": "https://www.facebook.com/100067526447776/posts/1452930026967865/?rdid=jnSOsLwfgvCzLlDd&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1JQcu6Rzij%2F"
   },
+  "link:7124ec2057520cb4d961": {
+   "link": "https://www.facebook.com/share/1FwEczbnuR/",
+   "resolved": "https://www.facebook.com/100044802900629/posts/1690211112482303/?rdid=4XWtEk8K0j9r9plI&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FwEczbnuR%2F"
+  },
   "link:8bbe57c23ef63e799c66": {
    "link": "https://www.facebook.com/share/p/1KuzhenbEh/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122187359828727462&id=61571823878133"
@@ -4615,6 +4635,14 @@
   "link:e7cfa5ba6174f3fa30b8": {
    "link": "https://www.facebook.com/share/1MnTTtMSLs/",
    "resolved": "https://www.facebook.com/100045261260562/posts/1732687058249986/?rdid=X52rcPhx5Em9d8FX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1MnTTtMSLs%2F"
+  },
+  "post:100044802900629_1690211112482303": {
+   "fingerprint": "dbef18535c0f022825f5",
+   "link": "https://www.facebook.com/share/1FwEczbnuR/",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2026-12-02 12:00",
+   "status": "reserved"
   },
   "post:100045261260562_1729013045284054": {
    "fingerprint": "40b342bc63e895fea3b5",

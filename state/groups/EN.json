@@ -9632,7 +9632,23 @@
   "2026-12-02 12:00": {
    "langs": {},
    "slot_iso": "2026-12-02T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935309814_1733400941511931_5747876442197080053_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Fn-jqOJAktgQ7kNvwH7-mdv&_nc_oc=Adp3k-Q-61XnQcp4znQdoz1M9-Co-VQe9ohrs21sdO52--7cWDP2O1FVJGNcdm40-M0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OEah8idUi9ayOBmWBle4Bw&_nc_tpa=Q5bMBQIHtBVxenpmwO6fL5vcBUcvS8eQ-eFDsqIujKArg5fHrxyTyCCtW0uubOwCbXNZJh4zkgol7Lj0hw&oh=00_AQVpGGZRddBE76s8sOF84z1w6Ao0_n03RMY-mgKI84Vmvg&oe=6B158FCF",
+    "link": "https://www.facebook.com/share/1CamnaRXkR/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My Eighteen-Year-Old Son Moved Into an Apartment With His Childhood Best Friend. I Believed They Were Ready to Live on Their Own. But Just Two Days Later, Luke Came Home in Tears. He Locked the Door and Whispered, \"\"Mom, I have something to confess. Please don't call Ben.\"\" Then He Handed Me a Document He'd Discovered at Ben's House, and Its Contents Nearly Made Me Collapse.\n\nI was cooking dinner when Luke entered the kitchen, tears streaming down his face.\n\nI immediately switched off the stove and pulled a chair away from the table.\n\n\"\"Sit down, sweetheart. Tell me what happened.\"\"\n\nBut Luke wouldn't sit.\n\nHe brushed his cheeks with his sleeve, looked toward the hallway, and returned to the entrance.\n\nThen he turned the lock.\n\n\"\"Mom, are we alone?\"\"\n\n\"\"Yes, honey. What's going on? Did you and Ben have an argument?\"\"\n\nHis response caught me off guard.\n\n\"\"No! And please, whatever happens, don't phone him.\"\"\n\nMy stomach tightened.\n\nLuke and Ben had been inseparable since early childhood.\n\nThey'd spent almost their entire lives growing up together.\n\nPeople frequently remarked on their similar appearances, occasionally mistaking them for siblings.\n\nWhen they told me they wanted to rent an apartment together, I was thrilled.\n\nBoth were eighteen, eager to experience independence, and understood each other better than anyone else.\n\nI couldn't have imagined a more reassuring living arrangement for Luke.\n\nBut just forty-eight hours after leaving home, my son stood trembling in my kitchen, unable to meet my eyes.\n\n\"\"Luke, you know you can talk to me about anything,\"\" I said gently. \"\"Whatever it is, we'll work through it.\"\"\n\nSuddenly, his voice rose.\n\n\"\"You don't know that, Mom! You can't promise everything will be okay!\"\"\n\nI looked at him in shock.\n\nWhat could have occurred during those two days to frighten him so badly?\n\nThen a possibility crossed my mind.\n\nAlthough the question felt awkward, I had to ask.\n\n\"\"Luke, sweetheart... is there something between you and Ben that you haven't told me?\"\"\n\nHe stared at me, utterly confused.\n\n\"\"What?\"\"\n\n\"\"I mean, if your friendship has become something more, you don't need to hide it. I'll always love you exactly the same.\"\"\n\n\"\"Mom, no!\"\" he exclaimed, pressing his hands against his forehead.\n\n\"\"That's not what's happening. I honestly wish it were something that simple.\"\"\n\nAt last, he lowered himself into the chair.\n\nHis jacket remained on.\n\n\"\"I need to tell you why I really moved out.\"\"\n\nI took the seat across from him.\n\n\"\"What do you mean?\"\"\n\n\"\"I didn't leave because I wanted my own place.\"\"\n\n\"\"Then why?\"\"\n\nLuke lowered his gaze toward the tabletop.\n\n\"\"Ben told me something about our family. Something I thought couldn't possibly be true.\"\"\n\nAn uneasy chill passed through me.\n\n\"\"What did he say?\"\"\n\n\"\"I didn't believe him at first,\"\" Luke continued. \"\"That's why I agreed to move in. I needed to find out whether he was telling the truth.\"\"\n\nMy mouth went dry.\n\n\"\"Find out what, Luke?\"\"\n\nHe slipped a hand inside his coat.\n\nAfter feeling around in a pocket, he pulled out a folded sheet of paper.\n\nHis fingers trembled.\n\nFor several moments, he held the document instead of handing it over.\n\n\"\"Before you read this, I need you to promise something.\"\"\n\nI leaned toward him.\n\n\"\"Anything, honey.\"\"\n\nHe looked straight into my eyes.\n\n\"\"Please don't lie to me. Not again.\"\"\n\nThose final two words terrified me more than everything else he'd revealed.\n\n\"\"Luke, where did you get that paper?\"\"\n\n\"\"At Ben's house.\"\"\n\nI extended my hand, desperately hoping he'd misunderstood something.\n\nPerhaps he'd drawn the wrong conclusion.\n\nPerhaps Ben had played a cruel prank.\n\nBut as I unfolded the page and started reading, every reassuring explanation disappeared.\n\nMy eyes scanned the opening lines.\n\nThe color drained from my face.\n\nMy legs grew weak, and I sank heavily into the chair.\n\nBreathing suddenly felt impossible.\n\nBecause Luke had uncovered something I'd never imagined he would find.\n\nThe remainder of the story is waiting in the comments below.\"",
+    "wp_media_id": 38925,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1200-en.jpg"
+   },
+   "source_key": "post:100045261260562_1733400988178593",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-02 15:00": {
    "langs": {},
@@ -9721,6 +9737,10 @@
   "link:7926585ca8f6ca16906f": {
    "link": "https://www.facebook.com/share/1CZnm2YuTU/",
    "resolved": "https://www.facebook.com/100064230806326/posts/1570770018407343/?rdid=3xfoQuBfKe4DlamL&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CZnm2YuTU%2F"
+  },
+  "link:7d163a437d23f6c56b86": {
+   "link": "https://www.facebook.com/share/1CamnaRXkR/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1733400988178593/?rdid=uBEJOxUjSziI3fq3&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CamnaRXkR%2F"
   },
   "link:82f63bdd2744109324fb": {
    "link": "https://www.facebook.com/share/1HL5cVfRWi/",
@@ -9833,6 +9853,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-01 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1733400988178593": {
+   "fingerprint": "27be14357ed596792292",
+   "link": "https://www.facebook.com/share/1CamnaRXkR/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-02 12:00",
+   "status": "reserved"
   },
   "post:100064230806326_1570770018407343": {
    "fingerprint": "3d1791a7727502a08e29",
