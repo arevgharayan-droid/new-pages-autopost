@@ -11176,12 +11176,14 @@
       },
       "1306882635848098": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132397945496699_1753341556417356",
        "error": null,
        "last_attempt": "2026-12-02T16:55:57+04:00",
        "mode": "immediate",
        "photo_id": "122132397843496699",
        "post_id": "1306882635848098_122132397945496699",
-       "status": "published"
+       "status": "done"
       },
       "1327992080386870": {
        "attempts": 1,
@@ -11195,12 +11197,13 @@
       "1330594363471272": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122128654863483953_1183364224194781",
        "error": null,
        "last_attempt": "2026-12-02T16:55:35+04:00",
        "mode": "immediate",
        "photo_id": "122128654839483953",
        "post_id": "1330594363471272_122128654863483953",
-       "status": "published"
+       "status": "done"
       },
       "1345721248628713": {
        "attempts": 1,
