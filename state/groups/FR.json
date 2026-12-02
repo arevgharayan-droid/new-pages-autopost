@@ -12192,12 +12192,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134432857478092_3875111335982802",
        "error": null,
        "last_attempt": "2026-12-03T00:21:27+04:00",
        "mode": "schedule",
        "photo_id": "122134432827478092",
        "post_id": "1359229170603183_122134432857478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Je suis rentré de deux semaines de vacances avec ma maîtresse dans mon manoir de 92 millions de dollars : ma femme et mes jumeaux nouveau-nés avaient disparu, et seule une lettre m'attendait",
@@ -12254,7 +12256,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0300-fr.jpg"
    },
    "source_key": "post:100059505912199_1511996780793838",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
