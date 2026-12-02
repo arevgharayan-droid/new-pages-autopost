@@ -10709,7 +10709,9 @@
      "pages": {},
      "title": "Mon fils de 18 ans a emménagé avec son meilleur ami d'enfance, mais deux jours plus tard, il est rentré en larmes et m'a tendu une feuille trouvée chez Ben",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38933,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -10744,6 +10746,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-02T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935309814_1733400941511931_5747876442197080053_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Fn-jqOJAktgQ7kNvwH7-mdv&_nc_oc=Adp3k-Q-61XnQcp4znQdoz1M9-Co-VQe9ohrs21sdO52--7cWDP2O1FVJGNcdm40-M0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QoIQk9dGdGrgNw3btzll7w&_nc_tpa=Q5bMBQII0i75zJqXJS2OThf8MbRN81gJ2qHQJSFJO5GUP1CwYrcS4UiQlM7pRoxjOF-4z7wUxU0NFijocw&oh=00_AQWJ2R3ihtgbHnGwz57CmhrLGlmdBI65g6Cm5XFmeN1U4Q&oe=6B158FCF",
@@ -10755,7 +10758,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1733400988178593",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -11006,7 +11009,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-02 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1570604038423941": {
    "fingerprint": "73a837777ff1db733fe5",
