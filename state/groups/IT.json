@@ -9558,12 +9558,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195503688740204_3099108480420930",
        "error": null,
        "last_attempt": "2026-12-02T12:17:49+04:00",
        "mode": "immediate",
        "photo_id": "122195503664740204",
        "post_id": "522563040946534_122195503688740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il compagno di classe ha tagliato la lunga treccia di mia figlia e la madre ha risposto \"Consideralo un taglio gratis\": un'ora dopo era alla mia porta a supplicarmi",
@@ -9614,7 +9616,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1734029641449061",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
