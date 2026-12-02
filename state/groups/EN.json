@@ -10680,12 +10680,13 @@
       "1204255429433483": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122154398313355481_1145668358108091",
        "error": null,
        "last_attempt": "2026-12-03T00:20:07+04:00",
        "mode": "immediate",
        "photo_id": "122154398289355481",
        "post_id": "1204255429433483_122154398313355481",
-       "status": "published"
+       "status": "done"
       },
       "1205426852659213": {
        "attempts": 1,
