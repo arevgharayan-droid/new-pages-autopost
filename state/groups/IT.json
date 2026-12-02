@@ -16,6 +16,7 @@
   "3fa8666d4f51219f2391": "2026-11-29T08:27:20+00:00",
   "4a3c1d66844896b06c9d": "2026-12-02T08:13:26+00:00",
   "4c31793235d188abfc61": "2026-11-26T21:31:50+00:00",
+  "4cda581c3ec843bfb7b5": "2026-12-02T20:37:28+00:00",
   "51e759941434eb126f51": "2026-11-29T08:21:15+00:00",
   "5d20e2265371c71c0d77": "2026-11-23T22:29:12+00:00",
   "6402036facc10623c55b": "2026-12-01T07:25:36+00:00",
@@ -10585,7 +10586,72 @@
   },
   "2026-12-03 03:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Per vent'anni mia madre ha sfamato un senzatetto dietro casa, ma il giorno dopo il suo funerale ho scoperto chi era davvero",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38978,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T03:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/920633166_1509503531043163_3981015816241876403_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=i9U57n0tt4cQ7kNvwH3hxNp&_nc_oc=Adow8OPg30yTfqp2ig2VswVD1G6vkLctIcXBHveh3sKjrx9owO83ysdVsTLE16HmPlI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hgQUM4hxYihff9RXk4oA2Q&_nc_tpa=Q5bMBQJdL38MCG9DtvDf7bxMAc_FK7Rs66asZ72Wij_1zFtE_pyzOb6BnESIJSgxAcfzBqibjxEwT6nJlw&oh=00_AQUk0V_5XlJN6EIy8wcO1vo-jebv1n_eoSuHymk5Oach9g&oe=6B164322",
@@ -10597,7 +10663,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0300-it.jpg"
    },
    "source_key": "post:100059505912199_1509503581043158",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -10868,7 +10934,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 03:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1566120312205647": {
    "fingerprint": "781ce3d3309b68956450",
