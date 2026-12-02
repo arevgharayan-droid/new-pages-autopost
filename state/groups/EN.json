@@ -10866,7 +10866,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1332465683280302": {
+       "attempts": 1,
+       "last_attempt": "2026-12-03T00:29:23+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "You Don't Belong to This Family!\" My Ex-Mother-in-Law Screamed, Until I Asked Them to Open the Envelope My Late Father-in-Law Left Behind",
      "warnings": [
       "длина текста FB 1344 слов (исходник 1139, цель ±10%)"
