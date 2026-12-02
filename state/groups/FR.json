@@ -10998,7 +10998,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-02T16:48:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/922304736_122157819003170576_3759016315717443485_n.jpg?stp=cp1_dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UZ-UMMLaRnsQ7kNvwGWivXq&_nc_oc=AdqZjdTO1e3kGckQyD5EkfTP97F1VfrcwX5XgeE4l_HZr_ZsbaAC9D6l4NO4UfXjZWA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RzaWza5ecdQT6dPZmvmC5A&_nc_tpa=Q5bMBQLXTE8FN9gFdxncUV3NV_zNCOyZbodJpsJnr_d9keWkynxqapUkA9ESZcXJRRkNGTv5jZHlnhXszQ&oh=00_AQUa8KWegE_Ml2Mj553c22jOdLxvoLOIAL_bp6ii9OaU1g&oe=6B15FAFB",
+    "link": "https://www.facebook.com/share/1C1qZwcWwz/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "After I refused to cancel my flight, my sister le:ft her 7-month-old baby on my front porch in below-zero temp:era:tures with a note that simply read, “You figure it out.” She assumed I would stay silent and cover for her, just as I had always done. But this time, I immediately called emergency services and gave the authorities footage from my security cameras. When investigators reviewed the recording, they discovered something far more disturbing, a secret my sister never expected anyone to uncover...\n\nDuring my military service, I learned that panic was nothing more than energy that hadn't been brought under control. Five years as a sergeant in the Army's Military Police corps had trained me to evaluate dangerous situations within seconds. Nevertheless, I never expected the most terrifying emergency of my life to unfold on my own doorstep during a brutally cold Iowa winter.\n\nAt precisely 5:41 AM, a single ring of the doorbell interrupted the morning silence. I was scheduled to fly to Denver that day to serve as maid of honor at my childhood best friend's wedding, and my packed luggage and carefully prepared gown were already waiting beside the entrance.\n\nJust twelve hours earlier, I had refused my younger sister's unreasonable demand that I abandon my travel plans and babysit her child for free while she went partying. I genuinely believed the disagreement was over.\n\nWhen I opened the front door, a blast of freezing wind swept into the house, and the sight before me filled me with horror. An infant carrier sat directly on my welcome mat, its surface lightly covered in freshly fallen snow.\n\nInside was my seven-month-old nephew, Luca, wrapped in nothing more than a thin fleece blanket. His little face was unusually pale, his lips had developed a bluish tint, and his cries had weakened into barely audible whimpers.\n\nA bright yellow note had been tucked beneath the carrier's handle, bearing my sister's unmistakable handwriting.\n\n“You're his aunt. Deal with it. I'll be back Sunday.”\n\nMy military training immediately took precedence over my shock and anger. Without wasting another second, I brought the carrier inside, closed the door, and held Luca against my chest beneath warm layers to protect him from further heat loss.\n\nFor years, my relatives had pressured me into resolving every problem my irresponsible sister created, repeatedly insisting that family obligations came before everything else. But abandoning an infant outside in dangerously cold weather was something I could neither excuse nor overlook.\n\nCradling my trembling nephew securely with one arm, I used my free hand to call 911.\n\n“Polk County Emergency Services. What's your emergency?”\n\n“This is former Army Sergeant Jamie Given at 1412 Maplecrest Drive. I've discovered an abandoned seven-month-old infant showing signs of hypothermia. I need paramedics and police officers dispatched immediately.”\n\nThe dispatcher's tone became noticeably more serious.\n\n“Ma'am, do you know who left the baby outside? This could constitute a serious criminal offense.”\n\nMy attention shifted toward the blinking blue indicator on my porch security camera. The high-definition recording had captured my sister leaving the carrier on the doorstep, the license plate of her vehicle, and even the smug expression on her face before she drove away.\n\nI tightened my grip on the phone, determined that my family would never again pressure me into concealing her reckless behavior.\n\n“I know precisely who abandoned him. And this time, I want her held accountable to the fullest extent of the law.”...\n───────────────\nI know you're curious about the next part, so please leave a “NEXT” comment to get the full story below",
+    "wp_media_id": 38936,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1648-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122157819063170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-02 16:49": {
    "adhoc": true,
@@ -11128,6 +11144,10 @@
   "link:80e6ee94d24242b585f2": {
    "link": "https://www.facebook.com/share/1F5v4G45Xb/",
    "resolved": "https://www.facebook.com/100067526447776/posts/1459842752943259/?rdid=st0cmmZyTGxmqRNW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1F5v4G45Xb%2F"
+  },
+  "link:a50618eb5dcf1007445a": {
+   "link": "https://www.facebook.com/share/1C1qZwcWwz/",
+   "resolved": "https://www.facebook.com/61585117295331/posts/122157819063170576/?rdid=kZSN1BA3q55nDzHh&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1C1qZwcWwz%2F"
   },
   "link:acb85dcbee7d34104985": {
    "link": "https://www.facebook.com/share/1G9JViRzjN/",
@@ -11517,6 +11537,14 @@
    "page_id": "61585117295331",
    "slot": "2026-11-30 15:00",
    "status": "used"
+  },
+  "post:61585117295331_122157819063170576": {
+   "fingerprint": "769b4a96dd28be78db05",
+   "link": "https://www.facebook.com/share/1C1qZwcWwz/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-02 16:48",
+   "status": "reserved"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
