@@ -9809,12 +9809,14 @@
       },
       "1214063815112570": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140841175363243_1686875159805868",
        "error": null,
        "last_attempt": "2026-12-02T12:17:03+04:00",
        "mode": "immediate",
        "photo_id": "122140841151363243",
        "post_id": "1214063815112570_122140841175363243",
-       "status": "published"
+       "status": "done"
       },
       "1230681516788381": {
        "attempts": 1,
