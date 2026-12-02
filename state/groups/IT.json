@@ -38,6 +38,7 @@
   "dd6a2e8668d59bc2c00f": "2026-11-27T23:22:04+00:00",
   "dfb4df94cb8729c0aa49": "2026-11-26T21:35:19+00:00",
   "e98c015a48b315dbeed6": "2026-11-26T06:36:00+00:00",
+  "ec5362d559d32cfb3521": "2026-12-02T14:54:23+00:00",
   "f20488fdaa20f382b86a": "2026-11-30T10:58:27+00:00",
   "f253f2699f39a653a6d4": "2026-11-25T18:53:00+00:00",
   "f3ef25117706aee3dd6a": "2026-11-26T06:38:42+00:00",
@@ -9953,7 +9954,69 @@
   },
   "2026-12-02 18:52": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tre settimane prima di Natale, mio marito mi ha svuotato il conto pensione da 186.000 dollari ed è partito per Cabo con un'altra: cinque giorni dopo era alla mia porta, scottato dal sole e tremante",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-02T18:52:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741132_1577843617699983_3794762262452851772_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DH2eFPwi3NkQ7kNvwEtVvEK&_nc_oc=AdoESp5uxlu9OxSX466JzLJHFuBFy2N8tXASV6ymcK07QUUXOXqZ38K1u9t29X3wIxQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tQfukt6WErfGNbngpvQyVw&_nc_tpa=Q5bMBQKelW9HKbGeKHM9DNZqBL2eG2wIPYnZJkHNQa653_M1sOnjoefI11NrUpAaV5Ohmrb9nfr9hlxcNQ&oh=00_AQVu5xhPaMq5lMRvWPN4VgH7OjuMD9joFolwz7It47ZClg&oe=6B160AD8",
