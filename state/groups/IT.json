@@ -10341,21 +10341,25 @@
      "pages": {
       "1035164619687310": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142251204737943_1505100974845040",
        "error": null,
        "last_attempt": "2026-12-03T00:19:45+04:00",
        "mode": "immediate",
        "photo_id": "122142251180737943",
        "post_id": "1035164619687310_122142251204737943",
-       "status": "published"
+       "status": "done"
       },
       "1075563472306859": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122113727768586586_1110877045107225",
        "error": null,
        "last_attempt": "2026-12-03T00:19:27+04:00",
        "mode": "immediate",
        "photo_id": "122113727744586586",
        "post_id": "1075563472306859_122113727768586586",
-       "status": "published"
+       "status": "done"
       },
       "1082025904991944": {
        "attempts": 1,
