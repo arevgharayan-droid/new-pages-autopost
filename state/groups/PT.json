@@ -8,11 +8,13 @@
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
+  "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
+  "2d2ad77fd7b7c4c5878f": "2026-12-02T20:29:42+00:00",
   "32ea9113363b3c5ea976": "2026-11-27T23:32:28+00:00",
   "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
@@ -59,6 +61,7 @@
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
   "b8c5ae44b73051459811": "2026-12-02T14:53:36+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
+  "b9b3da2b3a87db8de9f0": "2026-12-02T20:29:42+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
   "bd93e03e5f8b24057844": "2026-12-01T07:33:13+00:00",
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
@@ -71,6 +74,7 @@
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
+  "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
   "ec2dbc81831b6d8e8880": "2026-11-27T23:21:01+00:00",
@@ -5897,7 +5901,93 @@
   },
   "2026-12-03 03:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich heiratete einen Häftling für 2.000 Dollar im Monat – drei Jahre später stellte er eine schwarze Schachtel vor mich hin",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38973,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me casé con un preso por dos mil dólares al mes, y cuando salió libre me puso delante una caja negra que me dejó sin palabras",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38975,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik trouwde met een gevangene voor 2000 dollar per maand, maar toen hij vrijkwam, zette hij een zwarte doos voor me neer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38972,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Casei com um presidiário por dois mil dólares por mês, mas, quando ele saiu da prisão, trouxe uma caixa preta e me disse que era hora de contar a verdade",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38974,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T03:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/903684931_1499849862008530_2732793470201356385_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4pXBuVwEe8oQ7kNvwEkDk20&_nc_oc=AdoB6wJ-cUtQ9Nzyc-VkdSl5zJ_Rr0tElfqIzhygdCw0AWGqZQ07_auWNzGX6vVqMc4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JReMao_iEByMRudqZrX8RQ&_nc_tpa=Q5bMBQI3tpVRuzZoEGl9ngap6ZbfWfqa4RpLl8_aOgDoFnVoluI7NCNkCiD4H4UZ2koXPUoIoyT6Xnr57w&oh=00_AQVohkG975NxCrriFnrvDOTMVDV3GCevMSpTCC0vK-IYoA&oe=6B165A39",
@@ -5909,7 +5999,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0300-pt.jpg"
    },
    "source_key": "post:100059505912199_1499849995341850",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6093,7 +6183,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 03:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1512877164039133": {
    "fingerprint": "a89fafc1d03b93fe69b4",
