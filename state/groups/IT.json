@@ -9345,7 +9345,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-02T12:13:30+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      }
+     },
      "title": "Il compagno di classe ha tagliato la lunga treccia di mia figlia e la madre ha risposto \"Consideralo un taglio gratis\": un'ora dopo era alla mia porta a supplicarmi",
      "warnings": [],
      "wp_error": null,

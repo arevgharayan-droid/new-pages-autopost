@@ -37,6 +37,7 @@
   "d9b04e59de334f403b20": "2026-11-26T06:45:33+00:00",
   "e054035913a9449989cb": "2026-11-29T08:12:31+00:00",
   "e17b587e5b04ccc5ceba": "2026-11-26T21:31:41+00:00",
+  "ee8ce4712db097379da1": "2026-12-02T08:13:31+00:00",
   "f2c1d57785d405de629b": "2026-12-01T06:52:53+00:00",
   "f6b73a9cb365e06371fc": "2026-11-30T10:58:06+00:00",
   "fba47c84b8cc91f5e62d": "2026-11-25T17:14:34+00:00"
@@ -9630,7 +9631,72 @@
    }
   },
   "2026-12-02 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Moved Out With His Best Friend, But Two Days Later He Came Home in Tears and Handed Me a Paper That Changed Our Family Forever",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38928,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935309814_1733400941511931_5747876442197080053_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Fn-jqOJAktgQ7kNvwH7-mdv&_nc_oc=Adp3k-Q-61XnQcp4znQdoz1M9-Co-VQe9ohrs21sdO52--7cWDP2O1FVJGNcdm40-M0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OEah8idUi9ayOBmWBle4Bw&_nc_tpa=Q5bMBQIHtBVxenpmwO6fL5vcBUcvS8eQ-eFDsqIujKArg5fHrxyTyCCtW0uubOwCbXNZJh4zkgol7Lj0hw&oh=00_AQVpGGZRddBE76s8sOF84z1w6Ao0_n03RMY-mgKI84Vmvg&oe=6B158FCF",
@@ -9642,7 +9708,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1733400988178593",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -9860,7 +9926,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-02 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1570770018407343": {
    "fingerprint": "3d1791a7727502a08e29",

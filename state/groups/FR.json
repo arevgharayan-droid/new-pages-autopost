@@ -61,6 +61,7 @@
   "edbbf741c2eef7d053e7": "2026-11-23T22:29:12+00:00",
   "f77321eae7a19eb0f065": "2026-11-30T11:05:10+00:00",
   "f893205d1bb3e51b05cd": "2026-11-23T22:29:12+00:00",
+  "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00",
   "ff95cd0ff010bdb64c37": "2026-11-26T06:33:10+00:00"
  },
  "outputs": {
@@ -10680,7 +10681,68 @@
    }
   },
   "2026-12-02 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils de 18 ans a emménagé avec son meilleur ami d'enfance, mais deux jours plus tard, il est rentré en larmes et m'a tendu une feuille trouvée chez Ben",
+     "warnings": []
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-02T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935309814_1733400941511931_5747876442197080053_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Fn-jqOJAktgQ7kNvwH7-mdv&_nc_oc=Adp3k-Q-61XnQcp4znQdoz1M9-Co-VQe9ohrs21sdO52--7cWDP2O1FVJGNcdm40-M0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QoIQk9dGdGrgNw3btzll7w&_nc_tpa=Q5bMBQII0i75zJqXJS2OThf8MbRN81gJ2qHQJSFJO5GUP1CwYrcS4UiQlM7pRoxjOF-4z7wUxU0NFijocw&oh=00_AQWJ2R3ihtgbHnGwz57CmhrLGlmdBI65g6Cm5XFmeN1U4Q&oe=6B158FCF",
