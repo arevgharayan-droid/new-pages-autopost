@@ -8,6 +8,7 @@
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
+  "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
@@ -30,11 +31,13 @@
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
+  "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
   "7f099357d11434c85abd": "2026-12-01T07:19:32+00:00",
   "82c7484e1a192a525d3a": "2026-12-02T08:13:43+00:00",
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
+  "8850255bb22038710594": "2026-12-02T14:53:36+00:00",
   "88f4f4a5d1eddc5a340a": "2026-12-02T08:13:43+00:00",
   "8e69396fafab848f825c": "2026-12-01T07:25:35+00:00",
   "8ecb02ce83789dc04ef5": "2026-11-27T23:24:39+00:00",
@@ -51,6 +54,7 @@
   "b2fd12d27ec02a5f4c41": "2026-11-29T08:02:22+00:00",
   "b5b3737b9c892724ca07": "2026-12-01T07:26:40+00:00",
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
+  "b8c5ae44b73051459811": "2026-12-02T14:53:36+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
   "bd93e03e5f8b24057844": "2026-12-01T07:33:13+00:00",
@@ -5141,7 +5145,93 @@
   },
   "2026-12-02 18:52": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie verspottete einen alten Taxifahrer als „arm“ und gab zu, nur wegen des Geldes zu heiraten – beim Verlobungsessen traf sie fünf Worte ihres Verlobten mitten ins Herz",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38952,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Se burló de un taxista anciano por ser pobre y confesó que se casaría por dinero, pero en la cena de compromiso su prometido dijo cinco palabras que la dejaron helada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38954,
+     "wp_status": "publish"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze joeg een oude taxichauffeur weg om zijn armoede, maar op haar verlovingsdiner hoorde ze vijf woorden die alles veranderden",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38951,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ela humilhou um taxista idoso e confessou que casaria com o noivo só pelo dinheiro, mas não imaginava quem estava ao volante",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38953,
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T18:52:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933500557_1734494124735946_6167660917944074809_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Uj6m_SSRHb4Q7kNvwEX-y7m&_nc_oc=AdqoU4kaB0nEn3JUG3pXVCprUMvlMy4Cqjjal1fhk-p5OtX5vGPqOvDXAIQidGNfVGA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0_-ilN2YTKEDbjdZQ6VG8Q&_nc_tpa=Q5bMBQIqyYPi2QyRxV5t0BrD8qzkrMhIsj8m6L5wXVf25nHcAPsCeZNL89oU9T-_hSQl__oHMsRgAg6j9Q&oh=00_AQW--c8kQAG3Br6PsmLkk-mWlfpGQv1T3qSQi42xBVx0YQ&oe=6B16101B",
@@ -5153,7 +5243,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1852-pt.jpg"
    },
    "source_key": "post:100045261260562_1734494168069275",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -5322,7 +5412,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-02 18:52",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1574334958050849": {
    "fingerprint": "cf0f16deeebf86bb729b",
