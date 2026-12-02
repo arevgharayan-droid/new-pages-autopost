@@ -9,6 +9,7 @@
   "0b45e94ffd52b857ad44": "2026-11-23T22:26:29+00:00",
   "1411cae2748e3f4db997": "2026-11-25T17:15:45+00:00",
   "142f82c264502c252399": "2026-11-25T07:42:06+00:00",
+  "179fa0836fb43f2d4743": "2026-12-02T12:51:04+00:00",
   "1bdc9e2073351aa7f1ba": "2026-11-23T22:35:47+00:00",
   "1c5feb647797ec273aac": "2026-11-26T21:35:21+00:00",
   "1d2d078220d7489dc249": "2026-11-25T15:07:49+00:00",
@@ -10996,7 +10997,72 @@
   },
   "2026-12-02 16:48": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a laissé son bébé de 7 mois sur mon perron par un froid glacial avec un mot glaçant, mais la vidéo de ma caméra a révélé un secret qu'elle croyait enfoui",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38940,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T16:48:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/922304736_122157819003170576_3759016315717443485_n.jpg?stp=cp1_dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UZ-UMMLaRnsQ7kNvwGWivXq&_nc_oc=AdqZjdTO1e3kGckQyD5EkfTP97F1VfrcwX5XgeE4l_HZr_ZsbaAC9D6l4NO4UfXjZWA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RzaWza5ecdQT6dPZmvmC5A&_nc_tpa=Q5bMBQLXTE8FN9gFdxncUV3NV_zNCOyZbodJpsJnr_d9keWkynxqapUkA9ESZcXJRRkNGTv5jZHlnhXszQ&oh=00_AQUa8KWegE_Ml2Mj553c22jOdLxvoLOIAL_bp6ii9OaU1g&oe=6B15FAFB",
@@ -11008,7 +11074,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1648-fr.jpg"
    },
    "source_key": "post:61585117295331_122157819063170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -11544,7 +11610,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-02 16:48",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
