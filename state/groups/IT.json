@@ -9753,12 +9753,14 @@
       },
       "1116669934861292": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130622827310300_1572369978120587",
        "error": null,
        "last_attempt": "2026-12-02T16:56:27+04:00",
        "mode": "immediate",
        "photo_id": "122130622803310300",
        "post_id": "1116669934861292_122130622827310300",
-       "status": "published"
+       "status": "done"
       },
       "1177245925475914": {
        "attempts": 1,
@@ -9795,12 +9797,14 @@
       },
       "1257144714139972": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150629995389043_2351132579060250",
        "error": null,
        "last_attempt": "2026-12-02T16:56:51+04:00",
        "mode": "immediate",
        "photo_id": "122150629971389043",
        "post_id": "1257144714139972_122150629995389043",
-       "status": "published"
+       "status": "done"
       },
       "1278654352005636": {
        "attempts": 1,
@@ -9870,12 +9874,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195521928740204_1176455545118993",
        "error": null,
        "last_attempt": "2026-12-02T16:57:12+04:00",
        "mode": "immediate",
        "photo_id": "122195521904740204",
        "post_id": "522563040946534_122195521928740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mia suocera ha spinto mio padre nello stagno per scherzo e gli ha distrutto gli apparecchi acustici, così ho usato i soldi della sua crociera per sostituirli",
@@ -9926,7 +9932,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1648-it.jpg"
    },
    "source_key": "post:61585117295331_122157823173170576",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
