@@ -9983,7 +9983,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-02T19:06:13+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      }
+     },
      "title": "Tre settimane prima di Natale, mio marito mi ha svuotato il conto pensione da 186.000 dollari ed è partito per Cabo con un'altra: cinque giorni dopo era alla mia porta, scottato dal sole e tremante",
      "warnings": [],
      "wp_error": null,
