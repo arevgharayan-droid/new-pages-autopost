@@ -9986,7 +9986,9 @@
      "pages": {},
      "title": "Tre settimane prima di Natale, mio marito mi ha svuotato il conto pensione da 186.000 dollari ed è partito per Cabo con un'altra: cinque giorni dopo era alla mia porta, scottato dal sole e tremante",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 38955,
+     "wp_status": "publish"
     },
     "NL": {
      "pages": {},
@@ -10017,6 +10019,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-02T18:52:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741132_1577843617699983_3794762262452851772_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DH2eFPwi3NkQ7kNvwEtVvEK&_nc_oc=AdoESp5uxlu9OxSX466JzLJHFuBFy2N8tXASV6ymcK07QUUXOXqZ38K1u9t29X3wIxQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tQfukt6WErfGNbngpvQyVw&_nc_tpa=Q5bMBQKelW9HKbGeKHM9DNZqBL2eG2wIPYnZJkHNQa653_M1sOnjoefI11NrUpAaV5Ohmrb9nfr9hlxcNQ&oh=00_AQVu5xhPaMq5lMRvWPN4VgH7OjuMD9joFolwz7It47ZClg&oe=6B160AD8",
@@ -10028,7 +10031,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1852-it.jpg"
    },
    "source_key": "post:100064230806326_1577843847699960",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -10299,7 +10302,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-02 18:52",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
