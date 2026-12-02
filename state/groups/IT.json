@@ -10828,12 +10828,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195549852740204_970690955904998",
        "error": null,
        "last_attempt": "2026-12-03T00:39:01+04:00",
        "mode": "schedule",
        "photo_id": "122195549822740204",
        "post_id": "522563040946534_122195549852740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Per vent'anni mia madre ha sfamato un senzatetto dietro casa, ma il giorno dopo il suo funerale ho scoperto chi era davvero",
@@ -10884,7 +10886,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0300-it.jpg"
    },
    "source_key": "post:100059505912199_1509503581043158",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
