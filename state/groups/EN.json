@@ -9935,7 +9935,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-02T16:48:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932700175_122157800559170576_8860140506051066908_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b1H3j4CbPCYQ7kNvwEyjPMW&_nc_oc=AdpW0YonTuJg5dyE2oI_V9eZSzhhZsrjZiJCrR3Y-y6kaDMGm_jshJT-CAGl-6oouqA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=UpCyy4aFFRycHeNx0OJ7nQ&_nc_tpa=Q5bMBQLqHoAxfbSUq84ObV-7YCgtf6h7FGES0Z2rnyPCXVi41mlPvbRnZE8povsM99iNMnUX-b3UgTGpLg&oh=00_AQWRBCphew9JZdZxV2FORjYFuZZmvfpxobinEfUGJUoCiA&oe=6B15DD40",
+    "link": "https://www.facebook.com/share/1K7TLc11Zd/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "I woke up in the middle of the night feeling thirsty and froze when I saw my husband, who had supposedly been paralyzed from the waist down for three years, walking around like nothing was wrong. I was about to run into his arms, overjoyed that he could walk again, when I heard him tell his father, “Tomorrow, she’ll hand over the shares.” I quietly pulled out my phone and started recording. That was when I realized the nightmare I was about to face had only just begun...\n\nPart 1\n\nI woke at 2:07 in the morning and found the other side of the bed empty.\n\nFor three years, that side had held Garrett, my paralyzed husband. I had turned him every night, adjusted his pillows, and checked the monitor by his side. Now the sheets were cold.\n\nI heard a floorboard creak in the hallway. Then I heard footsteps, steady and unmistakable.\n\nMy heart leapt. For one dizzy second, I thought a miracle had finally arrived. After three years, a hundred and forty thousand dollars in treatments, and countless nights spent weeping in the bathroom, he was walking.\n\nI reached the doorway of the kitchen and stopped.\n\nGarrett stood in the light of the open refrigerator, on his own two legs, talking quietly into his phone.\n\n\"Relax, Dad,\" he said. \"Rachel doesn't suspect anything. She's too tired to suspect anything. Once I get the inheritance, this charade is over.\"\n\nHe laughed softly.\n\n\"Another few months. Then I never have to look at that wheelchair again.\"\n\nI backed down the hallway without a sound. I climbed into bed, pulled the blanket to my chin, and lay staring at the ceiling until sunrise. When Garrett returned and eased himself onto the mattress with practiced stiffness, I kept my breathing slow and even.\n\nI did not confront him.\n\nAt eight o'clock the next morning, while he slept, I called my attorney.\n\n\"Martin,\" I said, \"I need you to find out everything about my husband's accident. Everything.\"\n\nI had no idea how deep the truth would go.\n\n(Part 2 gets even more sh0cking… Comment “SEEN” if you want the next chapter 👇)"
+   },
+   "source_key": "post:61585117295331_122157800631170576",
+   "status": "preparing"
   },
   "2026-12-02 16:49": {
    "adhoc": true,
@@ -9970,6 +9978,10 @@
    "error": "не удалось найти числовой ID поста в ссылке: https://www.facebook.com/groups/432329977875809/permalink/1767770840998376/?rdid=t8u1tbFYeF292DlD&share_url=https%3A%2F%",
    "link": "https://www.facebook.com/share/p/1F2gsMuKgU/",
    "status": "skipped"
+  },
+  "link:0ca9edc15598d11927d8": {
+   "link": "https://www.facebook.com/share/1K7TLc11Zd/",
+   "resolved": "https://www.facebook.com/61585117295331/posts/122157800631170576/?rdid=rsLV8HqLEBzfy7al&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1K7TLc11Zd%2F"
   },
   "link:0df31d0ed3de6f6241b4": {
    "link": "https://www.facebook.com/share/1J1bbud5FR/",
@@ -10370,6 +10382,14 @@
    "page_id": "61575232821594",
    "slot": "2026-11-29 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122157800631170576": {
+   "fingerprint": "4547f0744c45d4f2bd7d",
+   "link": "https://www.facebook.com/share/1K7TLc11Zd/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-02 16:48",
+   "status": "reserved"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
