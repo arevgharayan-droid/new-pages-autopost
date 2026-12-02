@@ -5471,7 +5471,10 @@
      "generated": true,
      "pages": {},
      "title": "Ich sah meinen Mann mit einer anderen Frau im Einkaufszentrum – doch meine Schwiegermutter hielt mich zurück und flüsterte: „Ich kläre das selbst",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38963,
+     "wp_status": "publish"
     },
     "EN": {
      "pages": {},
@@ -5483,7 +5486,10 @@
      "generated": true,
      "pages": {},
      "title": "Vi a mi marido de la mano de otra mujer en el centro comercial, y mi suegra me detuvo con una frase: «Yo me encargo",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38964,
+     "wp_status": "publish"
     },
     "FR": {
      "pages": {},
@@ -5501,7 +5507,10 @@
      "title": "Ik zag mijn man hand in hand met een andere vrouw, maar mijn schoonmoeder hield me tegen: \"Ik regel dit zelf",
      "warnings": [
       "длина текста FB 621 слов (исходник 526, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 38961,
+     "wp_status": "publish"
     },
     "PL": {
      "pages": {},
@@ -5549,6 +5558,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-03T00:16:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/927644658_1512877014039148_2255665268974476568_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2OaNL_uRb6IQ7kNvwF20MMJ&_nc_oc=AdpMIP4NwF8TDNNoQ6jU2LNt4ivGdNXkBZ-0wfOhlTZyOzVg-Pf2wnCQ4LAISRZ0wO8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aGMR45HyuGFecZ934yI5xA&_nc_tpa=Q5bMBQI9pXCTmgaws-s6cGt7e0VafGd4gI65KNOXaze6ZPJHIb91umGFKdD1dvPR1mQUgvhgUowi_F57ww&oh=00_AQWUvW7mAKHmgiZGh_Lxdau6L4Vd8HNCpaQi44wZORy87g&oe=6B163ACD",
@@ -5560,7 +5570,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-0016-pt.jpg"
    },
    "source_key": "post:100059505912199_1512877164039133",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -5800,7 +5810,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 00:16",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1574334958050849": {
    "fingerprint": "cf0f16deeebf86bb729b",
