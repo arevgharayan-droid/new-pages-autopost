@@ -12,6 +12,7 @@
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
   "32ea9113363b3c5ea976": "2026-11-27T23:32:28+00:00",
+  "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
   "3a0cc8856f7f718145cf": "2026-11-27T23:32:28+00:00",
@@ -19,6 +20,7 @@
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
+  "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
   "5752b412e416cea9f808": "2026-12-01T07:26:40+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
@@ -40,6 +42,7 @@
   "9371e3bca9bd4b653cf4": "2026-11-27T23:16:46+00:00",
   "947365145b1329782f66": "2026-11-29T08:09:04+00:00",
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
+  "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d83d0b74fed20418bf1": "2026-11-27T23:16:46+00:00",
   "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
@@ -60,6 +63,7 @@
   "cfd6967193922d062846": "2026-12-02T08:13:43+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
+  "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
   "ec2dbc81831b6d8e8880": "2026-11-27T23:21:01+00:00",
@@ -4826,7 +4830,95 @@
   },
   "2026-12-02 16:48": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Schwanger im siebten Monat von der Schwiegermutter niedergeschlagen: Dann durchbrach ein schwarzer SUV das Tor und ihr Sohn ließ sein Glas fallen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38942,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Embarazada de treinta semanas, mi suegra me golpeó con un palo de golf por negarme a firmar, y mi esposo solo miraba con una copa de champán, hasta que una SUV negra derribó las rejas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38944,
+     "wp_status": "publish"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zwanger van dertig weken geslagen met een golfclub door mijn schoonmoeder: toen reed een zwarte SUV de poort door en mijn man liet zijn glas vallen",
+     "warnings": [
+      "длина статьи 972 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 38941,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Grávida de 30 semanas, fui atingida pela sogra com um taco de golfe — até que um SUV preto atravessou o portão e meu marido deixou a taça cair",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38943,
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-02T16:48:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932368810_122157718017170576_1406664312599955364_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4RmXxfzDVtgQ7kNvwHhL8HR&_nc_oc=AdqLGS_EQAsyXRXoweoXMRIRbxNgS8H_GMDppRMOTg0gI8cmSpPMOShgBv05WxvOk4U&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-ZA_qa64jvuAir9JcDimBg&_nc_tpa=Q5bMBQI1Y1gXGQAzMBlsrkbT8j-1ZRsn-JpW0gOFu8Y0zFKikJK80nnOVL41MMjERqdsSh8TENQZi5WZNg&oh=00_AQWeNsrFBCh6wW-39MblB-eA0cQ33Rs24EDTMYuV8VdPvw&oe=6B15E45E",
@@ -4838,7 +4930,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261202-1648-pt.jpg"
    },
    "source_key": "post:61585117295331_122157718083170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -5113,7 +5205,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-02 16:48",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
