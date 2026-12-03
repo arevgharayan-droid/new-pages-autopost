@@ -1903,3 +1903,5 @@
 {"slot": "2026-12-03 22:35", "action": "wp_media", "id": 39029, "t": "2026-12-03T18:34:31+00:00", "group": "FR"}
 {"slot": "2026-12-03 22:35", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 877 слов (исходник 1093, цель ±10%)"], "t": "2026-12-03T18:34:52+00:00", "group": "EN"}
 {"slot": "2026-12-03 22:35", "lang": "EN", "action": "wp_post", "id": 39030, "status": "publish", "t": "2026-12-03T18:34:55+00:00", "group": "EN"}
+{"slot": "2026-12-03 22:35", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T18:35:02+00:00", "group": "IT"}
+{"slot": "2026-12-03 22:35", "lang": "IT", "action": "wp_post", "id": 39031, "status": "publish", "t": "2026-12-03T18:35:04+00:00", "group": "IT"}

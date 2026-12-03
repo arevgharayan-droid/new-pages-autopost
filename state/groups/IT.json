@@ -25,6 +25,7 @@
   "73076a33b78969917157": "2026-11-25T11:40:45+00:00",
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
+  "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
   "8e327bdae57d5432c25f": "2026-12-03T11:47:08+00:00",
   "9398714e501f58e8385f": "2026-12-01T07:36:52+00:00",
@@ -11839,7 +11840,72 @@
   },
   "2026-12-03 22:35": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A 83 anni ho trovato l'amore in una casa di riposo, ma quando ho presentato lui a mia figlia ha sussurrato: «Chiunque, tranne lui",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39031,
+     "wp_status": "publish"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T22:35:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933629733_1735682317950460_1880398572405435532_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jBCG2-EbhkwQ7kNvwFhBcrD&_nc_oc=AdpuIfH3MpMYuHsaDOI30qInvIlmapzkJlylYcUKTdymsFjpsHV7B6UGffc_BUUuW1k&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=roI-CLupcl4t2Q-qhbwdsw&_nc_tpa=Q5bMBQK3DVuR499opj0jLYzgiB6u4DlDQCusAjgeRoxOENMxsuvMdRE5u1syUIytxdB1zBjVOfjowf2z8A&oh=00_AQVc-LWa-kB6oG6jl0n9BvoZoR_4tvap7YRNb5-p2v6WXg&oe=6B17A2A5",
@@ -11851,7 +11917,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-it.jpg"
    },
    "source_key": "post:100045261260562_1735682351283790",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12141,7 +12207,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488047373188779": {
    "fingerprint": "617ababfa67462b14bb7",
