@@ -48,6 +48,7 @@
   "dc1e717f202c135c30d1": "2026-11-23T22:35:54+00:00",
   "dd6a2e8668d59bc2c00f": "2026-11-27T23:22:04+00:00",
   "dfb4df94cb8729c0aa49": "2026-11-26T21:35:19+00:00",
+  "e94d975e1b6d4ff8445c": "2026-12-03T21:17:16+00:00",
   "e98c015a48b315dbeed6": "2026-11-26T06:36:00+00:00",
   "ec5362d559d32cfb3521": "2026-12-02T14:54:23+00:00",
   "f20488fdaa20f382b86a": "2026-11-30T10:58:27+00:00",
@@ -13565,7 +13566,72 @@
    }
   },
   "2026-12-05 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ho pianto tra le braccia di mio marito all'aeroporto, ma sapevo già che la sua partenza per Zurigo era una bugia",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39093,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-05T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933424794_122133275726893096_1070367115472942572_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8UEHoMCIlZYQ7kNvwGObOeq&_nc_oc=AdoqOppTN8z2l670TXA_mrP8WAUpIB2nVo3gGGtl23jiwqZLVHxUGnaNzql9govj-ZE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=mQwwVRpznsV_sjy-3cV81g&_nc_tpa=Q5bMBQKTJiHHW4x7-I9pDHeLa6QqvcjptA99jQ9yya7Q6IUUbhENq4MopOHDcc8tKI2Pms7iXYcHKbY25g&oh=00_AQVQylPwuJ-wF0oEjUIttWnEP-7ZM1UMzqL0qOTfoG_-UQ&oe=6B17C501",
@@ -13577,7 +13643,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-0000-it.jpg"
    },
    "source_key": "post:61576792898556_122133275816893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -14096,7 +14162,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-05 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
