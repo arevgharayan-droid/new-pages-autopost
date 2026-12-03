@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
   "0053ec3e497db9e561f1": "2026-12-02T20:29:21+00:00",
+  "15aa99ebaa6f86f69a2c": "2026-12-03T11:45:57+00:00",
   "1bbcada051cf4ae49870": "2026-11-26T06:38:58+00:00",
   "208151f9e31501c9f3e4": "2026-11-26T06:32:56+00:00",
   "2195e7273feae9179406": "2026-11-27T23:16:37+00:00",
@@ -11749,7 +11750,72 @@
    }
   },
   "2026-12-03 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Six Days After My Emergency C-Section, My Billionaire Husband Told a Judge Our Baby Was No Longer His Responsibility, Then My Attorney Opened a Sealed Folder",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39014,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/927990883_122157955545170576_5618989035561758790_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uK9DtV2-uVIQ7kNvwFwGTxm&_nc_oc=AdrPkKc61anrAv80jkbKREMMLQluHxIFBdD99-epLg_M1b60c2etslUiZtK9DtF3IVk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yYDf0hldnoeVRJu8ZDdhTg&_nc_tpa=Q5bMBQKd1imRyO6i8DQ6LRqHkqR16GP8d2qb7x_Vl6fGWKTlabRBhdMQkZHrQRQa3k7nTcq8xOXWNg6wQg&oh=00_AQUSxCVarizEff1AEdfPKtisjvRtRns3KhyA4WHMxCldVA&oe=6B173349",
@@ -11761,7 +11827,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1800-en.jpg"
    },
    "source_key": "post:61585117295331_122157955569170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12274,7 +12340,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-03 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
