@@ -13417,39 +13417,47 @@
       },
       "1330594363471272": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128958055483953_1037043262796866",
        "error": null,
        "last_attempt": "2026-12-03T22:38:35+04:00",
        "mode": "immediate",
        "photo_id": "122128958031483953",
        "post_id": "1330594363471272_122128958055483953",
-       "status": "published"
+       "status": "done"
       },
       "1345721248628713": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127591297508316_1504168311624568",
        "error": null,
        "last_attempt": "2026-12-03T22:39:10+04:00",
        "mode": "immediate",
        "photo_id": "122127591273508316",
        "post_id": "1345721248628713_122127591297508316",
-       "status": "published"
+       "status": "done"
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139373317427489_2955909324743608",
        "error": null,
        "last_attempt": "2026-12-03T22:38:01+04:00",
        "mode": "immediate",
        "photo_id": "122139373293427489",
        "post_id": "1349968994863034_122139373317427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134700403478092_3250449738495433",
        "error": null,
        "last_attempt": "2026-12-03T22:36:18+04:00",
        "mode": "immediate",
        "photo_id": "122134700373478092",
        "post_id": "1359229170603183_122134700403478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Enceinte de jumeaux, je rapporte l'échographie à mon mari : en y découvrant un détail, il est devenu blanc comme un linge",
@@ -13504,7 +13512,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-fr.jpg"
    },
    "source_key": "post:100045261260562_1735612211290804",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
