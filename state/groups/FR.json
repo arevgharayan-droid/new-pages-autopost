@@ -13557,7 +13557,10 @@
      "title": "Ma sœur m'a effacée de la liste des invités de son mariage royal et m'a interdit de porter mon uniforme, mais quand le roi a demandé où j'étais, elle a lâché son verre",
      "warnings": [
       "длина статьи 1037 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39040,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -13592,6 +13595,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-04T00:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938727697_1469583331969201_4879824759574006449_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ggGWXfz_27gQ7kNvwG4RrAr&_nc_oc=Adr1N-sIpAj9CrRp_wvHcvUBlv8-l3_Wjtg1SH6-08iQSJuPP04G1yJ6OqWQeOFmYpA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Ym9AOgW3BxByGCk_v6_1Aw&_nc_tpa=Q5bMBQK7pYBLnxcMSmUazQ7bUeqcm6wp5f8uY7QUdpocMBSYNKhk6HPNnqGI9ygBHlTL3rxKmElb2NQJ2g&oh=00_AQV-kkwTMLTv5UdL0EP61FfQE3LpSjIh3Nrjs8wmhUQMvA&oe=6B178E4A",
@@ -13603,7 +13607,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0027-fr.jpg"
    },
    "source_key": "post:100067526447776_1470240305236837",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -14109,7 +14113,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 00:27",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",

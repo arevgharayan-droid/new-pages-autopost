@@ -2049,3 +2049,4 @@
 {"slot": "2026-12-04 00:27", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": ["длина статьи 1037 слов"], "t": "2026-12-03T20:27:48+00:00", "group": "FR"}
 {"slot": "2026-12-04 00:27", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T20:27:50+00:00", "group": "EN"}
 {"slot": "2026-12-04 00:27", "lang": "EN", "action": "wp_post", "id": 39041, "status": "publish", "t": "2026-12-03T20:27:51+00:00", "group": "EN"}
+{"slot": "2026-12-04 00:27", "lang": "FR", "action": "wp_post", "id": 39040, "status": "publish", "t": "2026-12-03T20:27:51+00:00", "group": "FR"}
