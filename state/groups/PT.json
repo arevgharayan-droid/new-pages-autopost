@@ -6200,7 +6200,23 @@
   "2026-12-03 12:00": {
    "langs": {},
    "slot_iso": "2026-12-03T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/879375215_1488104563183060_7940465713332358711_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RYevcnSEDasQ7kNvwEnupRA&_nc_oc=AdqSZq_Ivv17Lb6z7lI9g_XRCQFiCC8Wc8-eE443of9ACebLR0N3fJwUvGRWveqlB1k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ea8CjUQKHJjrSB2BY6u5nw&_nc_tpa=Q5bMBQK_gihDzUSDX9DDCUoabh0LZVQzMlVI39lonU2_THxlTQ_OjrjxhmwuirT6gNOnM4SDVS8fXaPoWw&oh=00_AQW1Jfntx9Fkz39PIAHgHZ0hPkw-0xqWHk42QeC5PcKpbQ&oe=6B16E165",
+    "link": "https://www.facebook.com/share/1d9KU64pWt/",
+    "origin": "manual",
+    "page_id": "100059505912199",
+    "text": "Мой свёкор резко бросил на стол чек на 120 миллионов долларов.\n\n— Тебе не место рядом с моим сыном, — сказал он холодно. — Этих денег вполне хватит, чтобы такая девушка, как ты, могла безбедно прожить всю жизнь.\n\nПродолжение в первом к0мментарии 👇👇👇",
+    "wp_media_id": 38987,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-pt.jpg"
+   },
+   "source_key": "post:100059505912199_1488104649849718",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-03 15:00": {
    "langs": {},
@@ -6280,6 +6296,10 @@
   "link:85bb955b437b43e5b6b7": {
    "link": "https://www.facebook.com/share/1ErZeqdyjF/",
    "resolved": "https://www.facebook.com/100059505912199/posts/1516124960381020/?rdid=vbyCWiWzWxBqo6TQ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ErZeqdyjF%2F"
+  },
+  "link:85fc28057a73749fc9f7": {
+   "link": "https://www.facebook.com/share/1d9KU64pWt/",
+   "resolved": "https://www.facebook.com/100059505912199/posts/1488104649849718/?rdid=NpmzFudRCwqQRDQo&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1d9KU64pWt%2F"
   },
   "link:8b25d4bceec53d9963d0": {
    "link": "https://www.facebook.com/share/1CfR2f3x6F/",
@@ -6376,6 +6396,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-02 18:52",
    "status": "used"
+  },
+  "post:100059505912199_1488104649849718": {
+   "fingerprint": "34993a98ca5be9799a7b",
+   "link": "https://www.facebook.com/share/1d9KU64pWt/",
+   "origin": "manual",
+   "page_id": "100059505912199",
+   "slot": "2026-12-03 12:00",
+   "status": "reserved"
   },
   "post:100059505912199_1499849995341850": {
    "fingerprint": "b452a2dd5bee0a800ce4",
