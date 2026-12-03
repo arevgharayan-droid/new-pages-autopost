@@ -88,3 +88,5 @@ https://www.facebook.com/share/153gvSHnWMc/
 https://www.facebook.com/share/1ErZeqdyjF/
 # 03.12.2026: 03:00 (Ереван, внеочередной)
 https://www.facebook.com/share/19mZSqHLZe/
+# 03.12.2026: 12:00 (Ереван, «сейчас»)
+https://www.facebook.com/share/1d9KU64pWt/
