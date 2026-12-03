@@ -11215,7 +11215,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-03T15:33:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939604967_1734783401373685_7798196257517163152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4ShVKsa0EjsQ7kNvwEdtmRj&_nc_oc=AdqBJB2iVOVHzyuLeuC862kSUwzZ2aUBg-qYyi4oPKx4OJfIUv4GYV7SF0sdg3bRu_s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=snTc0LpJckr7fv5_MBUE4Q&_nc_tpa=Q5bMBQLCZtWie824kj32gvl6mHJClMeBygsqE9d7ZOPHAiMx1q5bhEgJFp7U5vzfzyYYkzES1YydyD692Q&oh=00_AQVZmdxXQ4XsK2YIUfqzTOBXC4DFeXf9C2_GTAEOIKcoYA&oe=6B173B6C",
+    "link": "https://www.facebook.com/share/1CXHbT3wzh/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I adopted a little boy with Down syndrome after every other family turned him away. A year later, an attorney appeared at my doorstep with an unexpected revelation. “There’s something about this boy you don’t know.”\n\nI once shared a beautiful life with my loving wife and our six-year-old son, Eli, who had Down syndrome.\n\nTwo years ago, a devastating fire broke out in our house while I was working a night shift.\n\nMy wife desperately tried to save Eli, but neither made it out alive.\n\nAfter moving into another home, I struggled with the overwhelming silence.\n\nOn some nights, I'd hold the only pair of Eli's pajamas that remained and cry until exhaustion finally put me to sleep.\n\nI knew nothing could ever replace my little boy.\n\nBut I still had so much love to give, and I missed being a father more than words could express.\n\nEventually, I made the decision to adopt.\n\nWhile visiting a foster care agency, I met Jamie, a three-year-old boy sitting on a small chair with a stuffed rabbit clutched against his chest.\n\n“He’s been with us since infancy,” a caseworker explained. “Unfortunately, not one family has expressed interest in adopting him.”\n\n“Not even one?”\n\nThe woman shook her head.\n\nJamie had Down syndrome, just like Eli.\n\nI sat beside him, and before long, he was happily showing me his rabbit and giggling whenever I made funny noises.\n\nWhen it was time to leave, Jamie suddenly wrapped his tiny arms around my neck.\n\n“Daddy,” he mumbled.\n\nI cried throughout the drive home.\n\nDuring the following months, I worked through every requirement needed to adopt him.\n\nAnd Jamie was an absolute joy.\n\nHe loved eating scrambled eggs, dancing in his pajamas, and helping me wash the car.\n\nEach evening, he'd hold my cheeks in his little hands and say, “Love you, Daddy.”\n\nFor the first time since losing my family, I felt happy about returning home.\n\nExactly one year after Jamie's adoption, we were decorating a chocolate cake together when someone knocked at the door.\n\nI opened it and saw a stranger holding a briefcase.\n\nThe man introduced himself as an attorney.\n\nThen, with a serious expression, he told me,\n\n“Sir, there’s something about Jamie you don’t know.”\n\n**Read rest of this story in the first comment 👇**",
+    "wp_media_id": 38998,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1533-it.jpg"
+   },
+   "source_key": "post:100045261260562_1734872941364731",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-03 18:00": {
    "langs": {},
@@ -11244,6 +11260,10 @@
    "error": "не удалось найти числовой ID поста в ссылке: https://www.facebook.com/groups/432329977875809/permalink/1767770840998376/?rdid=kkK4KkeUQ2KaVafe&share_url=https%3A%2F%",
    "link": "https://www.facebook.com/share/p/1F2gsMuKgU/",
    "status": "skipped"
+  },
+  "link:06b966221cf6c794fafe": {
+   "link": "https://www.facebook.com/share/1CXHbT3wzh/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1734872941364731/?rdid=iiiGtEH2U2gn5mUS&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CXHbT3wzh%2F"
   },
   "link:088bf4b8a955cf8cfa2b": {
    "link": "https://www.facebook.com/share/1SdTDbmDAF/",
@@ -11472,6 +11492,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-02 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1734872941364731": {
+   "fingerprint": "d23ce3c5f406dd37f9f0",
+   "link": "https://www.facebook.com/share/1CXHbT3wzh/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-03 15:33",
+   "status": "reserved"
   },
   "post:100059505912199_1488047373188779": {
    "fingerprint": "617ababfa67462b14bb7",
