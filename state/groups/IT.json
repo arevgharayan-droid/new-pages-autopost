@@ -22,6 +22,7 @@
   "5d20e2265371c71c0d77": "2026-11-23T22:29:12+00:00",
   "6402036facc10623c55b": "2026-12-01T07:25:36+00:00",
   "651cf77e21288ee162d4": "2026-11-25T07:42:15+00:00",
+  "6bfceea20d30ab8e970a": "2026-12-03T20:48:39+00:00",
   "73076a33b78969917157": "2026-11-25T11:40:45+00:00",
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
@@ -12740,7 +12741,72 @@
    }
   },
   "2026-12-04 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La vigilia di Natale il preside mi ha chiamata: «Suo figlio è l'unico ancora qui». Quando l'ho trovato, mi ha fatto una domanda che mi ha gelato il sangue",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39064,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/927168276_1468529305407937_2007540099505566615_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fJg4z0gjNo8Q7kNvwGpVZyc&_nc_oc=AdrbKdu_Kg9EA4sKNd_d4Q6BYpVccCadYlWVp_HihwPYPbmql_1G5gG14gfB12Wq7Gw&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=kuiv-7izVfkzdk_TgeQyRQ&_nc_tpa=Q5bMBQIapogrr8wajYmKval2HlHIUk3u1Qg2dDu_8WFQ7F64Fr2ngd65n3fnaS0qVI0LqUf9T9ns0ANq0Q&oh=00_AQWv8n6PLTzobGI8S2eTJU7-5HwTPqVOkdAzEbFV37u1aw&oe=6B17AF5B",
@@ -12752,7 +12818,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1500-it.jpg"
    },
    "source_key": "post:100067526447776_1469187845342083",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -13173,7 +13239,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1469310418663159": {
    "fingerprint": "6d03ec2c4cca535e6ce9",
