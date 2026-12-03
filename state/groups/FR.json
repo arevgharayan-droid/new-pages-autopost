@@ -13213,7 +13213,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-03T22:35:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935411485_1735612164624142_6347232510382941068_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vvLoNBtWkU4Q7kNvwG-msWA&_nc_oc=AdorzdUjapj6vX687q6-Ce32tl30WMrd3PUyf5faXlVNLIENqWYTkPFATElhaWTVp3Q&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=f3_fR4CXKKnvK_VE_L3jDw&_nc_tpa=Q5bMBQLZ3V2AK25eO1cjwpSDW-x17-dL3qcGe7ksdMUuvio6oCzp5FJQqviPF0U-KgvxLvJOybMXcXwMiw&oh=00_AQVMsvtgxURVZZwGRG-V9o_iE-6D7frB8W1xciNKuHg8Kg&oe=6B179A2D",
+    "link": "https://www.facebook.com/share/1E987wg6ua/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"At 20 weeks pregnant, I came home with an ultrasound photo of our twins. My husband was overjoyed when he saw it, but the moment he noticed one strange detail in the image, his smile vanished and his face turned white.\n\nMy husband, Daniel, and I had been married for six years, and we'd spent nearly all that time hoping to have children.\n\nWhen I finally became pregnant, we couldn't have been happier.\n\nBut an even bigger surprise awaited us at our first ultrasound appointment.\n\nThe doctor revealed that we were expecting twins.\n\nDaniel was so overwhelmed with happiness that he started crying.\n\nFrom then on, he seemed constantly excited, smiling and suggesting names for both boys and girls.\n\nEvery evening, he'd rest his hand on my growing belly and softly say, \"\"Hi, little ones. It's Dad. I can't wait to meet you.\"\"\n\nThankfully, my pregnancy progressed smoothly.\n\nAt twenty weeks, I attended a routine ultrasound appointment.\n\nDaniel couldn't join me because of an important work meeting, so I promised to bring him a picture of our babies.\n\nDuring the examination, the doctor showed me both twins on the monitor.\n\nI could make out their tiny fingers and toes, along with the outlines of their little faces.\n\nWhen I returned home, Daniel was waiting for me in the kitchen.\n\n\"\"Well? How are my three favorite people doing?\"\" he asked, kissing my forehead.\n\nI smiled and handed him the envelope containing the ultrasound image.\n\n\"\"See for yourself!\"\"\n\nHe eagerly took out the photograph.\n\n\"\"Just look at them! They've gotten so big!\"\" he whispered, grinning.\n\nI laughed at his excitement.\n\nThen I stepped away to get us something to drink.\n\nBut when I returned, Daniel was still seated at the kitchen table, examining the ultrasound photo from just a few inches away.\n\nOnly now, his smile was gone.\n\n\"\"Honey, what's wrong?\"\" I asked, feeling uneasy.\n\nHe slowly lowered the picture.\n\nAll the color had drained from his face.\n\n\"\"Are you sure the doctor gave you this picture?\"\" he asked.\n\nI frowned in confusion.\n\n\"\"Yeah. The nurse sealed it in the envelope and handed it to me.\"\"\n\nDaniel examined the image once more.\n\n\"\"And the doctor didn't say anything else to you?\"\"\n\nMy heartbeat quickened.\n\n\"\"About what? Daniel, you're scaring me.\"\"\n\nHe placed the ultrasound photograph on the table and indicated a particular spot.\n\n\"\"Look right here.\"\"\n\nConfused, I bent closer to examine it.\n\nDaniel struggled to swallow.\n\nI'd never seen him so frightened.\n\nHis hands were trembling.\n\nI leaned over the table for a better view, but nothing seemed unusual.\n\nDaniel insisted that I examine the same area more carefully.\n\nThen, suddenly, I noticed it.\n\nI finally understood what had caught his attention.\n\nI stared at that tiny detail, unable to believe what I was seeing.\n\nMy hand flew to my mouth as I cried out,\n\n\"\"Oh my God, no. That can't be right. How is that even possible?!\"\"\n\nCheck 1st comment to read the full story 👇\n\"",
+    "wp_media_id": 39029,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1735612211290804",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 00:00": {
    "langs": {},
@@ -13354,6 +13370,10 @@
    "link": "https://www.facebook.com/share/14wpECjubKv/",
    "resolved": "https://www.facebook.com/100064230806326/posts/1578398774311134/?rdid=9QXKpsIhqxexkGkb&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F14wpECjubKv%2F"
   },
+  "link:9c4e00ce5acaf1f40958": {
+   "link": "https://www.facebook.com/share/1E987wg6ua/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1735612211290804/?rdid=6kjOX7mMMIf1lrTJ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1E987wg6ua%2F"
+  },
   "link:a50618eb5dcf1007445a": {
    "link": "https://www.facebook.com/share/1C1qZwcWwz/",
    "resolved": "https://www.facebook.com/61585117295331/posts/122157819063170576/?rdid=kZSN1BA3q55nDzHh&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1C1qZwcWwz%2F"
@@ -13490,6 +13510,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 15:33",
    "status": "used"
+  },
+  "post:100045261260562_1735612211290804": {
+   "fingerprint": "81ca0f31473b37771fc4",
+   "link": "https://www.facebook.com/share/1E987wg6ua/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-03 22:35",
+   "status": "reserved"
   },
   "post:100059505912199_1491721992821317": {
    "fingerprint": "4e2af23c6e08f0eb3061",

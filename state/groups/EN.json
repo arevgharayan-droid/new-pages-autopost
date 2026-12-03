@@ -37,6 +37,7 @@
   "b03e7ebd81e03bfa0316": "2026-11-30T11:02:27+00:00",
   "b915ee57193030a0c57d": "2026-11-30T13:07:47+00:00",
   "bd68f4ba023cc15fa0aa": "2026-11-29T08:27:02+00:00",
+  "c13b6c104345938bab55": "2026-12-03T18:34:52+00:00",
   "c9d66b0204bfeeee1086": "2026-11-26T06:42:07+00:00",
   "d3e5a2eaa928b2fde220": "2026-11-23T22:26:14+00:00",
   "d815167676ca5cfb4f98": "2026-12-03T11:33:49+00:00",
@@ -12052,17 +12053,92 @@
   },
   "2026-12-03 22:35": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Sent My Mother $400, My Husband Slapped Me for It, and Three Days Later I Returned With Two Folders",
+     "warnings": [
+      "длина текста FB 877 слов (исходник 1093, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39030,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T22:35:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/936245891_1735553657963326_3792632725668926232_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CuNd9yWqPHUQ7kNvwEJZyOS&_nc_oc=AdrxKmjitQkbKAWBLXs3cFToRwk346eau64UmrjdczT1c9k00LyLD3FTRa7lx8wTDFg&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QqcFuqNg5hawJFWrb-U_Ww&_nc_tpa=Q5bMBQLH-cIPyjunO-xrnm7S5aCnOfCMq5CD5dXMma-mXlcmCZVPQ6QSRXvJn6_lEMikIqtJljsMB-EiBA&oh=00_AQXqaAhH5HDhyE-7PQ9PwIXOo2RZXGk8zcxA4PKoSCiJrA&oe=6B1770E2",
     "link": "https://www.facebook.com/share/18w63SUnpc/",
     "origin": "manual",
     "page_id": "100045261260562",
-    "text": "\"I sent my mother $400, and my mother-in-law exploded, shouting, “You're Forbidden to Give Money to Outsiders!” When I refused to apologize, my husband sl3pped me. Three days later, I came back carrying two folders. Suddenly, the same woman who'd ordered me to kneel was desperately begging me to stay...\n\nMy husband sl3pped me simply because I'd transferred $400 to my mother.\n\nBehind him, his mother stood smiling with satisfaction.\n\n\"\"Now maybe you'll learn who runs this family,\"\" she said.\n\nI held my hand against my stinging cheek and stared at the two people whose expenses I'd been covering for two years.\n\nThen I smiled.\n\n\"\"You're absolutely right, Darlene. Starting tomorrow, let's see who really runs this family.\"\"\n\nI'm Tessa Whitlock, thirty-four, and I worked as a regional operations director for a thriving logistics company in Richmond, Virginia.\n\nUntil that Thursday evening, I'd been married to Nolan Reddick.\n\nAt least, I'd still thought of us as a married couple before he hit me.\n\nThe argument began with a simple bank transfer.\n\nMy mother needed some help paying for prescriptions, groceries, and household necessities.\n\nMy father was retired, and although my parents rarely requested assistance, I liked being able to make their lives more comfortable.\n\nI sent her $400 along with a short message.\n\n*Get yourself something nice, too, Mom. Love you.*\n\nUnfortunately, Darlene, my mother-in-law, noticed the transaction notification.\n\nShe stormed out of the kitchen wearing the costly cashmere cardigan I'd bought her for her birthday.\n\n\"\"Who did you just send money to?\"\"\n\n\"\"My mother.\"\"\n\n\"\"How much?\"\"\n\n\"\"Four hundred dollars.\"\"\n\nHer face immediately hardened.\n\nShe slammed her palm against the dining table, spilling my coffee.\n\n\"\"Are you out of your mind? Four hundred dollars? I'm forbidding you from giving our money to outsiders!\"\"\n\nFor a moment, I wondered whether I'd heard her correctly.\n\n\"\"Outsiders?\"\"\n\n\"\"Yes! Your parents aren't part of this household. Your responsibility is to your husband and his family.\"\"\n\nMy eyes moved to her designer purse on the couch.\n\nI'd purchased that as well.\n\nThen I surveyed the apartment.\n\nThe television, furniture, appliances, and expensive chandelier Darlene had demanded because ordinary lighting looked too cheap.\n\nI'd paid for all of it.\n\n\"\"Darlene,\"\" I said quietly, \"\"the woman I sent money to gave birth to me, raised me, and helped pay for my education.\"\"\n\n\"\"That doesn't matter anymore! You're married!\"\"\n\n\"\"You're right. We should probably establish who the outsider actually is.\"\"\n\nHer eyes narrowed.\n\n\"\"What did you say?\"\"\n\nI leaned back.\n\n\"\"The only outsider here is you. And starting tomorrow, don't expect another dollar from me.\"\"\n\nHer jaw dropped.\n\nJust then, Nolan came through the front door.\n\nHe was supposedly returning from a job interview.\n\nHe'd been unemployed for two months, although he seemed to spend far more time golfing, playing video games, and enjoying expensive lunches than searching for employment.\n\nDarlene hurried toward him.\n\n\"\"Nolan! Thank goodness you're home! Your wife just called me an outsider and threatened to cut me off!\"\"\n\nHe faced me.\n\n\"\"Did you?\"\"\n\n\"\"I did.\"\"\n\n\"\"Apologize to my mother.\"\"\n\n\"\"Would you like to know why I said it?\"\"\n\n\"\"No. I don't care why. That's my mother, Tessa.\"\"\n\nI let out a bitter laugh.\n\n\"\"She just told me I'm forbidden from helping my own parents.\"\"\n\n\"\"Then maybe you should listen to her.\"\"\n\nI felt something inside me begin to break.\n\nDarlene crossed her arms, clearly pleased.\n\n\"\"You think you're better than us because you earn a paycheck? Without my son, you'd have nothing!\"\"\n\nI rose from my chair.\n\n\"\"Without your son, I'd still have my career, my savings, my car, and a place to live. What would you two have without me?\"\"\n\nNolan's expression turned threatening.\n\n\"\"Watch yourself.\"\"\n\n\"\"No, Nolan. Let's actually talk about this. Who pays the rent? Who pays the electricity, your car payment, the groceries, your mother's prescriptions, and those lunches you keep having with your friends?\"\"\n\n\"\"That's enough.\"\"\n\n\"\"Is it? Because apparently, I'm not even allowed to spend my own money on my mother.\"\"\n\nDarlene pointed an accusing finger at me.\n\n\"\"She's disrespecting you! You need to teach your wife a lesson!\"\"\n\nI turned toward my husband.\n\nFor one foolish, heartbreaking moment, I expected him to stand up for me.\n\nInstead, he sl3pped me.\n\nThe impact sent my phone crashing onto the wooden floor.\n\nI staggered backward and grabbed the table to steady myself.\n\nDarlene smiled approvingly.\n\n\"\"That's exactly what she needed.\"\"\n\n\"\"Now apologize, and we'll forget this happened.\"\"\n\nI looked into the face of the man who'd once vowed to keep me safe.\n\nHe showed no regret.\n\nHe didn't even seem shocked by what he'd done.\n\nI understood that apologizing would mean accepting this as another incident I was supposed to overlook.\n\nAnd sooner or later, it would happen again.\n\nWithout responding, I went into our bedroom and retrieved my black suitcase from beneath the bed.\n\nDarlene followed.\n\n\"\"Oh, look at her! She's putting on a little show!\"\"\n\nI packed my clothes, medication, identification, laptop, and essential paperwork.\n\n\"\"You won't last three days without my son!\"\"\n\nI carefully tucked my grandmother's necklace into a jewelry pouch.\n\n\"\"You'll come crawling back!\"\"\n\nNolan appeared in the doorway.\n\n\"\"If you walk out, don't expect Mom to welcome you home.\"\"\n\nI closed my suitcase.\n\n\"\"Understood.\"\"\n\nNeither made any attempt to stop me.\n\nAs I entered the elevator, Darlene shouted after me.\n\n\"\"When you come back, you'd better be on your knees!\"\"\n\nThe elevator doors slid shut.\n\nOnce inside my car, I opened my banking app.\n\nDozens of automatic payments were due the following week.\n\nRent, utilities, credit card bills, insurance, internet service, and other household costs.\n\nEvery payment was linked to my accounts.\n\nNext, I opened the electronic copy of our apartment lease.\n\nI examined the signatures.\n\nTwo years earlier, Nolan had persuaded me to put the lease solely in my name, arguing that my steady income made the application easier.\n\nHe'd dismissed it as an insignificant formality.\n\nNow that supposedly harmless detail was about to become an extremely costly mistake for his family.\n\nI reserved a hotel room, called someone I trusted, and settled on my next move.\n\nDarlene had demanded that I stop giving my money to outsiders.\n\nI intended to honor that demand exactly...\n\nRead the rest of this story in the comments 👇\""
+    "text": "\"I sent my mother $400, and my mother-in-law exploded, shouting, “You're Forbidden to Give Money to Outsiders!” When I refused to apologize, my husband sl3pped me. Three days later, I came back carrying two folders. Suddenly, the same woman who'd ordered me to kneel was desperately begging me to stay...\n\nMy husband sl3pped me simply because I'd transferred $400 to my mother.\n\nBehind him, his mother stood smiling with satisfaction.\n\n\"\"Now maybe you'll learn who runs this family,\"\" she said.\n\nI held my hand against my stinging cheek and stared at the two people whose expenses I'd been covering for two years.\n\nThen I smiled.\n\n\"\"You're absolutely right, Darlene. Starting tomorrow, let's see who really runs this family.\"\"\n\nI'm Tessa Whitlock, thirty-four, and I worked as a regional operations director for a thriving logistics company in Richmond, Virginia.\n\nUntil that Thursday evening, I'd been married to Nolan Reddick.\n\nAt least, I'd still thought of us as a married couple before he hit me.\n\nThe argument began with a simple bank transfer.\n\nMy mother needed some help paying for prescriptions, groceries, and household necessities.\n\nMy father was retired, and although my parents rarely requested assistance, I liked being able to make their lives more comfortable.\n\nI sent her $400 along with a short message.\n\n*Get yourself something nice, too, Mom. Love you.*\n\nUnfortunately, Darlene, my mother-in-law, noticed the transaction notification.\n\nShe stormed out of the kitchen wearing the costly cashmere cardigan I'd bought her for her birthday.\n\n\"\"Who did you just send money to?\"\"\n\n\"\"My mother.\"\"\n\n\"\"How much?\"\"\n\n\"\"Four hundred dollars.\"\"\n\nHer face immediately hardened.\n\nShe slammed her palm against the dining table, spilling my coffee.\n\n\"\"Are you out of your mind? Four hundred dollars? I'm forbidding you from giving our money to outsiders!\"\"\n\nFor a moment, I wondered whether I'd heard her correctly.\n\n\"\"Outsiders?\"\"\n\n\"\"Yes! Your parents aren't part of this household. Your responsibility is to your husband and his family.\"\"\n\nMy eyes moved to her designer purse on the couch.\n\nI'd purchased that as well.\n\nThen I surveyed the apartment.\n\nThe television, furniture, appliances, and expensive chandelier Darlene had demanded because ordinary lighting looked too cheap.\n\nI'd paid for all of it.\n\n\"\"Darlene,\"\" I said quietly, \"\"the woman I sent money to gave birth to me, raised me, and helped pay for my education.\"\"\n\n\"\"That doesn't matter anymore! You're married!\"\"\n\n\"\"You're right. We should probably establish who the outsider actually is.\"\"\n\nHer eyes narrowed.\n\n\"\"What did you say?\"\"\n\nI leaned back.\n\n\"\"The only outsider here is you. And starting tomorrow, don't expect another dollar from me.\"\"\n\nHer jaw dropped.\n\nJust then, Nolan came through the front door.\n\nHe was supposedly returning from a job interview.\n\nHe'd been unemployed for two months, although he seemed to spend far more time golfing, playing video games, and enjoying expensive lunches than searching for employment.\n\nDarlene hurried toward him.\n\n\"\"Nolan! Thank goodness you're home! Your wife just called me an outsider and threatened to cut me off!\"\"\n\nHe faced me.\n\n\"\"Did you?\"\"\n\n\"\"I did.\"\"\n\n\"\"Apologize to my mother.\"\"\n\n\"\"Would you like to know why I said it?\"\"\n\n\"\"No. I don't care why. That's my mother, Tessa.\"\"\n\nI let out a bitter laugh.\n\n\"\"She just told me I'm forbidden from helping my own parents.\"\"\n\n\"\"Then maybe you should listen to her.\"\"\n\nI felt something inside me begin to break.\n\nDarlene crossed her arms, clearly pleased.\n\n\"\"You think you're better than us because you earn a paycheck? Without my son, you'd have nothing!\"\"\n\nI rose from my chair.\n\n\"\"Without your son, I'd still have my career, my savings, my car, and a place to live. What would you two have without me?\"\"\n\nNolan's expression turned threatening.\n\n\"\"Watch yourself.\"\"\n\n\"\"No, Nolan. Let's actually talk about this. Who pays the rent? Who pays the electricity, your car payment, the groceries, your mother's prescriptions, and those lunches you keep having with your friends?\"\"\n\n\"\"That's enough.\"\"\n\n\"\"Is it? Because apparently, I'm not even allowed to spend my own money on my mother.\"\"\n\nDarlene pointed an accusing finger at me.\n\n\"\"She's disrespecting you! You need to teach your wife a lesson!\"\"\n\nI turned toward my husband.\n\nFor one foolish, heartbreaking moment, I expected him to stand up for me.\n\nInstead, he sl3pped me.\n\nThe impact sent my phone crashing onto the wooden floor.\n\nI staggered backward and grabbed the table to steady myself.\n\nDarlene smiled approvingly.\n\n\"\"That's exactly what she needed.\"\"\n\n\"\"Now apologize, and we'll forget this happened.\"\"\n\nI looked into the face of the man who'd once vowed to keep me safe.\n\nHe showed no regret.\n\nHe didn't even seem shocked by what he'd done.\n\nI understood that apologizing would mean accepting this as another incident I was supposed to overlook.\n\nAnd sooner or later, it would happen again.\n\nWithout responding, I went into our bedroom and retrieved my black suitcase from beneath the bed.\n\nDarlene followed.\n\n\"\"Oh, look at her! She's putting on a little show!\"\"\n\nI packed my clothes, medication, identification, laptop, and essential paperwork.\n\n\"\"You won't last three days without my son!\"\"\n\nI carefully tucked my grandmother's necklace into a jewelry pouch.\n\n\"\"You'll come crawling back!\"\"\n\nNolan appeared in the doorway.\n\n\"\"If you walk out, don't expect Mom to welcome you home.\"\"\n\nI closed my suitcase.\n\n\"\"Understood.\"\"\n\nNeither made any attempt to stop me.\n\nAs I entered the elevator, Darlene shouted after me.\n\n\"\"When you come back, you'd better be on your knees!\"\"\n\nThe elevator doors slid shut.\n\nOnce inside my car, I opened my banking app.\n\nDozens of automatic payments were due the following week.\n\nRent, utilities, credit card bills, insurance, internet service, and other household costs.\n\nEvery payment was linked to my accounts.\n\nNext, I opened the electronic copy of our apartment lease.\n\nI examined the signatures.\n\nTwo years earlier, Nolan had persuaded me to put the lease solely in my name, arguing that my steady income made the application easier.\n\nHe'd dismissed it as an insignificant formality.\n\nNow that supposedly harmless detail was about to become an extremely costly mistake for his family.\n\nI reserved a hotel room, called someone I trusted, and settled on my next move.\n\nDarlene had demanded that I stop giving my money to outsiders.\n\nI intended to honor that demand exactly...\n\nRead the rest of this story in the comments 👇\"",
+    "wp_media_id": 39028,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-en.jpg"
    },
    "source_key": "post:100045261260562_1735553687963323",
-   "status": "preparing"
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 00:00": {
    "langs": {},
@@ -12322,7 +12398,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",

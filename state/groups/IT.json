@@ -11841,7 +11841,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-03T22:35:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933629733_1735682317950460_1880398572405435532_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jBCG2-EbhkwQ7kNvwFhBcrD&_nc_oc=AdpuIfH3MpMYuHsaDOI30qInvIlmapzkJlylYcUKTdymsFjpsHV7B6UGffc_BUUuW1k&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=roI-CLupcl4t2Q-qhbwdsw&_nc_tpa=Q5bMBQK3DVuR499opj0jLYzgiB6u4DlDQCusAjgeRoxOENMxsuvMdRE5u1syUIytxdB1zBjVOfjowf2z8A&oh=00_AQVc-LWa-kB6oG6jl0n9BvoZoR_4tvap7YRNb5-p2v6WXg&oe=6B17A2A5",
+    "link": "https://www.facebook.com/share/1AAZmwbg92/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"At 83, I found love again in a nursing home after spending years alone following my husband's death. But my new sweetheart had one unusual request: he didn't want to meet my family. I assumed he was simply nervous—until I finally introduced them, and my daughter whispered, \"\"Oh, God. Anyone but him.\"\"\n\nFor most of my life, I'd loved only one man: my husband, Walter.\n\nWe spent fifty-four years together as husband and wife.\n\nWhen he died, I couldn't even bring myself to clean the coffee cup he'd used on his final morning.\n\nFor months, I barely touched my meals or answered calls.\n\nMy health gradually declined until I eventually needed a wheelchair to move around.\n\nThe few longtime friends I still had would occasionally invite me to visit, but even hearing their voices brought back painful memories of Walter.\n\nEventually, I decided to move into a nursing home.\n\n\"\"Honey, I can't spend another winter alone in this house,\"\" I told my daughter.\n\nNine years after becoming a widow, I met Arthur.\n\nHe was eighty-six, also used a wheelchair, and had the kindest smile I'd seen in years.\n\nOur relationship began with simple gestures.\n\nSometimes he'd bring me a flower from the garden.\n\nOther days, he'd save a piece of chocolate from lunch or have a warm cup of coffee ready when I woke up.\n\nOne afternoon, he rolled his wheelchair beside mine and asked,\n\n\"\"Would you do an old man the honor of going on a date with him?\"\"\n\nI laughed harder than I had in years.\n\nMy memory had begun to fade with age, and I sometimes told the same stories more than once.\n\nArthur never complained.\n\nHe listened patiently, holding my hand as though he were hearing each story for the first time.\n\nFor the first time in a very long while, I felt excited to wake up each morning.\n\nBut there was one thing Arthur consistently refused to do.\n\nHe wouldn't meet my family.\n\n\"\"Let's not rush things, sweetheart,\"\" he'd say.\n\nWhenever my children came to visit, Arthur suddenly remembered an appointment or announced that he needed to rest.\n\nI assumed he was simply shy about meeting them.\n\nSo when my son and daughter arrived for Christmas, I asked one of the nurses to bring Arthur into the recreation room without mentioning who was waiting there.\n\nI wanted it to be a lovely surprise.\n\nAs soon as he entered, I waved enthusiastically.\n\n\"\"Children, meet the man who's been spoiling your mother rotten!\"\"\n\nMy daughter's smile disappeared instantly.\n\n\"\"Oh, God. Anyone but him.\"\"\n\nArthur lowered his head and remained silent.\n\nI looked between them, completely bewildered.\n\n\"\"Wait, darling. Do you two know each other?\"\"\n\nRead the rest of this story in 1st comment 👇\"",
+    "wp_media_id": 39027,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-it.jpg"
+   },
+   "source_key": "post:100045261260562_1735682351283790",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 00:00": {
    "langs": {},
@@ -12007,6 +12023,10 @@
    "link": "https://www.facebook.com/share/1CP8U2Rj66/",
    "resolved": "https://www.facebook.com/61575232821594/posts/122217347906841094/?rdid=PNsFY5RhRpqIg9UY&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CP8U2Rj66%2F"
   },
+  "link:ad44e530dc36268ad312": {
+   "link": "https://www.facebook.com/share/1AAZmwbg92/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1735682351283790/?rdid=o03FcHZQKOJTs1u4&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AAZmwbg92%2F"
+  },
   "link:b9a3cf828d5104c1a3cc": {
    "link": "https://www.facebook.com/share/18mFxvbvuh/",
    "resolved": "https://www.facebook.com/61585117295331/posts/122157075093170576/?rdid=7qwKJpfIcMSe6KQD&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18mFxvbvuh%2F"
@@ -12114,6 +12134,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 15:33",
    "status": "used"
+  },
+  "post:100045261260562_1735682351283790": {
+   "fingerprint": "d46b12bf2c3b347123b9",
+   "link": "https://www.facebook.com/share/1AAZmwbg92/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-03 22:35",
+   "status": "reserved"
   },
   "post:100059505912199_1488047373188779": {
    "fingerprint": "617ababfa67462b14bb7",
