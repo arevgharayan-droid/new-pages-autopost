@@ -7161,63 +7161,76 @@
      "pages": {
       "1152263657979221": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126671287422051_1144738687963100",
        "error": null,
        "last_attempt": "2026-12-03T22:36:12+04:00",
        "mode": "immediate",
        "photo_id": "122126671257422051",
        "post_id": "1152263657979221_122126671287422051",
-       "status": "published"
+       "status": "done"
       },
       "1171031499435218": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135889963427262_1380356850708808",
        "error": null,
        "last_attempt": "2026-12-03T22:36:29+04:00",
        "mode": "immediate",
        "photo_id": "122135889939427262",
        "post_id": "1171031499435218_122135889963427262",
-       "status": "published"
+       "status": "done"
       },
       "1173139019226829": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128633479434484_2651652148632120",
        "error": null,
        "last_attempt": "2026-12-03T22:37:21+04:00",
        "mode": "immediate",
        "photo_id": "122128633455434484",
        "post_id": "1173139019226829_122128633479434484",
-       "status": "published"
+       "status": "done"
       },
       "1174850269054562": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132424987429628_1178318618059409",
        "error": null,
        "last_attempt": "2026-12-03T22:36:47+04:00",
        "mode": "immediate",
        "photo_id": "122132424957429628",
        "post_id": "1174850269054562_122132424987429628",
-       "status": "published"
+       "status": "done"
       },
       "1177473045460010": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131077165417362_1114265011590194",
        "error": null,
        "last_attempt": "2026-12-03T22:35:54+04:00",
        "mode": "immediate",
        "photo_id": "122131077135417362",
        "post_id": "1177473045460010_122131077165417362",
-       "status": "published"
+       "status": "done"
       },
       "1235586376308601": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127504453438484_1549936523638184",
        "error": null,
        "last_attempt": "2026-12-03T22:37:05+04:00",
        "mode": "immediate",
        "photo_id": "122127504429438484",
        "post_id": "1235586376308601_122127504453438484",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Zehn Tage nach der Geburt brach ich im Kinderzimmer zusammen, während mein Mann in Aspen seinen Geburtstag feierte",
      "warnings": [],
      "wp_error": null,
      "wp_id": 39034,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "EN": {
@@ -7231,27 +7244,32 @@
      "pages": {
       "1087024577829555": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128397817306568_1837933194158708",
        "error": null,
        "last_attempt": "2026-12-03T22:39:04+04:00",
        "mode": "immediate",
        "photo_id": "122128397793306568",
        "post_id": "1087024577829555_122128397817306568",
-       "status": "published"
+       "status": "done"
       },
       "580671671787911": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122171738354730181_1160476036474895",
        "error": null,
        "last_attempt": "2026-12-03T22:39:21+04:00",
        "mode": "immediate",
        "photo_id": "122171738330730181",
        "post_id": "580671671787911_122171738354730181",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Me desplomé en el cuarto de mi bebé de diez días mientras mi esposo brindaba en un resort de lujo: lo que encontró al volver lo dejó helado",
      "warnings": [],
      "wp_error": null,
      "wp_id": 39036,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "FR": {
@@ -7269,18 +7287,21 @@
      "pages": {
       "1244444885420265": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135189487427595_1028353390325487",
        "error": null,
        "last_attempt": "2026-12-03T22:35:37+04:00",
        "mode": "immediate",
        "photo_id": "122135189457427595",
        "post_id": "1244444885420265_122135189487427595",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Tien dagen na de bevalling stortte ik in elkaar in de kinderkamer, terwijl mijn man in Aspen zijn verjaardag vierde",
      "warnings": [],
      "wp_error": null,
      "wp_id": 39033,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "PL": {
@@ -7294,54 +7315,65 @@
      "pages": {
       "1024244057448787": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131310811305242_1165648449658759",
        "error": null,
        "last_attempt": "2026-12-03T22:38:46+04:00",
        "mode": "immediate",
        "photo_id": "122131310787305242",
        "post_id": "1024244057448787_122131310811305242",
-       "status": "published"
+       "status": "done"
       },
       "1302761819594789": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129144733502416_2185315105391719",
        "error": null,
        "last_attempt": "2026-12-03T22:38:30+04:00",
        "mode": "immediate",
        "photo_id": "122129144709502416",
        "post_id": "1302761819594789_122129144733502416",
-       "status": "published"
+       "status": "done"
       },
       "1415822921604354": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126171397501700_1168139252879390",
        "error": null,
        "last_attempt": "2026-12-03T22:38:13+04:00",
        "mode": "immediate",
        "photo_id": "122126171367501700",
        "post_id": "1415822921604354_122126171397501700",
-       "status": "published"
+       "status": "done"
       },
       "1419259861265391": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122119709595514001_1338327378379334",
        "error": null,
        "last_attempt": "2026-12-03T22:37:39+04:00",
        "mode": "immediate",
        "photo_id": "122119709571514001",
        "post_id": "1419259861265391_122119709595514001",
-       "status": "published"
+       "status": "done"
       },
       "1493487907172332": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122118620943520102_2894537254262855",
        "error": null,
        "last_attempt": "2026-12-03T22:37:55+04:00",
        "mode": "immediate",
        "photo_id": "122118620919520102",
        "post_id": "1493487907172332_122118620943520102",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ela desabou no quarto do bebê 10 dias após o parto enquanto o marido brindava no resort — três dias depois, ele voltou e encontrou o berço vazio",
      "warnings": [],
      "wp_error": null,
      "wp_id": 39035,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "RO": {
@@ -7373,7 +7405,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-pt.jpg"
    },
    "source_key": "post:100045261260562_1735380057980686",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
