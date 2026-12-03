@@ -4,6 +4,7 @@
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
+  "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
@@ -26,6 +27,7 @@
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
+  "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
   "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
@@ -72,6 +74,7 @@
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
   "bd93e03e5f8b24057844": "2026-12-01T07:33:13+00:00",
   "be57594234b8e8f03ceb": "2026-12-03T08:00:38+00:00",
+  "bf13ff7c7824386af93d": "2026-12-03T18:35:15+00:00",
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
@@ -82,6 +85,7 @@
   "cfd6967193922d062846": "2026-12-02T08:13:43+00:00",
   "d0a6652378182d8ad0ec": "2026-12-03T11:45:37+00:00",
   "d169458a14e0b6ff8c63": "2026-12-03T11:33:57+00:00",
+  "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
@@ -7113,7 +7117,83 @@
   },
   "2026-12-03 22:35": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zehn Tage nach der Geburt brach ich im Kinderzimmer zusammen, während mein Mann in Aspen seinen Geburtstag feierte",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me desplomé en el cuarto de mi bebé de diez días mientras mi esposo brindaba en un resort de lujo: lo que encontró al volver lo dejó helado",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tien dagen na de bevalling stortte ik in elkaar in de kinderkamer, terwijl mijn man in Aspen zijn verjaardag vierde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39033,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ela desabou no quarto do bebê 10 dias após o parto enquanto o marido brindava no resort — três dias depois, ele voltou e encontrou o berço vazio",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-03T22:35:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939673338_1735369871315038_3251453442048182896_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FgN_Bq8DG7cQ7kNvwGjnHwn&_nc_oc=Adp044_cSPBDFSYtnReP7WSSGAROkXFAv5AMQ8-QtzjWLsepxyTNDxQ-dboaX8hmvAY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=of1Mlj4uDu_YBxrcBGYuyQ&_nc_tpa=Q5bMBQJzJ7yhK8yUmvhRiTl3Psq7WMG7o7g1CIR_xTNJSL2autJLPsusgD0E6gLxyMzp5LSvbQCqwdtEKw&oh=00_AQXZHqw0gi2sywVdeeSUv1blmP-AUDz7hit7WdO4hn197A&oe=6B1796F6",
