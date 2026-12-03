@@ -22,6 +22,7 @@
   "61b02a3de9fbb66eb826": "2026-11-26T21:37:37+00:00",
   "66bef46121babdedb4ac": "2026-11-26T06:36:00+00:00",
   "670ce4aec48928a04123": "2026-12-01T07:18:53+00:00",
+  "68a7252c99c51f3cc6d0": "2026-12-03T20:47:14+00:00",
   "6cdf4610086caa791abb": "2026-11-27T23:36:42+00:00",
   "6d6bdf51d93380845d54": "2026-12-01T07:24:12+00:00",
   "6ef40a8b8f7ef5850210": "2026-11-27T23:21:11+00:00",
@@ -12918,7 +12919,72 @@
    }
   },
   "2026-12-04 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Burned the Only Dress I Owned Before His Promotion Gala, Then I Walked In as the Woman Who Owned His Entire World",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39055,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/935881427_1469262825334585_6560438557052010751_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-db1WguiSgsQ7kNvwFBxTPY&_nc_oc=Adr2EZ4-T0EV1E1lbRb5C_GC0ld1cdWLveXeK4kNJg1xI2FU1Ny1CCZK6chJktKRaaY&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=oah07RVLT-WfVg96bUrq7A&_nc_tpa=Q5bMBQIQsfb_1iopPC3vVGws4pUi2Hf_FrwdhhsShMzwjsHd8RvUWEvhtafzUVPWQ8nrwjS_v8lFmx0a3g&oh=00_AQWEV2IyZLEWIHWlycaAAli4LGrXBFi1dfbuo-exDVHNPA&oe=6B179582",
@@ -12930,7 +12996,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1500-en.jpg"
    },
    "source_key": "post:100067526447776_1469310418663159",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -13399,7 +13465,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1469797791947755": {
    "fingerprint": "3dd7868af4a2594f2815",
