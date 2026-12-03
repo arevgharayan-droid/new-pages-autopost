@@ -57,6 +57,7 @@
   "b7ff965b2dba7092c0f2": "2026-11-26T06:48:29+00:00",
   "bbc78331bbc5e0fa1d25": "2026-12-03T21:06:45+00:00",
   "c26df321d90ee0c0c220": "2026-11-25T12:46:08+00:00",
+  "c2b107f9185ff7f9b868": "2026-12-03T23:11:03+00:00",
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
@@ -14015,7 +14016,70 @@
   },
   "2026-12-04 03:11": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Au dîner d'État, mon fiancé m'a ordonné de me taire, mais quand j'ai tendu mon laissez-passer doré, le chef de cabinet de la Maison-Blanche a ignoré sa main pour s'incliner devant moi",
+     "warnings": [
+      "длина текста FB 1286 слов (исходник 1110, цель ±10%)"
+     ]
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-04T03:11:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/927854869_1155091727445900_8975165789261808035_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=K6lNTRW4SvgQ7kNvwHNxoU7&_nc_oc=AdqoOIIYa6zSCJCIxOFStVuxXFnaMn3PBRWB6_EA6TgtAPck660ZcGee5NOxz6sWe5g&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2gLii8aAuVO80sMJevJxvg&_nc_tpa=Q5bMBQJIY_PmCjUicrSjVdP1PhGjlWUich_UCnI9ksRQ2QVi2HXBILzinWgVbXRKc54c6gAGId6V7dmr2w&oh=00_AQX9mpJ4rbIi4BywRmztKFmwtlwXFsBDwVeE_H3KFsLkkQ&oe=6B17D08C",
