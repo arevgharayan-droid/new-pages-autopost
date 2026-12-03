@@ -11630,6 +11630,12 @@
        "photo_id": "122126379051490936",
        "post_id": "1278654352005636_122126379081490936",
        "status": "scheduled"
+      },
+      "1325095617363023": {
+       "attempts": 1,
+       "last_attempt": "2026-12-03T15:50:06+04:00",
+       "mode": "schedule",
+       "status": "sending"
       }
      },
      "title": "Alla vigilia di Natale mio marito mi disse che per me e nostra figlia non c'era posto a tavola, perché la sua ex era tornata con un bambino che lo chiamava \"papà",
