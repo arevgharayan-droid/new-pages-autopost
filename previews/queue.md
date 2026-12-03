@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 4
+### FR (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -38,10 +38,25 @@
 - ⏭ уже взята (used, 2026-11-30 21:00): https://www.facebook.com/share/1JUQFhdkKE/
 - ⏭ уже взята (used, 2026-12-01 00:00): https://www.facebook.com/share/1SNUMQq5YF/
 - ⏭ уже взята (used, 2026-12-01 12:00): https://www.facebook.com/share/1Ko5jxHifL/
-- ✅ чужая страница · 6691 знаков, фото есть · «My son asked me for $8,000 "for the grandkids' Christmas." I'm 70, and I gave it to him. Then his wi…»
-- ✅ чужая страница · 6800 знаков, фото есть · «Before My Heart Operation, My Husband Raised His Glass and Announced, “She'll Be D3ad by Tomorrow, a…»
-- ✅ чужая страница · 7140 знаков, фото есть · «I Checked My Security Cameras at 1:17 A.M. and Discovered My 17-Month-Old Daughter Sleeping on the F…»
-- ✅ чужая страница · 4290 знаков, фото есть · «After five years of marriage, I went to visit my sick mother. When I returned, my mother-in-law had …»
+- ⏭ уже взята (used, 2026-12-01 15:00): https://www.facebook.com/share/1CVzQ2oG2V/
+- ⏭ уже взята (used, 2026-12-01 18:00): https://www.facebook.com/share/1F5v4G45Xb/
+- ⏭ уже взята (used, 2026-12-01 21:00): https://www.facebook.com/share/19VVQzpPPk/
+- ⏭ уже взята (used, 2026-12-02 00:00): https://www.facebook.com/share/1EKfc6yzGf/
+- ⏭ уже взята (used, 2026-12-02 12:00): https://www.facebook.com/share/1CamnaRXkR/
+- ⏭ уже взята (used, 2026-12-02 16:48): https://www.facebook.com/share/1C1qZwcWwz/
+- ⏭ уже взята (used, 2026-12-02 18:52): https://www.facebook.com/share/14wpECjubKv/
+- ⏭ уже взята (used, 2026-12-03 00:16): https://www.facebook.com/share/1QSAhDjF2U/
+- ⏭ уже взята (used, 2026-12-03 03:00): https://www.facebook.com/share/1CSxLSNAft/
+- ⏭ уже взята (used, 2026-12-03 12:00): https://www.facebook.com/share/1EBBtKNUfQ/
+- ⏭ уже взята (used, 2026-12-03 15:33): https://www.facebook.com/share/1E1R5m2C8J/
+- ⏭ уже взята (used, 2026-12-03 18:00): https://www.facebook.com/share/1F6Zzz2Uj6/
+- ⏭ уже взята (used, 2026-12-03 22:35): https://www.facebook.com/share/1E987wg6ua/
+- ⏭ уже взята (used, 2026-12-04 00:27): https://www.facebook.com/share/1D78Y9qtia/
+- ✅ чужая страница · 6756 знаков, фото есть · «At 5:52 p.m. on Christmas Eve, the boarding school called to tell me that my fourteen-year-old steps…»
+- ✅ чужая страница · 6452 знаков, фото есть · «MY EX-BOYFRIEND WAS THE GYNECOLOGIST WHO EXAMINED ME… AND WHEN I TOLD HIM I WAS PREGNANT, HE DROPPED…»
+- ✅ чужая страница · 9483 знаков, фото есть · «I Came Home Unexpectedly and Discovered My Mother-in-Law Hosting a Romantic Candlelit Dinner for My …»
+- ✅ чужая страница · 4341 знаков, фото есть · «"My Father Shoved Disownment Papers Across the Table and Ordered, ""Sign Now."" Then He Declared, ""…»
+- ✅ чужая страница · 10669 знаков, фото есть · «I ARRIVED LATE TO MY HUSBAND’S BIRTHDAY DINNER AND HEARD HIM CALL ME “THAT PIG” — THE ENTIRE TABLE L…»
 
 ### IT (17 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -79,10 +94,25 @@
 - ⏭ уже взята (used, 2026-11-30 21:00): https://www.facebook.com/share/1HzuX7Nc4d/
 - ⏭ уже взята (used, 2026-12-01 00:00): https://www.facebook.com/share/1A438YEdHy/
 - ⏭ уже взята (used, 2026-12-01 12:00): https://www.facebook.com/share/1ECfDCcEw9/
-- ✅ чужая страница · 6587 знаков, фото есть · «Nine caregivers had quit on the millionaire, who had spent an entire year shut away in his bedroom, …»
-- ✅ чужая страница · 5317 знаков, фото есть · «I'm 67 years old, and I work as a greeter at a large retail store. One day, I stopped a man who was …»
-- ✅ чужая страница · 5140 знаков, фото есть · «My Mother-in-Law Took My 7-Day-Old Baby Out of My Arms at Her “Grandmother Shower.” Then Our Pediatr…»
-- ✅ чужая страница · 8268 знаков, фото есть · «My Husband Forgot To Pick Up Our 4-Year-Old Daughter Because He Was Busy Organizing A Birthday Celeb…»
+- ⏭ уже взята (used, 2026-12-01 15:00): https://www.facebook.com/share/1JwziS5rGU/
+- ⏭ уже взята (used, 2026-12-01 18:00): https://www.facebook.com/share/1JK275pEYw/
+- ⏭ уже взята (used, 2026-12-01 21:00): https://www.facebook.com/share/1bgTHunxmc/
+- ⏭ уже взята (used, 2026-12-02 00:00): https://www.facebook.com/share/1AJJLxGVML/
+- ⏭ уже взята (used, 2026-12-02 12:00): https://www.facebook.com/share/19aMPk9Pcu/
+- ⏭ уже взята (used, 2026-12-02 16:48): https://www.facebook.com/share/1E9wXUT3k4/
+- ⏭ уже взята (used, 2026-12-02 18:52): https://www.facebook.com/share/14fkgjMq1WP/
+- ⏭ уже взята (used, 2026-12-03 00:16): https://www.facebook.com/share/1QSAhDjF2U/
+- ⏭ уже взята (used, 2026-12-03 03:00): https://www.facebook.com/share/19wGY1mH8b/
+- ⏭ уже взята (used, 2026-12-03 12:00): https://www.facebook.com/share/1A6cvYz9TG/
+- ⏭ уже взята (used, 2026-12-03 15:33): https://www.facebook.com/share/1CXHbT3wzh/
+- ⏭ уже взята (used, 2026-12-03 18:00): https://www.facebook.com/share/18thEBwpZA/
+- ⏭ уже взята (used, 2026-12-03 22:35): https://www.facebook.com/share/1AAZmwbg92/
+- ⏭ уже взята (used, 2026-12-04 00:27): https://www.facebook.com/share/1F7cBzUFpz/
+- ✅ чужая страница · 6419 знаков, фото есть · «My husband set fire to the only decent dress I owned so I wouldn’t be able to attend his promotion g…»
+- ✅ чужая страница · 6756 знаков, фото есть · «At 5:52 p.m. on Christmas Eve, the boarding school called to tell me that my fourteen-year-old steps…»
+- ✅ чужая страница · 5843 знаков, фото есть · «My billionaire husband demanded a divorce, believing I was nothing more than an ordinary housewife. …»
+- ✅ чужая страница · 5074 знаков, фото есть · «While I Was in Tokyo on a Business Trip, My Parents Sold What They Believed Was My $85,000 Corvette …»
+- ❌ https://www.facebook.com/share/1FqhGZkjME/: не удалось прочитать пост: 100044802900629_1693106092192805: нет текста или фото | 1693106092192805: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher | 1693106092192805: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher
 
 ### EN (16 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -120,10 +150,25 @@
 - ⏭ уже взята (used, 2026-11-30 21:00): https://www.facebook.com/share/19RUuGs4PM/
 - ⏭ уже взята (used, 2026-12-01 00:00): https://www.facebook.com/share/1A7R2U8eJA/
 - ⏭ уже взята (used, 2026-12-01 12:00): https://www.facebook.com/share/18k1VcjhYs/
-- ✅ чужая страница · 4468 знаков, фото есть · «“I'm spying on a bad man!” my housekeeper's five-year-old daughter whispered to me from behind the t…»
-- ✅ чужая страница · 8586 знаков, фото есть · «The Night Before Our Wedding, My Fiancé Left Me for His Pregnant Mistress. Then He Expected Me to Gi…»
-- ✅ чужая страница · 5480 знаков, фото есть · «My Husband Told Me to Stay Home Washing Dishes While He Took His Mistress to an Extravagant Minneapo…»
-- ✅ чужая страница · 4290 знаков, фото есть · «After five years of marriage, I went to visit my sick mother. When I returned, my mother-in-law had …»
+- ⏭ уже взята (used, 2026-12-01 15:00): https://www.facebook.com/share/18bp1yZB54/
+- ⏭ уже взята (used, 2026-12-01 18:00): https://www.facebook.com/share/1JQvzxxGDT/
+- ⏭ уже взята (used, 2026-12-01 21:00): https://www.facebook.com/share/19xK3r8g6w/
+- ⏭ уже взята (used, 2026-12-02 00:00): https://www.facebook.com/share/1EKfc6yzGf/
+- ⏭ уже взята (used, 2026-12-02 12:00): https://www.facebook.com/share/1CamnaRXkR/
+- ⏭ уже взята (used, 2026-12-02 16:48): https://www.facebook.com/share/1K7TLc11Zd/
+- ⏭ уже взята (used, 2026-12-02 18:52): https://www.facebook.com/share/153gvSHnWMc/
+- ⏭ уже взята (used, 2026-12-03 00:16): https://www.facebook.com/share/1ErZeqdyjF/
+- ⏭ уже взята (used, 2026-12-03 03:00): https://www.facebook.com/share/19mZSqHLZe/
+- ⏭ уже взята (used, 2026-12-03 12:00): https://www.facebook.com/share/1d9KU64pWt/
+- ⏭ уже взята (used, 2026-12-03 15:33): https://www.facebook.com/share/1TGoj9X2rP/
+- ⏭ уже взята (used, 2026-12-03 18:00): https://www.facebook.com/share/1EJFhuLXwH/
+- ⏭ уже взята (used, 2026-12-03 22:35): https://www.facebook.com/share/18w63SUnpc/
+- ⏭ уже взята (used, 2026-12-04 00:27): https://www.facebook.com/share/1Fo6KwJh9r/
+- ✅ чужая страница · 6693 знаков, фото есть · «While I was still in the hospital recovering from childbirth, my husband took our three-year-old son…»
+- ✅ чужая страница · 6419 знаков, фото есть · «My husband set fire to the only decent dress I owned so I wouldn’t be able to attend his promotion g…»
+- ✅ чужая страница · 5843 знаков, фото есть · «My billionaire husband demanded a divorce, believing I was nothing more than an ordinary housewife. …»
+- ✅ чужая страница · 7416 знаков, фото есть · «My Ex-Husband's Family Invited Me to His Wedding, Planning to Humiliate Me for Being “Infertile.” Bu…»
+- ❌ https://www.facebook.com/share/1ABdaQkvUh/: не удалось прочитать пост: 100044802900629_1691300515706696: нет текста или фото | 1691300515706696: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher | 1691300515706696: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -140,8 +185,24 @@
 - ⏭ уже взята (used, 2026-11-30 21:00): https://www.facebook.com/share/19RUuGs4PM/
 - ⏭ уже взята (used, 2026-12-01 00:00): https://www.facebook.com/share/1A7R2U8eJA/
 - ⏭ уже взята (used, 2026-12-01 12:00): https://www.facebook.com/share/1MnTTtMSLs/
-- ✅ чужая страница · 10934 знаков, фото есть · «Every Time My Brother-in-Law Brought My 7-Year-Old Daughter Home From School, She Would Be Unconscio…»
-- ✅ чужая страница · 6840 знаков, фото есть · «My Wife Accused My 9-Year-Old Son of Causing Our Baby Daughter’s Medical Emergency and Said He Shoul…»
-- ✅ чужая страница · 8575 знаков, фото есть · «My stepdaughter secretly stuffed my husband's 60th birthday cake with dozens of tiny yellow rubber d…»
-- ✅ чужая страница · 10963 знаков, фото есть · «I Walked In on My Husband Pulling Up the Zipper of His Secretary’s Dress in Our Bedroom. Meanwhile, …»
+- ⏭ уже взята (used, 2026-12-01 15:00): https://www.facebook.com/share/1HF9vjA3YN/
+- ⏭ уже взята (used, 2026-12-01 18:00): https://www.facebook.com/share/1JBtV48296/
+- ⏭ уже взята (used, 2026-12-01 21:00): https://www.facebook.com/share/19yqYSt3td/
+- ⏭ уже взята (used, 2026-12-02 00:00): https://www.facebook.com/share/1JQcu6Rzij/
+- ⏭ уже взята (used, 2026-12-02 12:00): https://www.facebook.com/share/1FwEczbnuR/
+- ⏭ уже взята (used, 2026-12-02 16:48): https://www.facebook.com/share/1KCEK5jZdq/
+- ⏭ уже взята (used, 2026-12-02 18:52): https://www.facebook.com/share/1AK8Qd8jn7/
+- ⏭ уже взята (used, 2026-12-03 00:16): https://www.facebook.com/share/1CfR2f3x6F/
+- ⏭ уже взята (used, 2026-12-03 00:17): https://www.facebook.com/share/1ErZeqdyjF/
+- ⏭ уже взята (used, 2026-12-03 03:00): https://www.facebook.com/share/1F95SoAQdF/
+- ⏭ уже взята (used, 2026-12-03 12:00): https://www.facebook.com/share/1d9KU64pWt/
+- ⏭ уже взята (used, 2026-12-03 15:33): https://www.facebook.com/share/1TGoj9X2rP/
+- ⏭ уже взята (used, 2026-12-03 18:00): https://www.facebook.com/share/187tTwTwyb/
+- ⏭ уже взята (used, 2026-12-03 22:35): https://www.facebook.com/share/1Fpwtieuup/
+- ⏭ уже взята (used, 2026-12-03 18:00): https://www.facebook.com/share/1Fo6KwJh9r/
+- ✅ чужая страница · 6452 знаков, фото есть · «MY EX-BOYFRIEND WAS THE GYNECOLOGIST WHO EXAMINED ME… AND WHEN I TOLD HIM I WAS PREGNANT, HE DROPPED…»
+- ✅ чужая страница · 6419 знаков, фото есть · «My husband set fire to the only decent dress I owned so I wouldn’t be able to attend his promotion g…»
+- ✅ чужая страница · 3320 знаков, фото есть · «In the Middle of Our Thanksgiving Celebration, My Five-Year-Old Daughter Suddenly Knocked the Roaste…»
+- ✅ чужая страница · 3554 знаков, фото есть · «At Christmas, I had barely mentioned the $186,000 debt my daughter-in-law had owed me for four years…»
+- ⏭ уже взята (used, 2026-12-02 12:00): https://www.facebook.com/share/1cYRTC4ohY/
 

@@ -7421,9 +7421,9 @@
   "2026-12-04 00:27": {
    "adhoc": true,
    "langs": {},
+   "note": "ссылка оказалась повтором истории 03.12 18:00 — внеочередной выпуск для этой группы отменён",
    "slot_iso": "2026-12-04T00:27:00+04:00",
-   "status": "cancelled",
-   "note": "ссылка оказалась повтором истории 03.12 18:00 — внеочередной выпуск для этой группы отменён"
+   "status": "cancelled"
   },
   "2026-12-04 12:00": {
    "langs": {},
@@ -7469,6 +7469,10 @@
    "link": "https://www.facebook.com/share/1FhgD2DdzM/",
    "resolved": "https://www.facebook.com/100045261260562/posts/1729911721860853/?rdid=0Exf153RnxIvyBOJ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FhgD2DdzM%2F"
   },
+  "link:1e3462d9721bfbe1782e": {
+   "link": "https://www.facebook.com/share/1CiABq4YF3/",
+   "resolved": "https://www.facebook.com/100064230806326/posts/1574926537991691/?rdid=LlEQcYuzUqgao3am&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CiABq4YF3%2F"
+  },
   "link:200fc6e9762ff6c191b0": {
    "link": "https://www.facebook.com/share/1HJakKZebK/",
    "resolved": "https://www.facebook.com/100045261260562/posts/1729013045284054/?rdid=xGvo7yIJaS8ChKgD&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HJakKZebK%2F"
@@ -7498,6 +7502,14 @@
    "link": "https://www.facebook.com/share/19yqYSt3td/",
    "resolved": "https://www.facebook.com/100067526447776/posts/1454780740116127/?rdid=xukNmXrkP6k8n43i&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19yqYSt3td%2F"
   },
+  "link:3dcb33855b1ce7319b0f": {
+   "link": "https://www.facebook.com/share/1KiJydixrh/",
+   "resolved": "https://www.facebook.com/100067526447776/posts/1469310418663159/?rdid=6JoZXf2xPtxe6cN7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1KiJydixrh%2F"
+  },
+  "link:40b8652b20e55480f0aa": {
+   "link": "https://www.facebook.com/share/1cYRTC4ohY/",
+   "resolved": "https://www.facebook.com/100044802900629/posts/1690211112482303/?rdid=8tfLOpwRZ5L7Ewdk&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1cYRTC4ohY%2F"
+  },
   "link:418038bd18e722368a2b": {
    "link": "https://www.facebook.com/share/19RUuGs4PM/",
    "resolved": "https://www.facebook.com/100064230806326/posts/1575524807931864/?rdid=z3lRgDc6yFESyVJr&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19RUuGs4PM%2F"
@@ -7505,6 +7517,10 @@
   "link:4dbe5f9b3d0ef7183f9f": {
    "link": "https://www.facebook.com/share/1BN2tHxqFS/",
    "resolved": "https://www.facebook.com/100045261260562/posts/1729976201854405/?rdid=7Uj2Mhnj6nBoxGUg&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BN2tHxqFS%2F"
+  },
+  "link:4e04c2e81d207fa52d85": {
+   "link": "https://www.facebook.com/share/1D6WuiCwpv/",
+   "resolved": "https://www.facebook.com/100067526447776/posts/1468963612031173/?rdid=z6kZmm1S5UYpsQPR&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1D6WuiCwpv%2F"
   },
   "link:5b4ed72a3a569964fe70": {
    "link": "https://www.facebook.com/share/19cfQ57wev/",
@@ -7517,6 +7533,10 @@
   "link:7124ec2057520cb4d961": {
    "link": "https://www.facebook.com/share/1FwEczbnuR/",
    "resolved": "https://www.facebook.com/100044802900629/posts/1690211112482303/?rdid=4XWtEk8K0j9r9plI&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FwEczbnuR%2F"
+  },
+  "link:762781978a27c7116455": {
+   "link": "https://www.facebook.com/share/1Z6UxaCKUV/",
+   "resolved": "https://www.facebook.com/100064230806326/posts/1577135194437492/?rdid=H2piiioQfTmCJxIR&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Z6UxaCKUV%2F"
   },
   "link:85bb955b437b43e5b6b7": {
    "link": "https://www.facebook.com/share/1ErZeqdyjF/",
