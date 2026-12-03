@@ -6410,21 +6410,24 @@
       "1419259861265391": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122119613133514001_2694207814348694",
        "error": null,
        "last_attempt": "2026-12-03T12:03:44+04:00",
        "mode": "immediate",
        "photo_id": "122119613109514001",
        "post_id": "1419259861265391_122119613133514001",
-       "status": "published"
+       "status": "done"
       },
       "1493487907172332": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122118512181520102_1184339457866478",
        "error": null,
        "last_attempt": "2026-12-03T12:04:07+04:00",
        "mode": "immediate",
        "photo_id": "122118512157520102",
        "post_id": "1493487907172332_122118512181520102",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Meu sogro jogou um cheque de 120 milhões de dólares na mesa e disse que eu não merecia ficar ao lado do filho dele",
@@ -6463,7 +6466,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-pt.jpg"
    },
    "source_key": "post:100059505912199_1488104649849718",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
