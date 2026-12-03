@@ -90,3 +90,7 @@ https://www.facebook.com/share/1ErZeqdyjF/
 https://www.facebook.com/share/19mZSqHLZe/
 # 03.12.2026: 12:00 (Ереван, «сейчас»)
 https://www.facebook.com/share/1d9KU64pWt/
+# 03.12.2026: сейчас 15:33 (Ереван, внеочередной)
+https://www.facebook.com/share/1TGoj9X2rP/
+# 03.12.2026: 18:00 (Ереван)
+https://www.facebook.com/share/1EJFhuLXwH/
