@@ -52,6 +52,7 @@
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
   "d52679baae0a82086faf": "2026-11-25T12:46:08+00:00",
+  "d62d469447ea1e59bb80": "2026-12-03T08:00:12+00:00",
   "d815da09b0f433940a4b": "2026-11-27T23:34:19+00:00",
   "d96983c55ba1a21a29fb": "2026-11-25T07:42:06+00:00",
   "dd697413e14e28705c93": "2026-11-27T23:22:30+00:00",
@@ -12265,7 +12266,74 @@
    }
   },
   "2026-12-03 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il a installé sa maîtresse dans mon fauteuil au conseil d'administration et m'a ordonné de céder mes 32 % : je lui ai laissé deux minutes avant de passer un seul coup de fil",
+     "warnings": [
+      "длина текста FB 1441 слов (исходник 1081, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 38991,
+     "wp_status": "publish"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/890611729_1491721869487996_5917967664525949477_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fKztxC59tvYQ7kNvwFgf_ds&_nc_oc=AdpcBHkD6PNh-3bXuNN7EkayLSdquA8OJ6K_i7d0LI1yeQS8ngccOvvoMZYURgKb27U&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Wl0L0IVYKEZ6DxJLE8C2RQ&_nc_tpa=Q5bMBQI_g5Co3B6FD9FkE0ZGScgZOZE4E71aj0Rg8UL3Qv-01vzyHYXHo9On38ZWQr-onMWC5JMt-c0EZQ&oh=00_AQWeN-HnlnPzwLIUawu8i3ECdDQvUq4dDTrpj-AIWu7s_w&oe=6B16EFBD",
@@ -12277,7 +12345,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-fr.jpg"
    },
    "source_key": "post:100059505912199_1491721992821317",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12551,7 +12619,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1511996780793838": {
    "fingerprint": "bb56da0f3d04762aa9e1",
