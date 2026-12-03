@@ -12082,12 +12082,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195639654740204_2250415205876985",
        "error": null,
        "last_attempt": "2026-12-03T22:39:16+04:00",
        "mode": "immediate",
        "photo_id": "122195639624740204",
        "post_id": "522563040946534_122195639654740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "A 83 anni ho trovato l'amore in una casa di riposo, ma quando ho presentato lui a mia figlia ha sussurrato: «Chiunque, tranne lui",
@@ -12138,7 +12140,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-it.jpg"
    },
    "source_key": "post:100045261260562_1735682351283790",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
