@@ -6305,20 +6305,7 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
-     "gen_attempts": 1,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на IT, а нужен ES",
-     "pages": {
-      "1087024577829555": {
-       "attempts": 0,
-       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на IT, а нужен ES",
-       "status": "failed_final"
-      },
-      "580671671787911": {
-       "attempts": 0,
-       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на IT, а нужен ES",
-       "status": "failed_final"
-      }
-     }
+     "pages": {}
     },
     "FR": {
      "pages": {},
@@ -6427,7 +6414,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
-   "prepared": true,
+   "prepared": false,
    "slot_iso": "2026-12-03T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/879375215_1488104563183060_7940465713332358711_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RYevcnSEDasQ7kNvwEnupRA&_nc_oc=AdqSZq_Ivv17Lb6z7lI9g_XRCQFiCC8Wc8-eE443of9ACebLR0N3fJwUvGRWveqlB1k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ea8CjUQKHJjrSB2BY6u5nw&_nc_tpa=Q5bMBQK_gihDzUSDX9DDCUoabh0LZVQzMlVI39lonU2_THxlTQ_OjrjxhmwuirT6gNOnM4SDVS8fXaPoWw&oh=00_AQW1Jfntx9Fkz39PIAHgHZ0hPkw-0xqWHk42QeC5PcKpbQ&oe=6B16E165",
@@ -6439,7 +6426,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-pt.jpg"
    },
    "source_key": "post:100059505912199_1488104649849718",
-   "status": "in_progress",
+   "status": "preparing",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
