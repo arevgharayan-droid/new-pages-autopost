@@ -2510,3 +2510,12 @@
 {"slot": "2026-12-05 00:00", "lang": "EN", "page": "1103608806180416", "action": "fb_schedule", "photo_id": "122140925049374395", "post_id": "1103608806180416_122140925079374395", "t": "2026-12-03T21:17:13+00:00", "group": "EN"}
 {"slot": "2026-12-05 00:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T21:17:16+00:00", "group": "IT"}
 {"slot": "2026-12-05 00:00", "lang": "IT", "action": "wp_post", "id": 39093, "status": "future", "t": "2026-12-03T21:17:17+00:00", "group": "IT"}
+{"slot": "2026-12-05 00:00", "lang": "NL", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T21:17:19+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "DE", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T21:17:19+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "PT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T21:17:19+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "ES", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-03T21:17:19+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "EN", "page": "1230681516788381", "action": "fb_schedule", "photo_id": "122138300937372596", "post_id": "1230681516788381_122138300967372596", "t": "2026-12-03T21:17:19+00:00", "group": "EN"}
+{"slot": "2026-12-05 00:00", "lang": "NL", "action": "wp_post", "id": 39094, "status": "future", "t": "2026-12-03T21:17:20+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "DE", "action": "wp_post", "id": 39095, "status": "future", "t": "2026-12-03T21:17:21+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "PT", "action": "wp_post", "id": 39096, "status": "future", "t": "2026-12-03T21:17:22+00:00", "group": "PT"}
+{"slot": "2026-12-05 00:00", "lang": "ES", "action": "wp_post", "id": 39097, "status": "future", "t": "2026-12-03T21:17:23+00:00", "group": "PT"}

@@ -10,6 +10,7 @@
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
+  "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
@@ -47,6 +48,7 @@
   "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
+  "6e07886cb5c69394ff91": "2026-12-03T21:17:19+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
   "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
@@ -105,13 +107,15 @@
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
+  "e9cab960315d5f204d0e": "2026-12-03T21:17:19+00:00",
   "ea4fc0d176bb210ef1c2": "2026-12-03T20:41:56+00:00",
   "ec2dbc81831b6d8e8880": "2026-11-27T23:21:01+00:00",
   "ed7f7d5e0d070dc711e8": "2026-12-03T11:33:57+00:00",
   "eded264651c7c687d351": "2026-12-03T20:41:56+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00",
   "f23175f0391d225d2264": "2026-12-03T20:53:40+00:00",
-  "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00"
+  "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00",
+  "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00"
  },
  "outputs": {
   "1024244057448787_122130985383305242": "2026-11-30T17:09:39+00:00",
@@ -8508,7 +8512,93 @@
    }
   },
   "2026-12-05 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Vater warf mich an meinem 18. Geburtstag raus und behielt meine 3.000 Dollar – neun Nächte später sprach mich hinter einem Restaurant ein Mann im Anzug an: „Ich habe überall nach Ihnen gesucht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39095,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre me echó de casa al cumplir 18 y se quedó con mis ahorros, pero nueve noches después un desconocido en traje me dijo que mi abuelo \"muerto\" me había dejado algo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39097,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vader zette me op mijn 18e de deur uit en nam mijn spaargeld mee. Negen dagen later vond een man in pak me achter een restaurant en vertelde me wat mijn vader al die jaren had verzwegen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39094,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu pai me expulsou no dia em que fiz 18 anos e levou todas as minhas economias. Nove noites depois, um homem de terno me encontrou atrás de um restaurante com um envelope do avô que eu julgava morto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39096,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-05T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/933052455_122132694560893096_3141417688554994166_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=430pPilqmsUQ7kNvwH8pW-W&_nc_oc=Ado37zu3JMzT94Sph403brjYF_dcfS3ZUlwByUhk3ZlscUvB1bU-yeOE1bgNCxDAuIc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xoOQsQHm-op3MzpvcggPQw&_nc_tpa=Q5bMBQKTMi1Gkait0C9G5rD7GpGLtG5Qm07rD81p-0jsr-5l3EKjTnUVQZFuXSVK_5jufoKj8Zv3C2ADLg&oh=00_AQVbYgk-cS_b6M266IhNbFFd_Wt0Eb5wUisNEh1HMOPV2A&oe=6B17A825",
@@ -8520,7 +8610,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-0000-pt.jpg"
    },
    "source_key": "post:61576792898556_122132885702893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -8903,7 +8993,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-05 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
