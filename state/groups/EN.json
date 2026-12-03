@@ -16,6 +16,7 @@
   "4e17b03549595c4a3777": "2026-12-02T14:53:18+00:00",
   "4f0e670b2d786178e52d": "2026-11-24T19:17:49+00:00",
   "520c66496f23ab33228a": "2026-12-03T08:00:08+00:00",
+  "52b7c4405068eb67b5c6": "2026-12-03T20:27:50+00:00",
   "61af0413b423560a3630": "2026-11-27T23:25:27+00:00",
   "61b02a3de9fbb66eb826": "2026-11-26T21:37:37+00:00",
   "66bef46121babdedb4ac": "2026-11-26T06:36:00+00:00",
@@ -12357,7 +12358,72 @@
   },
   "2026-12-04 00:27": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Raised My Triplet Nieces for 22 Years, but When One of Them Returned to the Microphone at Graduation, My Brother Turned Pale",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39041,
+     "wp_status": "publish"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T00:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936628962_1469590725301795_514284362813610560_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XxpjXDCpdsgQ7kNvwHrwA87&_nc_oc=Adpt1Lb2KJufb5dQYYIvixE07WsLY7_uD1VWP8FGxyGJ2azbqmazSRr2TQH4r6kVK3s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3E3m0iZB1FczX-olT87ahA&_nc_tpa=Q5bMBQKpUOmqx3sN-Av4ImaGNuXPBnuxuwq2K8ZhxVDNaBpmTmNQLShRrk94EcY6aZ9yJKiwFAJa0fHnWg&oh=00_AQWbSy49bYKQ_0Zl4APBk0LI-IjVbywqN5Z6ojNHRHMG8w&oe=6B17B61D",
@@ -12369,7 +12435,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0027-en.jpg"
    },
    "source_key": "post:100067526447776_1469797791947755",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12815,7 +12881,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 00:27",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",

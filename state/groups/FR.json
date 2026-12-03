@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
   "00de020aebcd90910fc5": "2026-11-26T21:31:48+00:00",
+  "03dc83b4e918bac5a7ac": "2026-12-03T20:27:48+00:00",
   "07c3d67d3a6fd6d20efb": "2026-12-02T20:20:02+00:00",
   "080b877e675679c403a3": "2026-11-25T15:07:49+00:00",
   "08c14585c20aa9e5619b": "2026-11-23T22:35:47+00:00",
@@ -13527,7 +13528,70 @@
   },
   "2026-12-04 00:27": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma sœur m'a effacée de la liste des invités de son mariage royal et m'a interdit de porter mon uniforme, mais quand le roi a demandé où j'étais, elle a lâché son verre",
+     "warnings": [
+      "длина статьи 1037 слов"
+     ]
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-04T00:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938727697_1469583331969201_4879824759574006449_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ggGWXfz_27gQ7kNvwG4RrAr&_nc_oc=Adr1N-sIpAj9CrRp_wvHcvUBlv8-l3_Wjtg1SH6-08iQSJuPP04G1yJ6OqWQeOFmYpA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Ym9AOgW3BxByGCk_v6_1Aw&_nc_tpa=Q5bMBQK7pYBLnxcMSmUazQ7bUeqcm6wp5f8uY7QUdpocMBSYNKhk6HPNnqGI9ygBHlTL3rxKmElb2NQJ2g&oh=00_AQV-kkwTMLTv5UdL0EP61FfQE3LpSjIh3Nrjs8wmhUQMvA&oe=6B178E4A",
