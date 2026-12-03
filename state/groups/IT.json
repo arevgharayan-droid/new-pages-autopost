@@ -25,6 +25,7 @@
   "73076a33b78969917157": "2026-11-25T11:40:45+00:00",
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
+  "78e72bc64a0807e94614": "2026-12-03T20:28:06+00:00",
   "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
   "8e327bdae57d5432c25f": "2026-12-03T11:47:08+00:00",
@@ -12155,7 +12156,72 @@
   },
   "2026-12-04 00:27": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia madre mi ha detto di lasciare mio figlio di 4 anni in terapia intensiva per andare alla festa di mia sorella. Quando ho passato il telefono a mio marito, ha smesso di ridere",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39042,
+     "wp_status": "publish"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T00:27:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/936388595_1470620918532109_8897764539235972758_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MObrLPMGUbUQ7kNvwHG1coa&_nc_oc=AdqNtfdrme1yODAautZ7CduLHgo5ttf2ILynm1zLCEHk-KblO_P14K0RZytf57WS1Ck&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ey69-R-PhxTKSOG9t8lOfA&_nc_tpa=Q5bMBQLXFYs2LDOlPi_xhN5FlhAVvVv5DGonUnrjxTbrdWZiZvzz63EONZRazTnlTeAFAwV6fWPywPqVdA&oh=00_AQXMnq23yV5Ywam57XaB0DPpj4u-YxSlPTKDYCFL7gBClA&oe=6B179CC1",
@@ -12167,7 +12233,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0027-it.jpg"
    },
    "source_key": "post:100067526447776_1470639315196936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12573,7 +12639,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 00:27",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
