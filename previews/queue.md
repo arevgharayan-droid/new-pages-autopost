@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 0
+### FR (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -57,8 +57,13 @@
 - ⏭ уже взята (used, 2026-12-04 18:00): https://www.facebook.com/share/1CA2A1JWvY/
 - ⏭ уже взята (used, 2026-12-04 21:00): https://www.facebook.com/share/1DN6nmSCsh/
 - ⏭ уже взята (used, 2026-12-05 00:00): https://www.facebook.com/share/1ERfPgXXSz/
+- ✅ Informazioni interessanti · 7724 знаков, фото есть · «Quando ho detto a mia madre che mio figlio di 4 anni aveva 40 di febbre in terapia intensiva, lei ha…»
+- ✅ чужая страница · 4030 знаков, фото есть · «At 2:46 a.m., a billionaire found a maid beside his triplets, who were sleeping peacefully for the f…»
+- ✅ чужая страница · 4527 знаков, фото есть · «I came home sick from work and heard a key turning in the front door. I hid behind the couch and wat…»
+- ✅ чужая страница · 3529 знаков, фото есть · «Every Veterans Day for 9 years, an old Marine came into my diner, ordered 2 coffees, and left one un…»
+- ✅ чужая страница · 5093 знаков, фото есть · «My husband sla:p:ped me across the face in the grand marble entrance of our Beverly Hills mansion, h…»
 
-### IT (17 стр.) — ждут публикации: 1
+### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -113,9 +118,14 @@
 - ⏭ уже взята (used, 2026-12-04 18:00): https://www.facebook.com/share/1DCcWRELnc/
 - ⏭ уже взята (used, 2026-12-04 21:00): https://www.facebook.com/share/1FeJGBDame/
 - ⏭ уже взята (failed, ): https://www.facebook.com/share/1FqhGZkjME/
-- ✅ чужая страница · 2776 знаков, фото есть · «I cried in my husband's arms at the airport as he boarded what he claimed was a two-year assignment …»
+- ⏭ уже взята (used, 2026-12-05 00:00): https://www.facebook.com/share/1H7WsDFDdi/
+- ✅ чужая страница · 6950 знаков, фото есть · «La sera in cui la mia ragazza mi disse che dovevo scegliere tra lei e il mio cane, il mio vecchio pi…»
+- ✅ чужая страница · 7496 знаков, фото есть · «Six years after our divorce, I unexpectedly met my ex-husband and his mistress in business class. He…»
+- ✅ чужая страница · 5680 знаков, фото есть · «MY MOTHER-IN-LAW WAS SHOPPING WITH ME WHEN WE SAW MY HUSBAND HOLDING ANOTHER WOMAN'S HAND. I WANTED …»
+- ✅ чужая страница · 3775 знаков, фото есть · «“Turn That Nonsense Off, Old Lady! Go to Your Room!” My Son-in-Law Ordered Me to Bed Like I Was a Ch…»
+- ✅ чужая страница · 3761 знаков, фото есть · «My mother’s boyfriend invited a group of soldiers to our house to “teach me discipline,” then ordere…»
 
-### EN (16 стр.) — ждут публикации: 1
+### EN (16 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -170,9 +180,14 @@
 - ⏭ уже взята (used, 2026-12-04 18:00): https://www.facebook.com/share/1DCcWRELnc/
 - ⏭ уже взята (used, 2026-12-04 21:00): https://www.facebook.com/share/14yJDFB7bWW/
 - ⏭ уже взята (failed, ): https://www.facebook.com/share/1ABdaQkvUh/
-- ✅ чужая страница · 3351 знаков, фото есть · «My husband had an affair with our son’s wife. When my son and I found out, we didn’t confront them i…»
+- ⏭ уже взята (used, 2026-12-05 00:00): https://www.facebook.com/share/1A9o37Y34r/
+- ✅ чужая страница · 3078 знаков, фото есть · «At my sister’s 300-guest wedding, my mother seized the mic to humiliate me: "When is your turn, Caro…»
+- ✅ чужая страница · 4439 знаков, фото есть · «My 18-year-old son became an organ do:nor to save his 5-year-old sister, and never came home from th…»
+- ✅ чужая страница · 4397 знаков, фото есть · «On December 20th, my daughter sent me a text: "Mom, we've decided to keep Christmas to immediate fam…»
+- ✅ чужая страница · 2602 знаков, фото есть · «Five Years After Our Divorce, I Unexpectedly Found Myself Sitting Beside My Ex-Husband In First Clas…»
+- ✅ чужая страница · 2765 знаков, фото есть · «I found them sleeping on a marble bench inside my bank—one exhausted mother and a six-year-old girl …»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -207,5 +222,9 @@
 - ⏭ уже взята (used, 2026-12-04 18:00): https://www.facebook.com/share/1Z6UxaCKUV/
 - ⏭ уже взята (used, 2026-12-04 21:00): https://www.facebook.com/share/1CiABq4YF3/
 - ⏭ уже взята (used, 2026-12-02 12:00): https://www.facebook.com/share/1cYRTC4ohY/
-- ✅ чужая страница · 6188 знаков, фото есть · «My father kicked me out on my 18th birthday after taking the $3,000 I had saved from working since I…»
+- ⏭ уже взята (used, 2026-12-05 00:00): https://www.facebook.com/share/1D7GTkW74H/
+- ✅ чужая страница · 6239 знаков, фото есть · «At 13, my dad pulled over on a back road, threw my suitcase into the dirt, and said, "Walk home. May…»
+- ✅ чужая страница · 4439 знаков, фото есть · «My 18-year-old son became an organ do:nor to save his 5-year-old sister, and never came home from th…»
+- ✅ чужая страница · 4884 знаков, фото есть · «Three Weeks After My Divorce, I Pretended to Fall Asleep on a Coast Guard Commander’s Shoulder to Ke…»
+- ✅ чужая страница · 4486 знаков, фото есть · «At 4:30 a.m., my husband walked into the kitchen and found me making breakfast for his family with o…»
 

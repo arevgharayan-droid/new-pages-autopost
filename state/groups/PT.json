@@ -8777,10 +8777,10 @@
    }
   },
   "2026-12-05 21:00": {
-   "status": "cancelled",
    "langs": {},
+   "note": "владелица не прислала ссылку на 21:00 для этой группы — выпуск отменён, чтобы ссылка 00:00 не ушла раньше",
    "slot_iso": "2026-12-05T21:00:00+04:00",
-   "note": "владелица не прислала ссылку на 21:00 для этой группы — выпуск отменён, чтобы ссылка 00:00 не ушла раньше"
+   "status": "cancelled"
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -8792,6 +8792,14 @@
   "link:0968d11f4dccf5055348": {
    "link": "https://www.facebook.com/share/1TGoj9X2rP/",
    "resolved": "https://www.facebook.com/100045261260562/posts/1735115734673785/?rdid=DzQ1DkFxfWiMlrcz&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1TGoj9X2rP%2F"
+  },
+  "link:120c5cde5914eb8fcb41": {
+   "link": "https://www.facebook.com/share/1KYT3wre3R/",
+   "resolved": "https://www.facebook.com/61559846438723/posts/122234886008328214/?rdid=WOhlNMwfbhgI4O6o&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1KYT3wre3R%2F"
+  },
+  "link:125fe13454c582b39f04": {
+   "link": "https://www.facebook.com/share/1HxkZNC1z5/",
+   "resolved": "https://www.facebook.com/61559846438723/posts/122237119550328214/?rdid=Edj5cl6B47Lfm8Gt&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HxkZNC1z5%2F"
   },
   "link:178c1a9394d08856ee7a": {
    "link": "https://www.facebook.com/share/1D4Czu81YD/",
@@ -8833,6 +8841,10 @@
   "link:36ab8242b8bf29282a89": {
    "link": "https://www.facebook.com/share/19yqYSt3td/",
    "resolved": "https://www.facebook.com/100067526447776/posts/1454780740116127/?rdid=xukNmXrkP6k8n43i&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19yqYSt3td%2F"
+  },
+  "link:3784e0b9c648913f8742": {
+   "link": "https://www.facebook.com/share/1EWGkTP5PQ/",
+   "resolved": "https://www.facebook.com/61559846438723/posts/122236780280328214/?rdid=MgC7hnsMaOz58id6&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EWGkTP5PQ%2F"
   },
   "link:3dcb33855b1ce7319b0f": {
    "link": "https://www.facebook.com/share/1KiJydixrh/",
@@ -8886,6 +8898,10 @@
   "link:8bbe57c23ef63e799c66": {
    "link": "https://www.facebook.com/share/p/1KuzhenbEh/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122187359828727462&id=61571823878133"
+  },
+  "link:8f312513c1b43706ee9c": {
+   "link": "https://www.facebook.com/share/1EKduQa8nA/",
+   "resolved": "https://www.facebook.com/61559846438723/posts/122237473088328214/?rdid=kbqj8ZbWicGVBV8h&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EKduQa8nA%2F"
   },
   "link:9a4a8892a58458513949": {
    "link": "https://www.facebook.com/share/1KCEK5jZdq/",
