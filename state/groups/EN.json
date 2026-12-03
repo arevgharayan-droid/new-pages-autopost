@@ -11244,111 +11244,135 @@
       },
       "113000141906246": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122300383988088860_2244128176169698",
        "error": null,
        "last_attempt": "2026-12-03T12:05:28+04:00",
        "mode": "immediate",
        "photo_id": "122300383958088860",
        "post_id": "113000141906246_122300383988088860",
-       "status": "published"
+       "status": "done"
       },
       "1136304276242298": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147510535383294_1882233919806349",
        "error": null,
        "last_attempt": "2026-12-03T12:03:32+04:00",
        "mode": "immediate",
        "photo_id": "122147510511383294",
        "post_id": "1136304276242298_122147510535383294",
-       "status": "published"
+       "status": "done"
       },
       "1146073351919490": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127853833302166_2108851486479986",
        "error": null,
        "last_attempt": "2026-12-03T12:04:43+04:00",
        "mode": "immediate",
        "photo_id": "122127853809302166",
        "post_id": "1146073351919490_122127853833302166",
-       "status": "published"
+       "status": "done"
       },
       "1185639434640591": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135612127433990_1128229743147204",
        "error": null,
        "last_attempt": "2026-12-03T12:05:07+04:00",
        "mode": "immediate",
        "photo_id": "122135612103433990",
        "post_id": "1185639434640591_122135612127433990",
-       "status": "published"
+       "status": "done"
       },
       "1204255429433483": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122154494655355481_1853420132475630",
        "error": null,
        "last_attempt": "2026-12-03T12:02:23+04:00",
        "mode": "immediate",
        "photo_id": "122154494631355481",
        "post_id": "1204255429433483_122154494655355481",
-       "status": "published"
+       "status": "done"
       },
       "1205426852659213": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127870315413913_4226748550952731",
        "error": null,
        "last_attempt": "2026-12-03T12:00:24+04:00",
        "mode": "immediate",
        "photo_id": "122127870291413913",
        "post_id": "1205426852659213_122127870315413913",
-       "status": "published"
+       "status": "done"
       },
       "1209704262226975": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132357703370067_1486828480220295",
        "error": null,
        "last_attempt": "2026-12-03T12:02:01+04:00",
        "mode": "immediate",
        "photo_id": "122132357679370067",
        "post_id": "1209704262226975_122132357703370067",
-       "status": "published"
+       "status": "done"
       },
       "1213920861800041": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122148565785359314_1343184257885413",
        "error": null,
        "last_attempt": "2026-12-03T12:01:16+04:00",
        "mode": "immediate",
        "photo_id": "122148565761359314",
        "post_id": "1213920861800041_122148565785359314",
-       "status": "published"
+       "status": "done"
       },
       "1214063815112570": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140990881363243_1694305422134634",
        "error": null,
        "last_attempt": "2026-12-03T12:04:19+04:00",
        "mode": "immediate",
        "photo_id": "122140990857363243",
        "post_id": "1214063815112570_122140990881363243",
-       "status": "published"
+       "status": "done"
       },
       "1230681516788381": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138226249372596_1768862677549147",
        "error": null,
        "last_attempt": "2026-12-03T12:00:52+04:00",
        "mode": "immediate",
        "photo_id": "122138226225372596",
        "post_id": "1230681516788381_122138226249372596",
-       "status": "published"
+       "status": "done"
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144532933384397_1797517654688554",
        "error": null,
        "last_attempt": "2026-12-03T12:03:56+04:00",
        "mode": "immediate",
        "photo_id": "122144532909384397",
        "post_id": "1305129636009664_122144532933384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128225671419554_1163601422737222",
        "error": null,
        "last_attempt": "2026-12-03T12:00:13+04:00",
        "mode": "immediate",
        "photo_id": "122128225647419554",
        "post_id": "1332465683280302_122128225671419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My Father-in-Law Slammed a $120 Million Check on the Table and Told Me I Didn't Belong Beside His Son",
@@ -11413,7 +11437,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-en.jpg"
    },
    "source_key": "post:100059505912199_1488104649849718",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

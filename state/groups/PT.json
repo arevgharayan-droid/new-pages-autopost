@@ -6241,63 +6241,76 @@
      "pages": {
       "1152263657979221": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126604303422051_1866761464479879",
        "error": null,
        "last_attempt": "2026-12-03T12:01:50+04:00",
        "mode": "immediate",
        "photo_id": "122126604279422051",
        "post_id": "1152263657979221_122126604303422051",
-       "status": "published"
+       "status": "done"
       },
       "1171031499435218": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135814705427262_1918661082455108",
        "error": null,
        "last_attempt": "2026-12-03T12:02:12+04:00",
        "mode": "immediate",
        "photo_id": "122135814675427262",
        "post_id": "1171031499435218_122135814705427262",
-       "status": "published"
+       "status": "done"
       },
       "1173139019226829": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128578183434484_1167883622268377",
        "error": null,
        "last_attempt": "2026-12-03T12:03:21+04:00",
        "mode": "immediate",
        "photo_id": "122128578159434484",
        "post_id": "1173139019226829_122128578183434484",
-       "status": "published"
+       "status": "done"
       },
       "1174850269054562": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132352339429628_4555836044690791",
        "error": null,
        "last_attempt": "2026-12-03T12:02:35+04:00",
        "mode": "immediate",
        "photo_id": "122132352315429628",
        "post_id": "1174850269054562_122132352339429628",
-       "status": "published"
+       "status": "done"
       },
       "1177473045460010": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131017291417362_1460397635660508",
        "error": null,
        "last_attempt": "2026-12-03T12:01:26+04:00",
        "mode": "immediate",
        "photo_id": "122131017267417362",
        "post_id": "1177473045460010_122131017291417362",
-       "status": "published"
+       "status": "done"
       },
       "1235586376308601": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127434289438484_1866459321448743",
        "error": null,
        "last_attempt": "2026-12-03T12:02:59+04:00",
        "mode": "immediate",
        "photo_id": "122127434265438484",
        "post_id": "1235586376308601_122127434289438484",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mein Schwiegervater warf einen Scheck über 120 Millionen Dollar auf den Tisch – doch was ich dann tat, ließ ihn verstummen",
      "warnings": [],
      "wp_error": null,
      "wp_id": 38994,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "EN": {
@@ -6335,18 +6348,21 @@
      "pages": {
       "1244444885420265": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135105871427595_1133972979448211",
        "error": null,
        "last_attempt": "2026-12-03T12:01:04+04:00",
        "mode": "immediate",
        "photo_id": "122135105847427595",
        "post_id": "1244444885420265_122135105871427595",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mijn schoonvader legde een cheque van 120 miljoen dollar voor mijn neus en zei dat ik uit het leven van zijn zoon moest verdwijnen",
      "warnings": [],
      "wp_error": null,
      "wp_id": 38993,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "PL": {
@@ -6360,30 +6376,36 @@
      "pages": {
       "1024244057448787": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131254627305242_1186110757104704",
        "error": null,
        "last_attempt": "2026-12-03T12:05:17+04:00",
        "mode": "immediate",
        "photo_id": "122131254603305242",
        "post_id": "1024244057448787_122131254627305242",
-       "status": "published"
+       "status": "done"
       },
       "1302761819594789": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129034291502416_1178636014506288",
        "error": null,
        "last_attempt": "2026-12-03T12:04:54+04:00",
        "mode": "immediate",
        "photo_id": "122129034267502416",
        "post_id": "1302761819594789_122129034291502416",
-       "status": "published"
+       "status": "done"
       },
       "1415822921604354": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126039871501700_1178927251214615",
        "error": null,
        "last_attempt": "2026-12-03T12:04:31+04:00",
        "mode": "immediate",
        "photo_id": "122126039841501700",
        "post_id": "1415822921604354_122126039871501700",
-       "status": "published"
+       "status": "done"
       },
       "1419259861265391": {
        "attempts": 1,
@@ -6408,6 +6430,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 38995,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "RO": {
