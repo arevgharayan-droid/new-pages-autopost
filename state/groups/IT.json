@@ -13838,6 +13838,12 @@
     "url": "https://1tari.ru",
     "wp_auth": "make_connector"
    }
+  },
+  "2026-12-04 03:11": {
+   "status": "new",
+   "langs": {},
+   "slot_iso": "2026-12-04T03:11:00+04:00",
+   "adhoc": true
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
