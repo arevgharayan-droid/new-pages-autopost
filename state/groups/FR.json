@@ -55,6 +55,7 @@
   "aeb719ad1a91a2304dcb": "2026-11-24T19:15:45+00:00",
   "b340413f55143c639785": "2026-11-26T06:39:33+00:00",
   "b7ff965b2dba7092c0f2": "2026-11-26T06:48:29+00:00",
+  "bbc78331bbc5e0fa1d25": "2026-12-03T21:06:45+00:00",
   "c26df321d90ee0c0c220": "2026-11-25T12:46:08+00:00",
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
@@ -14943,7 +14944,74 @@
    }
   },
   "2026-12-05 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a entendu son mari la traiter de « truie » devant vingt invités, puis a murmuré deux mots à son avocate : « Faites-le",
+     "warnings": [
+      "в тексте упоминается AI/перевод — проверьте"
+     ],
+     "wp_error": null,
+     "wp_id": 39088,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-05T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935881523_1692255562277858_5879425507227117165_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OUCHeRStfmYQ7kNvwGFflQM&_nc_oc=AdrhkCRmEJH3_SpZFR6tVyZqggFg4vBhm2_TrbxY6Z4FCM6ielYhbqJUZL0p7uQOwf4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jhwGTpdXBGHbBD-kdJhfLg&_nc_tpa=Q5bMBQLWW04WJPoYif7ta_EsNdWN31uAkzI5jQZxtg7fG4hfRqvwVsJX0h2xIxiDE97O8svswiEMMXU_-Q&oh=00_AQUObaIsvz7t0rlT3RxbWii07iKPZhwL7MXhMORQeXkkCQ&oe=6B17B493",
@@ -14955,7 +15023,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-0000-fr.jpg"
    },
    "source_key": "post:100044802900629_1692549368915144",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15205,7 +15273,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-05 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1730125208506171": {
    "fingerprint": "a018fd5abc9cf3282fcc",
