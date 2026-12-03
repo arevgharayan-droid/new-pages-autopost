@@ -1237,7 +1237,7 @@
   "1332465683280302_122128166979419554": "2026-12-02T23:14:51+00:00",
   "1332465683280302_122128225671419554": "2026-12-03T08:00:16+00:00",
   "1332465683280302_122128245111419554": "2026-12-03T11:34:01+00:00",
-  "1332465683280302_122128246167419554": "2026-12-03T11:46:19+00:00"
+  "1332465683280302_122128246167419554": "2026-12-03T14:14:31+00:00"
  },
  "slots": {
   "2026-11-24 12:00": {
@@ -11956,21 +11956,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144566065384397_1144883384951072",
        "error": null,
        "last_attempt": "2026-12-03T15:49:48+04:00",
        "mode": "schedule",
        "photo_id": "122144566035384397",
        "post_id": "1305129636009664_122144566065384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128246167419554_4424058271240659",
        "error": null,
        "last_attempt": "2026-12-03T15:46:16+04:00",
        "mode": "schedule",
        "photo_id": "122128246137419554",
        "post_id": "1332465683280302_122128246167419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Six Days After My Emergency C-Section, My Billionaire Husband Told a Judge Our Baby Was No Longer His Responsibility, Then My Attorney Opened a Sealed Folder",
@@ -12033,7 +12037,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1800-en.jpg"
    },
    "source_key": "post:61585117295331_122157955569170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
