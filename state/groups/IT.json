@@ -28,6 +28,7 @@
   "9398714e501f58e8385f": "2026-12-01T07:36:52+00:00",
   "9b7c32073bf9a5f1758d": "2026-12-01T07:31:33+00:00",
   "a1d3380c7d9769b0a98e": "2026-11-23T22:31:37+00:00",
+  "b8a516f261cb6e1c2a91": "2026-12-03T08:00:31+00:00",
   "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
   "c2d05cdce76d465961ba": "2026-11-26T06:40:52+00:00",
   "cbf3abefcd4bed7bfea6": "2026-11-26T21:41:30+00:00",
@@ -10895,7 +10896,74 @@
    }
   },
   "2026-12-03 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hanno strappato mio figlio appena nato. Trentuno anni dopo, il chirurgo che mi ha operata portava al collo la sua croce d'argento",
+     "warnings": [
+      "длина текста FB 1447 слов (исходник 1153, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 38992,
+     "wp_status": "publish"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/879511795_1488047279855455_16406886978729074_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tCb_gF5a-EUQ7kNvwGnrKPj&_nc_oc=AdqHfYHHNzUVlQA_VJzhTF_OSpqNIhauHI1tRcU00SR5lGUXQdsddWj-0yj6xJh6JWY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=W_XZad5mpdetyrFG4T2o9A&_nc_tpa=Q5bMBQIjDH5B04mVm_20QX3NXKkRbfzNCZ5V-eCuNhN-E-haKQbDbsLDIZEC14q60lLV6VQvvhKid8aQ6A&oh=00_AQWriV3kcuU5szCCFI44ygsIVpIrz6zsNHnhpZ8ju7BgHg&oe=6B17094F",
@@ -10907,7 +10975,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-it.jpg"
    },
    "source_key": "post:100059505912199_1488047373188779",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -11177,7 +11245,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1509503581043158": {
    "fingerprint": "743a35d2c423c4cc65d5",
