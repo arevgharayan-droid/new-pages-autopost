@@ -108,3 +108,5 @@ https://www.facebook.com/share/1DCcWRELnc/
 https://www.facebook.com/share/14yJDFB7bWW/
 # 05.12.2026: 00:00 (Ереван)
 https://www.facebook.com/share/1ABdaQkvUh/
+# 05.12.2026: 00:00 (Ереван) — замена (случайное распределение)
+https://www.facebook.com/share/1A9o37Y34r/
