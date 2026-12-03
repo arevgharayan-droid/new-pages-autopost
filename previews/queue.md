@@ -122,7 +122,7 @@
 - ✅ чужая страница · 6950 знаков, фото есть · «La sera in cui la mia ragazza mi disse che dovevo scegliere tra lei e il mio cane, il mio vecchio pi…»
 - ✅ чужая страница · 7496 знаков, фото есть · «Six years after our divorce, I unexpectedly met my ex-husband and his mistress in business class. He…»
 - ✅ чужая страница · 5680 знаков, фото есть · «MY MOTHER-IN-LAW WAS SHOPPING WITH ME WHEN WE SAW MY HUSBAND HOLDING ANOTHER WOMAN'S HAND. I WANTED …»
-- ✅ чужая страница · 3775 знаков, фото есть · «“Turn That Nonsense Off, Old Lady! Go to Your Room!” My Son-in-Law Ordered Me to Bed Like I Was a Ch…»
+- ✅ чужая страница · 2981 знаков, фото есть · «Ma fille est partie juste après avoir donné naissance à trois petites filles. J’ai élevé mes petites…»
 - ✅ чужая страница · 3761 знаков, фото есть · «My mother’s boyfriend invited a group of soldiers to our house to “teach me discipline,” then ordere…»
 
 ### EN (16 стр.) — ждут публикации: 5
@@ -187,7 +187,7 @@
 - ✅ чужая страница · 2602 знаков, фото есть · «Five Years After Our Divorce, I Unexpectedly Found Myself Sitting Beside My Ex-Husband In First Clas…»
 - ✅ чужая страница · 2765 знаков, фото есть · «I found them sleeping on a marble bench inside my bank—one exhausted mother and a six-year-old girl …»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 4
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -226,5 +226,6 @@
 - ✅ чужая страница · 6239 знаков, фото есть · «At 13, my dad pulled over on a back road, threw my suitcase into the dirt, and said, "Walk home. May…»
 - ✅ чужая страница · 4439 знаков, фото есть · «My 18-year-old son became an organ do:nor to save his 5-year-old sister, and never came home from th…»
 - ✅ чужая страница · 4884 знаков, фото есть · «Three Weeks After My Divorce, I Pretended to Fall Asleep on a Coast Guard Commander’s Shoulder to Ke…»
+- ✅ чужая страница · 3329 знаков, фото есть · «Mon mari m’a demandé de faire une pause dans notre mariage, puis il a disparu pendant deux ans. Mais…»
 - ✅ чужая страница · 4486 знаков, фото есть · «At 4:30 a.m., my husband walked into the kitchen and found me making breakfast for his family with o…»
 
