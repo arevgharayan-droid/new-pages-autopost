@@ -27,6 +27,7 @@
   "4162e99606788667662f": "2026-11-30T13:04:52+00:00",
   "43b04edaa7c58f116abe": "2026-11-26T21:35:21+00:00",
   "452e1226246abc6505e7": "2026-11-23T22:31:50+00:00",
+  "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
   "46b9660f38ca458a54b1": "2026-12-03T18:35:14+00:00",
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
   "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
@@ -14391,7 +14392,74 @@
    }
   },
   "2026-12-04 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Rentrée plus tôt que prévu, j'ai surpris ma belle-mère en train de servir un dîner aux chandelles à mon mari et sa maîtresse : « Jalouse ? » m'a-t-elle lancé, et c'est là que tout a basculé",
+     "warnings": [
+      "длина текста FB 1873 слов (исходник 1573, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39075,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/939604935_1577361607748184_5784612207518834186_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oKeXA_a3YJ0Q7kNvwHe5zFI&_nc_oc=Adqh2L_k6Ck8pRUy4h84X8PZ4oYzf-FKKK-oyna1gjCA6osnncSDTS4dQLkU8ig6urE&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ozGuOw7DB_Ze4Jjxdinwuw&_nc_tpa=Q5bMBQKA3Xg-BC6EqLuVoH7TwMmS1xbIPMZazKLTKxs1nb26mc0W3awl8KyUoGLfkwYHaA230SsegQfPYA&oh=00_AQVZz-IwFOG_5b5Bhdm3NjbI2sEGgDP29TKzjFcfsYhFpg&oe=6B17937F",
@@ -14403,7 +14471,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1800-fr.jpg"
    },
    "source_key": "post:100064230806326_1577361701081508",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -14743,7 +14811,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-04 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1578398774311134": {
    "fingerprint": "3e292c9556973112605f",
