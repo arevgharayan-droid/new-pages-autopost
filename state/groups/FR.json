@@ -12504,12 +12504,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134566381478092_28917524961260656",
        "error": null,
        "last_attempt": "2026-12-03T12:00:59+04:00",
        "mode": "immediate",
        "photo_id": "122134566339478092",
        "post_id": "1359229170603183_122134566381478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il a installé sa maîtresse dans mon fauteuil au conseil d'administration et m'a ordonné de céder mes 32 % : je lui ai laissé deux minutes avant de passer un seul coup de fil",
@@ -12566,7 +12568,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-fr.jpg"
    },
    "source_key": "post:100059505912199_1491721992821317",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
