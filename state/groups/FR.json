@@ -12895,7 +12895,23 @@
   "2026-12-03 18:00": {
    "langs": {},
    "slot_iso": "2026-12-03T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/925453711_122157977079170576_7454477512127806515_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sl4KXVCHU3gQ7kNvwGW2Wuy&_nc_oc=AdpTj1RMV3Nga5ulpFbpSUWU1ZdG-60ubruzD6dcbfFkzwKiOvTOmb8HwXLbGI5HvPE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VsRMnwlZuk2UxsXOShaOmA&_nc_tpa=Q5bMBQIOE3srKLuLMXox8n3yzszG4RUN3WXw9OmZAHrDjwaAmNsmF0RTZsac3I0Vwq3JhPlWA1mp1aMg3A&oh=00_AQXvRuyk5D1dBJhgOz7lSg9wleJOTXl6iUhZWF7z6x0zsQ&oe=6B1721C4",
+    "link": "https://www.facebook.com/share/1F6Zzz2Uj6/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "After seeing the birthmark on our newborn daughter, my husband requested a DNA test, stating, \"A baby this unattractive can't be mine!\" — so I ensured he would remember this lesson forever.\n\nWhen I gave birth to Milana, I thought it was our happiest day.\n\nBut Mark’s reaction changed instantly as soon as he laid eyes on her.\n\n\"What the hell is that on her head?\"\n\nMilana’s birthmark was dark, right near her hairline, with a thick patch of black hair sprouting from it.\n\nTo me, she seemed perfect, and I barely noticed anything unusual.\n\nMark, though, didn’t feel the same.\n\n\"A baby this unattractive can’t be mine! What will people say? Everyone will stare at me if I’m seen with her!\"\n\nI was chilled by his words.\n\n\"How could you talk like that about our own daughter? Her birthmark shouldn’t matter.\"\n\nMark shook his head.\n\n\"I want a DNA test! You must have cheated for us to have a child like this.\"\n\nHis accusations shocked me.\n\nAfter wanting a child for so long, he was questioning Milana?\n\n\"Mark, I won’t agree to a DNA test. This is crazy. How can you question her paternity?\"\n\nHe replied curtly,\n\n\"Then I won’t come home.\"\n\nHe was serious.\n\nWhile I was still in the hospital, he left and took his things.\n\nHe didn’t come when we went home, nor did he ask about Milana.\n\nMark messaged:\n\n\"Don’t share pictures of the baby in the family group until I’m sure she’s mine. The family will be shocked by that terrible birthmark.\"\n\nFor weeks, I called, trying to fix everything, but unless I agreed to the test, he refused to return.\n\nBut by then, I no longer needed the DNA test.\n\nAfter eight years married, I realized who Mark truly was.\n\nEventually, I accepted the DNA test out of resolve.\n\nI had a reason — I was done being treated poorly.\n\nMark needed to learn, at last.\n\nOnce the results came, I called Mark to say the envelope was at our home.\n\nThat night he visited, barely glancing at Milana.\n\nI handed him the test results.\n\nHe checked them twice — the document showed he was indeed Milana’s father.\n\nHe looked at the crib and said:\n\n\"So she is mine? Cut the hair and remove the birthmark. I won’t let her look this way — everyone will keep staring at me!\"\n\nI was at a loss.\n\nEven after confirmation, he was obsessed with her birthmark.\n\nI then smiled and mentioned:\n\n\"There’s something else inside the envelope.\"\n\nMark found another folded paper.\n\nHis face drained of color as he read the first lines.\n\n\"What the hell did you do?!\" he yelled, loud enough that our neighbor knocked, thinking something was wrong\nPart 2 is already in the first comment\nYou won’t believe what happened next…\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'YES' comment below and give us a \"Like \" to get full story )",
+    "wp_media_id": 39016,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1800-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122157977103170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-03 21:00": {
    "langs": {},
@@ -13002,6 +13018,10 @@
   "link:79b8c62c62a67e4e7041": {
    "link": "https://www.facebook.com/share/p/1Lc4jwJoFX/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=122141002586737943&id=61572138317052"
+  },
+  "link:79bfb420569dd2622def": {
+   "link": "https://www.facebook.com/share/1F6Zzz2Uj6/",
+   "resolved": "https://www.facebook.com/61585117295331/posts/122157977103170576/?rdid=bcZXpI4SGIXMwnQW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1F6Zzz2Uj6%2F"
   },
   "link:7a7782b310802cf42b26": {
    "link": "https://www.facebook.com/share/1AJpfNqV2y/",
@@ -13475,6 +13495,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-02 16:48",
    "status": "used"
+  },
+  "post:61585117295331_122157977103170576": {
+   "fingerprint": "41694304a61a5f20ac10",
+   "link": "https://www.facebook.com/share/1F6Zzz2Uj6/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-03 18:00",
+   "status": "reserved"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
