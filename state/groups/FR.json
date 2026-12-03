@@ -56,6 +56,7 @@
   "c26df321d90ee0c0c220": "2026-11-25T12:46:08+00:00",
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
+  "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
   "d52679baae0a82086faf": "2026-11-25T12:46:08+00:00",
   "d62d469447ea1e59bb80": "2026-12-03T08:00:12+00:00",
   "d815da09b0f433940a4b": "2026-11-27T23:34:19+00:00",
@@ -14114,7 +14115,74 @@
    }
   },
   "2026-12-04 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon ex était le gynécologue qui m'a examinée… et quand je lui ai annoncé que j'étais enceinte, son stéthoscope lui a échappé des mains",
+     "warnings": [
+      "в тексте упоминается AI/перевод — проверьте"
+     ],
+     "wp_error": null,
+     "wp_id": 39063,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/929518962_1468522738741927_971394406914585033_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=07vJjNjMa1YQ7kNvwFtKCMS&_nc_oc=Adr9wWq_ttfAkEIafEerKIilzBTfdm1DEZbu_uwDZOsJA-BcxKI222__VWQRLQbEKhw&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qm7XIe-JHSC2RmXaUfJcIg&_nc_tpa=Q5bMBQKiReCkHWPC5Q4eLMwo9FrzWXQJINKp5KXcTuoCdxw-2ThrXcG8G3Zmw9aN4KseR-kzGMLVE7YFgw&oh=00_AQUYaadEDidtSwOMRuSn8Nt_fDhAAnoNYq02ED1pYhlEnQ&oe=6B17983D",
@@ -14126,7 +14194,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1468963612031173",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -14647,7 +14715,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1469187845342083": {
    "fingerprint": "5d419489034d6774cd23",
