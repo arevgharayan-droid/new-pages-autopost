@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
+  "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
@@ -15,6 +16,7 @@
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
   "2d2ad77fd7b7c4c5878f": "2026-12-02T20:29:42+00:00",
+  "2e9e5d87e99dd750a54e": "2026-12-03T08:00:38+00:00",
   "32ea9113363b3c5ea976": "2026-11-27T23:32:28+00:00",
   "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
@@ -64,6 +66,7 @@
   "b9b3da2b3a87db8de9f0": "2026-12-02T20:29:42+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
   "bd93e03e5f8b24057844": "2026-12-01T07:33:13+00:00",
+  "be57594234b8e8f03ceb": "2026-12-03T08:00:38+00:00",
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
@@ -6198,7 +6201,98 @@
    }
   },
   "2026-12-03 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Schwiegervater warf einen Scheck über 120 Millionen Dollar auf den Tisch – doch was ich dann tat, ließ ihn verstummen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38994,
+     "wp_status": "publish"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "gen_attempts": 1,
+     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на IT, а нужен ES",
+     "pages": {
+      "1087024577829555": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на IT, а нужен ES",
+       "status": "failed_final"
+      },
+      "580671671787911": {
+       "attempts": 0,
+       "error": "ES: не удалось получить корректный текст за 3 попытки: язык (FB) похож на IT, а нужен ES",
+       "status": "failed_final"
+      }
+     }
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn schoonvader legde een cheque van 120 miljoen dollar voor mijn neus en zei dat ik uit het leven van zijn zoon moest verdwijnen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38993,
+     "wp_status": "publish"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu sogro jogou um cheque de 120 milhões de dólares na mesa e disse que eu não merecia ficar ao lado do filho dele",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 38995,
+     "wp_status": "publish"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/879375215_1488104563183060_7940465713332358711_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RYevcnSEDasQ7kNvwEnupRA&_nc_oc=AdqSZq_Ivv17Lb6z7lI9g_XRCQFiCC8Wc8-eE443of9ACebLR0N3fJwUvGRWveqlB1k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ea8CjUQKHJjrSB2BY6u5nw&_nc_tpa=Q5bMBQK_gihDzUSDX9DDCUoabh0LZVQzMlVI39lonU2_THxlTQ_OjrjxhmwuirT6gNOnM4SDVS8fXaPoWw&oh=00_AQW1Jfntx9Fkz39PIAHgHZ0hPkw-0xqWHk42QeC5PcKpbQ&oe=6B16E165",
@@ -6210,7 +6304,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1200-pt.jpg"
    },
    "source_key": "post:100059505912199_1488104649849718",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6403,7 +6497,7 @@
    "origin": "manual",
    "page_id": "100059505912199",
    "slot": "2026-12-03 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1499849995341850": {
    "fingerprint": "b452a2dd5bee0a800ce4",
