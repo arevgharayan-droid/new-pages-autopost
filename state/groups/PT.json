@@ -7445,7 +7445,10 @@
      "generated": true,
      "pages": {},
      "title": "Mein Ex-Freund war der Frauenarzt, der mich untersuchte – als ich ihm sagte, dass ich schwanger bin, fiel ihm das Stethoskop aus der Hand",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39051,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -7459,7 +7462,10 @@
      "title": "Mi exnovio era el ginecólogo que me atendió… y cuando le dije que estaba embarazada, se le cayó el estetoscopio",
      "warnings": [
       "длина текста FB 1026 слов (исходник 1220, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39053,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -7492,7 +7498,10 @@
      "title": "Meu ex-namorado era o ginecologista da minha consulta… e, quando contei que talvez estivesse grávida, o estetoscópio caiu das mãos dele",
      "warnings": [
       "длина текста FB 1013 слов (исходник 1220, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39052,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -7511,6 +7520,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/929518962_1468522738741927_971394406914585033_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=07vJjNjMa1YQ7kNvwFtKCMS&_nc_oc=Adr9wWq_ttfAkEIafEerKIilzBTfdm1DEZbu_uwDZOsJA-BcxKI222__VWQRLQbEKhw&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=m-Ne3avZFzH0541bdWrccA&_nc_tpa=Q5bMBQKse1NVUfBWo_Vvf-JYzQNxToXX4HCH8nmXdmYt-xjn1dsBVAEyRgUrkKwYfeYbnIHAYOo7Fi26Qw&oh=00_AQVhMD40EYEvLv2kW4bsoa8gtUIqFGJQypJkRbhLTLuFRw&oe=6B17983D",
@@ -7522,7 +7532,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1200-pt.jpg"
    },
    "source_key": "post:100067526447776_1468963612031173",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7864,7 +7874,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1469797791947755": {
    "fingerprint": "3dd7868af4a2594f2815",
