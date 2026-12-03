@@ -12321,12 +12321,14 @@
       },
       "1257144714139972": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151130323389043_1039230019195381",
        "error": null,
        "last_attempt": "2026-12-04T00:32:41+04:00",
        "mode": "immediate",
        "photo_id": "122151130299389043",
        "post_id": "1257144714139972_122151130323389043",
-       "status": "published"
+       "status": "done"
       },
       "1278654352005636": {
        "attempts": 1,
@@ -12396,12 +12398,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195646116740204_1159033483162337",
        "error": null,
        "last_attempt": "2026-12-04T00:32:59+04:00",
        "mode": "immediate",
        "photo_id": "122195646092740204",
        "post_id": "522563040946534_122195646116740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mia madre mi ha detto di lasciare mio figlio di 4 anni in terapia intensiva per andare alla festa di mia sorella. Quando ho passato il telefono a mio marito, ha smesso di ridere",
@@ -12452,7 +12456,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0027-it.jpg"
    },
    "source_key": "post:100067526447776_1470639315196936",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
