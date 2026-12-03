@@ -4,6 +4,7 @@
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
+  "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
@@ -33,6 +34,7 @@
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
   "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
+  "54d5423da87d3a479796": "2026-12-03T20:53:40+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
   "5752b412e416cea9f808": "2026-12-01T07:26:40+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
@@ -40,6 +42,7 @@
   "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
+  "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
@@ -103,6 +106,7 @@
   "ed7f7d5e0d070dc711e8": "2026-12-03T11:33:57+00:00",
   "eded264651c7c687d351": "2026-12-03T20:41:56+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00",
+  "f23175f0391d225d2264": "2026-12-03T20:53:40+00:00",
   "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00"
  },
  "outputs": {
@@ -7968,9 +7972,111 @@
    }
   },
   "2026-12-04 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mitten im Thanksgiving-Essen warf meine fünfjährige Tochter den Truthahn auf den Boden – als sie erklärte, warum, verstummte die ganze Familie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39069,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hija de 5 años tiró el pavo de Acción de Gracias al suelo delante de toda la familia, y lo que gritó después nos dejó sin palabras",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39071,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vijfjarige dochter gooide tijdens Thanksgiving de kalkoen op de grond en riep huilend: \"Ik heb jullie allemaal gered!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39068,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha filha de 5 anos derrubou o peru do Dia de Ação de Graças no chão e a família toda se revoltou, até ela gritar o motivo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39070,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939721941_1576936201124058_8784300255969782525_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vuW_cI8CuCoQ7kNvwEiQ02m&_nc_oc=AdryJSsBNY_PxFp9dQ1-SDz5YDB13zbIsIN1uQ0qVUQf8vj419Y5_jumyYOOlVNmmj0&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=vQlz7Y2MnQUQOta_6ucJgg&_nc_tpa=Q5bMBQJqTxW73xDblXSWkXzFUPPwC2pIBsna512wN3tu-gh2nlNjC4D3onlsd5zoXBjum9QEwme4Bte_yw&oh=00_AQWSAL82t1aUvHuKERj8-p1R12nOLTMJ2J8lxGW1SAvEMQ&oe=6B17B2D8",
+    "link": "https://www.facebook.com/share/1Z6UxaCKUV/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "In the Middle of Our Thanksgiving Celebration, My Five-Year-Old Daughter Suddenly Knocked the Roasted Turkey Onto the Floor. Our Entire Family Was Outraged. But When I Demanded an Explanation, She Looked at Everyone With Tears in Her Eyes and Shouted, “I Just Saved All of You!”\n\nMy name is Margaret, and I had imagined Thanksgiving as a wonderful evening filled with happiness, delicious food, and unforgettable family moments.\n\nOur dining room was packed with relatives.\n\nMy husband, our five-year-old and seven-year-old daughters, their grandparents, our siblings, and their children.\n\nFourteen people gathered together to celebrate the holiday.\n\nThe house was loud, crowded, and wonderfully chaotic.\n\nEverything seemed perfect.\n\nAfter spending hours in the kitchen, I finally brought the centerpiece of our Thanksgiving feast to the table.\n\nA beautifully roasted turkey with perfectly golden skin.\n\nEveryone admired it as I proudly placed the serving platter in front of them.\n\nI reached for the carving knife, ready to serve the first portion.\n\nSuddenly, my youngest daughter, Monica, tugged urgently at my sleeve.\n\n“Mommy, don't let anyone eat that!”\n\nHer small voice trembled.\n\nMonica had a vivid imagination and frequently pretended to rescue animals or protect people from imaginary dangers.\n\nNaturally, I assumed she was playing another game.\n\n“Sweetheart, let's finish dinner first. We can play afterward.”\n\nI smiled at her before turning back toward the turkey.\n\nBut what happened next caught everyone completely off guard.\n\nMonica grabbed the edge of the serving platter with both hands and tipped it forward.\n\nBefore I could stop her, the entire turkey slipped off the plate and landed on the dining room floor.\n\nA collective gasp filled the room.\n\nMy mother-in-law immediately stood up.\n\n“Monica! What on earth are you doing?”\n\nI stared at my daughter in disbelief.\n\n“Sweetheart, why would you do that?”\n\nMy father-in-law appeared furious.\n\n“Do you realize how much effort your mother put into preparing that dinner? You've ruined Thanksgiving!”\n\nMonica's eyes filled with tears.\n\nBut instead of apologizing or running away, she stood firmly beside the table.\n\nThen she shouted something that silenced every person in the room.\n\n“I SAVED YOU ALL!”\n\nNobody spoke.\n\nI suddenly forgot about the ruined turkey and the hours I had spent preparing it.\n\nSomething about my daughter's expression concerned me.\n\nMonica could occasionally be stubborn, but she had never deliberately destroyed anything like this before.\n\nAnd she didn't look mischievous.\n\nShe looked genuinely frightened.\n\nI immediately knelt beside her and gently took her little hands.\n\n“Monica, sweetheart, what do you mean?”\n\nHer lips trembled as she glanced around the dining room.\n\nEvery relative was watching us.\n\nI softened my voice.\n\n“It's okay, honey. Mommy's listening. Just tell me what happened.”\n\nShe looked directly into my eyes, struggling to explain what she had apparently witnessed.\n\nThen I asked the question that would change the entire atmosphere of our Thanksgiving gathering.\n\n“Monica, what exactly were you trying to save us from?”\n\nWhat my five-year-old daughter revealed next made everyone forget about the ruined dinner.\n\nAnd suddenly, nobody was angry with her anymore…\n\nTHE FULL STORY CONTINUES IN THE FIRST COMMENT 👇❤️",
+    "wp_media_id": 39067,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1800-pt.jpg"
+   },
+   "source_key": "post:100064230806326_1577135194437492",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-04 21:00": {
    "langs": {},
@@ -8256,6 +8362,14 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-30 15:00",
+   "status": "used"
+  },
+  "post:100064230806326_1577135194437492": {
+   "fingerprint": "0610c85084c91ef6152d",
+   "link": "https://www.facebook.com/share/1Z6UxaCKUV/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-04 18:00",
    "status": "used"
   },
   "post:100067526447776_1452930026967865": {
