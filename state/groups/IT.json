@@ -11766,12 +11766,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195614322740204_1196342760013603",
        "error": null,
        "last_attempt": "2026-12-03T15:52:13+04:00",
        "mode": "schedule",
        "photo_id": "122195614292740204",
        "post_id": "522563040946534_122195614322740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Alla vigilia di Natale mio marito mi disse che per me e nostra figlia non c'era posto a tavola, perché la sua ex era tornata con un bambino che lo chiamava \"papà",
@@ -11822,7 +11824,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1800-it.jpg"
    },
    "source_key": "post:61585117295331_122157978891170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
