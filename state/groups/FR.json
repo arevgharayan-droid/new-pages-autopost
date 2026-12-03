@@ -20,6 +20,7 @@
   "2eb8eaf390689e647d36": "2026-12-01T07:38:03+00:00",
   "3399bb5469a5bae55ff7": "2026-11-26T06:36:27+00:00",
   "33df1aad5769d4b7174c": "2026-11-30T10:59:18+00:00",
+  "376e03d3a2ba0ac0d4e1": "2026-12-03T21:01:59+00:00",
   "3aa9d22f50ed9f26ccbe": "2026-11-26T21:31:48+00:00",
   "3b8bd107706796309476": "2026-11-26T21:38:26+00:00",
   "3bb728fdb8209ddba91d": "2026-11-26T06:48:29+00:00",
@@ -14668,9 +14669,90 @@
    }
   },
   "2026-12-04 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon père m'a fait signer mon exclusion de la famille devant la caméra de ma sœur, sans savoir que je signais aussi leur renvoi de mon entreprise",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39085,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/928229065_1575679344583077_3934979187659288297_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=z4D9c1XT_HQQ7kNvwGTQb3b&_nc_oc=AdrZSjZnleYKeLbT9t8TnB1DLwgbJKdPj4yCk7M1p955VggxomrLle6cJROr2_Ms91Y&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=y1jj5yRdxinlBeSFrqEOrg&_nc_tpa=Q5bMBQI4PNO0NYJC6z66HYO9O0rqlry7JTUDZsxwORUo91Eopi7RMGY_d_76K7uVMm9_DflpVOt9_l97mw&oh=00_AQVkGDkLl-ncyH9kObTiWjO7PW34vlWXbkR7tJiBBbouuQ&oe=6B17C0AE",
+    "link": "https://www.facebook.com/share/1DN6nmSCsh/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "\"My Father Shoved Disownment Papers Across the Table and Ordered, \"\"Sign Now.\"\" Then He Declared, \"\"We’re Legally Erasing You — You’re Dead To This Family.\"\" My Sister Livestreamed My Humiliation as I Signed Without Hesitation, Smiled, and Walked Away. What They Didn't Realize Was That I'd Also Signed Documents Removing Them From My Company's Board, Ending Their $2.5 Million Annual Income. Three Days Later, When Their Accountant Called...\n\n### PART 1 — THE SIGNATURE THAT COST THEM EVERYTHING\n\n\"\"SIGN NOW,\"\" my father demanded, pushing the disownment documents across the dining room table. \"\"We're legally erasing you, Emily. From this moment forward, you're dead to this family.\"\"\n\nMy sister, Vanessa, held up her phone, livestreaming the entire confrontation for thousands of people to witness.\n\nBeside her, my mother casually drank champagne, behaving as though my removal from the family were an occasion worth celebrating.\n\n\"\"Come on, Emily,\"\" Vanessa giggled. \"\"Don't cry. Nobody wants to watch a thirty-five-year-old woman embarrass herself.\"\"\n\nI studied the three people I'd spent most of my adult years supporting and protecting.\n\nMy name is Emily Bennett.\n\nTwelve years earlier, I'd established Bennett Technologies in a tiny apartment, equipped with nothing more than a used laptop and seventy-three dollars in my bank account.\n\nSince then, the business had expanded into a corporation employing nine hundred people and bringing in hundreds of millions of dollars each year.\n\nBut my relatives had gradually invented their own version of how that success came about.\n\nAt charity functions, my father, Richard, frequently portrayed himself as the brilliant strategist responsible for building my company.\n\nMy mother, Patricia, insisted that her personal sacrifices were the reason the business existed.\n\nMeanwhile, Vanessa introduced herself as a technology heiress, despite having never worked a full day in her life.\n\nAll three held seats on the company's board.\n\nThrough director fees and consulting agreements, they collectively received $2.5 million every year.\n\nI'd authorized those benefits years earlier, naively hoping that providing them with financial stability would finally earn me their affection and respect.\n\nInstead, their expectations only grew.\n\nThree weeks before that dinner, my father had demanded that I hand over controlling ownership of Bennett Technologies to Vanessa.\n\n\"\"Your sister deserves something meaningful,\"\" he declared.\n\n\"\"She already receives seven hundred thousand dollars annually.\"\"\n\n\"\"That's pocket change compared to what you have!\"\"\n\nI refused.\n\nRichard immediately accused me of turning my back on the family.\n\nPatricia stopped responding to my phone calls, while Vanessa began publishing vague social media posts criticizing selfish people who supposedly forgot where they came from.\n\nAnd now they'd arranged what they apparently considered the perfect final punishment.\n\n\"\"You're signing away any claim to our estate,\"\" Dad announced. \"\"No inheritance. No family properties. Nothing.\"\"\n\nI nearly laughed at the absurdity.\n\nMost of what they considered their estate had been funded with my money.\n\n\"\"Understood,\"\" I said.\n\nI took the pen and signed the paperwork without stopping to examine it.\n\nThere was no reason to read it again.\n\nEarlier that morning, my attorney had already reviewed an identical draft after their lawyer sent it over.\n\nVanessa reacted dramatically for the people watching her livestream.\n\n\"\"She actually did it!\"\"\n\nMy father leaned back in his chair, looking thoroughly pleased with himself.\n\n\"\"Good. Maybe poverty will teach you some gratitude.\"\"\n\nI picked up my leather portfolio.\n\nInside were additional documents my corporate legal team had prepared.\n\nMy father had never laid eyes on them.\n\n\"\"Before I go,\"\" I said softly, \"\"thank you.\"\"\n\nMy mother looked puzzled.\n\n\"\"For what?\"\"\n\n\"\"For finally making the decision easy.\"\"\n\nKeeping the remaining papers beneath the table, I signed them, returned them to my portfolio, and got to my feet.\n\nVanessa trailed after me, continuing to film.\n\n\"\"Any last words for the family?\"\"\n\nI looked straight into her phone's camera and smiled.\n\n\"\"Enjoy the next three days.\"\"\n\nThen I walked out of the house.\n\nNone of them had the slightest idea what those additional signatures meant.\n\n**To be continued in C0mments 👇**\"",
+    "wp_media_id": 39084,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-2100-fr.jpg"
+   },
+   "source_key": "post:100064230806326_1575679371249741",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-05 00:00": {
    "langs": {},
@@ -14991,6 +15073,14 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-11-25 21:00",
+   "status": "used"
+  },
+  "post:100064230806326_1575679371249741": {
+   "fingerprint": "b6767c84342d957b54d8",
+   "link": "https://www.facebook.com/share/1DN6nmSCsh/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-04 21:00",
    "status": "used"
   },
   "post:100064230806326_1577361701081508": {
