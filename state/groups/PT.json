@@ -7132,7 +7132,10 @@
      "generated": true,
      "pages": {},
      "title": "Zehn Tage nach der Geburt brach ich im Kinderzimmer zusammen, während mein Mann in Aspen seinen Geburtstag feierte",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39034,
+     "wp_status": "publish"
     },
     "EN": {
      "pages": {},
@@ -7144,7 +7147,10 @@
      "generated": true,
      "pages": {},
      "title": "Me desplomé en el cuarto de mi bebé de diez días mientras mi esposo brindaba en un resort de lujo: lo que encontró al volver lo dejó helado",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39036,
+     "wp_status": "publish"
     },
     "FR": {
      "pages": {},
@@ -7175,7 +7181,10 @@
      "generated": true,
      "pages": {},
      "title": "Ela desabou no quarto do bebê 10 dias após o parto enquanto o marido brindava no resort — três dias depois, ele voltou e encontrou o berço vazio",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39035,
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -7194,6 +7203,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-03T22:35:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939673338_1735369871315038_3251453442048182896_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FgN_Bq8DG7cQ7kNvwGjnHwn&_nc_oc=Adp044_cSPBDFSYtnReP7WSSGAROkXFAv5AMQ8-QtzjWLsepxyTNDxQ-dboaX8hmvAY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=of1Mlj4uDu_YBxrcBGYuyQ&_nc_tpa=Q5bMBQJzJ7yhK8yUmvhRiTl3Psq7WMG7o7g1CIR_xTNJSL2autJLPsusgD0E6gLxyMzp5LSvbQCqwdtEKw&oh=00_AQXZHqw0gi2sywVdeeSUv1blmP-AUDz7hit7WdO4hn197A&oe=6B1796F6",
@@ -7205,7 +7215,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-2235-pt.jpg"
    },
    "source_key": "post:100045261260562_1735380057980686",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -7418,7 +7428,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
