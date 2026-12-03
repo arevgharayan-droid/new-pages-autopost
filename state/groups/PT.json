@@ -16,6 +16,7 @@
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
+  "2ccb62a69a947104772c": "2026-12-03T20:41:56+00:00",
   "2d2ad77fd7b7c4c5878f": "2026-12-02T20:29:42+00:00",
   "2e9e5d87e99dd750a54e": "2026-12-03T08:00:38+00:00",
   "32ea9113363b3c5ea976": "2026-11-27T23:32:28+00:00",
@@ -38,6 +39,7 @@
   "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
+  "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
@@ -92,8 +94,10 @@
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
+  "ea4fc0d176bb210ef1c2": "2026-12-03T20:41:56+00:00",
   "ec2dbc81831b6d8e8880": "2026-11-27T23:21:01+00:00",
   "ed7f7d5e0d070dc711e8": "2026-12-03T11:33:57+00:00",
+  "eded264651c7c687d351": "2026-12-03T20:41:56+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00",
   "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00"
  },
@@ -7426,7 +7430,87 @@
    "status": "cancelled"
   },
   "2026-12-04 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Ex-Freund war der Frauenarzt, der mich untersuchte – als ich ihm sagte, dass ich schwanger bin, fiel ihm das Stethoskop aus der Hand",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi exnovio era el ginecólogo que me atendió… y cuando le dije que estaba embarazada, se le cayó el estetoscopio",
+     "warnings": [
+      "длина текста FB 1026 слов (исходник 1220, цель ±10%)"
+     ]
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn ex bleek de gynaecoloog die mij onderzocht, en toen ik zei dat ik zwanger was, liet hij zijn stethoscoop vallen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39049,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu ex-namorado era o ginecologista da minha consulta… e, quando contei que talvez estivesse grávida, o estetoscópio caiu das mãos dele",
+     "warnings": [
+      "длина текста FB 1013 слов (исходник 1220, цель ±10%)"
+     ]
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/929518962_1468522738741927_971394406914585033_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=07vJjNjMa1YQ7kNvwFtKCMS&_nc_oc=Adr9wWq_ttfAkEIafEerKIilzBTfdm1DEZbu_uwDZOsJA-BcxKI222__VWQRLQbEKhw&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=m-Ne3avZFzH0541bdWrccA&_nc_tpa=Q5bMBQKse1NVUfBWo_Vvf-JYzQNxToXX4HCH8nmXdmYt-xjn1dsBVAEyRgUrkKwYfeYbnIHAYOo7Fi26Qw&oh=00_AQVhMD40EYEvLv2kW4bsoa8gtUIqFGJQypJkRbhLTLuFRw&oe=6B17983D",

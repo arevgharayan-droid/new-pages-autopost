@@ -29,6 +29,7 @@
   "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
   "8e327bdae57d5432c25f": "2026-12-03T11:47:08+00:00",
+  "92b4f3f4e74caf16826a": "2026-12-03T20:41:55+00:00",
   "9398714e501f58e8385f": "2026-12-01T07:36:52+00:00",
   "9b7c32073bf9a5f1758d": "2026-12-01T07:31:33+00:00",
   "a1d3380c7d9769b0a98e": "2026-11-23T22:31:37+00:00",
@@ -12465,7 +12466,72 @@
    }
   },
   "2026-12-04 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito ha bruciato il mio unico vestito per impedirmi di andare al suo gala, ma quella sera ha scoperto chi ero davvero",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39050,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-04T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/935881427_1469262825334585_6560438557052010751_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-db1WguiSgsQ7kNvwFBxTPY&_nc_oc=Adr2EZ4-T0EV1E1lbRb5C_GC0ld1cdWLveXeK4kNJg1xI2FU1Ny1CCZK6chJktKRaaY&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=-y-vsofr5pl0a8CpLXAn-Q&_nc_tpa=Q5bMBQIEOYD7xE8n1bOV916km_DGFA2RKuoKrcrKLNEa8XBMQMUHgoHJdJXW4TvDlUddZYeFtbl3bb1wag&oh=00_AQXyGb3sJhYUHcTWZLf0g_QAEsI2ukOlj2r5k4eBc95erw&oe=6B179582",
@@ -12477,7 +12543,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1200-it.jpg"
    },
    "source_key": "post:100067526447776_1469310418663159",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12903,7 +12969,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-04 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1470639315196936": {
    "fingerprint": "bc2084e952a17ce710ce",
