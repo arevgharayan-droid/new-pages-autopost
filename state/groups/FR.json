@@ -13132,12 +13132,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134618485478092_1834697140779044",
        "error": null,
        "last_attempt": "2026-12-03T15:48:46+04:00",
        "mode": "schedule",
        "photo_id": "122134618455478092",
        "post_id": "1359229170603183_122134618485478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il a exigé un test ADN en voyant la tache de naissance de notre bébé, mais ce que j'avais glissé dans l'enveloppe lui a fait perdre ses couleurs",
@@ -13194,7 +13196,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1800-fr.jpg"
    },
    "source_key": "post:61585117295331_122157977103170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
