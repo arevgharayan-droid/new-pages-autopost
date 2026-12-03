@@ -43,8 +43,11 @@ STOPWORDS = {
     "UK": ("і що та це як від був була була вона він але їх її щоб коли дуже тому після ми ви вони його "
            "мене мені все теж вже ще тут свою своє її було".split()),
     # испанский — без слов, общих с португальским и итальянским
+    # 03.12: самые частые испанские слова (de, en, la, que, con, una) есть в списках NL/FR/IT,
+    # поэтому короткий испанский текст иногда принимался за NL или IT — добавлены частые слова только испанского
     "ES": ("el los las y del pero muy porque cuando fue sus había hasta también yo él ella tenía estaba "
-           "después siempre nunca algo qué cómo nada".split()),
+           "después siempre nunca algo qué cómo nada su es al más ya eso esto dijo hija hijo donde "
+           "mientras sin entonces ahora años les mis usted señora".split()),
     "RO": ("și în nu cu pe este fost care că mai lui ei dar foarte pentru acum când după avea sunt "
            "această acest însă doar ea și-a".split()),
     "AR": ("في من على إلى أن هذا هذه كان كانت لم لا ما مع عن هو هي التي الذي قد كل بعد عندما ثم لكن".split()),

@@ -129,6 +129,10 @@ class TextTests(unittest.TestCase):
     def test_detect(self):
         self.assertEqual(detect_language("Lei non sapeva che quel giorno le avrebbe cambiato la vita"), "IT")
         self.assertEqual(detect_language("Ze wist niet dat die dag haar leven zou veranderen"), "NL")
+        # 03.12: испанский текст из частых общих слов (de, en, la, que, con, una) принимался за NL/IT
+        es = ("Mi hija dijo que su padre se fue de la casa en una noche de invierno, sin decir nada, "
+              "y ahora, después de tantos años, volvió con una carta en la mano.")
+        self.assertEqual(detect_language(es), "ES")
 
 
 class TokenTests(unittest.TestCase):
