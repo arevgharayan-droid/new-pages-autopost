@@ -11525,7 +11525,15 @@
   "2026-12-03 18:00": {
    "langs": {},
    "slot_iso": "2026-12-03T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/925453709_122157978867170576_8823377838468440641_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5oT8L_upoxYQ7kNvwGDLR0L&_nc_oc=Adpx_YEpy5i2NAgFUzjrU9vW8ryPQCEztkh5azaeuHP6Ofr-e4SzGtWu_p91oiAFS6M&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8JhV6BT4gQ97sxP4kFckvg&_nc_tpa=Q5bMBQJz1C3h0DFL1LhFMkcBk47Hqcg9r4lq866tg0OwnGxNIB6GG5VRjS6HkAitwHULVYKwzEEP5qPu0w&oh=00_AQUP6nBi9McuMnzKYPEFVmvRjC6Y7AXGNvX586CXqM_jgQ&oe=6B171121",
+    "link": "https://www.facebook.com/share/18thEBwpZA/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "On Christmas Eve, My Husband Told Me There Was No Room For Me And Our 3-Year-Old Daughter At His Family’s Table—Because His Ex Had Returned With A Little Boy Who Called Him “Daddy.”\nI Quietly Packed Our Suitcases, Left My Wedding Ring Behind, And Canceled 13 Automatic Payments.\nThree Days Later, His Entire Family Was Begging Me To Come Back—But They Had No Idea What I Was About To Reveal...\n\nIn structural engineering, there is a concept known as progressive collapse: when a single load-bearing element fails, the entire edifice crumbles catastrophically. For four years, I was that invisible load-bearing pillar for the Sterling dynasty.\nOn Christmas Eve, I was kneeling in our Park Avenue foyer, fastening the bone buttons of three-year-old Hazel’s ruby-red coat. For weeks, I had poured my soul into coordinating the family gala in Greenwich—meticulously drafting a twenty-four-seat dining chart, ordering sugar-free tortes for my mother-in-law, and curating specialized menus.\nHazel looked up with wide, innocent eyes: \"Is Grandma’s tree big, Mommy? Are there fairy lights?\"\n\"Hundreds of them, my love.\"\nRight then, my phone chimed on the marble console. It was my husband, Pierce.\nI tucked the phone between my shoulder and ear: \"Pierce? We’re just heading to the car—\"\n\"Don't get in the car, Claire,\" his voice cut through, smooth and detached amidst the background chime of crystal glasses and Sterling laughter. \"Brooke just arrived from London with her son. The entire clan is already here.\"\nMy chest tightened: \"The table seats twenty-four, Pierce. I designed the seating chart myself.\"\n\"And that’s the issue,\" he continued casually. \"Between Brooke, the boy, and Warren’s in-laws, the main table is at capacity. There simply isn’t room for you and Hazel. Besides, the child would just overstimulate Grandma. You two stay in the city tonight. Cook something cozy. I’ll have the maid wrap up some prime rib leftovers and bring them to town tomorrow.\"\nBefore I could draw breath, a little boy's piping voice rang out near his microphone:\n“Daddy! Daddy, pick me up to see the soldier on the tree!”\nMy skeleton turned to lead. I waited for Pierce to correct him. Instead, his tone softened with a doting warmth I hadn't heard directed at our home in months:\n\"Careful with the glass, little guy. I’ve got you.\"\nReturning to the line, his voice snapped back to crisp impatience: \"Don't make this difficult, Claire. Just say alright so I can get back inside.\"\n\"Alright,\" I whispered through gravel.\nThe line clicked dead. Hazel tugged at my sleeve, her lip trembling: \"Mommy? Is Daddy coming? No reindeer?\"\nI didn't scream. I slowly unbuttoned her red coat, brushing away the single tear I permitted myself to shed:\n\"No, sweetheart. Something much better. We are going to find the ocean.\"\nAs Facebook doesn't allow us to write more, you can read more under the comment section. If you don't see the link, you can adjust the Most Relevant Comments Option to All Comments"
+   },
+   "source_key": "post:61585117295331_122157978891170576",
+   "status": "preparing"
   },
   "2026-12-03 21:00": {
    "langs": {},
@@ -11637,6 +11645,10 @@
   "link:5751ce19c15054a850e3": {
    "link": "https://www.facebook.com/share/19aMPk9Pcu/",
    "resolved": "https://www.facebook.com/100045261260562/posts/1734029641449061/?rdid=aCBepPqpDDi0HuzG&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19aMPk9Pcu%2F"
+  },
+  "link:5b9956d5bf49e2b57acc": {
+   "link": "https://www.facebook.com/share/18thEBwpZA/",
+   "resolved": "https://www.facebook.com/61585117295331/posts/122157978891170576/?rdid=93G3HSDn2y7daVNZ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18thEBwpZA%2F"
   },
   "link:5d541afd4cc9035ba30d": {
    "link": "https://www.facebook.com/share/1BRbHsTCJk/",
@@ -12093,6 +12105,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-02 16:48",
    "status": "used"
+  },
+  "post:61585117295331_122157978891170576": {
+   "fingerprint": "49114d06818346ed3bce",
+   "link": "https://www.facebook.com/share/18thEBwpZA/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-03 18:00",
+   "status": "reserved"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
