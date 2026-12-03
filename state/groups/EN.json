@@ -13950,6 +13950,11 @@
    "slot": "2026-11-25 19:30",
    "status": "used"
   },
+  "post:100044802900629_1691300515706696": {
+   "error": "не удалось прочитать пост: 100044802900629_1691300515706696: нет текста или фото | 1691300515706696: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher | 1691300515706696: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher",
+   "link": "https://www.facebook.com/share/1ABdaQkvUh/",
+   "status": "failed"
+  },
   "post:100045261260562_1732817848236907": {
    "fingerprint": "258eef4ae3ecb121b000",
    "link": "https://www.facebook.com/share/18k1VcjhYs/",
