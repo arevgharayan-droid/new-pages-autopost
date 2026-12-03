@@ -6524,7 +6524,10 @@
      "generated": true,
      "pages": {},
      "title": "Sechs Jahre nach Jeremiahs Verschwinden lag seine Jacke gefaltet auf der Gedenkbank – in der Tasche steckte ein Zettel, der alles veränderte",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39004,
+     "wp_status": "publish"
     },
     "EN": {
      "pages": {},
@@ -6536,7 +6539,10 @@
      "generated": true,
      "pages": {},
      "title": "Seis años después de que mi hijo desapareciera, encontré su chaqueta doblada en su banco conmemorativo, con una nota en el bolsillo que me dejó sin fuerzas",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39006,
+     "wp_status": "publish"
     },
     "FR": {
      "pages": {},
@@ -6552,7 +6558,10 @@
      "generated": true,
      "pages": {},
      "title": "Zes jaar na de verdwijning van onze zoon lag zijn jas netjes opgevouwen op zijn gedenkbankje, en het briefje in de zak deed me bijna bezwijken",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39002,
+     "wp_status": "publish"
     },
     "PL": {
      "pages": {},
@@ -6564,7 +6573,10 @@
      "generated": true,
      "pages": {},
      "title": "Seis anos após o desaparecimento do filho, ela encontrou a jaqueta dele dobrada no banco do parque, e o bilhete no bolso a fez fraquejar",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39005,
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -6583,6 +6595,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-03T15:33:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939604542_1735115554673803_4354312096102282973_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CU3iOfzZf9YQ7kNvwF-VbKj&_nc_oc=Adokv6wqzdt4HSwqvNIpcrUd7poO7q7zTeh6JCX821SlACM2A6gzQSz6lFA0jWC_N9w&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_0t_ERFKkftswVlACQ92sA&_nc_tpa=Q5bMBQIXqIfFmrvLyX5HkX50fAyKRwGwK2lU0jKGeD3i_bRP4L0k2gDbFMO2eIE2au0bmnWKI1XTBMyXfA&oh=00_AQXJtT3oUPuauyXp6GLE0ap7JDTkOZK8weQu9neGRR8UEg&oe=6B172831",
@@ -6594,7 +6607,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1533-pt.jpg"
    },
    "source_key": "post:100045261260562_1735115734673785",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -6791,7 +6804,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-03 15:33",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",

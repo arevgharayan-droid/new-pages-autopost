@@ -30,6 +30,7 @@
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
   "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
   "57d223b1c83684235f0d": "2026-11-24T19:15:45+00:00",
+  "69f4afa508502e9eb37f": "2026-12-03T11:34:06+00:00",
   "70febd60d5f0dcb2c14c": "2026-12-02T20:18:34+00:00",
   "7c844712d46011082463": "2026-11-26T06:45:45+00:00",
   "8018da255f19a4840354": "2026-11-25T11:40:40+00:00",
@@ -12583,7 +12584,68 @@
   },
   "2026-12-03 15:33": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je lui ai donné 150 dollars et mon sandwich sous l'arbre de ma femme disparue. Un an plus tard, elle m'a dit : « Promets-moi de ne pas te fâcher",
+     "warnings": []
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-03T15:33:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939721544_1734770328041659_5674644952449106141_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oUkxSA01fg8Q7kNvwEfiTo0&_nc_oc=Adrrc-NJ-l0usxI8PMeA4YlYzwvlFS8r8TpeeMYFo7lXz9UDhwQJ8yxbN8F3aFERehg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=T5b2ur-6SFjWy8bUGhR_qA&_nc_tpa=Q5bMBQLBU1Zv-zMxTggxBkh6us2iPl2v1I0CE1uDuHd1TR4Fd-eZUkNdxy_S_Fj2swJLgzhQMEm2oOPJPg&oh=00_AQVKy6_Va8JPrE-0o7Kf4NkblhsFTUHLl7ioSGsbk-VxoQ&oe=6B173DC4",
