@@ -12776,12 +12776,14 @@
       },
       "1327992080386870": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130880161402315_1743607790606094",
        "error": null,
        "last_attempt": "2026-12-03T15:40:10+04:00",
        "mode": "immediate",
        "photo_id": "122130880125402315",
        "post_id": "1327992080386870_122130880161402315",
-       "status": "published"
+       "status": "done"
       },
       "1330594363471272": {
        "attempts": 1,
