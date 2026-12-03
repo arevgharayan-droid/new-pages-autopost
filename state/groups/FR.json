@@ -12421,6 +12421,12 @@
        "post_id": "1306882635848098_122132631657496699",
        "status": "published"
       },
+      "1327992080386870": {
+       "attempts": 1,
+       "last_attempt": "2026-12-03T12:05:33+04:00",
+       "mode": "immediate",
+       "status": "sending"
+      },
       "1330594363471272": {
        "attempts": 1,
        "error": null,
