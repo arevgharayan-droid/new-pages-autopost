@@ -14045,7 +14045,10 @@
      "title": "Au dîner d'État, mon fiancé m'a ordonné de me taire, mais quand j'ai tendu mon laissez-passer doré, le chef de cabinet de la Maison-Blanche a ignoré sa main pour s'incliner devant moi",
      "warnings": [
       "длина текста FB 1286 слов (исходник 1110, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39100,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -14080,6 +14083,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-04T03:11:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/927854869_1155091727445900_8975165789261808035_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=K6lNTRW4SvgQ7kNvwHNxoU7&_nc_oc=AdqoOIIYa6zSCJCIxOFStVuxXFnaMn3PBRWB6_EA6TgtAPck660ZcGee5NOxz6sWe5g&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2gLii8aAuVO80sMJevJxvg&_nc_tpa=Q5bMBQJIY_PmCjUicrSjVdP1PhGjlWUich_UCnI9ksRQ2QVi2HXBILzinWgVbXRKc54c6gAGId6V7dmr2w&oh=00_AQX9mpJ4rbIi4BywRmztKFmwtlwXFsBDwVeE_H3KFsLkkQ&oe=6B17D08C",
@@ -14091,7 +14095,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0311-fr.jpg"
    },
    "source_key": "post:100088352495897_1155091844112555",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15883,7 +15887,7 @@
    "origin": "manual",
    "page_id": "100088352495897",
    "slot": "2026-12-04 03:11",
-   "status": "reserved"
+   "status": "used"
   },
   "post:1035164619687310_122141002586737943": {
    "fingerprint": "a1d3380c7d9769b0a98e",
