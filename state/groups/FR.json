@@ -43,6 +43,7 @@
   "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
   "9b1df66560b8b791db40": "2026-11-23T22:31:50+00:00",
   "a4bfc56428eb21fd4bfd": "2026-11-26T06:45:45+00:00",
+  "a4d6da9b527f2e1e9812": "2026-12-03T11:47:15+00:00",
   "a811d961bc5a33bda5f4": "2026-11-26T06:39:33+00:00",
   "a886046a118d27ee18d9": "2026-11-23T22:26:29+00:00",
   "aa238e002bc36e03900f": "2026-12-01T07:19:20+00:00",
@@ -12893,7 +12894,74 @@
    }
   },
   "2026-12-03 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il a exigé un test ADN en voyant la tache de naissance de notre bébé, mais ce que j'avais glissé dans l'enveloppe lui a fait perdre ses couleurs",
+     "warnings": [
+      "длина статьи 985 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 39018,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-03T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/925453711_122157977079170576_7454477512127806515_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sl4KXVCHU3gQ7kNvwGW2Wuy&_nc_oc=AdpTj1RMV3Nga5ulpFbpSUWU1ZdG-60ubruzD6dcbfFkzwKiOvTOmb8HwXLbGI5HvPE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VsRMnwlZuk2UxsXOShaOmA&_nc_tpa=Q5bMBQIOE3srKLuLMXox8n3yzszG4RUN3WXw9OmZAHrDjwaAmNsmF0RTZsac3I0Vwq3JhPlWA1mp1aMg3A&oh=00_AQXvRuyk5D1dBJhgOz7lSg9wleJOTXl6iUhZWF7z6x0zsQ&oe=6B1721C4",
@@ -12905,7 +12973,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261203-1800-fr.jpg"
    },
    "source_key": "post:61585117295331_122157977103170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -13502,7 +13570,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-03 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
