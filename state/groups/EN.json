@@ -14203,7 +14203,7 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
-     "gen_attempts": 1,
+     "gen_attempts": 2,
      "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
      "pages": {}
     },
