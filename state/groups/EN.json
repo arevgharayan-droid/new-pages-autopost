@@ -14345,6 +14345,85 @@
     "url": "https://1tari.ru",
     "wp_auth": "make_connector"
    }
+  },
+  "2026-12-05 21:00": {
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "gen_attempts": 1,
+     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
+     "pages": {}
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "slot_iso": "2026-12-05T21:00:00+04:00",
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/907914658_122236344788328214_7885057853157795400_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=FsZc-HKRc28Q7kNvwEnHiIx&_nc_oc=AdpOJYn1h6veBHCCEF9KjxkkCdNdlrUwFHrinbi__tTB2UMznJDbnlflydHg4BvGlcg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WSASpB1HaQm2WtJFHXBaeA&_nc_tpa=Q5bMBQLo_fVpVymmQTqT1_stOAP4ob_I5kMuQj0e3DrREH2ocx5CVXVkhoGZ3BDaRZ82LjyZjWqRVZ24yg&oh=00_AQWzVmuelPIObIl6RjEqCJeTOAKNdQxWMPa2GEXfI8Ga0w&oe=6B18BD76",
+    "link": "https://www.facebook.com/share/19zNRtxGhN/",
+    "origin": "manual",
+    "page_id": "61559846438723",
+    "text": "Five Years After Our Divorce, I Unexpectedly Found Myself Sitting Beside My Ex-Husband In First Class. He Looked At My Simple Clothes And Ordinary Handbag, Then Started Asking Whether I Was Still Renting And Why I Hadn't Remarried. I Let Him Believe Whatever He Wanted. But When We Landed In Charlotte, Three Little Girls Ran Toward Me Shouting, \"Mommy!\" My Ex-Husband Suddenly Went Silent.\nA familiar voice said, “Well, I’ll be damned.”\nMy stomach tightened.\nI looked up.\nNathan Caldwell stood in the aisle, holding a leather briefcase.\nHe was wearing a beautifully tailored charcoal suit, a pale blue shirt, and the sort of expensive watch he’d always liked.\nHis dark hair had more gray around the temples, and there were new lines beside his eyes.\nBut I would have recognized that expression anywhere.\nThe slightly raised eyebrow.\nThe confident half-smile.\nThe look of a man who believed he was always the most interesting person in the room.\n“Evelyn?”\nI closed my book.\n“Hello, Nathan.”\nHe stared at me.\n“Five years, and that’s all I get?”\n“What would you prefer?”\nHe laughed.\n“I don’t know. Maybe a little excitement.”\n“Well, I certainly wasn’t expecting to see you.”\nHe glanced at his boarding pass.\nThen at the empty seat beside me.\n“You’ve got to be kidding.”\nApparently, he was sitting next to me.\nOf all the flights leaving Boston that morning, of all the seats on that airplane, my former husband had been assigned the one beside mine.\nNathan put his briefcase in the overhead compartment and sat down.\nFor a moment, neither of us spoke.\nI looked toward the window.\nHe adjusted his cuffs.\nI remembered that habit.\nNathan had always fussed with his clothing when he was uncomfortable.\nI remembered other things, too.\nThe way he tapped two fingers against a table when he was impatient.\nThe way his left eyebrow lifted when he thought someone wasn’t telling him the whole truth.\nThe way he loosened his tie after a difficult business meeting.\nOnce, I had known those small details better than anyone.\nNow they belonged to a man who felt both familiar and strangely distant.\nThe flight attendant welcomed the remaining passengers aboard.\nI reopened my book.\nNathan lasted perhaps three minutes.\n“So,” he said, “how have you been?”\n“Very well, thank you.”\nHe waited.\nI turned a page.\n“That’s it?”\nI looked at him.\n“Would you like the long version?”\nHe smiled.\n“You always did have a sharp tongue.”\n“And you always did ask questions you didn’t really want answered.”\nHe chuckled.\n“Some things never change.”...\nComment \"YES\" now and don't forget to LIKE — PART 2 + FULL ENDING is unbelievable! 😱👇",
+    "wp_media_id": 39138,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2100-en.jpg"
+   },
+   "source_key": "post:61559846438723_122236666388328214",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -14878,6 +14957,14 @@
    "page_id": "100092390714530",
    "slot": "2026-11-24 12:00",
    "status": "used"
+  },
+  "post:61559846438723_122236666388328214": {
+   "fingerprint": "9ecf6abeaa4bd11dde8a",
+   "link": "https://www.facebook.com/share/19zNRtxGhN/",
+   "origin": "manual",
+   "page_id": "61559846438723",
+   "slot": "2026-12-05 21:00",
+   "status": "reserved"
   },
   "post:61559846438723_122236833146328214": {
    "fingerprint": "e4e056e856c3004b966f",
