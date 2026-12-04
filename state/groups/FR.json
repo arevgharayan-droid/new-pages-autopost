@@ -14806,12 +14806,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134725771478092_2328645234584422",
        "error": null,
        "last_attempt": "2026-12-04T00:49:59+04:00",
        "mode": "schedule",
        "photo_id": "122134725741478092",
        "post_id": "1359229170603183_122134725771478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon ex était le gynécologue qui m'a examinée… et quand je lui ai annoncé que j'étais enceinte, son stéthoscope lui a échappé des mains",
@@ -14868,7 +14870,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1468963612031173",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
