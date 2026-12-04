@@ -13159,12 +13159,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195647610740204_1548963757059212",
        "error": null,
        "last_attempt": "2026-12-04T00:47:51+04:00",
        "mode": "schedule",
        "photo_id": "122195647580740204",
        "post_id": "522563040946534_122195647610740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio marito ha bruciato il mio unico vestito per impedirmi di andare al suo gala, ma quella sera ha scoperto chi ero davvero",
@@ -13215,7 +13217,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1200-it.jpg"
    },
    "source_key": "post:100067526447776_1469310418663159",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
