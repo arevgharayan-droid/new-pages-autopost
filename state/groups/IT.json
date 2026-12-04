@@ -1490,7 +1490,7 @@
   "522563040946534_122195646116740204": "2026-12-03T20:33:03+00:00",
   "522563040946534_122195647610740204": "2026-12-04T08:40:29+00:00",
   "522563040946534_122195648282740204": "2026-12-04T17:10:12+00:00",
-  "522563040946534_122195648768740204": "2026-12-03T21:01:05+00:00",
+  "522563040946534_122195648768740204": "2026-12-04T17:17:45+00:00",
   "522563040946534_122195649158740204": "2026-12-03T21:06:01+00:00",
   "522563040946534_122195650232740204": "2026-12-03T21:21:30+00:00",
   "522563040946534_122195654702740204": "2026-12-03T23:14:16+00:00"
@@ -13698,21 +13698,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124479127497242_4135688716734805",
        "error": null,
        "last_attempt": "2026-12-04T00:58:33+04:00",
        "mode": "schedule",
        "photo_id": "122124479091497242",
        "post_id": "1429453570242845_122124479127497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195648768740204_1854416375704129",
        "error": null,
        "last_attempt": "2026-12-04T01:01:02+04:00",
        "mode": "schedule",
        "photo_id": "122195648738740204",
        "post_id": "522563040946534_122195648768740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mio marito miliardario mi ha chiesto il divorzio credendomi solo una casalinga: sua madre mi ha offerto 4 milioni per sparire, ma quella sera in TV il suo mondo è crollato",
@@ -13763,7 +13767,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1800-it.jpg"
    },
    "source_key": "post:100064230806326_1579962700821408",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
