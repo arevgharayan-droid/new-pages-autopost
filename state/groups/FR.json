@@ -15083,12 +15083,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134727025478092_1686399346610305",
        "error": null,
        "last_attempt": "2026-12-04T00:56:52+04:00",
        "mode": "schedule",
        "photo_id": "122134726995478092",
        "post_id": "1359229170603183_122134727025478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Rentrée plus tôt que prévu, j'ai surpris ma belle-mère en train de servir un dîner aux chandelles à mon mari et sa maîtresse : « Jalouse ? » m'a-t-elle lancé, et c'est là que tout a basculé",
@@ -15145,7 +15147,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1800-fr.jpg"
    },
    "source_key": "post:100064230806326_1577361701081508",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
