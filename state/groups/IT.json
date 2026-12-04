@@ -1489,7 +1489,7 @@
   "522563040946534_122195639654740204": "2026-12-03T18:39:22+00:00",
   "522563040946534_122195646116740204": "2026-12-03T20:33:03+00:00",
   "522563040946534_122195647610740204": "2026-12-04T08:40:29+00:00",
-  "522563040946534_122195648282740204": "2026-12-03T20:54:38+00:00",
+  "522563040946534_122195648282740204": "2026-12-04T17:10:12+00:00",
   "522563040946534_122195648768740204": "2026-12-03T21:01:05+00:00",
   "522563040946534_122195649158740204": "2026-12-03T21:06:01+00:00",
   "522563040946534_122195650232740204": "2026-12-03T21:21:30+00:00",
@@ -13423,21 +13423,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122124478035497242_4739414466383362",
        "error": null,
        "last_attempt": "2026-12-04T00:52:17+04:00",
        "mode": "schedule",
        "photo_id": "122124477999497242",
        "post_id": "1429453570242845_122124478035497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195648282740204_957647890617728",
        "error": null,
        "last_attempt": "2026-12-04T00:54:35+04:00",
        "mode": "schedule",
        "photo_id": "122195648252740204",
        "post_id": "522563040946534_122195648282740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "La vigilia di Natale il preside mi ha chiamata: «Suo figlio è l'unico ancora qui». Quando l'ho trovato, mi ha fatto una domanda che mi ha gelato il sangue",
@@ -13488,7 +13492,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1500-it.jpg"
    },
    "source_key": "post:100067526447776_1469187845342083",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
