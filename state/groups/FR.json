@@ -14078,6 +14078,7 @@
      "pages": {
       "1005151039357476": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-04T03:12:36+04:00",
        "mode": "immediate",
@@ -14236,6 +14237,7 @@
      ],
      "wp_error": null,
      "wp_id": 39100,
+     "wp_live": true,
      "wp_status": "publish"
     },
     "IT": {
