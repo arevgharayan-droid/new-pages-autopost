@@ -15360,12 +15360,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134728045478092_1023480164145360",
        "error": null,
        "last_attempt": "2026-12-04T01:03:06+04:00",
        "mode": "schedule",
        "photo_id": "122134728015478092",
        "post_id": "1359229170603183_122134728045478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon père m'a fait signer mon exclusion de la famille devant la caméra de ma sœur, sans savoir que je signais aussi leur renvoi de mon entreprise",
@@ -15420,7 +15422,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-2100-fr.jpg"
    },
    "source_key": "post:100064230806326_1575679371249741",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
