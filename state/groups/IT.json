@@ -12884,12 +12884,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195654702740204_1487353196936859",
        "error": null,
        "last_attempt": "2026-12-04T03:14:14+04:00",
        "mode": "immediate",
        "photo_id": "122195654678740204",
        "post_id": "522563040946534_122195654702740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "A 15 anni i miei genitori si trasferirono in Texas senza di me, lasciandomi 100 dollari e un biglietto. 17 anni dopo, mio fratello mi ha cercata online e in un giorno ho ricevuto 120 chiamate perse",
@@ -12940,7 +12942,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0311-it.jpg"
    },
    "source_key": "post:100088352495897_1156344100653996",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
