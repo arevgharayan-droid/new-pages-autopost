@@ -14389,7 +14389,65 @@
    }
   },
   "2026-12-05 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "gen_attempts": 1,
+     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
+     "pages": {}
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-05T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/913175536_122237022350328214_2767610566688623525_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=08ZWYPaW_i8Q7kNvwGbXYgS&_nc_oc=Adqt65ENLwbEUhuwq0WLp3zcgzqMvLi3zUcskqt_z1WqZDLJbE7FMsIzM1WyTdYVQpI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7ZCltIclJps5UoPE0ayRKQ&_nc_tpa=Q5bMBQK-JyUyPVYkXM9rQBAg0sHgEQ4lErEVPVRWYeGS07BsJeyGaeXkoVRhVwSBeohRGhYDiT0Y6laDCw&oh=00_AQW8WjTKN3-Ul23Nte-Oe0oUMwlFwERwlaR9J4apbDYCeg&oe=6B18CBBC",
