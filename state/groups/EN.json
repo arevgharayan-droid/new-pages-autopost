@@ -13532,12 +13532,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128299729419554_1782766132827784",
        "error": null,
        "last_attempt": "2026-12-04T00:52:39+04:00",
        "mode": "schedule",
        "photo_id": "122128299693419554",
        "post_id": "1332465683280302_122128299729419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My Billionaire Husband Divorced Me for Being \"Just a Housewife,\" His Mother Offered Me $4 Million to Vanish, and I Signed Without a Word, Until That Night's Live Broadcast",
@@ -13602,7 +13604,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-1800-en.jpg"
    },
    "source_key": "post:100064230806326_1579962700821408",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
