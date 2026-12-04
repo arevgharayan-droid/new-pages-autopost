@@ -14079,156 +14079,189 @@
       "1005151039357476": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122117298428633559_1683717183534389",
        "error": null,
        "last_attempt": "2026-12-04T03:12:36+04:00",
        "mode": "immediate",
        "photo_id": "122117298404633559",
        "post_id": "1005151039357476_122117298428633559",
-       "status": "published"
+       "status": "done"
       },
       "1056540504214867": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122115777302358526_2448314162662981",
        "error": null,
        "last_attempt": "2026-12-04T03:11:59+04:00",
        "mode": "immediate",
        "photo_id": "122115777278358526",
        "post_id": "1056540504214867_122115777302358526",
-       "status": "published"
+       "status": "done"
       },
       "1123353334205600": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122151900105386335_1703221701469647",
        "error": null,
        "last_attempt": "2026-12-04T03:12:46+04:00",
        "mode": "immediate",
        "photo_id": "122151900081386335",
        "post_id": "1123353334205600_122151900105386335",
-       "status": "published"
+       "status": "done"
       },
       "1148197895034656": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122106008582574430_28555144237493758",
        "error": null,
        "last_attempt": "2026-12-04T03:12:12+04:00",
        "mode": "immediate",
        "photo_id": "122106008558574430",
        "post_id": "1148197895034656_122106008582574430",
-       "status": "published"
+       "status": "done"
       },
       "1159900437209294": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122155626177387594_3651942971632771",
        "error": null,
        "last_attempt": "2026-12-04T03:14:20+04:00",
        "mode": "immediate",
        "photo_id": "122155626147387594",
        "post_id": "1159900437209294_122155626177387594",
-       "status": "published"
+       "status": "done"
       },
       "1173998629131613": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122155179957389703_1823384355583264",
        "error": null,
        "last_attempt": "2026-12-04T03:11:14+04:00",
        "mode": "immediate",
        "photo_id": "122155179927389703",
        "post_id": "1173998629131613_122155179957389703",
-       "status": "published"
+       "status": "done"
       },
       "1218326538024602": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128088265368419_1151884490966073",
        "error": null,
        "last_attempt": "2026-12-04T03:11:25+04:00",
        "mode": "immediate",
        "photo_id": "122128088235368419",
        "post_id": "1218326538024602_122128088265368419",
-       "status": "published"
+       "status": "done"
       },
       "1235065833020810": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140527051395705_2330201694409090",
        "error": null,
        "last_attempt": "2026-12-04T03:12:25+04:00",
        "mode": "immediate",
        "photo_id": "122140527027395705",
        "post_id": "1235065833020810_122140527051395705",
-       "status": "published"
+       "status": "done"
       },
       "1250958421438233": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132435559429922_2929028414124626",
        "error": null,
        "last_attempt": "2026-12-04T03:13:08+04:00",
        "mode": "immediate",
        "photo_id": "122132435535429922",
        "post_id": "1250958421438233_122132435559429922",
-       "status": "published"
+       "status": "done"
       },
       "1299659449898366": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130419505456471_1834051357644007",
        "error": null,
        "last_attempt": "2026-12-04T03:11:36+04:00",
        "mode": "immediate",
        "photo_id": "122130419481456471",
        "post_id": "1299659449898366_122130419505456471",
-       "status": "published"
+       "status": "done"
       },
       "1300785143126297": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122123436015512508_2056171188403469",
        "error": null,
        "last_attempt": "2026-12-04T03:13:55+04:00",
        "mode": "immediate",
        "photo_id": "122123435991512508",
        "post_id": "1300785143126297_122123436015512508",
-       "status": "published"
+       "status": "done"
       },
       "1306882635848098": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132789343496699_2417625158975660",
        "error": null,
        "last_attempt": "2026-12-04T03:13:32+04:00",
        "mode": "immediate",
        "photo_id": "122132789319496699",
        "post_id": "1306882635848098_122132789343496699",
-       "status": "published"
+       "status": "done"
       },
       "1327992080386870": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130955251402315_1188906656864005",
        "error": null,
        "last_attempt": "2026-12-04T03:14:07+04:00",
        "mode": "immediate",
        "photo_id": "122130955227402315",
        "post_id": "1327992080386870_122130955251402315",
-       "status": "published"
+       "status": "done"
       },
       "1330594363471272": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128988829483953_1155248826913380",
        "error": null,
        "last_attempt": "2026-12-04T03:13:21+04:00",
        "mode": "immediate",
        "photo_id": "122128988805483953",
        "post_id": "1330594363471272_122128988829483953",
-       "status": "published"
+       "status": "done"
       },
       "1345721248628713": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127632019508316_1698407188399352",
        "error": null,
        "last_attempt": "2026-12-04T03:13:43+04:00",
        "mode": "immediate",
        "photo_id": "122127631995508316",
        "post_id": "1345721248628713_122127632019508316",
-       "status": "published"
+       "status": "done"
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139408615427489_2398248000985687",
        "error": null,
        "last_attempt": "2026-12-04T03:12:57+04:00",
        "mode": "immediate",
        "photo_id": "122139408591427489",
        "post_id": "1349968994863034_122139408615427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122134741707478092_1169405822209543",
        "error": null,
        "last_attempt": "2026-12-04T03:11:48+04:00",
        "mode": "immediate",
        "photo_id": "122134741683478092",
        "post_id": "1359229170603183_122134741707478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Au dîner d'État, mon fiancé m'a ordonné de me taire, mais quand j'ai tendu mon laissez-passer doré, le chef de cabinet de la Maison-Blanche a ignoré sa main pour s'incliner devant moi",
@@ -14285,7 +14318,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0311-fr.jpg"
    },
    "source_key": "post:100088352495897_1155091844112555",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
