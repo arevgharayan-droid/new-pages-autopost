@@ -28,6 +28,7 @@
   "6cdf4610086caa791abb": "2026-11-27T23:36:42+00:00",
   "6d6bdf51d93380845d54": "2026-12-01T07:24:12+00:00",
   "6ef40a8b8f7ef5850210": "2026-11-27T23:21:11+00:00",
+  "716ecef38bc3e0cc3b2c": "2026-12-05T13:05:38+00:00",
   "736aa1cfbb9b2e814796": "2026-11-26T21:40:18+00:00",
   "7a0505ae27605e9f4fe2": "2026-11-23T22:28:28+00:00",
   "7cf19d3d9437666b2e88": "2026-11-25T18:49:05+00:00",
@@ -14236,9 +14237,16 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Gave Part of His Liver to Save His Little Sister. Thirteen Years Later, a Birthday Card in His Handwriting Arrived",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39157,
+     "wp_status": "publish"
     },
     "ES": {
      "pages": {},
@@ -14281,6 +14289,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/925444433_122237041526328214_2340456528858114754_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jrCY12aRInsQ7kNvwG9q43V&_nc_oc=Adr6skXplg7xVMO3BD1gi_oKLvCQYhOxlJOGaP8AehvCgo3lL4ScX0ccDnNRFt7STGI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=13lLq5FeEbd4a-51isX4hw&_nc_tpa=Q5bMBQL0cAHu6UL3Mq_a2_HUtGdHhapUwOBY5zNlh5nBLe0ii8F1APJbYJwuLrQMjp6Fy-9-FHiTk_1lRg&oh=00_AQV4nh2AXxdZM4sozokvmHvqFpnv1IYFvB15ARQT2khAnQ&oe=6B18C2FC",
@@ -14292,7 +14301,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1500-en.jpg"
    },
    "source_key": "post:61559846438723_122237119550328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15100,7 +15109,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122237868644328214": {
    "error": "слот пропущен",
