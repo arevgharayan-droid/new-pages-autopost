@@ -3,6 +3,7 @@
  "output_fps": {
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
+  "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
@@ -10,6 +11,7 @@
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
+  "10af349cd3914c0905f5": "2026-12-05T13:17:42+00:00",
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "1592ad541609ae4653d3": "2026-12-05T13:05:51+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
@@ -31,11 +33,13 @@
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
   "3a0cc8856f7f718145cf": "2026-11-27T23:32:28+00:00",
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
+  "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
+  "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
   "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
   "54d5423da87d3a479796": "2026-12-03T20:53:40+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
@@ -9334,18 +9338,32 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich tat so, als würde ich auf der Schulter eines Kommandanten der Küstenwache einschlafen – Stunden später benutzte mein Ex-Mann das Foto, um mich öffentlich bloßzustellen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39166,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fingí dormirme en el hombro de un desconocido para protegerlo de las cámaras, sin imaginar que esa foto cambiaría mi vida",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39168,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -9356,18 +9374,32 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik deed alsof ik sliep op de schouder van een vreemde commandant, en een paar uur later gebruikte mijn ex die foto om mij publiekelijk te vernederen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39165,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PT": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Três Semanas Depois do Divórcio, Fingi Dormir no Ombro de um Comandante da Guarda Costeira para Protegê-lo dos Celulares — Horas Depois, Meu Ex Usou a Foto para Me Humilhar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39167,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -9386,6 +9418,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/921825452_122236478678328214_7935528032697417312_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EHC_dliLZuEQ7kNvwEGyYN1&_nc_oc=AdrTDfKAap69Het96rt4a8PKLNV9muGKahZKwAAVgrG1gyRjWVgNGM01KgR_cUWZFPM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=TClTR28gUPMmCE8IW_yjuA&_nc_tpa=Q5bMBQK0sokUQghi9Ji8J7V9xPm3i8mDWl-HYHViNPyb5qsHwjN8BfGbFgTOnW8xKR_ZcG4DIp9PjdF-6g&oh=00_AQXd8vlJsAEcVZMt_Zf1XXr1eDTlsrmJ5ptiTYEm_AQKnQ&oe=6B18DB11",
@@ -9397,7 +9430,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1800-pt.jpg"
    },
    "source_key": "post:61559846438723_122236780280328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -9956,7 +9989,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122237119550328214": {
    "fingerprint": "2ac0c48749cc0000b97c",
