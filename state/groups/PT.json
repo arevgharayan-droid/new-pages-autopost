@@ -10866,7 +10866,15 @@
   "2026-12-06 15:00": {
    "langs": {},
    "slot_iso": "2026-12-06T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939335967_1471694438424757_5101565084591685542_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aygdD-c54RgQ7kNvwFjv5hG&_nc_oc=Adr02K2MUCCN6nNcMxSrcvtGlzEXIuPSRcshg59szAEoSrpMBhi3tODILTNculZlXxs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=peD0oiEzwID1QBz9XkK5-g&_nc_tpa=Q5bMBQIKI5VY4rhvzTGCDv-aRTWpc3r-t6nWEakJajxHf8CpmG-A8_G2c8KylyKxjoprtrncMZF0S_Mvww&oh=00_AQUNrXxvULIoNqbnE4qU9oTxtitGdDosO3Hb8u5iYWWNmA&oe=6B1A08A5",
+    "link": "https://www.facebook.com/share/19x1Qkp7jH/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "The morning my divorce was finalized, I canceled the credit card my ex-mother-in-law treated like her personal ATM for five years. After her card declined on a $50,000 necklace at a charity gala, my ex-husband showed up at my penthouse at 6:39 AM with a locksmith to drill my door, claiming he found my secret Delaware company filings - having no idea I am actually the majority owner of an $8.7 billion empire.\n\nOn the morning my divorce became final in downtown Chicago, I canceled the premium credit card my ex-mother-in-law, Victoria Mercer, had treated like her personal ATM for five years.\n\nThat evening, my ex-husband Damian called, furious.\n\n“What the hell did you do, Elena?” he yelled. “My mother humiliated herself in front of an entire ballroom. She was bidding on a fifty-thousand-dollar necklace at a charity auction, and her card got declined in front of everyone.”\n\n“Maybe she should have paid with her own credit card,” I replied.\n\n“Elena, do not start a war you cannot finish,” he warned coldly.\n\n“Damian, that war ended this morning, and you already lost your access,” I said before hanging up and blocking his number.\n\nAt exactly six thirty-nine the next morning, I woke to the sound of a power drill grinding against my front door lock.\n\nI checked my security camera app and saw Damian standing outside my penthouse in a tailored suit alongside Victoria and a young locksmith kneeling at my door.\n\n“Open it,” Damian ordered the locksmith. “My ex-wife is not thinking straight, she could hurt herself, and we have to get inside.”\n\n“She always does this,” Victoria snapped. “Overreacting and punishing the family because she did not get her way.”\n\nI tapped the microphone icon on my phone.\n\n“Step away from my door,” I commanded.\n\nThe locksmith lowered his drill immediately, while Damian stared straight into the camera lens.\n\n“Elena, open the door because we need to talk,” Damian said smoothly.\n\n“No, we do not. I am calling the police,” I replied, dialing building security and 911.\n\nDamian’s expression shifted to sudden panic, stepping close enough that his face filled the screen.\n\n“I know about the company,” he whispered. “I know you have been hiding assets and real money, far more than you ever admitted during discovery.”\n\nBefore he could say more, the elevator chimed and two building security officers stepped out, blocking my door.\n\n“We have direct confirmation from the resident that you are unauthorized, so you need to leave,” the guard told them, informing Victoria she was listed as no-access.\n\nAs the guards escorted them toward the elevator, Damian locked eyes with my camera one last time and smiled with sudden triumph.\n\n“You think a divorce decree protects you from fraud?” he asked softly. “I found the Delaware filings.”\n\nOnce the hallway went quiet, I walked to my antique walnut cabinet, pressed my thumb to the hidden biometric scanner, and pulled out a leather folder embossed with the silver name Sterling Global Holdings.\n\nDo you want to know what happens next? Type 'CARD' and you'll see the FULL Story in the comments.👇👇👇"
+   },
+   "source_key": "post:100067526447776_1471694721758062",
+   "status": "preparing"
   },
   "2026-12-06 18:00": {
    "langs": {},
@@ -11269,6 +11277,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-03 18:00",
    "status": "used"
+  },
+  "post:100067526447776_1471694721758062": {
+   "fingerprint": "c2396609eddf156672e5",
+   "link": "https://www.facebook.com/share/19x1Qkp7jH/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-06 15:00",
+   "status": "reserved"
   },
   "post:100067526447776_1471696001757934": {
    "fingerprint": "624d063e764064be30e3",
