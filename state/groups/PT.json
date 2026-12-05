@@ -10827,7 +10827,9 @@
      "pages": {},
      "title": "Un capitán de la Marina le empujó su copa vacía y le dijo \"sé útil, madre soltera\"; ella se llevó a su hija sin decir palabra, sin que él supiera que el lunes tendría que rendirle cuentas",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39248,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -10880,6 +10882,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938283063_1471695661757968_4661584529867281176_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1WFuCgICfJMQ7kNvwE-lcGJ&_nc_oc=Adqb9QUmcyEkPK1MeGOn5WE6z-UY7TR04LbDaP-eDZZWJ5bV18IUKvaI3OQqZYYLC_A&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Kz0zhYj1ZfQJxVdb9y9srA&_nc_tpa=Q5bMBQI1k0dllQgtcayVMtsicX3EMZaO9AJpPDTlNTiklG26bGnmTAio3RdAicyO2IWsP0-gGMr20_X5xA&oh=00_AQVR4UCGzRoyknt-E16adAqyD8gstXeZzGYsFYiO8yOr-Q&oe=6B1A1A59",
@@ -10891,7 +10894,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-pt.jpg"
    },
    "source_key": "post:100067526447776_1471696001757934",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -11468,7 +11471,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-06 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1150812297873843": {
    "fingerprint": "720af334309fba15f7d7",
