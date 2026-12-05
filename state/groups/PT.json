@@ -9637,7 +9637,10 @@
      "title": "Mi esposo me pidió una pausa y desapareció dos años, pero en el espectáculo escolar de nuestra hija de 8 años apareció con un tutú rosa y dijo algo que me dejó sin aliento",
      "warnings": [
       "длина текста FB 511 слов (исходник 614, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39175,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -9694,6 +9697,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/914661420_122128780233316334_3664093742251226626_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UnhqSWuBpF4Q7kNvwH1lWUZ&_nc_oc=Adpeg7gagku6OtzVdEtfjWBDxgKeqo8iOklZkCBM4R9JxfptoSmitDfu4lNRUjHgSE4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pZXsqnpWWuFKLWMvcycqHg&_nc_tpa=Q5bMBQLsxugkSH3tR4J-tOLwvF0E8FtcsBQlRCLH9C5wzs0rXZRB8IPbi_pHhkVVHiTWVE5-pbdhgQxiwg&oh=00_AQWGZ_TXQXs31jCQ0WWyW5y3qTfbIGbB9Ud80rtiXiukQg&oe=6B18D9C9",
@@ -9705,7 +9709,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2100-pt.jpg"
    },
    "source_key": "post:61589490035610_122128861851316334",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -10263,7 +10267,7 @@
    "origin": "manual",
    "page_id": "61589490035610",
    "slot": "2026-12-05 21:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
