@@ -36,6 +36,7 @@
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
+  "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
@@ -59,8 +60,10 @@
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
   "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
+  "7eade46e896b35174f83": "2026-12-05T13:29:19+00:00",
   "7f099357d11434c85abd": "2026-12-01T07:19:32+00:00",
   "82c7484e1a192a525d3a": "2026-12-02T08:13:43+00:00",
+  "83dff94c738c6e5d893a": "2026-12-05T13:29:19+00:00",
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
@@ -70,6 +73,7 @@
   "8cf01f2d4b870065469f": "2026-12-03T20:48:12+00:00",
   "8e69396fafab848f825c": "2026-12-01T07:25:35+00:00",
   "8ecb02ce83789dc04ef5": "2026-11-27T23:24:39+00:00",
+  "8f9e598725c3842d51dc": "2026-12-05T13:29:19+00:00",
   "9018b60858693c349a16": "2026-11-27T23:32:28+00:00",
   "9371e3bca9bd4b653cf4": "2026-11-27T23:16:46+00:00",
   "943baacc1878d81c482b": "2026-12-03T20:59:01+00:00",
@@ -9886,18 +9890,34 @@
      "skipped": "нет подключённых страниц"
     },
     "DE": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "DE: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Um 4:30 Uhr sagte mein Mann nur „Scheidung“, während ich mit unserem Baby vor der Brust sein Frühstück machte – doch er kannte meine blaue Mappe nicht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39179,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me pidió el divorcio a las 4:30 de la madrugada, mientras yo cocinaba para su familia con nuestro bebé en brazos, sin saber lo que guardaba en una carpeta azul",
+     "warnings": [
+      "длина текста FB 727 слов (исходник 869, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39181,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -9908,18 +9928,32 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Om half vijf 's ochtends zei mijn man één woord tegen me, terwijl ik ontbijt maakte met onze baby op mijn borst, maar hij kende mijn blauwe map niet",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39178,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
      "skipped": "нет подключённых страниц"
     },
     "PT": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "PT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele me pediu o divórcio às 4h30 da manhã, enquanto eu fazia o café da família dele com nosso bebê no colo, sem saber o que havia na minha pasta azul",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39180,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -9938,6 +9972,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/893165983_122234851244328214_179707762240576207_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=RIWX5I3BeY0Q7kNvwFvkZBk&_nc_oc=AdptP-P-q_TT7ibJn75pbNBmLzxRHnGgDcnfpfYE9oLKeX_7qoy8_pABQKBkLJQPOoI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0IO1Y6LsZkAF9KHvjT_iLA&_nc_tpa=Q5bMBQIcZajSRoB9k82C-dNni9qrnH1szPgkgjKk0TYhsS8yCAP6EJldlzjkXtSyIaWmoXX0t7gZ5QJpkw&oh=00_AQVn7zKtENgHEXKgvDpvgoeqBKqg5oDnx8lqkvFfJAh3gQ&oe=6B19395C",
@@ -9949,7 +9984,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-0000-pt.jpg"
    },
    "source_key": "post:61559846438723_122234886008328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -10336,7 +10371,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122236780280328214": {
    "fingerprint": "7ee241346c42235d5e3b",
