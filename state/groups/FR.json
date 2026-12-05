@@ -58,6 +58,7 @@
   "aeb719ad1a91a2304dcb": "2026-11-24T19:15:45+00:00",
   "b340413f55143c639785": "2026-11-26T06:39:33+00:00",
   "b7ff965b2dba7092c0f2": "2026-11-26T06:48:29+00:00",
+  "b98345a8b2e40031915d": "2026-12-05T13:31:41+00:00",
   "bbc78331bbc5e0fa1d25": "2026-12-03T21:06:45+00:00",
   "c26df321d90ee0c0c220": "2026-11-25T12:46:08+00:00",
   "c2b107f9185ff7f9b868": "2026-12-03T23:11:03+00:00",
@@ -16672,9 +16673,16 @@
      "skipped": "нет подключённых страниц"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Giflée devant 18 invités dans le hall de sa propre villa, elle s'est laissé chasser sans un mot : ils ignoraient à qui appartenait vraiment la maison",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39184,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -16709,6 +16717,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/914204050_122236020716328214_981530714332441707_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=X3CVvKkc1doQ7kNvwHDC1qN&_nc_oc=AdoyI7PwFcwLV_UwptLGrdwGFGeCCKUctgvQwLpgx7S6EbtKoaADVZ-JID2qLSFGxqw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Gn5q03pnBCyo5rKfjxG7xQ&_nc_tpa=Q5bMBQJjaFU0ggb5QGBflSA8OKPwMCotVlyguulNKo8yCTsfcMI9xFTP5cLHncn_qGEkkp45WTHqTakl0Q&oh=00_AQV06BugyC5rwLWp8SgTLvapEjoQcmjnVCIs8nEAuucZ7w&oe=6B192AB3",
@@ -16720,7 +16729,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-0000-fr.jpg"
    },
    "source_key": "post:61559846438723_122236084946328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17331,7 +17340,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122236261454328214": {
    "fingerprint": "723fc1e67ea355adeb8e",
