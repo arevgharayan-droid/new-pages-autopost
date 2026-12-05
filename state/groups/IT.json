@@ -15895,7 +15895,23 @@
   "2026-12-06 12:00": {
    "langs": {},
    "slot_iso": "2026-12-06T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/920420987_122158215543170576_3782294720017355068_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ATh2VWJH47sQ7kNvwF3K4MH&_nc_oc=AdoGElpaHbERyzLqAI-t-LBbtJtszb9fSHKJDgJ82wIES46kfPVjG9mkvnS_NkSkIXg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=PqLe7z35UxLvODbF8EM-hg&_nc_tpa=Q5bMBQL-_xOWcHAGL2cVxAUtKrfj4dTgb1ph-U4I0WC_bJzJlhRrJzwALnXIY6xR-ny9G5xwI4cEiHjgnw&oh=00_AQWJitd9TEFQI_9W1z_VWku7_pTB0v3gTSjAVBNinUFWGQ&oe=6B1A0364",
+    "link": "https://www.facebook.com/share/193eTQbtMv/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "On Christmas Eve, My Husband Told Me To Come Home Early Because His Mother Had A “Special Surprise” For Me. I Left The Army Base, Picked Up Our 13-Month-Old Daughter, And Brought Home A Christmas Cake For His Mother. But The Moment I Walked In, 16 Relatives Fell Silent. My Husband Held Up A DNA Report And Announced, “Zero Percent. She's Not My Daughter!” My Mother-In-Law Pointed Toward The Door And Ordered Us To Leave. Then My Father-In-Law, A Retired Forensic Accountant, Walked In, Studied The Report, And Asked Who Had Mailed The Samples. Suddenly, My Mother-In-Law Couldn't Look Him In The Eye...\nThe Christmas Surprise I Never Expected\n\nOn Christmas Eve, as I was standing in the foyer of my own home with my thirteen-month-old daughter nestled against my shoulder, my husband announced in front of his entire family that he had scientific proof the little girl I was holding did not belong to him.\n\nI was still wearing my Army service uniform, my shoes were damp from the snow outside, and a beautifully wrapped box containing a Christmas cake rested on the entryway table beside a small arrangement of winter flowers I had purchased especially for my mother-in-law.\n\nLess than an hour earlier, I had been looking forward to spending a peaceful evening with the people I considered my family.\n\nNow, sixteen relatives were staring at me from around an elaborately decorated dining table, while my husband, Preston, held a laboratory report in his hand and looked at me with an expression I could scarcely recognize.\n\n“There isn't even a possibility that she's mine, Natalie. That's what the test says, and I think everyone here deserves to know the truth.”\n\nBeside him, his mother, Lorraine, straightened the sleeves of her expensive cream-colored sweater before gesturing toward the front entrance.\n\n“You've caused enough trouble for this family. Take your little girl and find somewhere else to spend Christmas.”\n\nBefore I could answer, however, the front door opened behind me, bringing with it a rush of cold winter air and the unexpected arrival of the one person Lorraine had deliberately excluded from the evening.\n\nMy father-in-law, Walter, stood beneath the entrance light, looking from my daughter to the document in Preston's hand, and within minutes, he would notice something that everyone else in the room had overlooked.\n\nBut to understand how my family reached that extraordinary moment, I need to explain what my life had looked like before that Christmas.\n\nMy name is Natalie Crawford, and at thirty-seven, I was a Major in the United States Army, stationed at Fort Leavenworth, Kansas, where I worked in operational planning and personnel coordination. Preston and I had been married for seven years, and our daughter, Molly, had celebrated her first birthday shortly before Thanksgiving.\n\nWe lived in a spacious brick colonial house in Overland Park, a home we had purchased together after several years of careful saving, and although balancing military responsibilities with motherhood was rarely simple, I had always believed that Preston and I were building something worthwhile.\n\nHe worked as a commercial construction estimator, and because his office was closer to Molly's childcare center, he frequently collected her in the afternoons while I handled the early morning routine.\n\nIt was an arrangement that worked beautifully until his mother began suggesting otherwise.\n\nLorraine had moved into our guest suite in September after separating from Walter, and although she insisted the arrangement would be temporary, she gradually began behaving as though she had acquired permanent authority over our household.\n\nShe criticized the meals Preston prepared, questioned the hours I spent at work, and regularly reminded me that she had never expected her son to marry a woman whose career demanded so much independence.\n\nNevertheless, I continued making an effort, partly because I loved Preston and partly because I wanted Molly to grow up surrounded by grandparents who adored her.\n\nThat Christmas Eve, shortly before four in the afternoon, my phone lit up with a message from my husband.\n\n“Try to get home a little early tonight. Mom's arranged something special for you.”\n\nI smiled when I read it, imagining that Lorraine might have prepared a family photograph album or purchased matching Christmas pajamas for Molly and me.\n\nAfter collecting my daughter from childcare, I stopped at a bakery in downtown Leavenworth, where I purchased a beautifully decorated chocolate Christmas cake and a small bouquet of white roses.\n\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.)",
+    "wp_media_id": 39216,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-it.jpg"
+   },
+   "source_key": "post:61585117295331_122158215573170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-06 15:00": {
    "langs": {},
@@ -16651,6 +16667,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-03 18:00",
    "status": "used"
+  },
+  "post:61585117295331_122158215573170576": {
+   "fingerprint": "e0a538499f10018799c3",
+   "link": "https://www.facebook.com/share/193eTQbtMv/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-06 12:00",
+   "status": "reserved"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",

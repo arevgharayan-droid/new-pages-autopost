@@ -17277,7 +17277,23 @@
   "2026-12-06 12:00": {
    "langs": {},
    "slot_iso": "2026-12-06T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928029364_122158223331170576_814712708800607299_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=S5nt5S4-1YgQ7kNvwHOe2a9&_nc_oc=AdqfJv_TkkgwwEZ_a1zDbe6MC4mnCsvkAl5CyuP_1Xip9t2IE9Wuhcpx1KSDvhlkWgg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RWeSJWyADSkugVvm3M68Bg&_nc_tpa=Q5bMBQITE1jd8I5VHtFJyhQBrMXqJt5sZGNAMDohxSQzMsjE_EMUNISHYYh5apl0AXuadcy1C4IniBJKNg&oh=00_AQVzABcX9TRPh3eP_ZXPajNydyxS3LeKAweu49N1Quy7yw&oe=6B1A113D",
+    "link": "https://www.facebook.com/share/1VqnnThRbf/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "Just Seven Days Before Their Wedding, My Ex-Husband's Fiancée Confronted Me in a Busy Restaurant and Declared, “You Need to Give Up That $60,000 a Month! We Are Not Responsible for Taking Care of You and Your Little Girl Anymore!” Without Showing the Slightest Interest in Our 2-Year-Old Daughter, My Ex-Husband Offered Me $50,000 to Sign Away My Alimony. I Quietly Smiled, Handed Back the Check, Signed the Papers, and Wished Them a Wonderful Wedding. Four Days Later, He Walked Into the Boardroom of His $400 Million Company, Fully Expecting to Receive a Multimillion-Dollar Bonus. But His Attorney Placed a Confidential Folder on the Table and Asked, “Preston, Do You Actually Understand What Your Former Wife Agreed to Give Up?”\nThe Day I Turned Down His Final Check\nOn the Thursday afternoon my ex-husband's future wife insisted that I give up my $60,000 monthly spousal support, my two-year-old daughter was comfortably sitting on my lap, happily scooping blueberries from a small bowl of vanilla yogurt.\n\nShe was far too young to understand that the two people across the table were discussing our future as though we were simply another expense they wanted to eliminate.\n\nWe had arranged to meet at an upscale restaurant overlooking Boston Harbor. Warm October sunlight streamed through the tall windows, while well-dressed professionals enjoyed their lunches and discussed business at nearby tables.\n\nI had accepted the invitation from my former husband, Preston Caldwell, because his message earlier that morning had given me the impression that he wanted to talk about our little girl, Sophie.\n\nWhat I hadn't expected was to find his fiancée, Vanessa Bradford, waiting beside him with paperwork designed to bring my monthly spousal support to a permanent end.\n\n“Preston and I are getting married next Thursday, Meredith. We're not going to spend our married life worrying about how much money he's sending you,” Vanessa said, sliding the agreement across the table.\n\n“Sixty thousand dollars every month is unreasonable. It's time you stopped depending on him to pay for everything you and your daughter need.”\n\nA few diners glanced in our direction, and an older gentleman sitting nearby slowly lowered the newspaper he had been reading.\n\nI gently placed my hand around Sophie's waist and pulled her closer to me. Thankfully, my little girl was paying more attention to Vanessa's sparkling engagement ring than to the conversation taking place above her head.\n\n“Mommy, look! She's wearing a princess ring,” Sophie whispered excitedly.\n\n“It certainly looks like one, darling,” I replied, carefully brushing her soft golden-brown hair away from her eyes.\n\nVanessa reached into her handbag, removed a cashier's check, and placed it next to the legal documents.\n\n“There's fifty thousand dollars. That should give you plenty of time to find somewhere more affordable to live. All you have to do is sign these papers, accept the money, and move forward with your own life.”\n\nI turned toward Preston, hoping he might recognize how inappropriate it was to let someone speak about his own daughter in such a dismissive manner.\n\nInstead, the man I had spent nine years married to casually adjusted his cuff links and looked out toward the harbor.\n\n“Vanessa has a point, Meredith. Our original financial agreement was far too generous. We're about to announce a major acquisition, and continuing these payments doesn't make sense anymore. Besides, you haven't held a proper job in nearly three years.”\n\nHearing those words from a man whose professional success depended so heavily on contributions I had made was almost unbelievable.\n\n“Is that really how you remember everything, Preston?” I asked calmly.\n\nHe sighed as though the conversation had already taken up too much of his valuable time.\n\n“I'm not here to discuss our marriage again. If you're unwilling to sign, I'll have my legal team challenge the existing arrangement. Believe me, you don't want to spend your money dealing with that.”\n\nFor a moment, I remembered the young man who used to arrive at my apartment with inexpensive flowers from the grocery store because taking me to a nice restaurant was beyond his budget.\n\nWe would sit together on my kitchen floor late into the evening, sharing ideas, making plans, and imagining the successful company we hoped to build someday.\n\nLooking at him now, I could hardly recognize the person I had once loved.\n\n“Before you go, would you like to spend a few minutes holding Sophie?” I asked.\n\nPreston briefly glanced at our daughter, who was carefully lining up her blueberries along the edge of her plate.\n\n(I know you're wondering what Preston's attorney discovered and what happened during that important boardroom meeting. Please continue reading the story in the comments below. Thank you for your patience and for taking the time to read. Leave a “Cmt” comment and give us a “Like” if you'd like to read the full story.)",
+    "wp_media_id": 39215,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122158223355170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-06 15:00": {
    "langs": {},
@@ -18040,6 +18056,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-03 18:00",
    "status": "used"
+  },
+  "post:61585117295331_122158223355170576": {
+   "fingerprint": "52e8506c03dc241fb236",
+   "link": "https://www.facebook.com/share/1VqnnThRbf/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-06 12:00",
+   "status": "reserved"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
