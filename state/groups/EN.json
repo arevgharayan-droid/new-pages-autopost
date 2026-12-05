@@ -37,6 +37,7 @@
   "7d33e7ee5d60caf329ce": "2026-11-27T23:29:39+00:00",
   "803cd1165769832e2310": "2026-12-02T20:18:33+00:00",
   "8372f5431675aae8d57d": "2026-11-30T10:58:52+00:00",
+  "86c95bf1cf51563becaa": "2026-12-05T14:22:03+00:00",
   "8a5aebeef53706f37e58": "2026-11-25T11:40:25+00:00",
   "938a971e60bfe70c6f62": "2026-11-23T22:29:59+00:00",
   "9a0a02d04e63bb024157": "2026-11-26T21:34:56+00:00",
@@ -15387,7 +15388,68 @@
   },
   "2026-12-05 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Parents Sued Me to Take My Savings, My Car, and Even My Dog, Until the Judge Read My Grandfather's Letter",
+     "warnings": []
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-05T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/927823981_1156949650593441_6096099478784595656_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5XIT3ljV4p8Q7kNvwGi_45v&_nc_oc=AdrDonhzX6lZZ8WHp9zwk3SaixjrnAi9PEhqkY_RvN3ZJEe7S41JmtvbQrhVjdy-UnI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qYjhNGGaicXGhLHZjAFBkQ&_nc_tpa=Q5bMBQLf6dR8RGHgjsl5hhcti6HcDSLltCLHRHdfojpqYfXJDaPBLvzwxqisU8GvhQprHTA2hqJqfS6HlA&oh=00_AQXNH3-nR7nEFkEX5_3nuau5myKDMypp8izYEbgUTMJ0zQ&oe=6B19F7DB",
