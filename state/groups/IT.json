@@ -30,6 +30,7 @@
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
   "78e72bc64a0807e94614": "2026-12-03T20:28:06+00:00",
+  "7e729a0ad73dbb714e8a": "2026-12-05T17:14:36+00:00",
   "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "86bf3da260767f46360a": "2026-12-03T23:11:04+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
@@ -16753,7 +16754,72 @@
    }
   },
   "2026-12-06 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante l'ecografia ho sentito mio marito dire al medico: «Elimina il bambino e fai in modo che non possa mai più essere madre». Lui non sapeva chi avrebbe ricevuto il mio segnale",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39246,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938533724_1470618571865677_8490300076736970180_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rS2Z65khZ0AQ7kNvwGD5oMO&_nc_oc=AdpQg0_euxDkxEHhaZYXEo35eJ8mLmYfRzzVzWghdZGGPwB3ceAClNAQrxotgdcgWMQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aOoORzC9t23XHxLZs-rCkA&_nc_tpa=Q5bMBQJko_jmkwmJtHiEZapucZ3Jo8z2OPnCdmSEKECgZPb0iyajdbO9anKukbdJC0bNR3tlKKd2x84OWw&oh=00_AQVcDwIolac5PeGmJm7xM9SHx7u6A0DOrBCTG91nQ9mRgA&oe=6B1A25A3",
@@ -16765,7 +16831,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-2100-it.jpg"
    },
    "source_key": "post:100067526447776_1471036841823850",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17268,7 +17334,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-06 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1471676395093228": {
    "fingerprint": "e309c3db9889be4351df",
