@@ -120,3 +120,5 @@ https://www.facebook.com/share/1Yt6DQqt3Z/
 https://www.facebook.com/share/19zNRtxGhN/
 # 06.12.2026: 00:00 (Ереван)
 https://www.facebook.com/share/1ACjNxW5XY/
+# 05.12.2026: 22:30 (Ереван, внеочередной) — ссылка от 04.12, не вышедшая тогда
+https://www.facebook.com/share/1DT82F73Dp/

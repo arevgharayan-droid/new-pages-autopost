@@ -15325,6 +15325,35 @@
    "langs": {},
    "slot_iso": "2026-12-06T15:00:00+04:00",
    "status": "no_source"
+  },
+  "2026-12-05 19:30": {
+   "status": "preparing",
+   "langs": {},
+   "slot_iso": "2026-12-05T19:30:00+04:00",
+   "adhoc": true,
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931915567_122237868548328214_4825975728924399364_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a224z5YIZP4Q7kNvwHD3o8b&_nc_oc=Adoraxh6TfMhLJfMMkvGq10Ra6EY1nEM8eGf7lkBtTIHEFZY_cVANg9kT3019bAD2lQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JcdEGr0LXK2zdZAUO3uRVA&_nc_tpa=Q5bMBQKYAaLCxMc2yp_tAGkSKERglRVWYy-vpYNCqxtvyHnXbr3HStX2ZFLOeVM0hKZFXe2RfT-N62VvZA&oh=00_AQXlqgCSPrzY8Jn0UxsF-hS626_61T6r9DF-bu0qtavKig&oe=6B1856B8",
+    "link": "https://www.facebook.com/share/1NWGgXuyRa/",
+    "origin": "manual",
+    "page_id": "61559846438723",
+    "text": "At my sister’s 300-guest wedding, my mother seized the mic to humiliate me: \"When is your turn, Caroline, or does no man want a pathetic failure?\" The entire ballroom erupted in laughter. I slowly stood up and replied: \"Eight months ago. You were invited, but your golden daughter threw the invitations in the trash.\" Bella went pale and shrieked: \"She’s a jealous liar!\" I calmly tapped my tablet, synced it to the giant screens, and watched their entire empire collapse in four minutes...\n\nUnder the crystal chandeliers of The Grand Astoria Ballroom, three hundred members of Chicago high society drank vintage champagne to celebrate my younger sister, Vivienne Sinclair. Draped in a twenty-thousand-dollar wedding gown beside her wealthy heir groom, Sebastian Thorne, she looked like royalty. Meanwhile, my mother, Evelyn Sinclair, had seated me at Table 14 right next to the kitchen doors behind a giant floral arrangement so I would stay out of sight.\n\nSuddenly, the music stopped. My mother stood up with a microphone and turned her gaze straight toward my table.\n\n\"Vivienne has found her fairytale,\" she announced to the entire room. \"Yet when I look toward the back, I see my oldest daughter sitting all alone. So, Hannah, darling, when will it be your turn? When will you finally find someone to take care of you, instead of hiding behind your blueprints?\"\n\nLaughter rippled through the crowd as my father stared into his drink, avoiding my eyes. Earlier that night, Vivienne had already cornered me in front of her bridesmaids to hand me a gag gift titled How to Die Alone, laughing that she did not want my cats getting lonely when I turned forty.\n\nI slowly stood up and walked toward the head table. As a structural architect, I know a building made of lies collapses the moment you remove its support.\n\n\"I took my turn eight months ago, Mother,\" I said clearly into the sudden silence. \"I got married on March twenty-ninth.\"\n\nMy mother froze. \"Hannah, what kind of ridiculous joke is this? You are not married.\"\n\n\"I am,\" I replied. \"You were invited. Arthur was invited. Vivienne was invited. However, your favorite child intercepted the FedEx package on February twelfth, signed for it, and threw the velvet invitations into the trash.\"\n\nVivienne’s face turned bright red. \"You are lying! You are just bitter because nobody is looking at you tonight! You are trying to ruin my wedding because you have always been jealous of my success!\"\n\n\"Enough of this nonsense, Hannah!\" my father snapped, standing up in anger. \"Why invent this absurd story at your sister’s reception?\"\n\n\"Because I wanted to believe my family loved me enough to show up without being begged,\" I said, pulling out my tablet. \"And tonight, I brought the proof.\"\n\nI tapped the screen twice to connect to the ballroom’s giant projection system. Vivienne lunged forward, knocking over her champagne glass in pure panic.\n\n\"Shut it off! Sebastian, make her shut it off!\"\n\nPart 2 is already in the first comment 😉 Type “GOOD” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39110,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1200-en.jpg"
+   },
+   "source_key": "post:61559846438723_122237868644328214",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   },
+   "note": "история пропущенного выпуска 05.12 12:00 (лимит Claude) — по просьбе владелицы"
+  },
+  "2026-12-05 22:30": {
+   "status": "new",
+   "langs": {},
+   "slot_iso": "2026-12-05T22:30:00+04:00",
+   "adhoc": true
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -15892,13 +15921,12 @@
    "status": "used"
   },
   "post:61559846438723_122237868644328214": {
-   "error": "слот пропущен",
    "fingerprint": "11c6f9f5a0fd6afc62cf",
    "link": "https://www.facebook.com/share/1NWGgXuyRa/",
    "origin": "manual",
    "page_id": "61559846438723",
-   "slot": "2026-12-05 12:00",
-   "status": "failed"
+   "slot": "2026-12-05 19:30",
+   "status": "reserved"
   },
   "post:61572040865912_122136789386734695": {
    "fingerprint": "3cdfc9ba78894b6f1e4c",
