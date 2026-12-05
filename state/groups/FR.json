@@ -17071,12 +17071,13 @@
       "1330594363471272": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122129274987483953_1625305972164557",
        "error": null,
        "last_attempt": "2026-12-05T17:29:26+04:00",
        "mode": "schedule",
        "photo_id": "122129274957483953",
        "post_id": "1330594363471272_122129274987483953",
-       "status": "published"
+       "status": "done"
       },
       "1345721248628713": {
        "attempts": 1,
