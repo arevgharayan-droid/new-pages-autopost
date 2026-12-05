@@ -15982,12 +15982,13 @@
       "1327992080386870": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122131172961402315_1751147589907260",
        "error": null,
        "last_attempt": "2026-12-05T17:11:55+04:00",
        "mode": "immediate",
        "photo_id": "122131172937402315",
        "post_id": "1327992080386870_122131172961402315",
-       "status": "published"
+       "status": "done"
       },
       "1330594363471272": {
        "attempts": 1,

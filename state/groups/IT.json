@@ -14649,12 +14649,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195869388740204_1185695363977598",
        "error": null,
        "last_attempt": "2026-12-05T17:12:11+04:00",
        "mode": "immediate",
        "photo_id": "122195869364740204",
        "post_id": "522563040946534_122195869388740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mi ha deriso in business class davanti alla sua amante, finché mia figlia mi è corsa tra le braccia e un uomo ha fatto sparire il sorriso dal suo volto",
@@ -14705,7 +14707,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1500-it.jpg"
    },
    "source_key": "post:61559846438723_122237314832328214",
-   "status": "prepared",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
