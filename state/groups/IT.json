@@ -14528,12 +14528,14 @@
       },
       "1116669934861292": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130936711310300_2130312584277513",
        "error": null,
        "last_attempt": "2026-12-05T17:11:28+04:00",
        "mode": "immediate",
        "photo_id": "122130936687310300",
        "post_id": "1116669934861292_122130936711310300",
-       "status": "published"
+       "status": "done"
       },
       "1177245925475914": {
        "attempts": 1,
@@ -14590,12 +14592,14 @@
       },
       "1296226203580428": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130730467485578_1191473573564923",
        "error": null,
        "last_attempt": "2026-12-05T17:10:44+04:00",
        "mode": "immediate",
        "photo_id": "122130730437485578",
        "post_id": "1296226203580428_122130730467485578",
-       "status": "published"
+       "status": "done"
       },
       "1325095617363023": {
        "attempts": 1,
@@ -14621,12 +14625,14 @@
       },
       "1414792101710154": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128758207500430_1906038344162498",
        "error": null,
        "last_attempt": "2026-12-05T17:11:07+04:00",
        "mode": "immediate",
        "photo_id": "122128758183500430",
        "post_id": "1414792101710154_122128758207500430",
-       "status": "published"
+       "status": "done"
       },
       "1429453570242845": {
        "attempts": 1,

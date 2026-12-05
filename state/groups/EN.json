@@ -25,6 +25,7 @@
   "66bef46121babdedb4ac": "2026-11-26T06:36:00+00:00",
   "670ce4aec48928a04123": "2026-12-01T07:18:53+00:00",
   "68a7252c99c51f3cc6d0": "2026-12-03T20:47:14+00:00",
+  "69fdae42b60eb75c1045": "2026-12-05T13:17:37+00:00",
   "6cdf4610086caa791abb": "2026-11-27T23:36:42+00:00",
   "6d6bdf51d93380845d54": "2026-12-01T07:24:12+00:00",
   "6ef40a8b8f7ef5850210": "2026-11-27T23:21:11+00:00",
@@ -14534,9 +14535,16 @@
      "skipped": "нет подключённых страниц"
     },
     "EN": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "EN: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Daughter Said Christmas Was \"Immediate Family Only,\" So I Mailed My Grandchildren Three Letters",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39164,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -14579,6 +14587,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/923723211_122236824254328214_2514919825519761596_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=B7JZwbwNy7QQ7kNvwEXMQ2m&_nc_oc=AdpaN9QDe4ypYlqQAHWC4LYwxzhCYMkvyvlxxYfBOmgZyAgBkMGDVS44sWx0Ht3C5rI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sycpO1Qy2vPCwvmtrlfH0g&_nc_tpa=Q5bMBQJpUEcJwibxdkX4Z7bni8HeAvTyTVdag_-d_0akGLN8S3G1Vr6UiSILKk5rVlt_RDF03VNaQ1eMgA&oh=00_AQUOJIjKK0Wv1b5GCLlgxeb8CIaLSada7Q7dqM0dFZDZlw&oe=6B18C10E",
@@ -14590,7 +14599,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1800-en.jpg"
    },
    "source_key": "post:61559846438723_122236833146328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15311,7 +15320,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122237119550328214": {
    "fingerprint": "2ac0c48749cc0000b97c",
