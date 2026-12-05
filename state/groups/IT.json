@@ -46,6 +46,7 @@
   "b8a516f261cb6e1c2a91": "2026-12-03T08:00:31+00:00",
   "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
   "be3971affde38a3414e1": "2026-12-05T16:18:13+00:00",
+  "bfbee7d9633257177ea1": "2026-12-05T16:27:33+00:00",
   "c2d05cdce76d465961ba": "2026-11-26T06:40:52+00:00",
   "cbf3abefcd4bed7bfea6": "2026-11-26T21:41:30+00:00",
   "cd26b8fa1ce322592f40": "2026-11-25T17:14:49+00:00",
@@ -16443,7 +16444,72 @@
    }
   },
   "2026-12-06 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fai da mamma a mio fratello»: a mezzanotte una bambina scalza entrò in ospedale con un neonato sulle spalle e un paio di vecchi guanti gialli",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39234,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/936069513_1471665068427694_8788910943590706330_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oBy9Zya9I3YQ7kNvwExjbAi&_nc_oc=Adp1JNX6_tI0767i1QBUdkq1bWLs2dtxBH8e9BkAMU_vnzx3hK8PF2zano6CPRAmBzc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=AdaQYgqgZXHkRt4pk2AjRw&_nc_tpa=Q5bMBQI-beskMXXigiBRvVMQPCqCGucAYyOBU7RhhxyHeTc5zE1_PnuWBnqXlCsOP8xdLvip8Of4J9RiPQ&oh=00_AQXkskJHkSgC0TI0kDaVqpSroiRZfmI3N63StW0IAuGMOQ&oe=6B1A1436",
@@ -16455,7 +16521,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1800-it.jpg"
    },
    "source_key": "post:100067526447776_1471676395093228",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16958,7 +17024,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-06 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156344100653996": {
    "fingerprint": "e9887e9de5b78394dbc3",

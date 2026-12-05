@@ -17829,7 +17829,23 @@
   "2026-12-06 18:00": {
    "langs": {},
    "slot_iso": "2026-12-06T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938219963_1470612965199571_6919233554094370457_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fv9FHc4zoNwQ7kNvwHMyLcq&_nc_oc=AdoHzo2zpjw_0X5yE4nfC-qRTfyzDtm2sTpnL-vBW_QAxkf5FKGZYaWosn3ile8Uh4A&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2EYIP1-GlBcO7e9dWI_Z8Q&_nc_tpa=Q5bMBQJABH8dbkbFtH7A5Nil0iK1e8pB14q4FTBQH4rVk_3tgyPt8u_GoyJxIR6f2e_I_oHO6516tyvzHg&oh=00_AQXRrPfIoHkW0HCmNt5SpEgY459Ol69EqQjThC9borvSpQ&oe=6B1A130B",
+    "link": "https://www.facebook.com/share/1JySJLxwtd/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My Fiancé Humiliated Me Online for Saving a Patient. When the Hospital Punished Me, I Stopped Being the Doctor Who Solved All Their Problems.\n\nI had to cut off a patient's underwear during an emergency so I could treat a life-threatening wound.\n\nWhile I was fighting to save his life, my fiancé was recording me.\n\nThat night, he posted the video on Facebook.\n\n“I understand she's a doctor, but what about the patient's right to privacy? And as her future husband, I certainly don't think it's acceptable for her to touch another man's private parts.”\n\nWithin less than twenty-four hours, millions of people had watched the video.\n\nThey called me indecent, perverted, and a disgrace to the medical profession.\n\nThe hospital where I had worked for seven years decided to sacrifice me to protect its reputation.\n\nI was demoted, my annual bonus was canceled, and I was ordered to issue a public apology.\n\nBut what finally broke me was hearing those words from Lucas, the man I had planned to marry.\n\n“Hannah, I hope this teaches you a lesson. A woman who's about to get married should know how to respect certain boundaries.”\n\nI stared straight at him.\n\n“Are you finished?”\n\n“You don't even admit that you were wrong?”\n\n“Think whatever you want.”\n\nLucas slammed his hand against the table.\n\n“Then it's over! I'm calling off the wedding!”\n\nHe walked away, expecting me to run after him.\n\nI didn't.\n\nDr. Rebecca Turner, the head of the department, handed me a folder.\n\n“Next week, you'll read your statement of regret in front of the entire staff.”\n\nAt that moment, I realized this had absolutely nothing to do with medical ethics.\n\nRebecca's niece, Paige, had just returned from Europe with a master's degree and needed an important position.\n\nMy scandal was the perfect opportunity.\n\nA week later, during the hospital's general meeting, Rebecca announced my removal from the position and introduced Paige as the new head of the team.\n\nEveryone applauded.\n\nI applauded too.\n\nThen I handed over the medical records, outstanding reports, and follow-up plans. I packed my belongings into a cardboard box and left my office.\n\nPaige appeared in the doorway.\n\n“Try not to take anything important with you. Everything here belongs to me now.”\n\nI smiled.\n\n“Then the responsibilities belong to you too.”\n\nFrom that day forward, I strictly limited myself to the duties of my new position.\n\nNot a single voluntary shift.\n\nNot one surgery outside my assigned responsibilities.\n\nNot another sleepless night spent fixing someone else's mistakes.\n\nFor the first time in seven years, I was getting home before sunset.\n\nMeanwhile, the hospital began falling apart.\n\nPaige introduced endless protocols, organized meetings, and constantly showed off her international education.\n\nBut whenever a critically ill patient was admitted, she desperately searched for someone else to make the decisions for her.\n\nMy colleagues started messaging me.\n\n“Hannah, this place has been a disaster since you left.”\n\n“There are patients refusing surgery unless you're the one operating on them.”\n\n“Rebecca is losing her mind.”\n\nI only responded when something fell within my official responsibilities.\n\nUntil that Friday.\n\nI was enjoying a quiet dinner when my phone started vibrating.\n\nSeventeen missed calls.\n\nRebecca.\n\nPaige.\n\nLucas.\n\nEven the hospital's director.\n\nFinally, I received a message from a nurse.\n\n“Doctor, we've just admitted a critically ill patient. Paige has no idea what to do. The director is demanding that you come back.”\n\nBefore I could reply, another message arrived.\n\n“There's something else. The patient is the man whose underwear you had to cut that day. His family has just arrived with a lawyer and a copy of the original video.”\n\nMy heart skipped a beat.\n\nSeconds later, the director called again.\n\n“Hannah, please. We need you here immediately. We're willing to reinstate you.”\n\nI put my cutlery down.\n\n“Director, before we discuss my position, why don't you ask Lucas what he did with the minutes he removed from that recording?”\n\nThere was a terrifying silence on the other end of the line.\n\nWhat nobody could have imagined was that the original video wouldn't just prove my innocence.\n\nIt would also expose the secret capable of destroying the careers of both my fiancé and the woman who had orchestrated my downfall.\n\nI am deeply grateful to everyone who stays until the end of each story. Part 2 is already in the first comment 😉 Type “LOVE” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39233,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1800-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1471884141739120",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -18414,6 +18430,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-04 00:27",
    "status": "used"
+  },
+  "post:100067526447776_1471884141739120": {
+   "fingerprint": "cf6766d5e73357bd4da2",
+   "link": "https://www.facebook.com/share/1JySJLxwtd/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-06 18:00",
+   "status": "reserved"
   },
   "post:100067526447776_1472464311681103": {
    "fingerprint": "1e75ada0d5ad6ddf14f8",
