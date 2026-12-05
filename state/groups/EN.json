@@ -14874,7 +14874,8 @@
      "title": "My Mother Mocked Me at My Sister's Wedding Until I Revealed the Marriage She Never Knew About",
      "warnings": [
       "длина статьи 1030 слов"
-     ]
+     ],
+     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
     },
     "ES": {
      "pages": {},
