@@ -9055,7 +9055,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi hijo de 18 años donó parte de su hígado para salvar a su hermanita y no volvió a casa; 13 años después, ella abrió una tarjeta que decía: «Prometí que estaría aquí",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39163,
+     "wp_status": "publish"
     },
     "FR": {
      "pages": {},
@@ -9088,7 +9091,10 @@
      "generated": true,
      "pages": {},
      "title": "Meu filho de 18 anos salvou a irmã e não voltou do hospital. 13 anos depois, ela abriu um cartão: \"Eu prometi que estaria aqui",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39162,
+     "wp_status": "publish"
     },
     "RO": {
      "pages": {},
@@ -9107,6 +9113,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/925444433_122237041526328214_2340456528858114754_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jrCY12aRInsQ7kNvwG9q43V&_nc_oc=Adr6skXplg7xVMO3BD1gi_oKLvCQYhOxlJOGaP8AehvCgo3lL4ScX0ccDnNRFt7STGI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RMDrUwug2Szx_XcZLWgcRg&_nc_tpa=Q5bMBQJh2qBn6XOkIiNu2-bnSk3w2Q_iLx5EB3_LdecYluaaydWlnk2foANOOWVssdmPkgDFrPyiour4-g&oh=00_AQUiTrM-_3VPWNo61BNjXVu2aOmkxSzw1C8d6Ta2PQpWtw&oe=6B18C2FC",
@@ -9118,7 +9125,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1500-pt.jpg"
    },
    "source_key": "post:61559846438723_122237119550328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -9767,7 +9774,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122237473088328214": {
    "error": "слот пропущен",
