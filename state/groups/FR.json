@@ -50,6 +50,7 @@
   "943c0df6e5fc19ac0134": "2026-11-26T06:33:10+00:00",
   "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
   "9b1df66560b8b791db40": "2026-11-23T22:31:50+00:00",
+  "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
   "a4bfc56428eb21fd4bfd": "2026-11-26T06:45:45+00:00",
   "a4d6da9b527f2e1e9812": "2026-12-03T11:47:15+00:00",
   "a811d961bc5a33bda5f4": "2026-11-26T06:39:33+00:00",
@@ -17275,7 +17276,72 @@
    }
   },
   "2026-12-06 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Une semaine avant son mariage, la fiancée de mon ex m'a exigé de renoncer à ma pension de 60 000 $ par mois, sans se douter de ce qui l'attendait",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39223,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928029364_122158223331170576_814712708800607299_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=S5nt5S4-1YgQ7kNvwHOe2a9&_nc_oc=AdqfJv_TkkgwwEZ_a1zDbe6MC4mnCsvkAl5CyuP_1Xip9t2IE9Wuhcpx1KSDvhlkWgg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RWeSJWyADSkugVvm3M68Bg&_nc_tpa=Q5bMBQITE1jd8I5VHtFJyhQBrMXqJt5sZGNAMDohxSQzMsjE_EMUNISHYYh5apl0AXuadcy1C4IniBJKNg&oh=00_AQVzABcX9TRPh3eP_ZXPajNydyxS3LeKAweu49N1Quy7yw&oe=6B1A113D",
@@ -17287,7 +17353,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg"
    },
    "source_key": "post:61585117295331_122158223355170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18063,7 +18129,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-06 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
