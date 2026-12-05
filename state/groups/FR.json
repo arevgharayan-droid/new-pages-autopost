@@ -15816,7 +15816,10 @@
      "generated": true,
      "pages": {},
      "title": "À 2 h 46 du matin, un milliardaire a hurlé sur une femme de chambre près de ses triplés… quelques minutes plus tard, il la suppliait de revenir",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39159,
+     "wp_status": "publish"
     },
     "IT": {
      "pages": {},
@@ -15851,6 +15854,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931014077_122237173274328214_5750316836553907444_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lbWBQ5ARbV0Q7kNvwEFN4Sl&_nc_oc=AdrneCEduwsVpxO2jsdnEyiKiaLjgUuABH8cATNmNbXyHosN6NICf6Yi3WKwN-ZDX-8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=AAdHGVjX8Gwx0MideCJSdw&_nc_tpa=Q5bMBQLnHwajznXXKaZoa52EpQEW6vconUPkZlzMJ8jbiyiAdwdo2HAIWWpoddWA91uk1tMkNyGHzScXeQ&oh=00_AQW5g4bNshTKL3gEAIby0r9etNAzZRUYM1DPqL-mYWKrdg&oe=6B18B72E",
@@ -15862,7 +15866,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1500-fr.jpg"
    },
    "source_key": "post:61559846438723_122237215352328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16734,7 +16738,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
