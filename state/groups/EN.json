@@ -14065,12 +14065,13 @@
       "1332465683280302": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122128302213419554_4333030106989055",
        "error": null,
        "last_attempt": "2026-12-04T01:16:58+04:00",
        "mode": "schedule",
        "photo_id": "122128302183419554",
        "post_id": "1332465683280302_122128302213419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I Found Out My Husband Was Cheating With Our Son's Wife, So I Called My Son to His Grandfather's Grave",
@@ -14133,7 +14134,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-0000-en.jpg"
    },
    "source_key": "post:61576792898556_122133103448893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
