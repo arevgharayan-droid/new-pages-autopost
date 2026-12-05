@@ -16410,12 +16410,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122135130123478092_1205308141859943",
        "error": null,
        "last_attempt": "2026-12-05T17:20:27+04:00",
        "mode": "schedule",
        "photo_id": "122135130087478092",
        "post_id": "1359229170603183_122135130123478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Je l'ai vu verser un liquide sur mon oreiller alors qu'il me jurait être à Dallas, puis l'iPad a tout révélé",
@@ -16470,7 +16471,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1800-fr.jpg"
    },
    "source_key": "post:61559846438723_122236853132328214",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
