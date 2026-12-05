@@ -1,4 +1,4 @@
 ## Ссылки: что внутри
 
-1. (FR, 2981 знаков) «Ma fille est partie juste après avoir donné naissance à trois petites filles. J’ai élevé mes petites-filles tout seul. Mais vingt ans plus tard, elle …»
-2. (FR, 3329 знаков) «Mon mari m’a demandé de faire une pause dans notre mariage, puis il a disparu pendant deux ans. Mais lorsque notre fille de 8 ans devait participer à …»
+1. (EN, 6494 знаков) «My parents sued me, claiming I couldn't manage my inheritance. They wanted my bank accounts, my car, even my dog. Their lawyer was smiling... until th…»
+2. (EN, 6497 знаков) «15 years after disowning me, Mom pointed to a folding chair by the kitchen at my sister’s wedding. “You’re just a charity case—eat fast and leave,” sh…»
