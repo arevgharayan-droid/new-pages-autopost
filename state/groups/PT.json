@@ -3,6 +3,7 @@
  "output_fps": {
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
+  "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
@@ -17,6 +18,7 @@
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
+  "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
@@ -53,6 +55,7 @@
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
   "5bb1ad859473a6b8b342": "2026-12-05T13:05:51+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
+  "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
@@ -73,6 +76,7 @@
   "83dff94c738c6e5d893a": "2026-12-05T13:29:19+00:00",
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
+  "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
   "8850255bb22038710594": "2026-12-02T14:53:36+00:00",
@@ -10883,7 +10887,88 @@
    }
   },
   "2026-12-06 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er wollte unser Baby loswerden und mich für immer unfruchtbar machen – doch beim Ultraschall drückte ich heimlich einen Knopf, und er ahnte nicht, wer ihn empfangen würde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39224,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Oí a mi esposo pedirle al médico que acabara con mi bebé y me dejara sin poder ser madre jamás, pero solo apreté un botón escondido en mi chaqueta",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tijdens de echo van drie maanden hoorde ik mijn man zeggen: \"Maak er een einde aan en zorg dat ze nooit meer moeder kan worden.\" Ik schreeuwde niet, maar drukte op een verborgen knopje",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ouvi meu marido pedir ao médico para eliminar nosso bebê e me impedir de ser mãe outra vez, mas ele não sabia quem receberia o meu sinal",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39225,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-06T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938533724_1470618571865677_8490300076736970180_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rS2Z65khZ0AQ7kNvwFV8KVQ&_nc_oc=Adp5HCz6cLxVGltdx53gC69jKxgb02SM0EBSC4cYHZ2bKwnSNjaKThuu8hbpQ3wgc0I&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=JrWWM-JWLT117Ym8hagygw&_nc_tpa=Q5bMBQK99YnNfvqwPAAG0vgGhdFlr7EmBx_zFjcCLs81SddlP5JrudpJ99nB5bPdky5B6OXfVHLsdQi3yQ&oh=00_AQVPvKA7C5TAO9UnX-Ezo-q2zlX3RhW_RwzyaJjdEsdJ0w&oe=6B1A25A3",
