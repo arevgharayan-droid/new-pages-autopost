@@ -15031,12 +15031,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195870222740204_1715224896788518",
        "error": null,
        "last_attempt": "2026-12-05T17:24:17+04:00",
        "mode": "schedule",
        "photo_id": "122195870192740204",
        "post_id": "522563040946534_122195870222740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ho visto mio marito mano nella mano con un'altra donna, ma mia suocera mi ha stretto il braccio e ha sussurrato: «Lascia fare a me",
@@ -15087,7 +15089,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1800-it.jpg"
    },
    "source_key": "post:61559846438723_122237022410328214",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
