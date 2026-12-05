@@ -69,6 +69,7 @@
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
+  "d4ed39fb611e0e3a1a67": "2026-12-05T20:14:57+00:00",
   "d52679baae0a82086faf": "2026-11-25T12:46:08+00:00",
   "d62d469447ea1e59bb80": "2026-12-03T08:00:12+00:00",
   "d815da09b0f433940a4b": "2026-11-27T23:34:19+00:00",
@@ -18447,7 +18448,72 @@
    }
   },
   "2026-12-07 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis entré dans une pâtisserie pour choisir mon gâteau de mariage et j'y ai découvert mon ex-femme, avec un petit garçon aux yeux identiques aux miens",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39284,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932250132_122236813088325870_1762278431460615404_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gR_GgxbhsiQQ7kNvwHPM56x&_nc_oc=AdrGf2UPX3ryZ4jHDmqedYGugee7VgZ5VNIl1u-747qZ5RiRLZpj_ue64feVWnbQ8Qg&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=DNYLACJa6qsXaHhYI6PkHg&_nc_tpa=Q5bMBQIu3EAbYcqk7xlsMduRLtaLKkSaLoJHjY67kWkS0LamFGvzgPG3FYzOy_3K1nXAWpKZhKXMlVunKg&oh=00_AQUz5Diurm4hhwxwdddfVLAALQ86yym7ezBRwUfqRdVJtg&oe=6B1A50D0",
@@ -18459,7 +18525,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-0000-fr.jpg"
    },
    "source_key": "post:100064230806326_1581360654014946",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18865,7 +18931,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-07 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1582286843922327": {
    "fingerprint": "7d0628739fbe8e987394",
