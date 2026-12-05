@@ -52,6 +52,7 @@
   "a811d961bc5a33bda5f4": "2026-11-26T06:39:33+00:00",
   "a886046a118d27ee18d9": "2026-11-23T22:26:29+00:00",
   "aa238e002bc36e03900f": "2026-12-01T07:19:20+00:00",
+  "ac4381b0c916804e684c": "2026-12-05T13:05:54+00:00",
   "aeb719ad1a91a2304dcb": "2026-11-24T19:15:45+00:00",
   "b340413f55143c639785": "2026-11-26T06:39:33+00:00",
   "b7ff965b2dba7092c0f2": "2026-11-26T06:48:29+00:00",
@@ -15809,9 +15810,13 @@
      "skipped": "нет подключённых страниц"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À 2 h 46 du matin, un milliardaire a hurlé sur une femme de chambre près de ses triplés… quelques minutes plus tard, il la suppliait de revenir",
+     "warnings": []
     },
     "IT": {
      "pages": {},

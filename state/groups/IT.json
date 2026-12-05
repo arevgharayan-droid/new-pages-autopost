@@ -37,6 +37,7 @@
   "93a291d18d5741e72b0e": "2026-12-03T20:55:14+00:00",
   "9b7c32073bf9a5f1758d": "2026-12-01T07:31:33+00:00",
   "a1d3380c7d9769b0a98e": "2026-11-23T22:31:37+00:00",
+  "b48831cc4fa985887765": "2026-12-05T13:05:54+00:00",
   "b8a516f261cb6e1c2a91": "2026-12-03T08:00:31+00:00",
   "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
   "c2d05cdce76d465961ba": "2026-11-26T06:40:52+00:00",
@@ -14431,9 +14432,16 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi ha deriso in business class davanti alla sua amante, finché mia figlia mi è corsa tra le braccia e un uomo ha fatto sparire il sorriso dal suo volto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39160,
+     "wp_status": "publish"
     },
     "NL": {
      "pages": {},
@@ -14464,6 +14472,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935998460_122237280470328214_5270145668015852033_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=J5pb38xgpEMQ7kNvwHQL8qT&_nc_oc=AdoGOXuXzuQlW3qflFgU6UFUFWagENnIp48qzPrelHt4oW8PVOasDpshM8__6kPzOaA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=R5TinhZoQYDUePHHGeXfBQ&_nc_tpa=Q5bMBQI4_NQGvPBn_3tMifpmi6KmV2Wss0l_MCdvA8dia-QAYgtJVskLzO5_DueRMNUK0P68L5v3JKy6yw&oh=00_AQVQeGoIIGSg9DcSloHzCbiImK8NuxuCujiEhywPkfw3dg&oe=6B18B269",
@@ -14475,7 +14484,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1500-it.jpg"
    },
    "source_key": "post:61559846438723_122237314832328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15219,7 +15228,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61571823878133_122187422564727462": {
    "error": "слот пропущен",
