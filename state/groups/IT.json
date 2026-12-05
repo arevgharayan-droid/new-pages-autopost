@@ -20,6 +20,7 @@
   "4c31793235d188abfc61": "2026-11-26T21:31:50+00:00",
   "4cda581c3ec843bfb7b5": "2026-12-02T20:37:28+00:00",
   "51e759941434eb126f51": "2026-11-29T08:21:15+00:00",
+  "58ff1d59c917ad9c999b": "2026-12-05T13:31:05+00:00",
   "5d20e2265371c71c0d77": "2026-11-23T22:29:12+00:00",
   "6402036facc10623c55b": "2026-12-01T07:25:36+00:00",
   "651cf77e21288ee162d4": "2026-11-25T07:42:15+00:00",
@@ -15294,9 +15295,16 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 5,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il fidanzato di mia madre mi ordinò di restare in cucina davanti ai \"veri soldati\", ma quando rientrai in uniforme da maggiore, uno di loro scattò in piedi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39183,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -15327,6 +15335,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-06T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/907625594_122236016954328214_2815088464015217841_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=J63hFU1egk0Q7kNvwFFtX7W&_nc_oc=AdrUpi4xXA1JG6S3oyFoRycvuz9CeddE73mFM8hSLNqTWOJgWmkStdLiw2vD60Mc9u0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=i7yjd_eGH9aGv_6H10WfZg&_nc_tpa=Q5bMBQJmEB_xSa_kIDoZNlQ5-e9sJpaSAByhlIwXbF_HxqQLx86BodiHms3pDfjqsgopiWehdM8DazCbkA&oh=00_AQVMeLifQjMRbb16qT-MQv9Ynt3y0RpuTMoEVJas98M-Qg&oe=6B19305B",
@@ -15338,7 +15347,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-0000-it.jpg"
    },
    "source_key": "post:61559846438723_122236091870328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15829,7 +15838,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-06 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122237022410328214": {
    "fingerprint": "8ba0b6fc2142ba13e6f1",
