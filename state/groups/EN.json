@@ -15470,12 +15470,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128509447419554_2083565882304251",
        "error": null,
        "last_attempt": "2026-12-05T17:23:38+04:00",
        "mode": "schedule",
        "photo_id": "122128509417419554",
        "post_id": "1332465683280302_122128509447419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I Sat Beside My Ex-Husband in First Class and Let Him Pity Me, Until Three Little Girls Ran Toward Me Shouting \"Mommy!",
@@ -15540,7 +15542,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2100-en.jpg"
    },
    "source_key": "post:61559846438723_122236666388328214",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
