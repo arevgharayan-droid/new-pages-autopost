@@ -35,6 +35,7 @@
   "92b4f3f4e74caf16826a": "2026-12-03T20:41:55+00:00",
   "9398714e501f58e8385f": "2026-12-01T07:36:52+00:00",
   "93a291d18d5741e72b0e": "2026-12-03T20:55:14+00:00",
+  "9675c1a0e40a4e7a41b2": "2026-12-05T13:25:01+00:00",
   "9b7c32073bf9a5f1758d": "2026-12-01T07:31:33+00:00",
   "9f3d02df9d69ec6527ac": "2026-12-05T13:18:34+00:00",
   "a1d3380c7d9769b0a98e": "2026-11-23T22:31:37+00:00",
@@ -15018,9 +15019,16 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 9,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia figlia ci abbandonò dopo il parto delle sue tre gemelline, ma vent'anni dopo tornò a cena e le mie nipoti la lasciarono senza parole",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39176,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -15051,6 +15059,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/911820627_122129589327316334_5532515206316789372_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4w0V2hIIowUQ7kNvwFXd-cS&_nc_oc=AdrGWc4RSbMh6ww49H6YgfeiCqdHEaG-mwcBRnE5uBT3FlfPirigMqUnleD2hrz2PKk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=fFUnCaXbQRV4H_VDZIP9nA&_nc_tpa=Q5bMBQLuQ4hkqQmPIqlMuMV5Ld51cP0hY9oEzRF2ecSXLA-p-XOB4BsQmsJWS0cd99XGVT82nsFMKpD46A&oh=00_AQX9yWKzxLafH9mlwdZMVxs6szyO_whCgDOqj6N697MkQw&oe=6B18B5DE",
@@ -15062,7 +15071,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2100-it.jpg"
    },
    "source_key": "post:61589490035610_122129589423316334",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15889,7 +15898,7 @@
    "origin": "manual",
    "page_id": "61589490035610",
    "slot": "2026-12-05 21:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
