@@ -11948,7 +11948,9 @@
      "pages": {},
      "title": "Auf unserer Hochzeitsreise hörte ich meinen Mann mit seinen Eltern über einen geheimen Plan sprechen – ein einziger leiser Anruf änderte alles",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39286,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -12018,6 +12020,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-07T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/936628957_1580489134102098_8853442947556878730_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BdCAQHGB_HoQ7kNvwExk4QH&_nc_oc=AdpcQ35cSi0LmUAwZtA3_azV8r3vVvo3P9-2dKBdTilj_2mlpLyC0K-d-XYlwqNOIa8&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tV1i-QgArpZabVfLT3F4pA&_nc_tpa=Q5bMBQI1Nr92YJYpW2R80PiM0lWeYmpp6KEnmi2EhebFM_fD5kmFG5NtsN93_3BnMsX1RJTdEeI4Zq3_ag&oh=00_AQWJEXj4hQcMAfloJMUp69xIFYnb9vfKdIOwOpNR8j8Z4w&oe=6B1A2E87",
@@ -12029,7 +12032,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-0000-pt.jpg"
    },
    "source_key": "post:100064230806326_1580692737415071",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12384,7 +12387,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-07 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1581483290669349": {
    "fingerprint": "68fc48e6a0d5c57c6ec8",
