@@ -44,6 +44,7 @@
   "b48831cc4fa985887765": "2026-12-05T13:05:54+00:00",
   "b8a516f261cb6e1c2a91": "2026-12-03T08:00:31+00:00",
   "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
+  "be3971affde38a3414e1": "2026-12-05T16:18:13+00:00",
   "c2d05cdce76d465961ba": "2026-11-26T06:40:52+00:00",
   "cbf3abefcd4bed7bfea6": "2026-11-26T21:41:30+00:00",
   "cd26b8fa1ce322592f40": "2026-11-25T17:14:49+00:00",
@@ -15893,7 +15894,72 @@
    }
   },
   "2026-12-06 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La vigilia di Natale mio marito mi ha accusata davanti a 16 parenti: «Zero per cento, non è mia figlia!» Poi è entrato mio suocero e ha fatto una sola domanda",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39218,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/920420987_122158215543170576_3782294720017355068_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ATh2VWJH47sQ7kNvwF3K4MH&_nc_oc=AdoGElpaHbERyzLqAI-t-LBbtJtszb9fSHKJDgJ82wIES46kfPVjG9mkvnS_NkSkIXg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=PqLe7z35UxLvODbF8EM-hg&_nc_tpa=Q5bMBQL-_xOWcHAGL2cVxAUtKrfj4dTgb1ph-U4I0WC_bJzJlhRrJzwALnXIY6xR-ny9G5xwI4cEiHjgnw&oh=00_AQWJitd9TEFQI_9W1z_VWku7_pTB0v3gTSjAVBNinUFWGQ&oe=6B1A0364",
@@ -15905,7 +15971,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122158215573170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16674,7 +16740,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-06 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
