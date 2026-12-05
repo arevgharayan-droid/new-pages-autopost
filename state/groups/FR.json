@@ -38,6 +38,7 @@
   "69f4afa508502e9eb37f": "2026-12-03T11:34:06+00:00",
   "70febd60d5f0dcb2c14c": "2026-12-02T20:18:34+00:00",
   "7c844712d46011082463": "2026-11-26T06:45:45+00:00",
+  "7cb2dc40efe945133672": "2026-12-05T13:18:54+00:00",
   "8018da255f19a4840354": "2026-11-25T11:40:40+00:00",
   "85aee763dc327595b3a2": "2026-12-01T07:32:49+00:00",
   "86b8b8b11163f3f24649": "2026-11-26T06:36:27+00:00",
@@ -16120,9 +16121,16 @@
      "skipped": "нет подключённых страниц"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je l'ai vu verser un liquide sur mon oreiller alors qu'il me jurait être à Dallas, puis l'iPad a tout révélé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39170,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -16157,6 +16165,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/924017173_122236832264328214_8876906786191003637_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=BtNcGii39CwQ7kNvwEFILrQ&_nc_oc=AdrY26mYhDqkJucsBHwZ0AFE29KzPEmLT_8-5pR2Zhw7xMTgRopgMJlLDKviKJKtPcM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9etXieK0vUMIWtmVEniakA&_nc_tpa=Q5bMBQKbGkMI5fLDGJnkfNkU7dXMzPGcNDcg8KX9WB5sAmjlLV2o53Y2_cUSHUdBXoP5V2u2q6eRoA2U1A&oh=00_AQXIkf67ApgWfwX1OJuByBXWlko4zc2ubV6D15-s4OcTyw&oe=6B18C9C2",
@@ -16168,7 +16177,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1800-fr.jpg"
    },
    "source_key": "post:61559846438723_122236853132328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16953,7 +16962,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122237215352328214": {
    "fingerprint": "b87e066e21d3203a5c88",
