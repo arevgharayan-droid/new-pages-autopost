@@ -9010,7 +9010,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1200-pt.jpg"
    },
    "source_key": "post:61559846438723_122237473088328214",
-   "status": "preparing",
+   "status": "missed",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -9744,12 +9744,13 @@
    "status": "reserved"
   },
   "post:61559846438723_122237473088328214": {
+   "error": "слот пропущен",
    "fingerprint": "6cc059d7fb132e75778b",
    "link": "https://www.facebook.com/share/1EKduQa8nA/",
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 12:00",
-   "status": "reserved"
+   "status": "failed"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
