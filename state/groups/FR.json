@@ -34,6 +34,7 @@
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
   "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
+  "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
   "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
   "57d223b1c83684235f0d": "2026-11-24T19:15:45+00:00",
   "63e63042766e6ddf2fc7": "2026-12-05T13:25:25+00:00",
@@ -18137,7 +18138,72 @@
    }
   },
   "2026-12-06 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma mère m'a reléguée sur une chaise en plastique près de la machine à glaçons, sans savoir que j'étais la bienfaitrice de 200 millions de dollars du gala",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39247,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939768047_1582286107255734_5790830815990715491_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AakPYqFPtnEQ7kNvwGpngpt&_nc_oc=AdrnbuprFb2k4ZGN1xO4oKZFkdlIB_32EQRy_0Nbwvslv9C80crA-boTjvpCXVcFGD4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9TXScAG2A180JgDYcIuHgw&_nc_tpa=Q5bMBQKLZxZ2oCxXNng1cfNFu-z8nB7uvd1PSq9qzLnmOIZrhi73BUfDSTrVtl5-bMTcZ0wTyLVvI_CzzQ&oh=00_AQVZ-eiaRfQgNYcfyvGwzbaEmzoyLGq2r1MSGlmUjbAZig&oe=6B1A182E",
@@ -18149,7 +18215,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-2100-fr.jpg"
    },
    "source_key": "post:100064230806326_1582286843922327",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18555,7 +18621,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-06 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
