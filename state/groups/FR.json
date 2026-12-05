@@ -17414,12 +17414,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135133399478092_1782337339490666",
        "error": null,
        "last_attempt": "2026-12-05T17:33:12+04:00",
        "mode": "schedule",
        "photo_id": "122135133369478092",
        "post_id": "1359229170603183_122135133399478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Giflée devant 18 invités dans le hall de sa propre villa, elle s'est laissé chasser sans un mot : ils ignoraient à qui appartenait vraiment la maison",
@@ -17474,7 +17476,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-0000-fr.jpg"
    },
    "source_key": "post:61559846438723_122236084946328214",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
