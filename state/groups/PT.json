@@ -33,12 +33,14 @@
   "36a65e31a33d67369f19": "2026-12-03T11:45:37+00:00",
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
   "3a0cc8856f7f718145cf": "2026-11-27T23:32:28+00:00",
+  "3a8bbbc0d593738ca366": "2026-12-05T13:41:06+00:00",
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
+  "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
@@ -63,6 +65,7 @@
   "7eade46e896b35174f83": "2026-12-05T13:29:19+00:00",
   "7f099357d11434c85abd": "2026-12-01T07:19:32+00:00",
   "82c7484e1a192a525d3a": "2026-12-02T08:13:43+00:00",
+  "83c5ddf75e7fc3fc54e1": "2026-12-05T13:41:06+00:00",
   "83dff94c738c6e5d893a": "2026-12-05T13:29:19+00:00",
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
@@ -97,6 +100,7 @@
   "b4142ba7e5d01b509ef0": "2026-12-03T08:18:42+00:00",
   "b5b3737b9c892724ca07": "2026-12-01T07:26:40+00:00",
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
+  "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
   "b8c5ae44b73051459811": "2026-12-02T14:53:36+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "b9b3da2b3a87db8de9f0": "2026-12-02T20:29:42+00:00",
@@ -9662,7 +9666,80 @@
   },
   "2026-12-05 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mit 13 warf mein Vater mich an einer Landstraße raus – 18 Jahre später lag in der Hochzeitseinladung ein Brief meiner toten Mutter",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre me dejó en un camino de tierra a los 13 años; 18 años después llegó una invitación de boda con un sobre que decía: «Léeme primero",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vader zette me op een landweg langs de kant en reed weg. Achttien jaar later viel er een bruiloftsuitnodiging in mijn brievenbus, met een envelop met het opschrift \"Lees dit eerst",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Aos 13 anos, meu pai me jogou numa estrada de terra e disse \"volte andando\". 18 anos depois, chegou um convite de casamento com um envelope secreto",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "note": "история пропущенного выпуска 05.12 12:00 (лимит Claude) — по просьбе владелицы",
    "slot_iso": "2026-12-05T19:30:00+04:00",
    "source": {
