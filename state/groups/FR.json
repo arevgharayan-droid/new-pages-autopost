@@ -16475,7 +16475,8 @@
      "title": "Ma mère m'a dit de laisser mon fils de 4 ans en réanimation pour venir à la fête de ma sœur, alors mon mari a pris mon téléphone",
      "warnings": [
       "длина текста FB 1467 слов (исходник 1268, цель ±10%)"
-     ]
+     ],
+     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
     },
     "IT": {
      "pages": {},
