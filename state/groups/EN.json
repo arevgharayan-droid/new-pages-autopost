@@ -15407,7 +15407,10 @@
      "generated": true,
      "pages": {},
      "title": "My Parents Sued Me to Take My Savings, My Car, and Even My Dog, Until the Judge Read My Grandfather's Letter",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39205,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -15450,6 +15453,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/927823981_1156949650593441_6096099478784595656_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5XIT3ljV4p8Q7kNvwGi_45v&_nc_oc=AdrDonhzX6lZZ8WHp9zwk3SaixjrnAi9PEhqkY_RvN3ZJEe7S41JmtvbQrhVjdy-UnI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=qYjhNGGaicXGhLHZjAFBkQ&_nc_tpa=Q5bMBQLf6dR8RGHgjsl5hhcti6HcDSLltCLHRHdfojpqYfXJDaPBLvzwxqisU8GvhQprHTA2hqJqfS6HlA&oh=00_AQXNH3-nR7nEFkEX5_3nuau5myKDMypp8izYEbgUTMJ0zQ&oe=6B19F7DB",
@@ -15461,7 +15465,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2230-en.jpg"
    },
    "source_key": "post:100088352495897_1156949877260085",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16246,7 +16250,7 @@
    "origin": "manual",
    "page_id": "100088352495897",
    "slot": "2026-12-05 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100092390714530_1180624781693868": {
    "fingerprint": "043b85d415b59090dcc5",
