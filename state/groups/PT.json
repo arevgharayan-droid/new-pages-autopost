@@ -9714,7 +9714,9 @@
      "pages": {},
      "title": "Mit 13 warf mein Vater mich an einer Landstraße raus – 18 Jahre später lag in der Hochzeitseinladung ein Brief meiner toten Mutter",
      "warnings": [],
-     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39193,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -9727,7 +9729,9 @@
      "pages": {},
      "title": "Mi padre me dejó en un camino de tierra a los 13 años; 18 años después llegó una invitación de boda con un sobre que decía: «Léeme primero",
      "warnings": [],
-     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39195,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -9744,7 +9748,9 @@
      "pages": {},
      "title": "Mijn vader zette me op een landweg langs de kant en reed weg. Achttien jaar later viel er een bruiloftsuitnodiging in mijn brievenbus, met een envelop met het opschrift \"Lees dit eerst",
      "warnings": [],
-     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39192,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -9757,7 +9763,9 @@
      "pages": {},
      "title": "Aos 13 anos, meu pai me jogou numa estrada de terra e disse \"volte andando\". 18 anos depois, chegou um convite de casamento com um envelope secreto",
      "warnings": [],
-     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39194,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -9777,6 +9785,7 @@
     }
    },
    "note": "история пропущенного выпуска 05.12 12:00 (лимит Claude) — по просьбе владелицы",
+   "prepared": true,
    "slot_iso": "2026-12-05T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935878854_122237430890328214_2813793615945615193_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jrkoRG8RXG8Q7kNvwE8B_gK&_nc_oc=AdqjWk5BS0rqlHyF9oM3mVljJwxyF65vnAdsd-SP6I78VXCQ4N6Ri8X797id5mOs05Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aXNwsklmZskElNt2UbHryA&_nc_tpa=Q5bMBQKbv513b7OoiTQ1SEpa5dEBxducchG5zZLNZktYs6V_M9fKrrmUdbvLoqiUJrlc_lFd7dJd634ZnQ&oh=00_AQXcDG3tmmdB_NnhdFHh8Kxd0kjMDaKpFhOK4dzPPezKGw&oe=6B183536",
@@ -9788,7 +9797,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1200-pt.jpg"
    },
    "source_key": "post:61559846438723_122237473088328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -10731,7 +10740,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
