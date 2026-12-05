@@ -14908,7 +14908,9 @@
      "warnings": [
       "длина статьи 1030 слов"
      ],
-     "wp_error": "проверка перед созданием: GET posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39196,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -14952,6 +14954,7 @@
     }
    },
    "note": "история пропущенного выпуска 05.12 12:00 (лимит Claude) — по просьбе владелицы",
+   "prepared": true,
    "slot_iso": "2026-12-05T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931915567_122237868548328214_4825975728924399364_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a224z5YIZP4Q7kNvwHD3o8b&_nc_oc=Adoraxh6TfMhLJfMMkvGq10Ra6EY1nEM8eGf7lkBtTIHEFZY_cVANg9kT3019bAD2lQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JcdEGr0LXK2zdZAUO3uRVA&_nc_tpa=Q5bMBQKYAaLCxMc2yp_tAGkSKERglRVWYy-vpYNCqxtvyHnXbr3HStX2ZFLOeVM0hKZFXe2RfT-N62VvZA&oh=00_AQXlqgCSPrzY8Jn0UxsF-hS626_61T6r9DF-bu0qtavKig&oe=6B1856B8",
@@ -14963,7 +14966,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1200-en.jpg"
    },
    "source_key": "post:61559846438723_122237868644328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16050,7 +16053,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136789386734695": {
    "fingerprint": "3cdfc9ba78894b6f1e4c",
