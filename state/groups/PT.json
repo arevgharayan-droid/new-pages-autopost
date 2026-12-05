@@ -78,6 +78,7 @@
   "83dff94c738c6e5d893a": "2026-12-05T13:29:19+00:00",
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
+  "8451c840f8a646f8be61": "2026-12-05T17:26:47+00:00",
   "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
@@ -97,11 +98,13 @@
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d83d0b74fed20418bf1": "2026-11-27T23:16:46+00:00",
+  "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
   "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
   "a1a3c834ac736fe768ad": "2026-12-03T20:48:12+00:00",
   "a3076157af8e23195521": "2026-12-01T06:53:22+00:00",
   "a37e09501a9e9b82a766": "2026-12-05T13:23:18+00:00",
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
+  "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
   "af1254f5ec8d0bdf3862": "2026-12-05T14:21:11+00:00",
   "afebb70f0e9fbdfef05f": "2026-12-01T07:33:13+00:00",
@@ -133,6 +136,7 @@
   "d169458a14e0b6ff8c63": "2026-12-03T11:33:57+00:00",
   "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
+  "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
@@ -11595,17 +11599,105 @@
    }
   },
   "2026-12-06 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er wollte mich noch am selben Abend aus dem Haus werfen – doch als er mit seiner schwangeren Geliebten zurückkam, erstarrte sein Lächeln an der Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39261,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Firmé el divorcio, corté los pagos a mi suegra y, cuando mi esposo llegó con su amante embarazada a \"su\" mansión, lo que encontró en la puerta le borró la sonrisa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39263,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man wilde me de deur uit zetten voor zijn zwangere minnares, maar bij de ingang van onze villa wachtte hem een onaangename verrassing",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39260,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele me mandou sair da mansão para colocar a amante grávida lá dentro, mas o que o esperava na porta apagou o sorriso do seu rosto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39262,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-06T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/939742387_1581480717336273_4533292982490247634_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=w2Z0jaAljfEQ7kNvwGzyNJy&_nc_oc=AdoYSxhkgJm31dCh9FczKmHUYBJyRmgb-kLjAR7YwOgU3utTfnXfWadiq98Xyt7oAvY&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7e2yR3twf9UotXTl1AkuYg&_nc_tpa=Q5bMBQJqTY5jzEmXL2LCEmZ6IZSjEFy8hDvANMvloWkDcCj9SkPTcuFXU5TvtK0qLboKjiWhS6Nz75a7Fw&oh=00_AQXlLoNZmfA3LBrDfKOUdMKcJh0VIBi3gwTJHTuyCmEPcQ&oe=6B1A2F43",
     "link": "https://www.facebook.com/share/18G5jcyqub/",
     "origin": "manual",
     "page_id": "100064230806326",
-    "text": "The day I signed my divorce papers, I immediately canceled the $65,000 monthly payments I had been sending to my mother-in-law. My husband had coldly declared, “My girlfriend and our baby are moving into this house. You're the one who needs to leave.”\n\nI didn't argue. I quietly packed my belongings and contacted my attorney. But when he returned several days later with his pregnant mistress, expecting to move into the mansion, what awaited him at the entrance instantly erased his triumphant smile.\n\nPART 1\n\n“My girlfriend is expecting my child, and I want you gone tonight. I'm not raising my baby around a bitter woman like you.”\n\nMy husband tossed a stack of divorce documents onto the marble dining table inside our luxurious mansion in Paradise Valley, Scottsdale.\n\nHis satisfied expression suggested he had just inherited a fortune.\n\nIronically, I had personally paid for the mansion, his expensive watch, and even the designer shoes he was wearing.\n\nMy name is Harper Lawson. I'm thirty-eight, and I own a successful technology consulting company that I built entirely from scratch.\n\nThroughout our five-year marriage, I had covered nearly every household expense.\n\nMy husband, Trent, worked as an administrative clerk, earning approximately $1,000 a month.\n\nHis modest income had never bothered me. I married him for love, not money.\n\nAll I expected was honesty, loyalty, and respect.\n\nThat evening, I realized he had given me none of those things.\n\n“How long have you been seeing her?” I asked.\n\nTrent shrugged.\n\n“Does it matter? Brooke is young, affectionate, and knows how to appreciate a man. You're always thinking about your business.”\n\nHe leaned against our expensive leather sofa.\n\n“I want a divorce. Since I'm becoming a father, I'm keeping the house.”\n\nI stared at him in disbelief.\n\n“You expect to stay here?”\n\n“Obviously. I'm keeping the Mercedes SUV, too. Brooke needs a comfortable vehicle during her pregnancy.”\n\nThen he added another demand.\n\n“You'll also continue sending my parents $3,500 every month. They depend on your financial support.”\n\nI could hardly believe his entitlement.\n\nFor years, I had financially supported Gloria and Walt, my in-laws, because Trent claimed they struggled with medical expenses and household bills.\n\nI had never questioned their requests.\n\nNow he expected me to continue supporting them while surrendering everything I had worked for.\n\n“And what do I get?” I asked quietly.\n\nTrent laughed.\n\n“A fresh start. At your age, you should be grateful I stayed married to you for five years.”\n\nHis words hurt more than discovering his affair.\n\nI remembered the countless nights working until three in the morning, the vacations I had canceled, and every occasion when I defended him against friends who questioned his financial contributions.\n\nI had believed generosity was part of marriage.\n\nSomewhere along the way, however, my kindness had become an obligation.\n\nI examined the paperwork.\n\nThe proposed settlement would leave Trent with nearly all our valuable assets.\n\n“I agree that we should divorce,” I said calmly.\n\nI signed only the document acknowledging my willingness to separate, deliberately leaving the property settlement unsigned.\n\nTrent was too convinced of his victory to notice.\n\n“Finally, you're being reasonable. Go pack your things.”\n\nWithout another word, I went upstairs and collected my laptop, important documents, and several days' worth of clothing.\n\nI didn't shout, damage anything, or give him the satisfaction of seeing me cry.\n\nWhen I returned downstairs, Trent was already speaking to Brooke.\n\n“Sweetheart, everything's settled. The mansion is ours!”\n\nAs I approached the door, I overheard his final remark.\n\n“Mom says she's thrilled to finally have a daughter-in-law who can give her grandchildren.”\n\nI stopped briefly.\n\nFor five years, I had treated Gloria like my own mother, paying for her medication and supporting her whenever she needed help.\n\nApparently, none of that mattered anymore.\n\nI left without looking back.\n\nLater that evening, while sitting in a hotel room, I received a message from Gloria.\n\nHarper, regardless of the divorce, make sure Monday's payment arrives as usual. Brooke will need our help settling into her new home.\n\nI read the message twice before placing my phone on the table.\n\nThey genuinely expected me to finance their lives while celebrating my replacement.\n\nHowever, there was one crucial detail they had overlooked.\n\nThe Paradise Valley mansion wasn't registered in Trent's name.\n\nNeither was the Mercedes.\n\nBoth assets legally belonged to my company, and Trent didn't own a single share.\n\nI opened my laptop and began examining the financial records associated with my payments to his parents.\n\nFor years, I had trusted their explanations without investigating.\n\nWhat I discovered made Trent's affair seem like only a small part of a much larger deception.\n\nThe money supposedly intended for medical bills and household necessities had apparently been supporting someone else.\n\nSomeone whose name I immediately recognized.\n\nBrooke.\n\nMy initial shock gradually turned into determination.\n\nTrent believed he could keep his luxurious lifestyle.\n\nHis parents expected their payments to continue indefinitely.\n\nBrooke thought she was moving into a multimillion-dollar mansion with a wealthy businessman.\n\nNone of them knew I had already contacted my attorney.\n\nAnd none could imagine what awaited them at the mansion's entrance.\n\nCurious about what happened when Trent arrived with his pregnant mistress, convinced the mansion belonged to him? Read the full story in the first comment. 😉👇"
+    "text": "The day I signed my divorce papers, I immediately canceled the $65,000 monthly payments I had been sending to my mother-in-law. My husband had coldly declared, “My girlfriend and our baby are moving into this house. You're the one who needs to leave.”\n\nI didn't argue. I quietly packed my belongings and contacted my attorney. But when he returned several days later with his pregnant mistress, expecting to move into the mansion, what awaited him at the entrance instantly erased his triumphant smile.\n\nPART 1\n\n“My girlfriend is expecting my child, and I want you gone tonight. I'm not raising my baby around a bitter woman like you.”\n\nMy husband tossed a stack of divorce documents onto the marble dining table inside our luxurious mansion in Paradise Valley, Scottsdale.\n\nHis satisfied expression suggested he had just inherited a fortune.\n\nIronically, I had personally paid for the mansion, his expensive watch, and even the designer shoes he was wearing.\n\nMy name is Harper Lawson. I'm thirty-eight, and I own a successful technology consulting company that I built entirely from scratch.\n\nThroughout our five-year marriage, I had covered nearly every household expense.\n\nMy husband, Trent, worked as an administrative clerk, earning approximately $1,000 a month.\n\nHis modest income had never bothered me. I married him for love, not money.\n\nAll I expected was honesty, loyalty, and respect.\n\nThat evening, I realized he had given me none of those things.\n\n“How long have you been seeing her?” I asked.\n\nTrent shrugged.\n\n“Does it matter? Brooke is young, affectionate, and knows how to appreciate a man. You're always thinking about your business.”\n\nHe leaned against our expensive leather sofa.\n\n“I want a divorce. Since I'm becoming a father, I'm keeping the house.”\n\nI stared at him in disbelief.\n\n“You expect to stay here?”\n\n“Obviously. I'm keeping the Mercedes SUV, too. Brooke needs a comfortable vehicle during her pregnancy.”\n\nThen he added another demand.\n\n“You'll also continue sending my parents $3,500 every month. They depend on your financial support.”\n\nI could hardly believe his entitlement.\n\nFor years, I had financially supported Gloria and Walt, my in-laws, because Trent claimed they struggled with medical expenses and household bills.\n\nI had never questioned their requests.\n\nNow he expected me to continue supporting them while surrendering everything I had worked for.\n\n“And what do I get?” I asked quietly.\n\nTrent laughed.\n\n“A fresh start. At your age, you should be grateful I stayed married to you for five years.”\n\nHis words hurt more than discovering his affair.\n\nI remembered the countless nights working until three in the morning, the vacations I had canceled, and every occasion when I defended him against friends who questioned his financial contributions.\n\nI had believed generosity was part of marriage.\n\nSomewhere along the way, however, my kindness had become an obligation.\n\nI examined the paperwork.\n\nThe proposed settlement would leave Trent with nearly all our valuable assets.\n\n“I agree that we should divorce,” I said calmly.\n\nI signed only the document acknowledging my willingness to separate, deliberately leaving the property settlement unsigned.\n\nTrent was too convinced of his victory to notice.\n\n“Finally, you're being reasonable. Go pack your things.”\n\nWithout another word, I went upstairs and collected my laptop, important documents, and several days' worth of clothing.\n\nI didn't shout, damage anything, or give him the satisfaction of seeing me cry.\n\nWhen I returned downstairs, Trent was already speaking to Brooke.\n\n“Sweetheart, everything's settled. The mansion is ours!”\n\nAs I approached the door, I overheard his final remark.\n\n“Mom says she's thrilled to finally have a daughter-in-law who can give her grandchildren.”\n\nI stopped briefly.\n\nFor five years, I had treated Gloria like my own mother, paying for her medication and supporting her whenever she needed help.\n\nApparently, none of that mattered anymore.\n\nI left without looking back.\n\nLater that evening, while sitting in a hotel room, I received a message from Gloria.\n\nHarper, regardless of the divorce, make sure Monday's payment arrives as usual. Brooke will need our help settling into her new home.\n\nI read the message twice before placing my phone on the table.\n\nThey genuinely expected me to finance their lives while celebrating my replacement.\n\nHowever, there was one crucial detail they had overlooked.\n\nThe Paradise Valley mansion wasn't registered in Trent's name.\n\nNeither was the Mercedes.\n\nBoth assets legally belonged to my company, and Trent didn't own a single share.\n\nI opened my laptop and began examining the financial records associated with my payments to his parents.\n\nFor years, I had trusted their explanations without investigating.\n\nWhat I discovered made Trent's affair seem like only a small part of a much larger deception.\n\nThe money supposedly intended for medical bills and household necessities had apparently been supporting someone else.\n\nSomeone whose name I immediately recognized.\n\nBrooke.\n\nMy initial shock gradually turned into determination.\n\nTrent believed he could keep his luxurious lifestyle.\n\nHis parents expected their payments to continue indefinitely.\n\nBrooke thought she was moving into a multimillion-dollar mansion with a wealthy businessman.\n\nNone of them knew I had already contacted my attorney.\n\nAnd none could imagine what awaited them at the mansion's entrance.\n\nCurious about what happened when Trent arrived with his pregnant mistress, convinced the mansion belonged to him? Read the full story in the first comment. 😉👇",
+    "wp_media_id": 39259,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-2100-pt.jpg"
    },
    "source_key": "post:100064230806326_1581483290669349",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -11960,7 +12052,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-06 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
