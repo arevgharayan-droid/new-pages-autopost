@@ -35,6 +35,7 @@
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
   "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
   "57d223b1c83684235f0d": "2026-11-24T19:15:45+00:00",
+  "63e63042766e6ddf2fc7": "2026-12-05T13:25:25+00:00",
   "69f4afa508502e9eb37f": "2026-12-03T11:34:06+00:00",
   "70febd60d5f0dcb2c14c": "2026-12-02T20:18:34+00:00",
   "7c844712d46011082463": "2026-11-26T06:45:45+00:00",
@@ -16396,9 +16397,16 @@
      "skipped": "нет подключённых страниц"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 10,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: Claude CLI: You've hit your weekly limit · resets 11am (UTC)",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Chaque 11 novembre, un vieux Marine commandait deux cafés et n'en buvait qu'un. Cette année, c'est un jeune en uniforme qui est entré à sa place",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39177,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -16433,6 +16441,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-05T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/913810778_122236124702328214_4594317176141720175_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-gP1YjgziMYQ7kNvwGrUE85&_nc_oc=Adq8PiQZnHyaLQAwny9PhHRFpH5OpZH4ourvHFJqMiNn4_XC1nxvuaYb96prJGC3AUg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wJVBa6L8G_6sncsVUC-Irw&_nc_tpa=Q5bMBQKCdbePhKRV6oaZ2sXNQFfC16CTS4Yg9LdAxF3MbPlETZ-I2OQvvurwgs0gh2B8vKYQWN83xKpZxw&oh=00_AQW5H1EFjyuwLygPGZcpijDmF5ueU3TTKZBJTVy8oLq9LQ&oe=6B18D2DE",
@@ -16444,7 +16453,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2100-fr.jpg"
    },
    "source_key": "post:61559846438723_122236261454328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17142,7 +17151,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-05 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122236853132328214": {
    "fingerprint": "b5db2426774787746b26",
