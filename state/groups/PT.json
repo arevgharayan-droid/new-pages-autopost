@@ -34,10 +34,12 @@
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
   "3a0cc8856f7f718145cf": "2026-11-27T23:32:28+00:00",
   "3a8bbbc0d593738ca366": "2026-12-05T13:41:06+00:00",
+  "3ccdf82ff3d1ef006a33": "2026-12-05T14:21:11+00:00",
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
+  "461f5357afed9d65418d": "2026-12-05T14:21:11+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
@@ -93,6 +95,7 @@
   "a37e09501a9e9b82a766": "2026-12-05T13:23:18+00:00",
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
+  "af1254f5ec8d0bdf3862": "2026-12-05T14:21:11+00:00",
   "afebb70f0e9fbdfef05f": "2026-12-01T07:33:13+00:00",
   "b04c2a93d0a3a893b0e9": "2026-12-03T20:48:12+00:00",
   "b17e64127c766de14337": "2026-12-03T11:33:57+00:00",
@@ -115,6 +118,7 @@
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
   "cf80f73d127cbad61505": "2026-11-29T08:08:17+00:00",
+  "cf8bfc942f61c506bd91": "2026-12-05T14:21:11+00:00",
   "cfd6967193922d062846": "2026-12-02T08:13:43+00:00",
   "d0a6652378182d8ad0ec": "2026-12-03T11:45:37+00:00",
   "d169458a14e0b6ff8c63": "2026-12-03T11:33:57+00:00",
@@ -10212,17 +10216,105 @@
   },
   "2026-12-05 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mutter wies mir nach 15 Jahren einen Klappstuhl an der Küche zu – dann erstarrte der Bräutigam und salutierte vor mir",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39201,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi madre me sentó en una silla plegable junto a la cocina en la boda de mi hermana, hasta que el novio se cuadró y dijo: «Permiso para subir a bordo, comandante",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39203,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn moeder wees me een klapstoel bij de keukendeur aan op de bruiloft van mijn zus, tot de bruidegom midden in het gangpad salueerde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39200,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha mãe me mandou sentar numa cadeira dobrável perto da cozinha no casamento da minha irmã, até o noivo parar no meio do corredor e bater continência",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39202,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-05T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/916065845_1150812124540527_8055316060155995156_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JWdH7aUp6oEQ7kNvwFsrY6n&_nc_oc=AdrckrCkOtbZIVPfkMdISMm8pXYjeeDHBykPO1eZo51uSEmkqzFOuufue8CYQLf-4Jo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=DufUCPYeW3wc6Er4Bv2htw&_nc_tpa=Q5bMBQLQugfr3FhEEozq61nqTSCsHD-2UXpPqM5lgMHlXRLtOYqTpHlsutj3U2ef-XE_K5UofmFAPqrF5Q&oh=00_AQX7rEZnO46JoFFcAG7KjnbGR6N53waRql5yfzl1esBMQQ&oe=6B19EC4D",
     "link": "https://www.facebook.com/share/1AEiLqxtdA/",
     "origin": "manual",
     "page_id": "100088352495897",
-    "text": "15 years after disowning me, Mom pointed to a folding chair by the kitchen at my sister’s wedding. “You’re just a charity case—eat fast and leave,” she sneered. I quietly unbuttoned my coat. Then the groom froze mid-aisle, snapped to attention, and saluted: “Permission to come aboard, Commander...”\n\n“Sit here, Marin. And try not to draw attention to yourself.”\n\nMy mother pointed toward a beige metal folding chair wedged between a catering stand and the swinging kitchen doors. Behind us, wedding guests were settling into an elegant ballroom overlooking the Chesapeake Bay.\n\n“You're just a charity case,” she whispered. “Eat fast and leave before the important guests notice you.”\n\nShe straightened the front of her champagne silk gown, glanced at my heavy wool coat, and smiled at a passing couple as though we were having the sweetest mother-daughter conversation imaginable.\n\nI looked at the chair. There wasn't even a place setting waiting for me at a family table.\n\nFifteen years had passed since my mother threw me out of her house. Apparently, she still believed she could decide exactly how much space I deserved to occupy.\n\nMy name is Marin Vance. I was eighteen when my younger sister, Karen, backed our mother's sedan into a neighbor's brick mailbox after drinking at a high school party.\n\nMother wanted me to tell the police I had been driving. Karen's college applications were too important, she said, to risk damaging her clean record.\n\nI refused.\n\nThat evening, Mother handed me forty dollars and dumped my clothes onto the driveway. Three days later, I walked into a Navy recruiting office.\n\nFor fifteen years, neither she nor Karen called. They knew nothing about the life I had built, and apparently they had never bothered to find out.\n\nThen a cream-colored envelope arrived at my quarters in Norfolk. Inside was an invitation to Karen's wedding and a handwritten note from Mother.\n\n“Let's put the past behind us for Karen's big day.”\n\nI had read that sentence several times before deciding to attend. I wasn't expecting an apology, but I wanted to know why, after all those years, she suddenly needed me there.\n\nNow, standing beside a kitchen entrance at a country club in Annapolis, I was beginning to understand that the invitation hadn't been about reconciliation.\n\nMother lowered her voice again.\n\n“Julian's parents invited several high-ranking Navy officers. Karen is marrying a future admiral. Please don't start talking about your little temporary office jobs.”\n\nI studied her face.\n\n“Is that what you've been telling people I do?”\n\nShe glanced toward the ballroom, visibly irritated that I was still asking questions.\n\n“Just don't embarrass your sister.”\n\nThen she turned and walked toward the beautifully decorated family tables, where glasses of champagne were already being poured.\n\nI sat down without arguing. The metal seat was cold, and every time the kitchen doors opened, a server hurried past my knees carrying another tray.\n\nAcross the ballroom, Karen's wedding flowers stood beneath sparkling chandeliers. My mother was laughing with guests, accepting compliments and behaving as though she hadn't just tucked her eldest daughter beside a service entrance.\n\nI rested my leather briefcase against the chair and noticed something directly beside me.\n\nThe catering coordinator had left a thick manila folder open on a wooden podium. The top page was an event settlement agreement for the wedding reception.\n\nI wasn't interested in what Karen's wedding had cost. But something on the invoice caught my attention and made me sit a little straighter.\n\nIt was my name.\n\nNot merely my first name, either. My full legal name, complete with my middle initial, appeared beneath the account information.\n\nI leaned closer.\n\nThere was a substantial balance outstanding, and the account appeared to be connected to military finances. I had never agreed to pay for this wedding. I hadn't even spoken to my family until the invitation arrived.\n\nSuddenly, Mother's handwritten note felt a lot less sentimental.\n\nI looked toward the head table. She was smiling broadly, completely unaware that the chair she had chosen for me was less than two feet from the catering paperwork.\n\nI reached for my phone, but before I could photograph the invoice, the string quartet changed its music. Guests began turning toward the grand mahogany doors.\n\nThe bridal party was making its entrance.\n\nHeat from the kitchen ovens had begun seeping through my heavy coat. I stood, undid the buttons, slipped it off my shoulders, and laid it across the folding chair.\n\nAt the other end of the ballroom, Lieutenant Julian Mercer appeared in immaculate white naval dress uniform. Karen walked close behind him in her ivory wedding gown, smiling toward the guests.\n\nThey moved down the center aisle as people applauded.\n\nThen Julian glanced toward the service entrance.\n\nHis eyes passed over my face and dropped toward my chest. A moment later, he was staring at my shoulders.\n\nHis stride faltered.\n\nKaren nearly walked into his back.\n\n“Julian,” she whispered sharply. “Keep moving.”\n\nHe didn't.\n\nThe applause began to die away as guests noticed the groom standing motionless in the aisle. Karen looked toward the kitchen doors, and her smile tightened when she realized who had distracted him.\n\nMy mother was standing near the family table, holding a champagne glass. She caught sight of me and raised her eyebrows, silently demanding that I sit back down.\n\nI stayed exactly where I was.\n\nJulian looked from the folding chair to my face, then back to my uniform. His expression was no longer that of a groom enjoying his wedding reception.\n\nHe looked like a young officer who had just realized something was terribly wrong.\n\nKaren touched his arm. He barely seemed to notice.\n\nAt the front table, an older naval captain followed Julian's gaze. His eyes widened, and he began rising from his chair.\n\nMother's smile disappeared. Her fingers tightened around the stem of her glass as she looked between the captain and me.\n\n“Marin?” she said.\n\nJulian turned his entire body toward the kitchen entrance. His heels came together with a sharp click against the parquet floor.\n\nKaren stared at him, bewildered. The musicians stopped playing. Even the servers beside me stood still.\n\nMy mother's champagne glass began slipping through her fingers.\n\nAnd in front of every guest she had warned me not to embarrass, the groom raised his hand to his brow, looked straight into my eyes, and prepared to speak."
+    "text": "15 years after disowning me, Mom pointed to a folding chair by the kitchen at my sister’s wedding. “You’re just a charity case—eat fast and leave,” she sneered. I quietly unbuttoned my coat. Then the groom froze mid-aisle, snapped to attention, and saluted: “Permission to come aboard, Commander...”\n\n“Sit here, Marin. And try not to draw attention to yourself.”\n\nMy mother pointed toward a beige metal folding chair wedged between a catering stand and the swinging kitchen doors. Behind us, wedding guests were settling into an elegant ballroom overlooking the Chesapeake Bay.\n\n“You're just a charity case,” she whispered. “Eat fast and leave before the important guests notice you.”\n\nShe straightened the front of her champagne silk gown, glanced at my heavy wool coat, and smiled at a passing couple as though we were having the sweetest mother-daughter conversation imaginable.\n\nI looked at the chair. There wasn't even a place setting waiting for me at a family table.\n\nFifteen years had passed since my mother threw me out of her house. Apparently, she still believed she could decide exactly how much space I deserved to occupy.\n\nMy name is Marin Vance. I was eighteen when my younger sister, Karen, backed our mother's sedan into a neighbor's brick mailbox after drinking at a high school party.\n\nMother wanted me to tell the police I had been driving. Karen's college applications were too important, she said, to risk damaging her clean record.\n\nI refused.\n\nThat evening, Mother handed me forty dollars and dumped my clothes onto the driveway. Three days later, I walked into a Navy recruiting office.\n\nFor fifteen years, neither she nor Karen called. They knew nothing about the life I had built, and apparently they had never bothered to find out.\n\nThen a cream-colored envelope arrived at my quarters in Norfolk. Inside was an invitation to Karen's wedding and a handwritten note from Mother.\n\n“Let's put the past behind us for Karen's big day.”\n\nI had read that sentence several times before deciding to attend. I wasn't expecting an apology, but I wanted to know why, after all those years, she suddenly needed me there.\n\nNow, standing beside a kitchen entrance at a country club in Annapolis, I was beginning to understand that the invitation hadn't been about reconciliation.\n\nMother lowered her voice again.\n\n“Julian's parents invited several high-ranking Navy officers. Karen is marrying a future admiral. Please don't start talking about your little temporary office jobs.”\n\nI studied her face.\n\n“Is that what you've been telling people I do?”\n\nShe glanced toward the ballroom, visibly irritated that I was still asking questions.\n\n“Just don't embarrass your sister.”\n\nThen she turned and walked toward the beautifully decorated family tables, where glasses of champagne were already being poured.\n\nI sat down without arguing. The metal seat was cold, and every time the kitchen doors opened, a server hurried past my knees carrying another tray.\n\nAcross the ballroom, Karen's wedding flowers stood beneath sparkling chandeliers. My mother was laughing with guests, accepting compliments and behaving as though she hadn't just tucked her eldest daughter beside a service entrance.\n\nI rested my leather briefcase against the chair and noticed something directly beside me.\n\nThe catering coordinator had left a thick manila folder open on a wooden podium. The top page was an event settlement agreement for the wedding reception.\n\nI wasn't interested in what Karen's wedding had cost. But something on the invoice caught my attention and made me sit a little straighter.\n\nIt was my name.\n\nNot merely my first name, either. My full legal name, complete with my middle initial, appeared beneath the account information.\n\nI leaned closer.\n\nThere was a substantial balance outstanding, and the account appeared to be connected to military finances. I had never agreed to pay for this wedding. I hadn't even spoken to my family until the invitation arrived.\n\nSuddenly, Mother's handwritten note felt a lot less sentimental.\n\nI looked toward the head table. She was smiling broadly, completely unaware that the chair she had chosen for me was less than two feet from the catering paperwork.\n\nI reached for my phone, but before I could photograph the invoice, the string quartet changed its music. Guests began turning toward the grand mahogany doors.\n\nThe bridal party was making its entrance.\n\nHeat from the kitchen ovens had begun seeping through my heavy coat. I stood, undid the buttons, slipped it off my shoulders, and laid it across the folding chair.\n\nAt the other end of the ballroom, Lieutenant Julian Mercer appeared in immaculate white naval dress uniform. Karen walked close behind him in her ivory wedding gown, smiling toward the guests.\n\nThey moved down the center aisle as people applauded.\n\nThen Julian glanced toward the service entrance.\n\nHis eyes passed over my face and dropped toward my chest. A moment later, he was staring at my shoulders.\n\nHis stride faltered.\n\nKaren nearly walked into his back.\n\n“Julian,” she whispered sharply. “Keep moving.”\n\nHe didn't.\n\nThe applause began to die away as guests noticed the groom standing motionless in the aisle. Karen looked toward the kitchen doors, and her smile tightened when she realized who had distracted him.\n\nMy mother was standing near the family table, holding a champagne glass. She caught sight of me and raised her eyebrows, silently demanding that I sit back down.\n\nI stayed exactly where I was.\n\nJulian looked from the folding chair to my face, then back to my uniform. His expression was no longer that of a groom enjoying his wedding reception.\n\nHe looked like a young officer who had just realized something was terribly wrong.\n\nKaren touched his arm. He barely seemed to notice.\n\nAt the front table, an older naval captain followed Julian's gaze. His eyes widened, and he began rising from his chair.\n\nMother's smile disappeared. Her fingers tightened around the stem of her glass as she looked between the captain and me.\n\n“Marin?” she said.\n\nJulian turned his entire body toward the kitchen entrance. His heels came together with a sharp click against the parquet floor.\n\nKaren stared at him, bewildered. The musicians stopped playing. Even the servers beside me stood still.\n\nMy mother's champagne glass began slipping through her fingers.\n\nAnd in front of every guest she had warned me not to embarrass, the groom raised his hand to his brow, looked straight into my eyes, and prepared to speak.",
+    "wp_media_id": 39199,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2230-pt.jpg"
    },
    "source_key": "post:100088352495897_1150812297873843",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -10866,7 +10958,7 @@
    "origin": "manual",
    "page_id": "100088352495897",
    "slot": "2026-12-05 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122234886008328214": {
    "fingerprint": "53f93cb76184c3c83cc0",
