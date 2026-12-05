@@ -58,10 +58,12 @@
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
   "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
+  "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6e07886cb5c69394ff91": "2026-12-03T21:17:19+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
+  "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
   "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
   "7eade46e896b35174f83": "2026-12-05T13:29:19+00:00",
@@ -138,8 +140,10 @@
   "eded264651c7c687d351": "2026-12-03T20:41:56+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00",
   "f23175f0391d225d2264": "2026-12-03T20:53:40+00:00",
+  "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
   "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00",
-  "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00"
+  "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
+  "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00"
  },
  "outputs": {
   "1024244057448787_122130985383305242": "2026-11-30T17:09:39+00:00",
@@ -10756,7 +10760,90 @@
    }
   },
   "2026-12-06 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er schob der Mutter seiner Schwiegertochter das leere Weinglas hin: „Mach dich nützlich, alleinerziehende Mutter“ – doch am Montag saß sie als Dreisterne-Generalin an der Spitze seines Briefings",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39220,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Un capitán de la Marina le empujó su copa vacía y le dijo \"sé útil, madre soltera\"; ella se llevó a su hija sin decir palabra, sin que él supiera que el lunes tendría que rendirle cuentas",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een marinekapitein schoof zijn lege wijnglas naar me toe: \"Maak je nuttig, alleenstaande moeder.\" Hij wist niet dat ik de driesterrengeneraal was die maandag zijn briefing zou voorzitten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39219,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Capitão da Marinha empurrou a taça vazia para mim e mandou: \"Seja útil, mãe solteira\". Ele não sabia quem eu era e que na segunda-feira ele teria de se apresentar a mim",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39221,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-06T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938283063_1471695661757968_4661584529867281176_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1WFuCgICfJMQ7kNvwE-lcGJ&_nc_oc=Adqb9QUmcyEkPK1MeGOn5WE6z-UY7TR04LbDaP-eDZZWJ5bV18IUKvaI3OQqZYYLC_A&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Kz0zhYj1ZfQJxVdb9y9srA&_nc_tpa=Q5bMBQI1k0dllQgtcayVMtsicX3EMZaO9AJpPDTlNTiklG26bGnmTAio3RdAicyO2IWsP0-gGMr20_X5xA&oh=00_AQVR4UCGzRoyknt-E16adAqyD8gstXeZzGYsFYiO8yOr-Q&oe=6B1A1A59",
