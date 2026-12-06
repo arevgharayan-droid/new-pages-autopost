@@ -41,6 +41,7 @@
   "93a291d18d5741e72b0e": "2026-12-03T20:55:14+00:00",
   "944c3b7d59ce1d50932a": "2026-12-05T16:23:04+00:00",
   "9675c1a0e40a4e7a41b2": "2026-12-05T13:25:01+00:00",
+  "969cd562fc6a413cd710": "2026-12-06T23:20:47+00:00",
   "9b7c32073bf9a5f1758d": "2026-12-01T07:31:33+00:00",
   "9f3d02df9d69ec6527ac": "2026-12-05T13:18:34+00:00",
   "a1d3380c7d9769b0a98e": "2026-11-23T22:31:37+00:00",
@@ -18133,7 +18134,72 @@
    }
   },
   "2026-12-07 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia madre mi ha messa su una sedia di plastica accanto alla macchina del ghiaccio, ma quella sera era il posto più importante dell'edificio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39369,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939768047_1582286107255734_5790830815990715491_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3xoIlJs3tD8Q7kNvwGcfOb9&_nc_oc=AdolzsVygTYrczZeuyaIzsT_qNxG-8usCI-HR7CcAECtbqvk6ycsD0-z69qJOzJRhTE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=wAHBmrYudY-BQ0P1PVxOGQ&_nc_tpa=Q5bMBQJs7haCwK15xK4hJr0s43qwU6sIsHaaxakfM-hOTFUmR16-erVBeFFSnOYardlvYqf29PN3qwLHWg&oh=00_AQXHKP0HPt74TdSB3yVQoH-5DY9D_hzGvv-s6sfIF4VK3w&oe=6B1BA1EE",
@@ -18145,7 +18211,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1800-it.jpg"
    },
    "source_key": "post:100064230806326_1582286843922327",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19062,7 +19128,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-07 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
