@@ -57,6 +57,7 @@
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
   "5752b412e416cea9f808": "2026-12-01T07:26:40+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
+  "5a4aa4c248d2d3d31ade": "2026-12-06T21:54:45+00:00",
   "5bb1ad859473a6b8b342": "2026-12-05T13:05:51+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
@@ -65,6 +66,7 @@
   "605aa22a364e6f016204": "2026-11-30T11:00:36+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
   "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
+  "65b9d64665e93465f85a": "2026-12-06T21:54:45+00:00",
   "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
@@ -107,6 +109,7 @@
   "a37e09501a9e9b82a766": "2026-12-05T13:23:18+00:00",
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
+  "ac6b4a4594ca29eebc67": "2026-12-06T21:54:45+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
   "af110ddaa4f3fb2571ab": "2026-12-06T21:49:05+00:00",
   "af1254f5ec8d0bdf3862": "2026-12-05T14:21:11+00:00",
@@ -133,6 +136,7 @@
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
+  "ca88b29e9c8d4543aa07": "2026-12-06T21:54:45+00:00",
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
@@ -12909,7 +12913,93 @@
    }
   },
   "2026-12-07 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Heiligabend: Das Internat rief an, weil mein Stiefsohn (14) seit sechs Stunden wartete – und seine erste Frage erschütterte alles, was ich über meinen Mann glaubte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39349,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijastro esperó seis horas en el internado en Nochebuena, y lo primero que me preguntó me rompió el corazón",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39352,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op kerstavond belde het internaat: mijn stiefzoon van 14 wachtte al zes uur, terwijl zijn vader thuis de kerstboom versierde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39348,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na véspera de Natal, o internato ligou: meu enteado de 14 anos esperava havia seis horas, enquanto o pai enfeitava a árvore",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39351,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/922868436_122145085185380977_1849911433958554866_n.webp?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JmyRmwTsqFUQ7kNvwGopALB&_nc_oc=AdoQ16NQ7bw6DZlL7TSvhPDu5fxQG_75_y9FDyvA-C1j91JKcRUaOq0psNd0F68JKvs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=WWnCa4VGZAiBM98TqGaZog&_nc_tpa=Q5bMBQKr5gFh5M8Vm2ScVZdvyJ4Qnix5kIm_Yrk7KGjm7TzwIbAMWcn7Ogp2Q96CFE6GWq_wO6rarpt8ww&oh=00_AQWKc4dnRPUC9TLe43seArg0iiY3-3Y2DvgrX3d4Mc2Yqg&oe=6B1B99EE",
@@ -12921,7 +13011,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-2100-pt.jpg"
    },
    "source_key": "post:61591429329254_122145085275380977",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -13509,7 +13599,7 @@
    "origin": "manual",
    "page_id": "61591429329254",
    "slot": "2026-12-07 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61591429329254_122145674973380977": {
    "fingerprint": "294cece99cdf268e0380",
