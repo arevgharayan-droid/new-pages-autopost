@@ -16895,12 +16895,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128534185419554_2166722070881421",
        "error": null,
        "last_attempt": "2026-12-05T21:19:06+04:00",
        "mode": "schedule",
        "photo_id": "122128534155419554",
        "post_id": "1332465683280302_122128534185419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My Husband Slapped Me Over a $400 Gift to My Mother, but Three Days Later His Mother Was the One Begging",
@@ -16965,7 +16967,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1800-en.jpg"
    },
    "source_key": "post:100067526447776_1471339058460295",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
