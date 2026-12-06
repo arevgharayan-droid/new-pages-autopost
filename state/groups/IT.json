@@ -17891,7 +17891,9 @@
      "pages": {},
      "title": "Mio padre mi versò il vino rosso sul vestito al matrimonio di mia sorella davanti a 300 invitati, ma quando l'uomo che avevo chiamato varcò la porta, smise di sorridere",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39362,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -17922,6 +17924,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-07T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939641195_1473961534864714_7713269582975989844_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LJQzl9GHbKwQ7kNvwHodpGn&_nc_oc=AdoQs1KjJiPDqEcw_fCI6dVF1uMnP5g7oWd7W-nxXbu6OlhzO1IFCq2-39hLmLn5zQs&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8jCSGGApQ0RMgb0qoqLZog&_nc_tpa=Q5bMBQJlggawlqGidCOryKDLJQ9t8lnv7gKHPFNxPJbCKwOj1uCG6HWOalkUT13A2ywqF8dWOZhltxUOVA&oh=00_AQXFqX08hYXW64s70pEhFWtDsErtrJrztSVn8cmLH974OA&oe=6B1B9A79",
@@ -17933,7 +17936,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1500-it.jpg"
    },
    "source_key": "post:100067526447776_1473961681531366",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18989,7 +18992,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-07 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156344100653996": {
    "fingerprint": "e9887e9de5b78394dbc3",
