@@ -12672,7 +12672,10 @@
      "title": "Volví sin avisar y encontré a mi mujer vendiendo magdalenas y a mi hija recogiendo botellas, pese a los 1.500 euros que enviaba cada mes",
      "warnings": [
       "длина текста FB 913 слов (исходник 1151, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39340,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -12705,7 +12708,10 @@
      "title": "Voltei sem avisar e encontrei minha filha recolhendo garrafas vazias, enquanto meu irmão vivia no luxo com os 1.500 euros que eu enviava todo mês",
      "warnings": [
       "длина текста FB 923 слов (исходник 1151, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39339,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -12724,6 +12730,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-07T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928178068_122145674781380977_8485490179467935922_n.webp?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=R8-oLBv1etgQ7kNvwEiGP34&_nc_oc=AdqSzQTyBoEezzj6xCj7YRhSaz-gdppJwBa0qWNZYFhkp26vIvhffWwf0wK1MhfEvkE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Hxx4Sv1V83OV9u9rkcRhVg&_nc_tpa=Q5bMBQLXEpXAo_CfleYsK6F15DyqvFjk8gj2kHDX9QS8aqGfmUI7-AIGGgN9ZZZU6BsBhmAZ1S9ajtzibQ&oh=00_AQVzLY9F7HpasLcp5TPEu_qBEnaYMzO1ucSAjSuedQKUoA&oe=6B1BBA13",
@@ -12735,7 +12742,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1800-pt.jpg"
    },
    "source_key": "post:61591429329254_122145674973380977",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -13328,7 +13335,7 @@
    "origin": "manual",
    "page_id": "61591429329254",
    "slot": "2026-12-07 18:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
