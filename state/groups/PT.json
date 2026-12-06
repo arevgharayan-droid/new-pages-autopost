@@ -11923,12 +11923,14 @@
       },
       "580671671787911": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122171896886730181_1688360176152107",
        "error": null,
        "last_attempt": "2026-12-05T21:28:12+04:00",
        "mode": "schedule",
        "photo_id": "122171896856730181",
        "post_id": "580671671787911_122171896886730181",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Firmé el divorcio, corté los pagos a mi suegra y, cuando mi esposo llegó con su amante embarazada a \"su\" mansión, lo que encontró en la puerta le borró la sonrisa",
