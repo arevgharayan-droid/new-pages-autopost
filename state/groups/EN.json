@@ -17073,12 +17073,14 @@
       },
       "1185639434640591": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136060507433990_995246769934671",
        "error": null,
        "last_attempt": "2026-12-05T21:24:22+04:00",
        "mode": "schedule",
        "photo_id": "122136060477433990",
        "post_id": "1185639434640591_122136060507433990",
-       "status": "published"
+       "status": "done"
       },
       "1204255429433483": {
        "attempts": 1,
@@ -17229,7 +17231,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-2100-en.jpg"
    },
    "source_key": "post:100064230806326_1582212453929766",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
