@@ -16346,12 +16346,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195882672740204_1833259101152470",
        "error": null,
        "last_attempt": "2026-12-05T20:22:25+04:00",
        "mode": "schedule",
        "photo_id": "122195882642740204",
        "post_id": "522563040946534_122195882672740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "La vigilia di Natale mio marito mi ha accusata davanti a 16 parenti: «Zero per cento, non è mia figlia!» Poi è entrato mio suocero e ha fatto una sola domanda",
@@ -16402,7 +16404,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122158215573170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
