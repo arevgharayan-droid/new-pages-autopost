@@ -53,6 +53,7 @@
   "943c0df6e5fc19ac0134": "2026-11-26T06:33:10+00:00",
   "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
   "9b1df66560b8b791db40": "2026-11-23T22:31:50+00:00",
+  "9c3b4f910c7d477f7d0b": "2026-12-06T21:55:22+00:00",
   "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
   "a4bfc56428eb21fd4bfd": "2026-11-26T06:45:45+00:00",
   "a4d6da9b527f2e1e9812": "2026-12-03T11:47:15+00:00",
@@ -19447,7 +19448,72 @@
    }
   },
   "2026-12-07 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il a abandonné sa femme et leurs cinq enfants noirs à la maternité en 1995, mais trente ans plus tard, la vérité qu'il fuyait lui a explosé au visage",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39353,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931633375_122129106651337152_3065066884081521452_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1wh_fhXDnjoQ7kNvwHu5kIV&_nc_oc=AdosMDcAZszycYYizGPvZnLRu9uZTRRcKLb1GlYL-XpTJScr8XXSPyoXOnwvb31Jp2E&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8i2fIUPFGiC7wp8nYmXtBg&_nc_tpa=Q5bMBQJr8fLrCv9SBIWxgIpteDMiX6aUFF48NjwDd9qPqvVB3i_i0e9Kcdvr2PLJYoJq78-bvFLWUAr6IQ&oh=00_AQXCZC8QynqMfr8vD9_TvOU3HerULT0ymyX9f9hoMyhsrw&oe=6B1B9342",
@@ -19459,7 +19525,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1800-fr.jpg"
    },
    "source_key": "post:61590114583400_122129125965337152",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20311,7 +20377,7 @@
    "origin": "manual",
    "page_id": "61590114583400",
    "slot": "2026-12-07 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
