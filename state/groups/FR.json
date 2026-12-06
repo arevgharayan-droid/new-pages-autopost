@@ -18899,7 +18899,23 @@
   "2026-12-07 12:00": {
    "langs": {},
    "slot_iso": "2026-12-07T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935080078_122158419561170576_9184604808383644584_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6EuqWtfKHFwQ7kNvwFRNBAM&_nc_oc=AdqAkEGrKsL3PvRQe9yrMzvIdXkSdHq8N8d84rmu5rBGF-6D9XKlNs3X3J7SnXZarxo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=xxLKJ7raz70aBr63gL0gVw&_nc_tpa=Q5bMBQIjJ3Kzn3r1HLZRs_F11UtSAH0veuDeJD31Ad5EnmcPRLF3tn1FVmsNlgZU9YiFwMGisJN4VsQ0Ew&oh=00_AQUlXSFf3OapN3AuXCye9vAuZEM5oeT5s2oew8x9XYbcBw&oe=6B1BA9D7",
+    "link": "https://www.facebook.com/share/1DCnpvYevV/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "At My Own Hotel, My Son’s Future Mother-in-Law Threw Ice Water in My Face and Ordered “That Old Hag” Out of Her Way. I Quietly Called My Son and Said, “Come Down to the Lobby and Look at Your Future Mother-in-Law.” Ten Minutes Later, He Stepped Off the Elevator, Saw Me Soaked, and Said, “Mom?”\nPART 1 — THE WOMAN WHO THOUGHT SHE OWNED EVERYTHING\nThe ice water hit me without warning.\nMy glasses slipped off my face, struck the marble floor, and slid beneath the edge of a nearby chair.\nFor a moment, I simply stood there.\nCold water ran down my cheeks, soaked the front of my cardigan, and trickled beneath my blouse. A piece of ice lodged against my collarbone.\nThe woman standing in front of me held an empty glass.\nShe looked remarkably pleased with herself.\n“My future son-in-law runs this hotel!” she announced loudly. “Get out of my way, you old hag!”\nThe entire lobby seemed to fall silent.\nA gentleman checking in at the front desk turned around. Two women waiting for the elevator stopped talking. Even the pianist in the corner took his hands off the keys.\nI reached inside my collar, removed the piece of ice, and placed it on a nearby table.\nThen I looked at the woman.\nMy name is Eleanor Bennett.\nI was sixty-seven years old, and the hotel where I had just been publicly humiliated belonged to me.\nThirty-eight years earlier, my late husband, Robert, and I had purchased a struggling roadside inn that everyone advised us to avoid.\nThe roof leaked. The plumbing was unreliable. Half the furniture needed replacing, and there were months when we barely had enough money to pay our employees.\nRobert handled repairs while I managed reservations, cleaned rooms when we were short-staffed, and kept track of every dollar we spent.\nWe worked weekends, holidays, and countless nights when other families were sitting down to dinner.\nSlowly, the business grew.\nThat little roadside inn eventually became the foundation of Bennett Hospitality Group, a company that owned several successful properties, including the beautiful Grand Bennett Hotel where I was standing that morning.\nRobert had been gone for several years, but I still remembered something he used to say.\n“People might forget how beautiful their room was, Ellie. They’ll never forget how you made them feel.”\nI had carried those words with me throughout my career.\nThe gray cardigan I wore that morning had been one of his gifts.\nIt was old, slightly worn around the cuffs, and certainly not something most women would choose for an elegant family celebration.\nBut I loved it.\nMy only son, Andrew, was hosting an engagement celebration at the hotel that evening. He and his fiancée, Natalie, had invited relatives, friends, and business acquaintances.\nI had arrived early to check the preparations before changing into something more appropriate for the occasion.\nI wore comfortable shoes, dark trousers, and Robert’s old cardigan.\nApparently, that was enough for Patricia Caldwell to decide I was beneath her.\nPatricia was Natalie’s mother.\nAndrew had told me about her several times, but because she lived out of state and our schedules had never aligned, we had not officially met.\nNatalie stood beside her mother in an expensive ivory dress, holding a champagne flute from the private reception area.\nInstead of looking embarrassed by what her mother had done, she smiled.\n“Mom, don’t bother,” she said. “People like her are always looking for attention.”\nPeople like her.\nSomehow, those words hurt more than the water.\nA young receptionist hurried toward me with a stack of clean towels.\nI recognized her from previous visits. Her name was Lily.\n“Mrs. Bennett—”\nBefore she could finish, I gave her a small, discreet shake of my head.\nShe understood and handed me the towels without another word.\nI wasn’t interested in embarrassing Patricia by announcing my position.\nNot yet.\nI wanted to see how these two women behaved when they believed they were dealing with someone who had no influence whatsoever....\n Curious to discover what happened next? Comment “OK” below to uncover the unexpected ending in the comments!",
+    "wp_media_id": 39323,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1200-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122158419585170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-07 15:00": {
    "langs": {},
@@ -19732,6 +19748,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-06 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122158419585170576": {
+   "fingerprint": "2d8ad3772565077983a9",
+   "link": "https://www.facebook.com/share/1DCnpvYevV/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-07 12:00",
+   "status": "reserved"
   },
   "post:61590164133438_122132547609338804": {
    "fingerprint": "31f275f7e960fb881fda",
