@@ -7,6 +7,7 @@
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
+  "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
@@ -107,6 +108,7 @@
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
+  "af110ddaa4f3fb2571ab": "2026-12-06T21:49:05+00:00",
   "af1254f5ec8d0bdf3862": "2026-12-05T14:21:11+00:00",
   "afebb70f0e9fbdfef05f": "2026-12-01T07:33:13+00:00",
   "b04c2a93d0a3a893b0e9": "2026-12-03T20:48:12+00:00",
@@ -127,6 +129,7 @@
   "bf13ff7c7824386af93d": "2026-12-03T18:35:15+00:00",
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
+  "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
@@ -163,6 +166,7 @@
   "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00",
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
+  "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
   "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00"
  },
  "outputs": {
@@ -12634,7 +12638,92 @@
    "status": "cancelled"
   },
   "2026-12-07 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er kam unangekündigt heim und sah seine Frau Muffins verkaufen und seine Tochter Flaschen sammeln – trotz 1.500 Euro im Monat",
+     "warnings": [
+      "длина текста FB 950 слов (исходник 1151, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39338,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví sin avisar y encontré a mi mujer vendiendo magdalenas y a mi hija recogiendo botellas, pese a los 1.500 euros que enviaba cada mes",
+     "warnings": [
+      "длина текста FB 913 слов (исходник 1151, цель ±10%)"
+     ]
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik kwam onverwacht thuis en zag mijn vrouw muffins verkopen en mijn dochter lege flessen sprokkelen, terwijl ik elke maand 1.500 euro overmaakte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39337,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei sem avisar e encontrei minha filha recolhendo garrafas vazias, enquanto meu irmão vivia no luxo com os 1.500 euros que eu enviava todo mês",
+     "warnings": [
+      "длина текста FB 923 слов (исходник 1151, цель ±10%)"
+     ]
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-07T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928178068_122145674781380977_8485490179467935922_n.webp?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=R8-oLBv1etgQ7kNvwEiGP34&_nc_oc=AdqSzQTyBoEezzj6xCj7YRhSaz-gdppJwBa0qWNZYFhkp26vIvhffWwf0wK1MhfEvkE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Hxx4Sv1V83OV9u9rkcRhVg&_nc_tpa=Q5bMBQLXEpXAo_CfleYsK6F15DyqvFjk8gj2kHDX9QS8aqGfmUI7-AIGGgN9ZZZU6BsBhmAZ1S9ajtzibQ&oh=00_AQVzLY9F7HpasLcp5TPEu_qBEnaYMzO1ucSAjSuedQKUoA&oe=6B1BBA13",
