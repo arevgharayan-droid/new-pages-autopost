@@ -129,6 +129,7 @@
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
+  "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
@@ -140,6 +141,7 @@
   "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
+  "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "ddd2bf17ac5bab572733": "2026-12-05T20:14:30+00:00",
@@ -147,6 +149,7 @@
   "e7180cd409cc2e7a6d4b": "2026-12-05T13:23:18+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
+  "e8ec643a2b61b3b074d4": "2026-12-06T21:43:12+00:00",
   "e9cab960315d5f204d0e": "2026-12-03T21:17:19+00:00",
   "ea4fc0d176bb210ef1c2": "2026-12-03T20:41:56+00:00",
   "ec2dbc81831b6d8e8880": "2026-11-27T23:21:01+00:00",
@@ -159,6 +162,7 @@
   "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
   "f3a0a8e992e6df6371d4": "2026-12-02T20:26:09+00:00",
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
+  "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00"
  },
  "outputs": {
@@ -12359,7 +12363,93 @@
    }
   },
   "2026-12-07 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie hielten mich für eine nutzlose Hausfrau und schoben mir einen Scheck zu – doch am selben Abend sahen sie mich live im Fernsehen als neue Präsidentin",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39329,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo millonario me pidió el divorcio por ser \"solo un ama de casa\", firmé sin discutir y esa misma noche toda su familia se quedó helada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39331,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn miljardairsman zette me aan de kant als \"gewoon een huisvrouw\", maar diezelfde avond zag hij mij live op tv als nieuwe president van een grote financiële groep",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39328,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido bilionário me trocou por uma assistente porque achava que eu era só uma dona de casa. Assinei o divórcio sorrindo, e naquela noite ele me viu na TV",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39330,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/933424270_122158328103170576_4554714620604638830_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WZHHFKangyIQ7kNvwEn1p5L&_nc_oc=AdpPMXQuwICEvQOI7qafZ0Iee2runjZaHwLOz58bg9zi1S7RYA9TUBlDv2ZVxbUXIO0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hXMHcsIMVDUBxaWHm01gHg&_nc_tpa=Q5bMBQIDX9qUh1Y1dLx7FloR_HA9stVl31_clCKEH-KHxzA9cYQcAZ8ZX0W4zAso-GtKD7CcgPTZKQguiA&oh=00_AQXuaTa1kUwfjfC04kg3z44tlNASSoWhiwWK6LC6NEgmKA&oe=6B1B9342",
@@ -12371,7 +12461,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1200-pt.jpg"
    },
    "source_key": "post:61585117295331_122158328187170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -12959,7 +13049,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-07 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61589490035610_122128861851316334": {
    "fingerprint": "117275a5cda1084dfc40",
