@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
   "0053ec3e497db9e561f1": "2026-12-02T20:29:21+00:00",
+  "06abdfac3c16d6c7aa5e": "2026-12-06T21:48:20+00:00",
   "15aa99ebaa6f86f69a2c": "2026-12-03T11:45:57+00:00",
   "1bbcada051cf4ae49870": "2026-11-26T06:38:58+00:00",
   "1d3aed6acdcf54fe0187": "2026-12-05T16:17:56+00:00",
@@ -17774,7 +17775,74 @@
    "status": "cancelled"
   },
   "2026-12-07 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Stepped Out of the Delivery Room and Whispered, \"It's a Girl. Switch to Plan B.\" What I Did Next Changed Everything",
+     "warnings": [
+      "длина текста FB 650 слов (исходник 783, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39335,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/936734810_1122740227478478_3881967719586489451_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rLLUUL6L_6cQ7kNvwGLjM31&_nc_oc=AdqRV7w8nWCuH1WM61v3RlgQPeJU72xcPk_1rOGcL4eKGUq3hTcBZb9fJqLl-OKfqgc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=UTEJnOowmLIGABzvf-_ztQ&_nc_tpa=Q5bMBQKD7EZM5G7cEyJuWLJcy6L0NqVomk5Kyzk_b-U7wfF7wEWy98drKb0CiPobwCtI_vvVXS_fJDGQiA&oh=00_AQV0HI3gqliYwWSPfqhRpCXLeUUf-WtvqFPnK-ZqEMgzPw&oe=6B1BA0B1",
@@ -17786,7 +17854,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1800-en.jpg"
    },
    "source_key": "post:100092275336698_1122740334145134",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18427,7 +18495,7 @@
    "origin": "manual",
    "page_id": "100092275336698",
    "slot": "2026-12-07 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100092390714530_1180624781693868": {
    "fingerprint": "043b85d415b59090dcc5",
