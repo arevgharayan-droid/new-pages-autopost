@@ -17446,12 +17446,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195897474740204_1687943822920421",
        "error": null,
        "last_attempt": "2026-12-06T00:19:11+04:00",
        "mode": "schedule",
        "photo_id": "122195897444740204",
        "post_id": "522563040946534_122195897474740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Sono tornato a casa e ho trovato mio figlio e i suoceri che si spartivano casa mia mentre mia moglie piangeva: quella notte ho preso una decisione",
@@ -17502,7 +17504,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-0000-it.jpg"
    },
    "source_key": "post:100064230806326_1581124540705224",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
