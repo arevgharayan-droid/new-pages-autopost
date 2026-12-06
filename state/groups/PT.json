@@ -12911,7 +12911,23 @@
   "2026-12-07 21:00": {
    "langs": {},
    "slot_iso": "2026-12-07T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/922868436_122145085185380977_1849911433958554866_n.webp?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JmyRmwTsqFUQ7kNvwGopALB&_nc_oc=AdoQ16NQ7bw6DZlL7TSvhPDu5fxQG_75_y9FDyvA-C1j91JKcRUaOq0psNd0F68JKvs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=WWnCa4VGZAiBM98TqGaZog&_nc_tpa=Q5bMBQKr5gFh5M8Vm2ScVZdvyJ4Qnix5kIm_Yrk7KGjm7TzwIbAMWcn7Ogp2Q96CFE6GWq_wO6rarpt8ww&oh=00_AQWKc4dnRPUC9TLe43seArg0iiY3-3Y2DvgrX3d4Mc2Yqg&oe=6B1B99EE",
+    "link": "https://www.facebook.com/share/18RPk95WpV/",
+    "origin": "manual",
+    "page_id": "61591429329254",
+    "text": "À 17 h 52, le soir du réveillon, l'internat m'a appelée : mon beau-fils de 14 ans attendait depuis presque six heures.\nPendant ce temps, son père décorait tranquillement notre sapin de Noël.\nJ'ai pris mes clés et roulé jusqu'à l'établissement.\nMais la première question que Lucas m'a posée a bouleversé tout ce que je croyais savoir de mon mari.\nPARTIE 1\nJe m'appelle Claire Moreau, j'ai 36 ans et je vis près de Lyon.\nCe 24 décembre, je préparais le dîner pendant que ma fille Emma, âgée de neuf mois, tapait sa cuillère contre sa chaise haute.\nThomas, mon mari, installait une étoile dorée au sommet du sapin.\nNous étions mariés depuis trois ans.\nSa première épouse, Sophie, était décédée lorsque leur fils Lucas avait neuf ans.\nDepuis septembre, Lucas fréquentait un internat privé près de Chambéry.\nThomas m'avait assuré que son fils souhaitait passer Noël avec ses camarades.\nÀ 17 h 52, mon téléphone a sonné.\n— Madame Moreau ? Philippe Bernard, le directeur de l'internat. Qui doit venir chercher Lucas ?\n— Mon mari m'a dit qu'il restait chez vous pendant les vacances.\nUn silence embarrassé a suivi.\n— L'établissement a fermé ses activités à midi. Lucas est le dernier élève encore présent.\nJ'ai posé mon couteau.\n— Il attend depuis midi ?\n— Oui. Son père avait confirmé qu'il viendrait le chercher. Nous essayons de le joindre depuis 14 heures.\nJ'ai regardé Thomas.\nIl fredonnait une chanson de Noël.\n— J'arrive. Dites-lui que quelqu'un vient le chercher.\nJ'ai raccroché.\n— Thomas, ton fils est toujours à l'internat.\nIl s'est immobilisé.\n— Claire, ce n'est pas aussi simple.\n— Tu savais qu'il t'attendait ?\nIl a détourné les yeux.\nJ'ai pris mes clés.\n— Je vais le chercher.\n— Tu vas rouler presque deux heures, un soir de réveillon ?\n— Alors j'aurais dû partir six heures plus tôt.\nAprès lui avoir confié Emma, je suis partie.\nSur la route, je me suis souvenue d'une conversation survenue trois semaines auparavant.\nÉpuisée par les nuits difficiles de notre bébé, j'avais demandé à Thomas de passer un Noël tranquille, sans recevoir quinze personnes à dîner.\nIl m'avait promis de tout arranger.\nQuelques jours plus tard, il m'avait annoncé que Lucas préférait rester à l'internat.\nJe commençais à comprendre.\nÀ 19 h 30, je suis arrivée devant l'établissement.\nLe directeur m'a montré les courriels de Thomas.\nIl avait bien promis de venir.\nLucas était assis sur un banc, son manteau bleu sur les épaules, une valise noire à ses pieds et un petit sac vert sur les genoux.\nEn me voyant, il s'est levé.\n— Claire ? Où est papa ?\n— Il garde Emma. Je suis venue te chercher.\n— Désolé de t'avoir fait venir jusqu'ici.\nMon cœur s'est serré.\n— Tu n'as pas à t'excuser de vouloir passer Noël avec nous.\nJ'ai récupéré sa valise.\nArrivés près de la voiture, Lucas s'est arrêté.\n— Claire, je peux te demander quelque chose ?\n— Bien sûr.\nIl a serré son petit sac contre sa poitrine.\n— Papa t'a demandé de venir parce que tu avais changé d'avis ?\n— Changé d'avis sur quoi ?\nIl a baissé les yeux.\n— Sur le fait de me laisser rentrer. Papa m'a dit que tu voulais passer le premier Noël d'Emma uniquement avec ta vraie famille.\nJ'ai senti les larmes me monter aux yeux.\nAvant que je puisse répondre, Lucas a sorti son téléphone.\n— Il m'a même envoyé un message pour me le prouver. Tu veux le voir ?\n💬 Vous voulez la Partie 2 ? Écrivez « FAMILLE » 👇",
+    "wp_media_id": 39346,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-2100-pt.jpg"
+   },
+   "source_key": "post:61591429329254_122145085275380977",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 00:00": {
    "langs": {},
@@ -13486,6 +13502,14 @@
    "page_id": "61589490035610",
    "slot": "2026-12-05 21:00",
    "status": "used"
+  },
+  "post:61591429329254_122145085275380977": {
+   "fingerprint": "d6e5051648accd8ee5ab",
+   "link": "https://www.facebook.com/share/18RPk95WpV/",
+   "origin": "manual",
+   "page_id": "61591429329254",
+   "slot": "2026-12-07 21:00",
+   "status": "reserved"
   },
   "post:61591429329254_122145674973380977": {
    "fingerprint": "294cece99cdf268e0380",

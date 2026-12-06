@@ -67,7 +67,8 @@
   "f2c1d57785d405de629b": "2026-12-01T06:52:53+00:00",
   "f6b73a9cb365e06371fc": "2026-11-30T10:58:06+00:00",
   "fba47c84b8cc91f5e62d": "2026-11-25T17:14:34+00:00",
-  "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00"
+  "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00",
+  "ff6116e22330c7190d8c": "2026-12-06T21:53:46+00:00"
  },
  "outputs": {
   "1062496713623518_122134189485339015": "2026-11-24T11:07:41+00:00",
@@ -18040,7 +18041,72 @@
    }
   },
   "2026-12-07 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A Nurse Let Slip That a Mystery Woman Visited My Dying Husband, and Days After His Funeral She Knocked on My Door",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39347,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/927550604_122145086349380977_6808536615743215541_n.webp?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RXQ8XMzP0GcQ7kNvwHTCRVF&_nc_oc=Adrc3NaNyAk4LCgW0lViKayddthvPjONFwXv7DDHVuQxtsCuSkL-nOv8x-kyGcSQ_-8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=et76LEaLsKpPxelX2rbNqg&_nc_tpa=Q5bMBQJtNUhtvnWMjxKZqvg8OVp3YV9mARutcOP2gMLW2RMZaZUwCTvt8pRTZNtB44cUnaupRbguNxCs-Q&oh=00_AQW30_DJDkeejoCehht79CNJ0SmKIAGNM3JVfClmikGFow&oe=6B1BA8D3",
@@ -18052,7 +18118,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-2100-en.jpg"
    },
    "source_key": "post:61591429329254_122145086523380977",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18904,7 +18970,7 @@
    "origin": "manual",
    "page_id": "61591429329254",
    "slot": "2026-12-07 21:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
