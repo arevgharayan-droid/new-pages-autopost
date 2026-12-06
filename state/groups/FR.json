@@ -18276,12 +18276,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135164473478092_2225775308290372",
        "error": null,
        "last_attempt": "2026-12-05T20:28:27+04:00",
        "mode": "schedule",
        "photo_id": "122135164443478092",
        "post_id": "1359229170603183_122135164473478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon fiancé m'a humiliée en ligne pour avoir sauvé un patient, l'hôpital m'a punie, alors j'ai cessé d'être celle qui réglait tous leurs problèmes",
@@ -18336,7 +18338,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1471884141739120",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
