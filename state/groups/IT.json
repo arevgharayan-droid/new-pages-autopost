@@ -65,7 +65,8 @@
   "f20488fdaa20f382b86a": "2026-11-30T10:58:27+00:00",
   "f253f2699f39a653a6d4": "2026-11-25T18:53:00+00:00",
   "f3ef25117706aee3dd6a": "2026-11-26T06:38:42+00:00",
-  "f67da0fee903cbefe82b": "2026-11-30T11:10:20+00:00"
+  "f67da0fee903cbefe82b": "2026-11-30T11:10:20+00:00",
+  "fc492cca445de9207501": "2026-12-06T21:43:28+00:00"
  },
  "outputs": {
   "1035164619687310_122141001758737943": "2026-11-24T10:02:42+00:00",
@@ -17513,7 +17514,72 @@
    }
   },
   "2026-12-07 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Otto mesi dopo averla lasciata per la compagna di bowling, è tornato con la poltrona sul camion: lei gli ha chiesto dieci minuti e ha fatto una telefonata",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39332,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-07T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935414024_122158343049170576_1624546626660798551_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=E9lD-Id50tkQ7kNvwFd0Wyp&_nc_oc=AdpSBL3Th6BTfIhZc90KYJdSxYu3wZusUv4G8nCNNWKIImCfFSCPZ4DViOdzrJefC-I&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5AgOz1jhswhXkdI-Xc7vXA&_nc_tpa=Q5bMBQLTSEQSpu865s5qIkp53vf3z0pJ3fFjyOkgwKmHt-GuM1V23F6ta2EOInqSbcmcubDx20dbU5mvJg&oh=00_AQU6exSBW3_T21RJCrOGhTlgVwm9g4Zpp2z46eZZpHLomg&oe=6B1BBC2E",
@@ -17525,7 +17591,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122158343067170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18364,7 +18430,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-07 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
