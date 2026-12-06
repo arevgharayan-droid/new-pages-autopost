@@ -1827,7 +1827,7 @@
   "1332465683280302_122128510281419554": "2026-12-05T20:13:43+00:00",
   "1332465683280302_122128515333419554": "2026-12-05T15:43:20+00:00",
   "1332465683280302_122128515879419554": "2026-12-05T18:41:21+00:00",
-  "1332465683280302_122128527543419554": "2026-12-05T16:18:03+00:00",
+  "1332465683280302_122128527543419554": "2026-12-06T08:13:45+00:00",
   "1332465683280302_122128528245419554": "2026-12-05T16:22:06+00:00",
   "1332465683280302_122128534185419554": "2026-12-05T17:19:09+00:00",
   "1332465683280302_122128534833419554": "2026-12-05T17:21:47+00:00",
@@ -16354,21 +16354,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145006441384397_2469335140136769",
        "error": null,
        "last_attempt": "2026-12-05T20:20:05+04:00",
        "mode": "schedule",
        "photo_id": "122145006411384397",
        "post_id": "1305129636009664_122145006441384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128527543419554_1914322143039654",
        "error": null,
        "last_attempt": "2026-12-05T20:17:59+04:00",
        "mode": "schedule",
        "photo_id": "122128527507419554",
        "post_id": "1332465683280302_122128527543419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Mother-in-Law Came to Visit Her Grandchildren Without Knowing Her Son Had Left Us for Another Woman, and What She Confessed Next Left Me Speechless",
@@ -16431,7 +16435,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-en.jpg"
    },
    "source_key": "post:100067526447776_1472464311681103",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
