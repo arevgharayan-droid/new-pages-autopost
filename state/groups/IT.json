@@ -16621,12 +16621,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122195883488740204_1488424396576279",
        "error": null,
        "last_attempt": "2026-12-05T20:26:51+04:00",
        "mode": "schedule",
        "photo_id": "122195883458740204",
        "post_id": "522563040946534_122195883488740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "In banca ho sentito mio marito svuotare il nostro conto con un'altra al braccio, e io ero lì in camice e cappellino",
@@ -16677,7 +16679,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122158207845170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
