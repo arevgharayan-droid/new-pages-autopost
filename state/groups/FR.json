@@ -17999,12 +17999,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135163801478092_1550324646986969",
        "error": null,
        "last_attempt": "2026-12-05T20:24:46+04:00",
        "mode": "schedule",
        "photo_id": "122135163765478092",
        "post_id": "1359229170603183_122135163801478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle venait voir ses petits-enfants sans savoir que son fils nous avait abandonnés pour une autre, mais dès le seuil franchi, son visage a changé",
@@ -18061,7 +18063,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1472464311681103",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
