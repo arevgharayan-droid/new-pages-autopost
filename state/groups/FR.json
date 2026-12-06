@@ -17724,12 +17724,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135162727478092_1642629717902205",
        "error": null,
        "last_attempt": "2026-12-05T20:19:53+04:00",
        "mode": "schedule",
        "photo_id": "122135162697478092",
        "post_id": "1359229170603183_122135162727478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Une semaine avant son mariage, la fiancée de mon ex m'a exigé de renoncer à ma pension de 60 000 $ par mois, sans se douter de ce qui l'attendait",
@@ -17784,7 +17786,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261206-1200-fr.jpg"
    },
    "source_key": "post:61585117295331_122158223355170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
