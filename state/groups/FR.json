@@ -18537,12 +18537,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135172327478092_1128604416661716",
        "error": null,
        "last_attempt": "2026-12-05T21:15:32+04:00",
        "mode": "schedule",
        "photo_id": "122135172297478092",
        "post_id": "1359229170603183_122135172327478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma mère m'a reléguée sur une chaise en plastique près de la machine à glaçons, sans savoir que j'étais la bienfaitrice de 200 millions de dollars du gala",
