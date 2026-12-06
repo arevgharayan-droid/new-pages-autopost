@@ -14,6 +14,7 @@
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
   "10af349cd3914c0905f5": "2026-12-05T13:17:42+00:00",
+  "13cee3ad84bb2c320b8b": "2026-12-06T23:18:20+00:00",
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "1592ad541609ae4653d3": "2026-12-05T13:05:51+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
@@ -24,6 +25,7 @@
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
+  "257bc315a5493f9dd015": "2026-12-06T23:18:20+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "292b9bf42187190a08ba": "2026-12-05T13:23:18+00:00",
@@ -46,6 +48,7 @@
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "461f5357afed9d65418d": "2026-12-05T14:21:11+00:00",
+  "46226162e4cad9ce009a": "2026-12-06T23:18:20+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
@@ -146,6 +149,7 @@
   "d0a6652378182d8ad0ec": "2026-12-03T11:45:37+00:00",
   "d169458a14e0b6ff8c63": "2026-12-03T11:33:57+00:00",
   "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
+  "d4d8c91da62db499fda4": "2026-12-06T23:18:20+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
@@ -13178,17 +13182,113 @@
    }
   },
   "2026-12-08 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie stellten meine Koffer vor die 2,8-Millionen-Villa – doch dann machte ich einen einzigen Anruf",
+     "warnings": [
+      "длина текста FB 588 слов (исходник 721, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39365,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví de un viaje de negocios y encontré mis maletas en la calle y a la amante de mi marido eligiendo cortinas en mi mansión de 2,8 millones; hice una sola llamada",
+     "warnings": [
+      "длина текста FB 574 слов (исходник 721, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39367,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze zette mijn koffers op straat en dacht dat ik zonder slag of stoot zou vertrekken, maar ik pleegde maar één telefoontje",
+     "warnings": [
+      "длина текста FB 543 слов (исходник 721, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39364,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei de viagem e encontrei minhas malas na calçada, a amante grávida do meu marido dentro da minha mansão e um único telefonema que mudou tudo",
+     "warnings": [
+      "длина текста FB 548 слов (исходник 721, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39366,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/916739838_122144158035380977_397338430454677514_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GNZuy9_6LYkQ7kNvwGw4IO6&_nc_oc=AdroPxxXK1OON4UPPOAgHtm2HRMhQSZZshZS_RA9RRd7MP8Q8Y-nYGYF9OYeEiP2OXY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QXm13XnZ32Bf4KSzvg342w&_nc_tpa=Q5bMBQJrNJAVeaoyA0WmVO-qBl_IpCPJmLnqwsE8UoadFlgrSWjpEUksC2gV60yS2mxg3p8KRih3DChkBw&oh=00_AQVJbl669Il9fCTtDY8ihQ8L0JBiOE2xbnUWBMoMb0uYfw&oe=6B1BB4EE",
     "link": "https://www.facebook.com/share/19uDgrjoUg/",
     "origin": "manual",
     "page_id": "61591429329254",
-    "text": "De retour d'un voyage d'affaires, j'ai découvert mes affaires entassées dans des valises devant ma demeure de 2,8 millions de dollars. À l'intérieur, la maîtresse enceinte de mon mari discutait avec ma belle-mère des travaux d'aménagement de la chambre du bébé. « Cet enfant mérite un vrai foyer. Toi, tu peux refaire ta vie ailleurs », a déclaré ma belle-mère. Mon mari m'a jeté les papiers du divorce, persuadé que je partirais sans faire d'histoire. Au lieu de cela, je me suis servi un verre de vin et j'ai passé un seul appel téléphonique. Vingt minutes plus tard, trois SUV noirs sont entrés dans l'allée. Soudain, tout le monde voulait négocier…\n\n« Tu peux refaire ta vie ailleurs », a déclaré froidement ma belle-mère, Elena, en me plaquant une épaisse liasse de documents de divorce contre la poitrine.\n\nJuste à côté d'elle, la maîtresse enceinte de mon mari prenait tranquillement les mesures des rideaux en velours confectionnés sur mesure dans ma demeure de 2,8 millions de dollars.\n\nJe n'ai pas rattrapé les documents. Je les ai laissés glisser le long de mon manteau en cachemire avant de s'écraser sur le sol en travertin italien poli, dans un bruit sourd qui a résonné sous les voûtes du hall d'entrée.\n\nÀ peine vingt minutes auparavant, je rentrais d'un épuisant voyage d'affaires de dix jours entre Tokyo et Zurich.\n\nAu lieu de retrouver mon foyer, j'avais découvert mes valises Louis Vuitton alignées comme des déchets sur le trottoir, tandis qu'un camion de déménagement écrasait les hortensias dont je prenais soin depuis des mois.\n\nÀ l'intérieur, des rires aigus et triomphants s'échappaient du salon.\n\nElena buvait du thé dans une tasse en porcelaine de Limoges ayant appartenu à ma défunte mère.\n\nChloe, la maîtresse de vingt-quatre ans, enceinte de cinq mois, riait avec insouciance.\n\n— Je t'ai laissé les manteaux noirs en laine, Elena, a-t-elle lancé joyeusement. Ils sont un peu trop larges pour moi, de toute façon. Daniel a dit que tu pouvais garder ta vieille berline, ce qui est déjà très généreux.\n\nElles se tenaient là, drapées dans leur arrogance, absolument convaincues de m'avoir anéantie.\n\nElles ignoraient que cette demeure avait été entièrement achetée avec ma propre fortune et que le mari qu'elles admiraient tant n'était qu'un parasite qui profitait de ma patience et de ma générosité depuis cinq ans.\n\nEt maintenant, cet ingrat osait me chasser de chez moi.\n\nElena s'est approchée, les bras croisés, affichant le mépris hautain d'une propriétaire sans scrupules.\n\n— Alors ? Ne reste pas plantée là à nous encombrer. Ramasse tes petits papiers de divorce, prends tes valises et commande un Uber. Daniel ne veut pas de scène d'hystérie.\n\nJe n'ai pas crié.\n\nJe n'ai pas pleuré.\n\nAu contraire, un sourire imperceptible et glacial s'est dessiné au coin de mes lèvres.\n\nLentement, sans me presser, j'ai glissé la main dans ma poche et sorti mon téléphone sécurisé noir mat.\n\nElena a levé les yeux au ciel.\n\n— Oh, qui vas-tu appeler ? Ton petit psychologue ? Ou peut-être la police, histoire de te ridiculiser encore davantage ? Daniel a fait changer les serrures ce matin. Tu es ici sans autorisation !\n\nJe l'ai complètement ignorée et j'ai appuyé sur la première touche d'appel rapide.\n\nLa ligne sécurisée n'a même pas eu le temps de terminer sa première sonnerie avant qu'une voix grave, rauque et autoritaire ne retentisse à l'autre bout du fil.\n\n— Victoria, a déclaré mon père. L'accord de Zurich a-t-il été conclu ?\n\nJ'ai regardé Elena droit dans les yeux, tandis qu'elle affichait toujours son sourire méprisant.\n\nMa voix était douce comme la soie, mais tranchante comme une lame de rasoir.\n\n— L'accord est signé, papa. Je suis devant la porte de ma propre maison. Envoie les…\n\n❤️ Si cette histoire vous a captivé, laissez un J’aime.\n\n💬 À votre avis, qui Victoria a-t-elle demandé à son père d'envoyer, et pourquoi Daniel et Elena vont-ils soudain regretter leur comportement ? Écrivez « POUVOIR » en commentaire et partagez votre avis.\n\n👇 La suite est dans mon premier commentaire. Si vous ne la trouvez pas, sélectionnez « Tous les commentaires »."
+    "text": "De retour d'un voyage d'affaires, j'ai découvert mes affaires entassées dans des valises devant ma demeure de 2,8 millions de dollars. À l'intérieur, la maîtresse enceinte de mon mari discutait avec ma belle-mère des travaux d'aménagement de la chambre du bébé. « Cet enfant mérite un vrai foyer. Toi, tu peux refaire ta vie ailleurs », a déclaré ma belle-mère. Mon mari m'a jeté les papiers du divorce, persuadé que je partirais sans faire d'histoire. Au lieu de cela, je me suis servi un verre de vin et j'ai passé un seul appel téléphonique. Vingt minutes plus tard, trois SUV noirs sont entrés dans l'allée. Soudain, tout le monde voulait négocier…\n\n« Tu peux refaire ta vie ailleurs », a déclaré froidement ma belle-mère, Elena, en me plaquant une épaisse liasse de documents de divorce contre la poitrine.\n\nJuste à côté d'elle, la maîtresse enceinte de mon mari prenait tranquillement les mesures des rideaux en velours confectionnés sur mesure dans ma demeure de 2,8 millions de dollars.\n\nJe n'ai pas rattrapé les documents. Je les ai laissés glisser le long de mon manteau en cachemire avant de s'écraser sur le sol en travertin italien poli, dans un bruit sourd qui a résonné sous les voûtes du hall d'entrée.\n\nÀ peine vingt minutes auparavant, je rentrais d'un épuisant voyage d'affaires de dix jours entre Tokyo et Zurich.\n\nAu lieu de retrouver mon foyer, j'avais découvert mes valises Louis Vuitton alignées comme des déchets sur le trottoir, tandis qu'un camion de déménagement écrasait les hortensias dont je prenais soin depuis des mois.\n\nÀ l'intérieur, des rires aigus et triomphants s'échappaient du salon.\n\nElena buvait du thé dans une tasse en porcelaine de Limoges ayant appartenu à ma défunte mère.\n\nChloe, la maîtresse de vingt-quatre ans, enceinte de cinq mois, riait avec insouciance.\n\n— Je t'ai laissé les manteaux noirs en laine, Elena, a-t-elle lancé joyeusement. Ils sont un peu trop larges pour moi, de toute façon. Daniel a dit que tu pouvais garder ta vieille berline, ce qui est déjà très généreux.\n\nElles se tenaient là, drapées dans leur arrogance, absolument convaincues de m'avoir anéantie.\n\nElles ignoraient que cette demeure avait été entièrement achetée avec ma propre fortune et que le mari qu'elles admiraient tant n'était qu'un parasite qui profitait de ma patience et de ma générosité depuis cinq ans.\n\nEt maintenant, cet ingrat osait me chasser de chez moi.\n\nElena s'est approchée, les bras croisés, affichant le mépris hautain d'une propriétaire sans scrupules.\n\n— Alors ? Ne reste pas plantée là à nous encombrer. Ramasse tes petits papiers de divorce, prends tes valises et commande un Uber. Daniel ne veut pas de scène d'hystérie.\n\nJe n'ai pas crié.\n\nJe n'ai pas pleuré.\n\nAu contraire, un sourire imperceptible et glacial s'est dessiné au coin de mes lèvres.\n\nLentement, sans me presser, j'ai glissé la main dans ma poche et sorti mon téléphone sécurisé noir mat.\n\nElena a levé les yeux au ciel.\n\n— Oh, qui vas-tu appeler ? Ton petit psychologue ? Ou peut-être la police, histoire de te ridiculiser encore davantage ? Daniel a fait changer les serrures ce matin. Tu es ici sans autorisation !\n\nJe l'ai complètement ignorée et j'ai appuyé sur la première touche d'appel rapide.\n\nLa ligne sécurisée n'a même pas eu le temps de terminer sa première sonnerie avant qu'une voix grave, rauque et autoritaire ne retentisse à l'autre bout du fil.\n\n— Victoria, a déclaré mon père. L'accord de Zurich a-t-il été conclu ?\n\nJ'ai regardé Elena droit dans les yeux, tandis qu'elle affichait toujours son sourire méprisant.\n\nMa voix était douce comme la soie, mais tranchante comme une lame de rasoir.\n\n— L'accord est signé, papa. Je suis devant la porte de ma propre maison. Envoie les…\n\n❤️ Si cette histoire vous a captivé, laissez un J’aime.\n\n💬 À votre avis, qui Victoria a-t-elle demandé à son père d'envoyer, et pourquoi Daniel et Elena vont-ils soudain regretter leur comportement ? Écrivez « POUVOIR » en commentaire et partagez votre avis.\n\n👇 La suite est dans mon premier commentaire. Si vous ne la trouvez pas, sélectionnez « Tous les commentaires ».",
+    "wp_media_id": 39363,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0000-pt.jpg"
    },
    "source_key": "post:61591429329254_122144158215380977",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -13771,7 +13871,7 @@
    "origin": "manual",
    "page_id": "61591429329254",
    "slot": "2026-12-08 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61591429329254_122145085275380977": {
    "fingerprint": "d6e5051648accd8ee5ab",
