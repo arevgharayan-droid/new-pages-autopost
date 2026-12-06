@@ -18827,12 +18827,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122135204187478092_1769572830776841",
        "error": null,
        "last_attempt": "2026-12-06T00:15:57+04:00",
        "mode": "schedule",
        "photo_id": "122135204151478092",
        "post_id": "1359229170603183_122135204187478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Je suis entré dans une pâtisserie pour choisir mon gâteau de mariage et j'y ai découvert mon ex-femme, avec un petit garçon aux yeux identiques aux miens",
@@ -18887,7 +18888,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-0000-fr.jpg"
    },
    "source_key": "post:100064230806326_1581360654014946",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
