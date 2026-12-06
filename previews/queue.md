@@ -63,11 +63,16 @@
 - ⏭ уже взята (used, 2026-12-05 18:00): https://www.facebook.com/share/1ANzczZ71N/
 - ⏭ уже взята (used, 2026-12-05 21:00): https://www.facebook.com/share/1KcwP1ZBk1/
 - ⏭ уже взята (used, 2026-12-06 00:00): https://www.facebook.com/share/1DTzdTSfxH/
-- ✅ чужая страница · 4934 знаков, фото есть · «Just Seven Days Before Their Wedding, My Ex-Husband's Fiancée Confronted Me in a Busy Restaurant and…»
-- ✅ чужая страница · 5725 знаков, фото есть · «MY MOTHER-IN-LAW CAME TO VISIT HER GRANDCHILDREN, NOT KNOWING HER SON HAD ABANDONED US FOR ANOTHER W…»
-- ✅ чужая страница · 4515 знаков, фото есть · «My Fiancé Humiliated Me Online for Saving a Patient. When the Hospital Punished Me, I Stopped Being …»
-- ✅ чужая страница · 6018 знаков, фото есть · «At my husband's Christmas party, I overheard him telling his wealthy friends, “My wife hasn't made a…»
-- ✅ чужая страница · 7180 знаков, фото есть · «I went into a bakery to choose my wedding cake — only to discover my ex-wife working tirelessly to m…»
+- ⏭ уже взята (used, 2026-12-06 12:00): https://www.facebook.com/share/1VqnnThRbf/
+- ⏭ уже взята (used, 2026-12-06 15:00): https://www.facebook.com/share/19e8uSbrrz/
+- ⏭ уже взята (used, 2026-12-06 18:00): https://www.facebook.com/share/1JySJLxwtd/
+- ⏭ уже взята (used, 2026-12-06 21:00): https://www.facebook.com/share/1CVsFU2ceZ/
+- ⏭ уже взята (used, 2026-12-07 00:00): https://www.facebook.com/share/19qd5v6fMG/
+- ✅ чужая страница · 4092 знаков, фото есть · «At My Own Hotel, My Son’s Future Mother-in-Law Threw Ice Water in My Face and Ordered “That Old Hag”…»
+- ✅ чужая страница · 2297 знаков, фото есть · «My CEO husband kept our marriage a secret for six years and forbade our son from calling him Dad in …»
+- ✅ чужая страница · 4797 знаков, фото есть · «En 1995, il a abandonné sa femme et leurs cinq enfants noirs, la laissant seule et sans rien pour le…»
+- ✅ чужая страница · 6934 знаков, фото есть · «Mon mari milliardaire m'a demandé le divorce parce qu'il pensait que je n'étais rien de plus qu'une …»
+- ✅ чужая страница · 3173 знаков, фото есть · «Cinq jours après ma césarienne, mon mari m’a tendu douze euros et m’a demandé de rentrer en bus avec…»
 
 ### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -131,13 +136,18 @@
 - ⏭ уже взята (used, 2026-12-05 18:00): https://www.facebook.com/share/1ECnoUkB6C/
 - ⏭ уже взята (used, 2026-12-05 21:00): https://www.facebook.com/share/1HpoSG22kP/
 - ⏭ уже взята (used, 2026-12-06 00:00): https://www.facebook.com/share/19xDZPiWkQ/
-- ✅ чужая страница · 4803 знаков, фото есть · «On Christmas Eve, My Husband Told Me To Come Home Early Because His Mother Had A “Special Surprise” …»
-- ✅ чужая страница · 4893 знаков, фото есть · «"At the bank, I heard my husband two windows down tell the teller to move all our money out this wee…»
-- ✅ чужая страница · 5360 знаков, фото есть · «“Be my mother. Take the baby,” a drenched little girl whispered as three doctors laughed and recorde…»
-- ✅ чужая страница · 6391 знаков, фото есть · «During My Three-Month Ultrasound, I Heard My Husband Tell the Doctor, “Get Rid of the Baby and Make …»
-- ✅ чужая страница · 7658 знаков, фото есть · «I Returned Home to Find My Son and His Wealthy In-Laws Planning to Renovate My House While My Wife S…»
+- ⏭ уже взята (used, 2026-12-06 12:00): https://www.facebook.com/share/193eTQbtMv/
+- ⏭ уже взята (used, 2026-12-06 15:00): https://www.facebook.com/share/1A9Re78Ei8/
+- ⏭ уже взята (used, 2026-12-06 18:00): https://www.facebook.com/share/1FXPAjDosF/
+- ⏭ уже взята (used, 2026-12-06 21:00): https://www.facebook.com/share/19emTJxUSn/
+- ⏭ уже взята (used, 2026-12-07 00:00): https://www.facebook.com/share/1EsEY79oW5/
+- ✅ чужая страница · 4913 знаков, фото есть · «Eight months after my husband left me for his bowling partner, he backed up to my porch with his rec…»
+- ✅ чужая страница · 8558 знаков, фото есть · «At my sister’s lavish $5 million wedding, my father deliberately poured red wine over my ivory gown …»
+- ✅ чужая страница · 6018 знаков, фото есть · «At my husband's Christmas party, I overheard him telling his wealthy friends, “My wife hasn't made a…»
+- ✅ чужая страница · 6379 знаков, фото есть · «Je suis rentré chez moi à l'improviste et j'ai découvert que ma femme vendait des muffins pendant qu…»
+- ✅ чужая страница · 3606 знаков, фото есть · «Je me suis réveillée en pleine nuit pour boire un verre d'eau et j'ai découvert mon mari, que je cro…»
 
-### EN (16 стр.) — ждут публикации: 5
+### EN (16 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -199,13 +209,18 @@
 - ⏭ уже взята (used, 2026-12-05 21:00): https://www.facebook.com/share/19zNRtxGhN/
 - ⏭ уже взята (used, 2026-12-06 00:00): https://www.facebook.com/share/1ACjNxW5XY/
 - ⏭ уже взята (used, 2026-12-05 22:30): https://www.facebook.com/share/1DT82F73Dp/
-- ✅ чужая страница · 5725 знаков, фото есть · «MY MOTHER-IN-LAW CAME TO VISIT HER GRANDCHILDREN, NOT KNOWING HER SON HAD ABANDONED US FOR ANOTHER W…»
-- ✅ чужая страница · 3703 знаков, фото есть · «The judge awarded sole custody of my son to my husband, who flashed me a cold, lethal smirk. Before …»
-- ✅ чужая страница · 7713 знаков, фото есть · «I Sent My Mother $400, and My Mother-in-Law Went Into a Rage, Screaming, "You're Not Allowed to Give…»
-- ✅ чужая страница · 5552 знаков, фото есть · «After Six Years Away, I Returned Home Unexpectedly and Discovered My Wife Selling Muffins While My D…»
-- ✅ чужая страница · 4484 знаков, фото есть · «At 3:15 a.m, I overheard my son sharing my bank card PIN with his wife and quietly froze the card. H…»
+- ⏭ уже взята (used, 2026-12-06 12:00): https://www.facebook.com/share/19e8uSbrrz/
+- ⏭ уже взята (used, 2026-12-06 15:00): https://www.facebook.com/share/1F7LutATqQ/
+- ⏭ уже взята (used, 2026-12-06 18:00): https://www.facebook.com/share/19sn4yGg1B/
+- ⏭ уже взята (used, 2026-12-06 21:00): https://www.facebook.com/share/1Jhz9Y5BFd/
+- ⏭ уже взята (used, 2026-12-07 00:00): https://www.facebook.com/share/1FSGtPh7FT/
+- ✅ чужая страница · 4036 знаков, фото есть · «At My Sister’s Medical Gala, My Mother Pulled Me Away From The VIP Table In Front Of The Guests. “Yo…»
+- ⏭ уже взята (used, 2026-12-06 12:00): https://www.facebook.com/share/1EC5sMmv7a/
+- ✅ чужая страница · 4339 знаков, фото есть · «Au moment où j’ai donné naissance à notre quatrième fille, mon mari est sorti de la chambre d’hôpita…»
+- ✅ чужая страница · 4882 знаков, фото есть · «Après le décès de mon mari, une infirmière m'a révélé par inadvertance qu'une autre femme venait lui…»
+- ✅ чужая страница · 4477 знаков, фото есть · «Ma belle-mère est entrée dans le restaurant où je travaillais avec trente-huit de ses amies et a ann…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -247,9 +262,14 @@
 - ⏭ уже взята (used, 2026-12-05 21:00): https://www.facebook.com/share/1FL3p5FFa2/
 - ⏭ уже взята (used, 2026-12-06 00:00): https://www.facebook.com/share/1KYT3wre3R/
 - ⏭ уже взята (used, 2026-12-05 22:30): https://www.facebook.com/share/1AEiLqxtdA/
-- ✅ чужая страница · 3430 знаков, фото есть · «A Navy Captain Pushed His Empty Wineglass Toward Me at Dinner: "Make yourself useful, single mother.…»
-- ✅ чужая страница · 3075 знаков, фото есть · «The morning my divorce was finalized, I canceled the credit card my ex-mother-in-law treated like he…»
-- ✅ чужая страница · 6391 знаков, фото есть · «During My Three-Month Ultrasound, I Heard My Husband Tell the Doctor, “Get Rid of the Baby and Make …»
-- ✅ чужая страница · 5609 знаков, фото есть · «The day I signed my divorce papers, I immediately canceled the $65,000 monthly payments I had been s…»
-- ✅ чужая страница · 4779 знаков, фото есть · «During My Honeymoon Cruise, I Started Feeling Unwell and Returned to Our Suite to Find Some Medicine…»
+- ⏭ уже взята (used, 2026-12-06 12:00): https://www.facebook.com/share/1CZ655gWff/
+- ⏭ уже взята (used, 2026-12-06 15:00): https://www.facebook.com/share/19x1Qkp7jH/
+- ⏭ уже взята (used, 2026-12-06 18:00): https://www.facebook.com/share/19emTJxUSn/
+- ⏭ уже взята (used, 2026-12-06 21:00): https://www.facebook.com/share/18G5jcyqub/
+- ⏭ уже взята (used, 2026-12-07 00:00): https://www.facebook.com/share/1E6KQTfL6F/
+- ✅ чужая страница · 4878 знаков, фото есть · «My billionaire husband asked me for a divorce because he thought I was nothing more than a housewife…»
+- ⏭ уже взята (used, 2026-12-06 12:00): https://www.facebook.com/share/1Dcs9ubAze/
+- ✅ чужая страница · 6379 знаков, фото есть · «Je suis rentré chez moi à l'improviste et j'ai découvert que ma femme vendait des muffins pendant qu…»
+- ✅ чужая страница · 3339 знаков, фото есть · «À 17 h 52, le soir du réveillon, l'internat m'a appelée : mon beau-fils de 14 ans attendait depuis p…»
+- ✅ чужая страница · 4093 знаков, фото есть · «De retour d'un voyage d'affaires, j'ai découvert mes affaires entassées dans des valises devant ma d…»
 
