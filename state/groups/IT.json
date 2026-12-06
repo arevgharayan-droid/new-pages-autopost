@@ -17888,7 +17888,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-07T03:17:42+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Mio padre mi versò il vino rosso sul vestito al matrimonio di mia sorella davanti a 300 invitati, ma quando l'uomo che avevo chiamato varcò la porta, smise di sorridere",
      "warnings": [],
      "wp_error": null,
