@@ -35,6 +35,7 @@
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
   "4ab4ca4a42b644bf6122": "2026-12-06T22:04:47+00:00",
   "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
+  "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
   "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
@@ -20447,7 +20448,72 @@
    }
   },
   "2026-12-08 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Huit ans après m'avoir quittée, mon ex s'est moqué de moi sur une croisière de luxe, jusqu'à l'arrivée de mon mari",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39411,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931884333_122158579623170576_4503194012715201136_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eiAZbLeLIcsQ7kNvwFlJmle&_nc_oc=AdqTOi_UrpwGfnUE4zAdeq-LDK1VhNztpoWP5jd3vW2utKAHDTpIdxM4o1NdQaPYbbQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Kcg5kD2Sq-HWIHJpIYCAsw&_nc_tpa=Q5bMBQKCbxOloqh5hMzvtJGdR0aNHaZPUUp-mHGEOq2iANZ7l0jxHpia5Zx2ZPq4yoRs-bj6oc8vHuAEIQ&oh=00_AQVgdmVkQ2yC4Slf0kY3rXP0BpsWcxt8he9jnqJEO__yDg&oe=6B1CF0AB",
@@ -20459,7 +20525,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1200-fr.jpg"
    },
    "source_key": "post:61585117295331_122158579647170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21341,7 +21407,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-08 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61590114583400_122129125965337152": {
    "fingerprint": "0cbce7acd239af773161",
