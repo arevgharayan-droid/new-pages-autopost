@@ -35,6 +35,7 @@
   "78e72bc64a0807e94614": "2026-12-03T20:28:06+00:00",
   "7e59f60db7f87cd91dc2": "2026-12-07T22:30:18+00:00",
   "7e729a0ad73dbb714e8a": "2026-12-05T17:14:36+00:00",
+  "7ea7c275c17a7a0f3c69": "2026-12-07T22:45:00+00:00",
   "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "86bf3da260767f46360a": "2026-12-03T23:11:04+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
@@ -19493,7 +19494,72 @@
   },
   "2026-12-08 08:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito non sapeva che il campanello registrava anche l'audio: quando ho sentito cosa ha detto a mio figlio, sono scoppiata in lacrime",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39474,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T08:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=L3mHVqeM3FsQ7kNvwGEsHoi&_nc_oc=AdoZ2L2bpi0QKZCvi79-4d_YzSiEkvQRza2FykvZD-xv9Z4l-izd_3XyBkhL7WPIcPo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SpzlloewXH-xSCcFF3QFSw&_nc_tpa=Q5bMBQLWISaUBNxTXKbgNz_GXRFNvR5veeImAlFDEGY2GMiSLFu_fripAFWUS7A53vvRQJ8tAP-I_hbqAA&oh=00_AQUhJOFdXebkS2I2BRZkjr5lfIOWlikjUp8RuqK01rAL9Q&oe=6B1D214B",
@@ -19505,7 +19571,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0800-it.jpg"
    },
    "source_key": "post:100045261260562_1740230204162338",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21116,7 +21182,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 08:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740656660786359": {
    "fingerprint": "c69b6263ddd1bd55cc2f",
