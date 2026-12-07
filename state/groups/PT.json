@@ -110,10 +110,13 @@
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
   "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
   "a1a3c834ac736fe768ad": "2026-12-03T20:48:12+00:00",
+  "a2f192ffafa298622f38": "2026-12-07T22:11:13+00:00",
   "a3076157af8e23195521": "2026-12-01T06:53:22+00:00",
   "a35122ce0064cc161385": "2026-12-07T22:05:35+00:00",
+  "a35c91f46661336339eb": "2026-12-07T22:11:13+00:00",
   "a37e09501a9e9b82a766": "2026-12-05T13:23:18+00:00",
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
+  "a77c35ed5e3e251777e2": "2026-12-07T22:11:13+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "ac6b4a4594ca29eebc67": "2026-12-06T21:54:45+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
@@ -172,6 +175,7 @@
   "ed7f7d5e0d070dc711e8": "2026-12-03T11:33:57+00:00",
   "ed899b8e6af6c6a00b85": "2026-12-05T13:05:51+00:00",
   "eded264651c7c687d351": "2026-12-03T20:41:56+00:00",
+  "ee08ee2f47722fe3bcf5": "2026-12-07T22:11:13+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00",
   "f23175f0391d225d2264": "2026-12-03T20:53:40+00:00",
   "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
@@ -13854,9 +13858,111 @@
    }
   },
   "2026-12-08 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich versteckte Kameras, um meine Frau zu überführen – um 3:07 Uhr nachts sah ich, wie sie die Tür meines gelähmten Vaters abschloss und Tabletten versteckte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39414,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Puse cámaras para vigilar a mi esposa por lo que mi hermana decía de mi padre paralizado, y lo que grabaron a las 3:07 de la madrugada me dejó sin aliento",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39416,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zus zwoer dat mijn vrouw mijn verlamde vader mishandelde, dus hing ik camera's op. Wat ik om 3.07 uur 's nachts zag, bracht onze familie aan het wankelen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39413,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Instalei câmeras para vigiar minha esposa após minha irmã jurar que ela maltratava meu pai paralítico, mas às 3h07 da manhã vi algo que mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39415,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938652191_1471703308423870_5223477040447564864_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=suzYTZ1wNYIQ7kNvwFq6PMQ&_nc_oc=AdokNc93DyPSO1B-EclsEAfRQITITOXTgjWzGPLlP9Jh1R-uE1Mf0W2O9iL0J40cP2o&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=uwRb_0u8u4wSrCuizF_cUg&_nc_tpa=Q5bMBQKy5NptoBNZihIvL85Sjoj4H8tD5-D16HpPFOsPD8b1Z8hvG3WzwamxDz7MIASNO7HWM6A6hIRpzQ&oh=00_AQXLxwykMKyBSzKOxLH1EKmbSCfrk-KoViBJ1NRixkb8sQ&oe=6B1CFF75",
+    "link": "https://www.facebook.com/share/1AHaCXTrQg/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I Hid Cameras to Keep an Eye on My Wife Because My Sister Swore She Was Abusing My Paralyzed Father. At 3:07 a.m., I Watched Her Lock His Bedroom Door, Hide Several Pills, and Whisper, “Just Hold On a Little Longer.” I Didn't Confront Her. I Saved the Footage Instead. Two Days Later, Another Camera Caught Something That Turned My Suspicions Into a Family Nightmare.\n\nThe afternoon my sister accused my wife of stealing from my paralyzed father, I had just returned after spending nine days away from Columbus, finalizing the biggest contract my construction company had ever landed.\n\nI hadn't even had a chance to put my suitcase down when Rachel placed a black folder on my desk.\n\n“Before you run off to hug your precious little wife, take a look at this.”\n\nInside were bank statements for the card I used to cover my father's expenses. Withdrawals of 500, 800, and 1,200 dollars, most of them made in Westerville. There was also a photograph of my father's wrist, covered in a dark bruise.\n\nWalter was 76 years old. Two years earlier, a stroke had left him confined to a wheelchair, unable to move his legs or utter a single word.\n\nMy sister pointed at the photograph.\n\n“Your wife controls his medication. She also has control of that card. And what a coincidence, her mother lives in Westerville.”\n\nI felt something tighten inside me.\n\nHannah was 28 and came from a modest family. I had met her when she was doing her nursing internship at Riverside Methodist Hospital, where my father was treated. That night, she stayed long after her shift ended, talking to him for hours, even though the doctors insisted he probably couldn't understand a thing.\n\nThat was exactly what made me fall in love with her.\n\nWhen I walked into my father's room, I found Hannah kneeling in front of his wheelchair, rubbing cream into his hands.\n\nShe smiled when she saw me.\n\n“You're home early.”\n\nI hugged her, but she immediately noticed that something was wrong.\n\nThen I saw the bruise.\n\n“What happened to his wrist?”\n\nHannah glanced at my father's arm.\n\nFor a moment, she hesitated.\n\n“He bumped it against the wheelchair.”\n\nI knew her face too well.\n\nShe was hiding something from me.\n\nI didn't sleep that night.\n\nThe following morning, I called a security technician from my company.\n\nWe installed tiny cameras with audio in my father's bedroom, the hallway, the kitchen, and the service entrance. I could monitor everything from my phone.\n\nI kept telling myself I was doing it to protect Dad.\n\nThe truth was, I was spying on my own wife.\n\nNothing happened during the first night.\n\nNot until 3:07 a.m.\n\nI watched Hannah leave our bedroom barefoot.\n\nShe walked down the hallway, entered my father's room, and locked the door behind her.\n\nBrenda, the night nurse, wasn't there.\n\nHannah opened the medicine drawer.\n\nShe took out a bottle.\n\nShe counted several white pills, wrapped them in a napkin, and slipped them into her pocket.\n\nThen she leaned over my father.\n\n“Just hang in there a little longer, Walter. No one can find out yet.”\n\nMy father blinked twice.\n\nI felt a blow straight to my chest.\n\nThe next morning, Hannah made me eggs with peppers and told me Dad had slept through the entire night.\n\nI knew she was lying.\n\nBut I still wasn't ready to confront her.\n\nThat morning, I secretly returned home, hoping to catch her checking the medication.\n\nInstead, I heard music.\n\nIt was a classic jazz ballad my mother had adored, one nobody had played since she died.\n\nI found Hannah holding my father's hands and gently rocking his wheelchair.\n\n“One, two... that's it, Walter. You're in charge.”\n\nThen something happened that no specialist had managed to achieve in two years.\n\nMy father smiled.\n\nIt wasn't a reflex.\n\nHe was genuinely smiling.\n\nAnd with the only hand he could still move a little, he squeezed Hannah's fingers.\n\nI hid behind the door.\n\nFor the first time, I began to doubt my own suspicions.\n\nBut that very night, the cameras captured something far worse.\n\nHannah slipped out through the back entrance.\n\nAn unfamiliar man was waiting for her by the gate.\n\nShe handed him a thick envelope.\n\n“Don't tell anyone. Not even my husband. I've already paid you what you asked for. Now I need you to keep your end of the deal.”\n\nThe man tucked the envelope away and left.\n\nHannah stayed by the gate, crying.\n\nAnd I realized that whatever was going on, my wife was hiding something far bigger than a few pills.\n\nDo you want to know what happens next? Type 'DANCING' and you'll see the the unexpected ending in the comments 👇👇",
+    "wp_media_id": 39412,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1500-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1474139101513624",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 18:00": {
    "langs": {},
@@ -14348,6 +14454,14 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-06 12:00",
+   "status": "used"
+  },
+  "post:100067526447776_1474139101513624": {
+   "fingerprint": "9f49f84d533175cf454b",
+   "link": "https://www.facebook.com/share/1AHaCXTrQg/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-08 15:00",
    "status": "used"
   },
   "post:100088352495897_1150812297873843": {
