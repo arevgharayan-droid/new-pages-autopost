@@ -14035,7 +14035,10 @@
      "title": "Sie goss Bleichmittel über meinen einzigen Blazer, damit ich nicht nach Harvard gehe – drei Jahre später brauchte sie mich als Anwältin",
      "warnings": [
       "длина текста FB 506 слов (исходник 616, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39471,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -14047,7 +14050,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi hermana arruinó mi único blazer con lejía la noche antes de mi entrevista en Harvard, y tres años después necesitó mi ayuda para no ir a prisión",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39473,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -14063,7 +14069,10 @@
      "generated": true,
      "pages": {},
      "title": "Mijn zus goot bleekmiddel over mijn enige blazer voor mijn Harvard-gesprek, drie jaar later lag háár dossier op míjn bureau",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39470,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -14075,7 +14084,10 @@
      "generated": true,
      "pages": {},
      "title": "Na véspera da entrevista em Harvard, minha irmã estragou meu único blazer com água sanitária — três anos depois, ela precisou de mim para não ir presa",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39472,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -14094,6 +14106,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-08T08:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939604906_1739803400871685_5285233707107173261_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=53DyGRG_9R0Q7kNvwG2E6U9&_nc_oc=Adpctn-TqyMVUPvjYnuN9xRcOZCu-xQWJXC_fZHerGPyk9WXfJ2z3XKH05nRnchPDOM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MdeDOSswYAetvBu-Hc40FA&_nc_tpa=Q5bMBQIw0eGCdLTlQEw1k80kb6WOqyFojvMmpqp4I285sJKjMhRsb-JYat2s-oIajogKKFCgdyEZb6pM_g&oh=00_AQUvMuK6aOxH52urr4HYyLP1L67HjNG9OPZTcj_u1lmu0w&oe=6B1CFB7C",
@@ -14105,7 +14118,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0800-pt.jpg"
    },
    "source_key": "post:100045261260562_1739807794204579",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15633,7 +15646,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 08:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740354000816625": {
    "fingerprint": "e47ac063315d7d54d41e",
