@@ -20376,12 +20376,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135486499478092_2662152660927340",
        "error": null,
        "last_attempt": "2026-12-07T02:05:08+04:00",
        "mode": "schedule",
        "photo_id": "122135486469478092",
        "post_id": "1359229170603183_122135486499478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Cinq jours après ma césarienne, mon mari m'a tendu douze euros pour rentrer en bus avec notre bébé, sans savoir qui était vraiment mon père",
@@ -20436,7 +20438,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0000-fr.jpg"
    },
    "source_key": "post:61591429329254_122144513115380977",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
