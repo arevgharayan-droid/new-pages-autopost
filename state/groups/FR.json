@@ -75,6 +75,7 @@
   "c26df321d90ee0c0c220": "2026-11-25T12:46:08+00:00",
   "c2b107f9185ff7f9b868": "2026-12-03T23:11:03+00:00",
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
+  "c8a8dc0880c6f133a6e6": "2026-12-07T22:30:32+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
   "ce8f8f8b4fdf603bbdca": "2026-12-06T21:49:20+00:00",
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
@@ -21549,7 +21550,72 @@
    }
   },
   "2026-12-09 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle est arrivée en bus à son entretien, ses vêtements ont fait rire cinq dirigeants, mais le milliardaire silencieux a changé sa vie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39448,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938447402_122142442599244044_3777060725671743361_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lF2um65er7YQ7kNvwFYbWe4&_nc_oc=AdqzjgjXdhJGAYbEMUh-jCjRbAOjnT0zX8VnIr9bkbRzCzFNBB_kPqQxQNGdHK7IKQY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=7gWsTfvAm5KcEfloJ1ltRA&_nc_tpa=Q5bMBQJPPyDhi08SfBrlA_hL-kO9Ep1yAa8Da8PMuxFfqCtYeaBtrt_hnXoiXCBXgEubNrVKE1S3A-knRg&oh=00_AQVAcHsqi3PABJ7VFIgT-MOa9LaWkcG1BfnQMfTs8jDpOQ&oe=6B1CF27D",
@@ -21561,7 +21627,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-0000-fr.jpg"
    },
    "source_key": "post:61587321322233_122142442629244044",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22447,7 +22513,7 @@
    "origin": "manual",
    "page_id": "61587321322233",
    "slot": "2026-12-09 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122142971691244044": {
    "fingerprint": "d745f3dd65c94ca3f7f4",
