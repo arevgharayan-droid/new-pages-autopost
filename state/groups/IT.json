@@ -6,6 +6,7 @@
   "11c20a8a9c2629709cfe": "2026-11-27T23:36:40+00:00",
   "152174f2192a80b4d6ea": "2026-11-27T23:27:32+00:00",
   "1872b1e280467b735cdf": "2026-12-03T11:33:58+00:00",
+  "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
   "20557b68dfe1715eaf2b": "2026-12-01T07:19:11+00:00",
   "261faf78ec4549b17910": "2026-12-02T20:18:38+00:00",
   "28ab461d0445afe7ed63": "2026-11-29T08:24:28+00:00",
@@ -19065,7 +19066,72 @@
    }
   },
   "2026-12-08 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tornò a casa e trovò la figlia di 9 anni sullo sgabello a lavare i piatti, senza più la sua lunga treccia: la suocera scrisse \"I capelli ricrescono\", ma la bambina nascondeva una registrazione",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39409,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935414093_122158516815170576_7441036128853549606_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oDj9oOMt2-wQ7kNvwHDTlP6&_nc_oc=Adpzonl6re7Q1i4AM50NujFf90Q2bX4UU19iwoNHW2jFYLfRpCvWsMcKBEinWVwgue0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=WBcUXSo2nU5_lLA5vMHqdQ&_nc_tpa=Q5bMBQLDe2_a1oW2rWPAa0Xt-zXyX9zmF6AqmUg2injaecKVRJo8ogz6oqujeB-_TpgXXjNBAY6AODT0OA&oh=00_AQUIS6RD52y8qA4hy0U6IoORXne76sRuGUynWvhgxVQ3oA&oe=6B1D0DC2",
@@ -19077,7 +19143,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122158516839170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19960,7 +20026,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-08 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
