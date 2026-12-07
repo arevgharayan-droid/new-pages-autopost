@@ -18838,7 +18838,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-08T04:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939674275_1740484057470286_825737864642785707_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8ZLlZg24RmAQ7kNvwFN7tED&_nc_oc=AdoT59Yfe73roySH3AnTybbUFVNSU5-c2YIinp7-fatKg9hr6tz8luQp_sDojgh8WE8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=IO9q4xGVJ9UbO6VCYsaSHg&_nc_tpa=Q5bMBQK29odsq4CIDeXLTIACIVSv6UZ1K0WM4cE2LqUatvZgQw2e2dHaer0EzQWgVhxGaW3LS10nF7K8Ag&oh=00_AQWvh4s8whDM_GWMmW94WhA4HKbv8mDD6IgtFLV2SsVTfA&oe=6B1D06A5",
+    "link": "https://www.facebook.com/share/1EtFykN6hx/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My son and daughter-in-law burst into laughter when I walked into the courtroom. \"\"Ha-ha, now we're going to leave her with nothing.\"\" They thought they were about to take everything I owned. But they had overlooked one crucial detail about my past. The moment the judge recognized me, he exclaimed, \"\"Mrs. Eleanor Vance? Is that you?\"\"\n\nThe instant my son laughed inside the courtroom, I realized he'd forgotten who had first taught him to recognize dishonesty.\n\nDaniel leaned toward his wife and spoke loudly enough for everyone nearby to hear.\n\n“Ha-ha, now we’re going to leave her with nothing.”\n\nVanessa covered her mouth as though embarrassed, but the triumph in her eyes was unmistakable.\n\nI passed them wearing a simple navy coat, carrying neither a handbag nor an attorney, with an expression they couldn't decipher.\n\nAt seventy-one, my silver hair and the cane I occasionally used on stairs made me resemble the vulnerable widow they'd described in their legal petition.\n\nConfused.\n\nWeak.\n\nUnable to manage my finances.\n\nThey were seeking emergency guardianship, complete control of my bank accounts, and permission to sell the house my late husband and I had built forty years earlier.\n\nAccording to their petition, I'd become “dangerously forgetful” after losing my husband.\n\nBut the reality was very different.\n\nDaniel had withdrawn all the money from my emergency savings account.\n\nHe'd forged my signature on a loan application.\n\nAnd he'd allowed Vanessa's brother to move into my guesthouse without asking permission.\n\nWhen I confronted them, Vanessa merely smiled across my kitchen table.\n\n“You should be grateful,” she said. “Most mothers your age would love having family manage things.”\n\nDaniel refused to look me in the eyes.\n\nThree weeks later, they replaced the locks on my house.\n\nI spent that night in a motel while my son uploaded photographs of himself relaxing in my living room.\n\nHe was drinking my husband's bourbon beneath the portrait from our wedding day.\n\nAt midnight, he sent me a brief text.\n\nStop making this difficult.\n\nDaniel had always confused my patience with weakness.\n\nMy grief had only made him more confident that I wouldn't resist.\n\nAs I approached the respondent's table, their lawyer, Curtis Hale, stood to address the court.\n\n“Mrs. Vance appears without counsel,” he announced smoothly. “Which further demonstrates her inability to understand the seriousness of these proceedings.”\n\nDaniel responded with a smug smile.\n\nThen the judge entered.\n\nEveryone rose.\n\nJudge Adrian Mercer adjusted his glasses and began reviewing the case documents.\n\nWhen his gaze reached me, his expression suddenly changed.\n\n“Mrs. Eleanor Vance?” he asked. “Is that you?”\n\nThe courtroom fell silent.\n\nI acknowledged him with a slight nod.\n\n“Good morning, Your Honor.”\n\nHe studied me for another moment.\n\n“The Eleanor Vance who uncovered the Bellweather pension fraud?”\n\nVanessa immediately lowered the hand she'd been resting on Daniel's arm.\n\nCurtis Hale appeared stunned.\n\nTwenty-six years earlier, I'd worked as the forensic accountant whose testimony helped send three corporate executives and a state treasurer to prison.\n\nAfter that case, I'd established Vance Fiduciary Group.\n\nIt was a private investigative firm specializing in stolen inheritances, fraudulent guardianship arrangements, and financial exploitation of elderly people.\n\nYet Daniel had convinced his wife that I was “just a bookkeeper.”\n\nI carefully took my seat.\n\nJudge Mercer returned his attention to the guardianship petition.\n\nThis time, he examined it with noticeably greater interest.\n\nThen he addressed my son's attorney.\n\n“Mr. Hale,” he said, “choose your next words with exceptional care.”\n\nFor the first time that morning, Daniel's confident smile disappeared.\n\n**To be continued in C0mments 👇**"
+   },
+   "source_key": "post:100045261260562_1740564110795614",
+   "status": "preparing"
   },
   "2026-12-08 08:00": {
    "adhoc": true,
@@ -20368,6 +20376,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
    "status": "used"
+  },
+  "post:100045261260562_1740564110795614": {
+   "fingerprint": "7afd6740f88468bab0b2",
+   "link": "https://www.facebook.com/share/1EtFykN6hx/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-08 04:00",
+   "status": "reserved"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",

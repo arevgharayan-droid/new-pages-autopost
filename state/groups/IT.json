@@ -19219,7 +19219,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-08T04:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939674084_1740488757469816_3941010691930150928_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lPdA5Bein3EQ7kNvwHYPHN2&_nc_oc=AdqTXVTQtMhD4SSx32QKrbzCHLB1kpPwf51nY7HSsnR6h383rFTR_Q6QBx0ZGJU8GBc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wcwf6eGpOrYMJ9JzjcI2UQ&_nc_tpa=Q5bMBQLXQjXa53gcyHlk0eu31GDk9BTdTWnW7AqvIbAKZooWKM5Gojmv7ZbJ9ND0uBliBSbsou4JO8zYBA&oh=00_AQXxl2exGVqMnBEuWX0oNPYzjJHXwubwqQpQfN_FoAOUgg&oe=6B1D1E7A",
+    "link": "https://www.facebook.com/share/1A4d9eECYk/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "At my husband's ceo appointment ceremony, his secretary kissed him in front of 500 employees. When i demanded that she move away, my husband sh0ved me onto the floor and yelled, \"Know your place!\" The crowd burst into laughter. I got to my feet, sent a short message, and whispered, \"Dad... Take the stage.\" Seconds later, the chairman approached the microphone—and my husband's confident smile vanished.\n\nThe kiss lasted barely three seconds, yet it ended eight years of marriage before five hundred employees who would soon be laughing at my humiliation.\n\nWhen my husband pushed me onto the ballroom floor and shouted, “Know your place,” I realized he'd forgotten who was responsible for putting him in that position.\n\nBrilliant crystal chandeliers illuminated the annual leadership celebration at Valeon Technologies.\n\nMy husband, Adrian Cross, stood proudly beneath a golden banner announcing his appointment as the company's new CEO.\n\nHe wore the triumphant smile of a man receiving a crown.\n\nBeside him stood Vanessa Reed, his secretary.\n\nShe wore a shimmering silver dress better suited to a nightclub than an executive ceremony.\n\nHer confident expression suggested she already believed she'd won.\n\nThe chairman had barely finished announcing Adrian's promotion when Vanessa suddenly grabbed his face and kissed him.\n\nA collective gasp spread through the ballroom.\n\nThen Adrian returned her kiss.\n\nMy fingers tightened around my champagne glass as a chill passed through me.\n\nFor months, Adrian had dismissed me as “domestic.”\n\nHe ridiculed the years I'd devoted to studying corporate law and told his coworkers I lacked the courage to succeed in business.\n\nI'd allowed him to make those remarks without correcting him.\n\nMen blinded by arrogance often expose their true intentions when they assume nobody intelligent is paying attention.\n\nI approached the stage.\n\nOne by one, the cameras turned toward me.\n\n“Step away from my husband,” I said.\n\nVanessa calmly reached up and wiped lipstick from Adrian's mouth with her thumb.\n\n“Oh,” she purred. “You’re still here?”\n\nSeveral executives chuckled.\n\nAdrian's expression hardened.\n\n“Claire, don’t embarrass me tonight.”\n\nI looked straight at him.\n\n“You embarrassed yourself.”\n\nVanessa pressed herself against his side.\n\n“She really doesn’t understand how things work at this level.”\n\nI stepped onto the first stair leading to the stage.\n\nAdrian immediately rushed down.\n\nHe grabbed my arm and shoved me backward.\n\nMy heel broke beneath me, and I struck the marble floor so hard that the air rushed from my lungs.\n\n“Know your place!” he shouted.\n\nFor one shocked moment, nobody made a sound.\n\nThen Vanessa began laughing.\n\nA few others joined her nervously.\n\nWhen Adrian grinned, their laughter grew louder.\n\nHundreds of employees watched as I knelt at the bottom of the stage while my husband basked in their applause.\n\nHe thought I was nothing more than the obedient wife who planned dinner parties, remembered important birthdays, and remained unnoticed at corporate gatherings.\n\nAdrian knew Chairman Samuel Vale was my father.\n\nBut he believed we'd been estranged for years.\n\nWhat he didn't understand was that our apparent distance had been a carefully maintained arrangement required by the family trust.\n\nHe also had no idea that every major company decision still required my involvement.\n\nSlowly, I pushed myself upright.\n\nMy elbow throbbed from the fall, but my voice remained steady.\n\nI retrieved my phone and typed a message containing three words.\n\nTake the stage.\n\nThen I raised my eyes toward the dim balcony overlooking the ballroom.\n\n“Dad,” I whispered. “It’s time.”\n\nA moment later, the side doors opened.\n\nChairman Samuel Vale entered, accompanied by the corporation's general counsel and two board members.\n\nAt seventy-one, with silver hair and a formidable reputation across three continents, my father commanded immediate attention.\n\nAnd the instant Adrian saw him, the smile disappeared from his face.\n\n**To be continued in C0mments 👇**"
+   },
+   "source_key": "post:100045261260562_1740656660786359",
+   "status": "preparing"
   },
   "2026-12-08 08:00": {
    "adhoc": true,
@@ -20823,6 +20831,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
    "status": "used"
+  },
+  "post:100045261260562_1740656660786359": {
+   "fingerprint": "c69b6263ddd1bd55cc2f",
+   "link": "https://www.facebook.com/share/1A4d9eECYk/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-08 04:00",
+   "status": "reserved"
   },
   "post:100059505912199_1488047373188779": {
    "fingerprint": "617ababfa67462b14bb7",
