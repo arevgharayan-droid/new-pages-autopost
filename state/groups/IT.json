@@ -17896,12 +17896,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196006782740204_2140607500153748",
        "error": null,
        "last_attempt": "2026-12-07T01:49:04+04:00",
        "mode": "schedule",
        "photo_id": "122196006752740204",
        "post_id": "522563040946534_122196006782740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Otto mesi dopo averla lasciata per la compagna di bowling, è tornato con la poltrona sul camion: lei gli ha chiesto dieci minuti e ha fatto una telefonata",
@@ -17952,7 +17954,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122158343067170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
