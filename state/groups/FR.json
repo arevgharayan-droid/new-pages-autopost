@@ -9,6 +9,7 @@
   "095605cbc0e2696e59e9": "2026-11-25T11:40:40+00:00",
   "0a14a42163fd571b276b": "2026-11-26T21:41:32+00:00",
   "0b45e94ffd52b857ad44": "2026-11-23T22:26:29+00:00",
+  "0e8108f1db301884cb16": "2026-12-07T22:19:06+00:00",
   "137a0801b160b1f660d0": "2026-12-05T13:40:49+00:00",
   "1411cae2748e3f4db997": "2026-11-25T17:15:45+00:00",
   "142f82c264502c252399": "2026-11-25T07:42:06+00:00",
@@ -20997,7 +20998,74 @@
    }
   },
   "2026-12-08 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma belle-mère a exigé ma carte bancaire devant toute la famille : je lui ai tendu une enveloppe, et son visage a blêmi",
+     "warnings": [
+      "длина текста FB 867 слов (исходник 736, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39433,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939673222_1584457657038579_7064992363207395715_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GnwB_lN_sUgQ7kNvwFjZvdy&_nc_oc=AdrANEG1IPVdabO-82avZByJzBv600V9QctJPVHjIqr8Jx7IwovjevYdgPrqM8xoGfM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=coDbMoxrWLUiXwjt9IbLVg&_nc_tpa=Q5bMBQIvKVyYlVtr8h2YZiYR8sFkYrRID7k6n-Tlx_hWgoHQ4T7noec0tFogbPv2QZYaImrCqMtbHI72jA&oh=00_AQV27vuXPPxZQlCef6e9kp0zhUFAjgLYpBCS5y70_gCXDw&oe=6B1D16C4",
@@ -21009,7 +21077,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1800-fr.jpg"
    },
    "source_key": "post:100064230806326_1584458010371877",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21481,7 +21549,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-08 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
