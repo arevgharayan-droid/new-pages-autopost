@@ -1963,7 +1963,7 @@
   "1332465683280302_122128705521419554": "2026-12-07T08:13:57+00:00",
   "1332465683280302_122128706157419554": "2026-12-07T14:16:36+00:00",
   "1332465683280302_122128706775419554": "2026-12-07T17:14:52+00:00",
-  "1332465683280302_122128707135419554": "2026-12-06T21:59:54+00:00"
+  "1332465683280302_122128707135419554": "2026-12-07T20:13:32+00:00"
  },
  "slots": {
   "2026-11-24 12:00": {
@@ -18610,21 +18610,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145269847384397_1636018267678217",
        "error": null,
        "last_attempt": "2026-12-07T02:02:32+04:00",
        "mode": "schedule",
        "photo_id": "122145269817384397",
        "post_id": "1305129636009664_122145269847384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128707135419554_3381380118737865",
        "error": null,
        "last_attempt": "2026-12-07T01:59:50+04:00",
        "mode": "schedule",
        "photo_id": "122128707105419554",
        "post_id": "1332465683280302_122128707135419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Mother-in-Law Brought 38 Friends to My Restaurant and Announced It Was \"Practically Hers\" — Then the €14,800 Bill Arrived",
@@ -18687,7 +18691,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0000-en.jpg"
    },
    "source_key": "post:61591429329254_122144514915380977",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
