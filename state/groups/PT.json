@@ -27,6 +27,7 @@
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
+  "239bb3c84e55d9deee4b": "2026-12-07T22:38:32+00:00",
   "257bc315a5493f9dd015": "2026-12-06T23:18:20+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
   "275a32713743897280e1": "2026-12-07T22:22:21+00:00",
@@ -141,6 +142,7 @@
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
   "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
   "b8c5ae44b73051459811": "2026-12-02T14:53:36+00:00",
+  "b92ff7a19f44c6966ca4": "2026-12-07T22:38:32+00:00",
   "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "b9b3da2b3a87db8de9f0": "2026-12-02T20:29:42+00:00",
   "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
@@ -167,6 +169,7 @@
   "d37d79a6170057760cd5": "2026-12-07T22:16:27+00:00",
   "d4d8c91da62db499fda4": "2026-12-06T23:18:20+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
+  "d564567e379f9544c0c8": "2026-12-07T22:38:32+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
@@ -195,7 +198,8 @@
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
-  "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00"
+  "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00",
+  "fe70de237853d0031287": "2026-12-07T22:38:32+00:00"
  },
  "outputs": {
   "1024244057448787_122130985383305242": "2026-11-30T17:09:39+00:00",
@@ -13744,7 +13748,80 @@
   },
   "2026-12-08 04:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eine Woche nach der Scheidung stand mein Ex mit zwölf Verwandten und Koffern vor meiner Tür – doch in der Wohnung wartete eine Überraschung auf sie",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una semana después del divorcio, mi exmarido llegó con doce familiares y maletas a \"su\" casa, pero el apartamento casi vacío les mostró la verdad",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een week na de scheiding stond mijn ex met 12 familieleden voor mijn deur om \"zijn\" huis te betrekken, maar het appartement achter mij was bijna leeg",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Uma semana após o divórcio, meu ex apareceu às 6h30 com 12 parentes e malas, exigindo entrar na \"casa dele\", mas o apartamento vazio guardava a verdade",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-08T04:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937258120_1740353964149962_6269275886808743825_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jFPDbsQSeWQQ7kNvwHc4pus&_nc_oc=AdrrGaJFzVMH5pceSxpxdSmeXuImcgs7PqNaZONwBAlvfe9B2mspThKiTN0E4uFGut8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YiSGmB8XIC24fL2IAil7uA&_nc_tpa=Q5bMBQK9wFeYrAfHXKC-c5tMSOO2SJcYfWnyAICWaDi4EjRtz-QATUVtADKGKTTrw2ANVMni9bGZjmAuUA&oh=00_AQXrRa6tiwUPzB14KFxrBFQFrsZz35wBr5tooY2h0d-2oA&oe=6B1D1EED",

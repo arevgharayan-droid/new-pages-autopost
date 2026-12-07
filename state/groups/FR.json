@@ -89,6 +89,7 @@
   "e4857eb283396c15c6c2": "2026-11-26T21:44:53+00:00",
   "e9bfd979c926a82a5e85": "2026-11-29T08:02:12+00:00",
   "ef826fdd2c4e2a223e7a": "2026-12-05T16:27:48+00:00",
+  "f3cbfb01b33430e7d993": "2026-12-07T22:38:31+00:00",
   "f77321eae7a19eb0f065": "2026-11-30T11:05:10+00:00",
   "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00",
   "ff95cd0ff010bdb64c37": "2026-11-26T06:33:10+00:00"
@@ -20613,7 +20614,74 @@
   },
   "2026-12-08 08:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle m'a jeté son café brûlant au visage pour 5 000 dollars, mais le lendemain matin, des policiers et un serrurier l'attendaient devant sa porte",
+     "warnings": [
+      "длина текста FB 933 слов (исходник 806, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39461,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T08:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936878632_1739925904192768_4919712640919785379_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bk6ds1Rt7_MQ7kNvwHsLsz2&_nc_oc=AdrOXSEQx334BiD8DDYckorQuGS5LSYuDsN27ncc9oS4O7wMSe26f6I0X2cLEHU4MXc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XKMIXl60ZBr5ErBT5UUZIg&_nc_tpa=Q5bMBQIusXW1EtXjQ6nQMKUKJ4eAian8e04N5iHCQ-lXtFcy5KnDpsdVftjt7nvpjoZiqYWJhxWgN8z_7w&oh=00_AQXLGuhGFJUk60HxyJeNEvxUPl5O7lEAe-Vptz-ffQ4YtQ&oe=6B1D1B9F",
@@ -20625,7 +20693,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0800-fr.jpg"
    },
    "source_key": "post:100045261260562_1740054867513205",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22233,7 +22301,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 08:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740511510800874": {
    "fingerprint": "db4df184b0078c4f7cb6",
