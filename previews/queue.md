@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 5
+### FR (17 стр.) — ждут публикации: 2
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -73,13 +73,15 @@
 - ⏭ уже взята (used, 2026-12-07 18:00): https://www.facebook.com/share/1Eb5xXskUi/
 - ⏭ уже взята (used, 2026-12-07 21:00): https://www.facebook.com/share/1MwsU5QjXR/
 - ⏭ уже взята (used, 2026-12-08 00:00): https://www.facebook.com/share/1ckpH78zn2/
-- ✅ чужая страница · 4950 знаков, фото есть · «Nearly eight years after my ex-husband left me with almost nothing for another woman, he unexpectedl…»
-- ✅ чужая страница · 5450 знаков, фото есть · «My husband was sta:bb:ed by his mistress and asked me to take care of him. That very same night, I b…»
-- ✅ чужая страница · 4640 знаков, фото есть · «I stared at my husband and issued one final w3rning. “If your mother interferes with my salary again…»
-- ✅ чужая страница · 5217 знаков, фото есть · «Lors d’un gala de charité à New York, j’ai aperçu mon ex tenant un petit garçon de trois ans dans se…»
-- ✅ чужая страница · 5884 знаков, фото есть · «Je suis arrivée en bus pour un entretien d’embauche, mais à peine entrée dans la salle de réunion, p…»
+- ⏭ уже взята (used, 2026-12-08 12:00): https://www.facebook.com/share/14x7S7GmH4x/
+- ⏭ уже взята (used, 2026-12-08 15:00): https://www.facebook.com/share/1DqwhbiDcD/
+- ⏭ уже взята (used, 2026-12-08 18:00): https://www.facebook.com/share/1DtRbqDKvo/
+- ⏭ уже взята (used, 2026-12-08 21:00): https://www.facebook.com/share/1CfT5xSMdC/
+- ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1AGyq6LTZC/
+- ✅ чужая страница · 3734 знаков, фото есть · «After years of being abandoned by my family, my father barged into my downtown law office and threat…»
+- ✅ чужая страница · 4717 знаков, фото есть · «I was already paying every household expense, yet my mother-in-law demanded another $5,000. When I r…»
 
-### IT (17 стр.) — ждут публикации: 5
+### IT (17 стр.) — ждут публикации: 2
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -151,13 +153,15 @@
 - ⏭ уже взята (used, 2026-12-07 18:00): https://www.facebook.com/share/19kHZKkkTm/
 - ⏭ уже взята (used, 2026-12-07 21:00): https://www.facebook.com/share/19yytnvWws/
 - ⏭ уже взята (used, 2026-12-08 00:00): https://www.facebook.com/share/1A5Eqzy1aR/
-- ✅ чужая страница · 3977 знаков, фото есть · «I came home earlier than expected and found my 9-year-old daughter standing on a stool, washing dish…»
-- ✅ чужая страница · 4530 знаков, фото есть · «For three days and three nights, he traveled abroad with his secretary. When he returned, he discove…»
-- ✅ чужая страница · 4043 знаков, фото есть · «Il giudice assegnò l’affidamento esclusivo di mio figlio a mio marito, che mi rivolse un sorriso gel…»
-- ✅ чужая страница · 5239 знаков, фото есть · «À 2 h 46 du matin, un milliardaire découvrit une femme de ménage assise près de ses triplés, qui dor…»
-- ✅ чужая страница · 4588 знаков, фото есть · «Un jeune Marine m’a humiliée dans un aéroport bondé, se moquant de mon uniforme de l’armée devant se…»
+- ⏭ уже взята (used, 2026-12-08 12:00): https://www.facebook.com/share/1K7UDL2bP2/
+- ⏭ уже взята (used, 2026-12-08 15:00): https://www.facebook.com/share/1LQhRBJLyw/
+- ⏭ уже взята (used, 2026-12-08 18:00): https://www.facebook.com/share/p/1E8zx8fa7V/
+- ⏭ уже взята (used, 2026-12-08 21:00): https://www.facebook.com/share/1N1ojPYHxb/
+- ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1Gk17w8uin/
+- ✅ чужая страница · 4011 знаков, фото есть · «At my husband's ceo appointment ceremony, his secretary kissed him in front of 500 employees. When i…»
+- ✅ чужая страница · 3144 знаков, фото есть · «"My New Husband Had No Idea Our Ring Doorbell Recorded Sound Too — But When I Heard What He Told My …»
 
-### EN (16 стр.) — ждут публикации: 5
+### EN (16 стр.) — ждут публикации: 2
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -228,13 +232,15 @@
 - ⏭ уже взята (used, 2026-12-07 18:00): https://www.facebook.com/share/1DA1WbXXWr/
 - ⏭ уже взята (used, 2026-12-07 21:00): https://www.facebook.com/share/1dKQ8TZJXf/
 - ⏭ уже взята (used, 2026-12-08 00:00): https://www.facebook.com/share/1J1EA4Fc2r/
-- ✅ чужая страница · 4948 знаков, фото есть · «MY HUSBAND ABANDONED ME WHILE I WAS PREGNANT WITH TWINS TO BE WITH HIS MISTRESS. TWENTY-SEVEN YEARS …»
-- ✅ чужая страница · 5780 знаков, фото есть · «**Five years after our divorce, I unexpectedly found myself sitting beside my wealthy ex-husband in …»
-- ✅ чужая страница · 6476 знаков, фото есть · «À la banque, j’ai entendu mon mari, deux guichets plus loin, demander à la conseillère de transférer…»
-- ✅ чужая страница · 5830 знаков, фото есть · «Chaque Nouvel An, mes parents offraient à mon petit frère des vacances luxueuses tout en me laissant…»
-- ✅ чужая страница · 4588 знаков, фото есть · «Un jeune Marine m’a humiliée dans un aéroport bondé, se moquant de mon uniforme de l’armée devant se…»
+- ⏭ уже взята (used, 2026-12-08 12:00): https://www.facebook.com/share/1AWiwXBYL4/
+- ⏭ уже взята (used, 2026-12-08 15:00): https://www.facebook.com/share/1L3zXMJCEH/
+- ⏭ уже взята (used, 2026-12-08 18:00): https://www.facebook.com/share/1CW1x7KtzJ/
+- ⏭ уже взята (used, 2026-12-08 21:00): https://www.facebook.com/share/19x9pXe1yL/
+- ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1Gk17w8uin/
+- ✅ чужая страница · 3806 знаков, фото есть · «My son and daughter-in-law burst into laughter when I walked into the courtroom. ""Ha-ha, now we're …»
+- ✅ чужая страница · 3463 знаков, фото есть · «My son built a wheelchair ramp so the little boy next door could finally play outside with other chi…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 2
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -285,9 +291,11 @@
 - ⏭ уже взята (used, 2026-12-07 18:00): https://www.facebook.com/share/19yytnvWws/
 - ⏭ уже взята (used, 2026-12-07 21:00): https://www.facebook.com/share/18RPk95WpV/
 - ⏭ уже взята (used, 2026-12-08 00:00): https://www.facebook.com/share/19uDgrjoUg/
-- ✅ чужая страница · 4852 знаков, фото есть · «At my sister’s medical gala, my mother dragged me away from the VIP table in front of nearly 400 gue…»
-- ✅ чужая страница · 4522 знаков, фото есть · «I Hid Cameras to Keep an Eye on My Wife Because My Sister Swore She Was Abusing My Paralyzed Father.…»
-- ✅ чужая страница · 5239 знаков, фото есть · «À 2 h 46 du matin, un milliardaire découvrit une femme de ménage assise près de ses triplés, qui dor…»
-- ✅ чужая страница · 2865 знаков, фото есть · «Mon mari a vendu ma voiture pour que je « marche davantage et perde enfin du poids ». Au lieu de me …»
-- ✅ чужая страница · 6409 знаков, фото есть · «Mon père avait été enterré depuis moins d’une heure lorsque ma belle-mère m’a emmené sur une route d…»
+- ⏭ уже взята (used, 2026-12-08 12:00): https://www.facebook.com/share/1E7qNBnqyA/
+- ⏭ уже взята (used, 2026-12-08 15:00): https://www.facebook.com/share/1AHaCXTrQg/
+- ⏭ уже взята (used, 2026-12-08 18:00): https://www.facebook.com/share/1N1ojPYHxb/
+- ⏭ уже взята (used, 2026-12-08 21:00): https://www.facebook.com/share/1EKy6XW9Cc/
+- ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1ePykzxv92/
+- ✅ чужая страница · 5290 знаков, фото есть · «"At 6:30 a.m., exactly one week after our divorce, my ex-husband appeared outside my apartment build…»
+- ✅ чужая страница · 3738 знаков, фото есть · «The night before my Harvard Law School interview, my sister poured bleach onto my only blazer. “Oops…»
 

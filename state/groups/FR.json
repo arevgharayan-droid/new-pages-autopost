@@ -20591,6 +20591,18 @@
     "wp_auth": "make_connector"
    }
   },
+  "2026-12-08 04:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-08T04:00:00+04:00",
+   "status": "new"
+  },
+  "2026-12-08 08:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-08T08:00:00+04:00",
+   "status": "new"
+  },
   "2026-12-08 12:00": {
    "langs": {
     "AR": {
@@ -22016,6 +22028,10 @@
    "link": "https://www.facebook.com/share/1EY5GF9Bv6/",
    "resolved": "https://www.facebook.com/100064502274900/posts/1611672740992786/?rdid=S2K0ks4iPqdsUK5H&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EY5GF9Bv6%2F"
   },
+  "link:c0713dc0be8bbcce2449": {
+   "link": "https://www.facebook.com/share/192SzuyeGS/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1740054867513205/?rdid=zTZ4AKefsiKrvrr3&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F192SzuyeGS%2F"
+  },
   "link:c256edc42bf3ec4d6141": {
    "link": "https://www.facebook.com/share/1Eb5xXskUi/",
    "resolved": "https://www.facebook.com/61590114583400/posts/122129125965337152/?rdid=ifPZMLZgoNFAk0R7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Eb5xXskUi%2F"
@@ -22095,6 +22111,10 @@
   "link:f0b6bbfbea2bf00cee8b": {
    "link": "https://www.facebook.com/share/1ERfPgXXSz/",
    "resolved": "https://www.facebook.com/100044802900629/posts/1692549368915144/?rdid=2AcaHw3rqrgBeNrB&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ERfPgXXSz%2F"
+  },
+  "link:f18776e6cb70b89bdc68": {
+   "link": "https://www.facebook.com/share/1FtoDVfWpo/",
+   "resolved": "https://www.facebook.com/100045261260562/posts/1740511510800874/?rdid=Cs4ZSFsbaZHxZjjE&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FtoDVfWpo%2F"
   },
   "link:f4579d7689c5cb1a58ed": {
    "link": "https://www.facebook.com/share/1ChgSaUhVE/",
