@@ -29,6 +29,7 @@
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "257bc315a5493f9dd015": "2026-12-06T23:18:20+00:00",
   "26789b0876de0cadd7e8": "2026-11-27T23:24:39+00:00",
+  "275a32713743897280e1": "2026-12-07T22:22:21+00:00",
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
   "292b9bf42187190a08ba": "2026-12-05T13:23:18+00:00",
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
@@ -120,6 +121,7 @@
   "a37e09501a9e9b82a766": "2026-12-05T13:23:18+00:00",
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
   "a77c35ed5e3e251777e2": "2026-12-07T22:11:13+00:00",
+  "a9ec2a82b3574b1ff4ab": "2026-12-07T22:22:21+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "ac6b4a4594ca29eebc67": "2026-12-06T21:54:45+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
@@ -148,6 +150,7 @@
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
+  "ca6c4d77a7eb601e6982": "2026-12-07T22:22:21+00:00",
   "ca88b29e9c8d4543aa07": "2026-12-06T21:54:45+00:00",
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
@@ -187,6 +190,7 @@
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
+  "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
   "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00"
  },
  "outputs": {
@@ -14398,9 +14402,115 @@
    }
   },
   "2026-12-08 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann verkaufte heimlich mein Auto, damit ich abnehme – ein einziger Anruf später rannte er im Handtuch aus dem Haus",
+     "warnings": [
+      "длина текста FB 393 слов (исходник 504, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39436,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido vendió mi coche para que adelgazara, así que hice una llamada y esa noche salió corriendo de la ducha suplicando que no lo hiciera",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39438,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man verkocht mijn auto zodat ik zou afvallen, maar na één telefoontje rende hij half naakt de straat op",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39435,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido vendeu meu carro para que eu emagrecesse, mas uma única ligação o fez sair correndo do banho aos gritos",
+     "warnings": [
+      "длина текста FB 416 слов (исходник 504, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39437,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938188746_122142669969244044_528221487988132665_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cRCkckChYvAQ7kNvwG9sTIk&_nc_oc=AdoGcvlctdRt1P_El5dpvm_cOqL7NVndkTcakXqf2qDpvTA7RNGlfoTRoZfHFtMc0W0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jhBCFFSQmJl7JmduqP2omg&_nc_tpa=Q5bMBQKvmAWQtB8tngQEsYJI5sb_VpkzbuBTaODX-yyFwDNocYzjwLSxheW21DFxkwaf_9g8BSfwylOMWA&oh=00_AQUyBmArHozm6U4L-N_01Fq34hbfUOjOZQdBS3JCNIgG0w&oe=6B1CF4D7",
+    "link": "https://www.facebook.com/share/1EKy6XW9Cc/",
+    "origin": "manual",
+    "page_id": "61587321322233",
+    "text": "Mon mari a vendu ma voiture pour que je « marche davantage et perde enfin du poids ». Au lieu de me disputer avec lui, j’ai simplement passé un coup de téléphone, en toute discrétion. Ce soir-là, il est sorti précipitamment de la douche et s’est rué dehors, horrifié, en criant : « Non, je t’en prie ! Ne fais pas ça ! »\n\nJ’avais pris quelques kilos après la naissance de notre troisième enfant.\n\nEntre les trois enfants à élever, les repas à préparer, le linge à laver, les trajets scolaires et toutes les responsabilités de la maison, j’avais rarement une minute pour me reposer, encore moins pour faire du sport.\n\nMon mari, Lucas, faisait régulièrement des remarques blessantes sur mon apparence.\n\nParfois, il me pinçait le ventre avec un sourire moqueur.\n\n« Tu as toujours gardé tes kilos de grossesse ? »\n\nUn jour, alors que je regardais des robes sur Internet, il éclata de rire.\n\n« Tu n’as peut-être pas besoin d’une nouvelle robe. On pourrait simplement en coudre une avec nos vieux rideaux. »\n\nJe me forçai à sourire, même si ses paroles m’avaient profondément blessée.\n\nJ’avais une petite voiture que j’utilisais pour faire les courses, me rendre à mes rendez-vous et emmener les enfants partout où ils devaient aller.\n\nMême si Lucas l’avait achetée plusieurs années auparavant et que la carte grise était toujours à son nom, c’était moi qui la conduisais tous les jours.\n\nPuis, un matin, je regardai par la fenêtre.\n\nMa voiture avait disparu.\n\nJe me précipitai dans la maison.\n\n« Lucas ! On m’a volé ma voiture ! »\n\nIl leva à peine les yeux de sa tasse de café.\n\n« Non, personne ne l’a volée. Je l’ai vendue. »\n\nJe le regardai, complètement stupéfaite.\n\n« Quoi ? Comment ça ? »\n\n« Maintenant, tu iras au magasin à pied. Tu emmèneras aussi les enfants dans la poussette. Tu répètes sans arrêt que tu n’as pas le temps d’aller à la salle de sport, alors voilà, problème réglé. »\n\n« Tu as vendu ma voiture pour que je perde du poids ? »\n\nIl haussa nonchalamment les épaules.\n\n« Marcher, c’est bon pour la santé. Prendre l’air fera du bien aux enfants aussi, et nous économiserons l’essence et l’abonnement à la salle de sport. »\n\n« Et quand il pleut ? »\n\n« Tu prendras un parapluie. »\n\n« Et en hiver ? »\n\n« Tu mettras des vêtements plus chauds. »\n\nIl sourit, comme s’il venait de résoudre tous mes problèmes.\n\nJe décidai de ne pas protester.\n\nÀ la place, je pris mon téléphone et passai un seul appel.\n\nPlus tard, ce soir-là, pendant que Lucas prenait sa douche, quelque chose d’inattendu se produisit à l’extérieur.\n\nQuelques instants plus tard, il se précipita dehors, vêtu uniquement d’une serviette, l’eau coulant encore sur son corps.\n\nSon visage devint livide.\n\n« Non, je t’en prie ! » cria-t-il. « Ne fais pas ça ! »\n\nPARTIE 2 ET FIN COMPLÈTE : Écrivez « Oui » et cliquez sur J’aime pour que nous puissions publier la suite de cette histoire. Merci !",
+    "wp_media_id": 39434,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-2100-pt.jpg"
+   },
+   "source_key": "post:61587321322233_122142670005244044",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-09 00:00": {
    "langs": {},
@@ -15002,6 +15112,14 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-08 12:00",
+   "status": "used"
+  },
+  "post:61587321322233_122142670005244044": {
+   "fingerprint": "723142820834ac57db3b",
+   "link": "https://www.facebook.com/share/1EKy6XW9Cc/",
+   "origin": "manual",
+   "page_id": "61587321322233",
+   "slot": "2026-12-08 21:00",
    "status": "used"
   },
   "post:61587321322233_122143083363244044": {
