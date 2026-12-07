@@ -14016,7 +14016,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-08T08:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939604906_1739803400871685_5285233707107173261_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=53DyGRG_9R0Q7kNvwG2E6U9&_nc_oc=Adpctn-TqyMVUPvjYnuN9xRcOZCu-xQWJXC_fZHerGPyk9WXfJ2z3XKH05nRnchPDOM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MdeDOSswYAetvBu-Hc40FA&_nc_tpa=Q5bMBQIw0eGCdLTlQEw1k80kb6WOqyFojvMmpqp4I285sJKjMhRsb-JYat2s-oIajogKKFCgdyEZb6pM_g&oh=00_AQUvMuK6aOxH52urr4HYyLP1L67HjNG9OPZTcj_u1lmu0w&oe=6B1CFB7C",
+    "link": "https://www.facebook.com/share/1EYuu4tr3S/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "The night before my Harvard Law School interview, my sister poured bleach onto my only blazer. “Oops! Guess you’re not going to Harvard,” she taunted. Mom barely looked away from her phone. “Stop making a scene, sweet pea.” I held back my tears and smiled. Neither of them knew I had already secured a full scholarship offer. Three years later, when my sister risked going to prison and urgently needed an attorney, I opened her case file and whispered, “Remember the blazer?”\n\nThe evening before my Harvard Law School interview, my sister destroyed the only outfit that gave me the confidence to attend.\n\nAnd my mother watched it happen with amusement.\n\nI stood in the laundry room of our Boston house, staring as bleach spread across my navy blazer, leaving pale stains everywhere.\n\nMadison stood beside me, smiling smugly with an empty bleach bottle in her hand.\n\n“Oops! Guess you're not going to Harvard.”\n\nThat jacket had cost almost three weeks of wages from my restaurant job.\n\nI'd bought it secondhand, repaired the buttons myself, and carefully ironed it until midnight so it would look professional.\n\n“Why would you do this?” I whispered.\n\nMadison shrugged without concern.\n\n“Because watching you pretend you're important is exhausting.”\n\nMy mother, Linda, barely glanced up from her phone.\n\n“Stop making a scene, sweet pea. It's just a jacket.”\n\nJust a jacket.\n\nFor twenty-three years, my family had treated everything I cared about as though it meant nothing.\n\nWhen Madison graduated from college, our parents rewarded her with a luxury car.\n\nWhen I needed help funding my education, they told me to find another job because they wouldn't contribute.\n\nIf Madison failed an exam, they accused her professor of being unfair.\n\nBut when I graduated summa cum laude, they complained that my graduation ceremony interfered with her birthday vacation.\n\nThen Dad entered the laundry room.\n\n“What's all the noise?”\n\nMadison answered immediately.\n\n“Emily's being dramatic again.”\n\nHe let out an irritated sigh.\n\n“Maybe law school isn't realistic for you anyway.”\n\nSomething inside me finally broke.\n\nBut I didn't raise my voice.\n\nI wouldn't give them the satisfaction of watching me cry.\n\nInstead, I picked up my ruined blazer and silently went upstairs.\n\nIn my bedroom, I opened my laptop and read the letter from an independent educational foundation once again.\n\nIt confirmed that I'd received a full scholarship, conditional on my acceptance into Harvard.\n\nMy family knew absolutely nothing about it.\n\nThe following morning, I borrowed a blazer from my restaurant manager and attended the interview.\n\nWhen the interviewer asked why I wanted to pursue a career in law, I remembered the cruel smile on Madison's face.\n\n“Because I've spent my life watching people mistake silence for weakness.”\n\nSix weeks later, my acceptance letter arrived.\n\nMom dismissed my achievement as beginner's luck.\n\nMadison merely rolled her eyes.\n\n“Let's see how long you survive.”\n\nI packed two suitcases and moved out without seeking their permission.\n\nThree years passed.\n\nI finished my studies with honors, passed the bar exam, and secured a position at one of Boston's most prestigious litigation firms.\n\nMeanwhile, Madison was appointed financial director of my father's investment company, despite having almost no experience in the field.\n\nMy parents constantly praised her accomplishments.\n\nThen, one rainy Thursday evening, my mother called seventeen times.\n\nWhen I finally answered, she was sobbing.\n\n“Emily, your sister might go to prison.”\n\nI glanced at the confidential case file my supervising partner had just handed me.\n\n“I know, Mom.”\n\nFor the first time in my life, my mother was completely speechless.\n\n**To be continued in C0mments 👇**",
+    "wp_media_id": 39467,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0800-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1739807794204579",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 12:00": {
    "langs": {
@@ -15531,6 +15547,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
    "status": "used"
+  },
+  "post:100045261260562_1739807794204579": {
+   "fingerprint": "d03b60e44a28e0913d58",
+   "link": "https://www.facebook.com/share/1EYuu4tr3S/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-08 08:00",
+   "status": "reserved"
   },
   "post:100045261260562_1740354000816625": {
    "fingerprint": "e47ac063315d7d54d41e",
