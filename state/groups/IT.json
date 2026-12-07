@@ -19372,7 +19372,10 @@
      "generated": true,
      "pages": {},
      "title": "Tornò da tre giorni di viaggio con la segretaria e scoprì che sua madre era morta e che la moglie era sparita per sempre",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39421,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -19403,6 +19406,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-08T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936415840_1474983911429143_3684494470808308135_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hm9GGTGfCtkQ7kNvwHWK3O-&_nc_oc=AdpgdWzKBWFU7Ewe9GV-yV9JW0WRaB_5TunLKYQqGQjcJ7pXhf-49teleoPOQxz0tHs&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=h2CNB4PN7tyCndu3oJGU8g&_nc_tpa=Q5bMBQLe84Aq3hafZMYDkQExz2yWLA7YqfYACCyoiTkRmi_NldsvD-9zE1ddSy6iJx5FYoYGyh73syNaFQ&oh=00_AQVffMCENYENPrxaMR15a6V8n5H42bBu_3bzRRms4vZ5Yw&oe=6B1D0148",
@@ -19414,7 +19418,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1500-it.jpg"
    },
    "source_key": "post:100067526447776_1475241251403409",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20012,7 +20016,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156344100653996": {
    "fingerprint": "e9887e9de5b78394dbc3",

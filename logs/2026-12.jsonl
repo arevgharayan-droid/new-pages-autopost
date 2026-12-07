@@ -5248,3 +5248,4 @@
 {"slot": "2026-12-08 18:00", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-07T22:12:01+00:00", "group": "EN"}
 {"slot": "2026-12-08 15:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-07T22:12:02+00:00", "group": "IT"}
 {"slot": "2026-12-08 18:00", "lang": "EN", "action": "wp_post", "id": 39420, "status": "future", "t": "2026-12-07T22:12:02+00:00", "group": "EN"}
+{"slot": "2026-12-08 15:00", "lang": "IT", "action": "wp_post", "id": 39421, "status": "future", "t": "2026-12-07T22:12:03+00:00", "group": "IT"}
