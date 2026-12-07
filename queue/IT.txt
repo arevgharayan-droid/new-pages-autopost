@@ -153,3 +153,7 @@ https://www.facebook.com/share/p/1E8zx8fa7V/
 https://www.facebook.com/share/1N1ojPYHxb/
 # 09.12.2026: 00:00 (Ереван)
 https://www.facebook.com/share/1Gk17w8uin/
+# 08.12.2026: 04:00 (Ереван, внеочередной)
+https://www.facebook.com/share/1A4d9eECYk/
+# 08.12.2026: 08:00 (Ереван, внеочередной)
+https://www.facebook.com/share/1FhEKSmu1e/
