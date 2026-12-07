@@ -1962,7 +1962,7 @@
   "1332465683280302_122128565877419554": "2026-12-06T20:14:17+00:00",
   "1332465683280302_122128705521419554": "2026-12-07T08:13:57+00:00",
   "1332465683280302_122128706157419554": "2026-12-07T14:16:36+00:00",
-  "1332465683280302_122128706775419554": "2026-12-06T21:54:03+00:00",
+  "1332465683280302_122128706775419554": "2026-12-07T17:14:52+00:00",
   "1332465683280302_122128707135419554": "2026-12-06T21:59:54+00:00"
  },
  "slots": {
@@ -18346,21 +18346,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145268515384397_2149942449741574",
        "error": null,
        "last_attempt": "2026-12-07T01:57:33+04:00",
        "mode": "schedule",
        "photo_id": "122145268221384397",
        "post_id": "1305129636009664_122145268515384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128706775419554_1472573211730141",
        "error": null,
        "last_attempt": "2026-12-07T01:53:59+04:00",
        "mode": "schedule",
        "photo_id": "122128706715419554",
        "post_id": "1332465683280302_122128706775419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "A Nurse Let Slip That a Mystery Woman Visited My Dying Husband, and Days After His Funeral She Knocked on My Door",
@@ -18423,7 +18427,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-2100-en.jpg"
    },
    "source_key": "post:61591429329254_122145086523380977",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
