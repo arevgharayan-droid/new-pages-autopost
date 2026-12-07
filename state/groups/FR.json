@@ -20449,7 +20449,23 @@
   "2026-12-08 12:00": {
    "langs": {},
    "slot_iso": "2026-12-08T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931884333_122158579623170576_4503194012715201136_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eiAZbLeLIcsQ7kNvwFlJmle&_nc_oc=AdqTOi_UrpwGfnUE4zAdeq-LDK1VhNztpoWP5jd3vW2utKAHDTpIdxM4o1NdQaPYbbQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Kcg5kD2Sq-HWIHJpIYCAsw&_nc_tpa=Q5bMBQKCbxOloqh5hMzvtJGdR0aNHaZPUUp-mHGEOq2iANZ7l0jxHpia5Zx2ZPq4yoRs-bj6oc8vHuAEIQ&oh=00_AQVgdmVkQ2yC4Slf0kY3rXP0BpsWcxt8he9jnqJEO__yDg&oe=6B1CF0AB",
+    "link": "https://www.facebook.com/share/14x7S7GmH4x/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "Nearly eight years after my ex-husband left me with almost nothing for another woman, he unexpectedly ran into me in the VIP lounge of a luxury cruise. Standing beside the woman he chose over me, he smirked, “So, who’s paying for a vacation like this?” Before I could answer, my seven-year-old son ran into my arms. My ex froze. “Wait… is that my son?” Then my husband walked over and wrapped an arm around me. The instant my ex recognized who he was, his champagne glass slipped from his hand.\n\nPART 1: An Unexpected Encounter at Sea\n\nAlmost eight years had passed since the end of my first marriage when I found myself enjoying a beautiful afternoon aboard an exclusive cruise ship traveling along the California coastline.\n\nAs I stood on the upper deck, watching the sunlight dance across the endless blue waters of the Pacific Ocean, I couldn't help reflecting on how differently my life had turned out from what I once imagined.\n\nMy husband had taken our seven-year-old son to visit the captain's bridge, something our little boy had been excited about ever since we departed from San Diego.\n\nFor the first time in months, I could enjoy a peaceful afternoon without checking hospital schedules, attending professional meetings, or responding to the endless notifications on my phone.\n\nAt thirty-six, I was the director of pediatric reconstructive surgery at a highly respected medical center in Seattle. Reaching that position had required years of dedication, countless personal sacrifices, and many difficult evenings when I wondered whether all my hard work would eventually pay off.\n\nBut that afternoon, I wasn't thinking about my career or professional responsibilities.\n\nI was simply a wife and mother enjoying a well-deserved vacation with the two people who meant everything to me.\n\nI had chosen an elegant ivory silk dress for the afternoon and gathered my blonde hair into a relaxed, graceful style when an unexpectedly familiar voice interrupted the soft music coming from the lounge.\n\n\"Madeline? Well, this is unexpected. I didn't realize the VIP lounge had become so easy to get into.\"\n\nSome voices remain familiar no matter how many years have passed, carrying memories of a life you once believed would last forever.\n\nI slowly turned around.\n\nStanding a few feet away was Grant Ellison, the man I had once called my husband.\n\nHe wore an expensive linen jacket and held a glass of champagne. Beside him stood Sloane, the woman he had chosen over our marriage nearly eight years earlier.\n\nAlthough he looked somewhat older, the superior expression on his face hadn't changed.\n\nI remembered that expression from the years when he regularly dismissed my professional ambitions, criticized how tired I looked after long hospital shifts, and treated his career as though it mattered considerably more than mine.\n\nSloane looked me up and down before turning toward Grant with a knowing smile.\n\n\"What a small world, Madeline. Are you here for some sort of medical convention?\"\n\nBefore I could respond, Grant let out an amused laugh.\n\n\"Honey, have you seen what these accommodations cost? Unless Madeline has found someone particularly generous to pay her expenses, I seriously doubt she's staying on this deck.\"\n\nI calmly placed my sparkling water on the nearby table.\n\nWhat surprised me most wasn't his remark, but how little it bothered me.\n\nYears ago, those words would have stayed with me for days. I would have questioned my appearance, my accomplishments, and whether I was somehow responsible for the way he treated me.\n\nBut I was no longer that woman.\n\nStanding beneath the beautiful California sunshine, I wondered why I had once devoted so much energy to seeking approval from someone who had given me so little encouragement in return.\n\n\"It's lovely to see you haven't lost your sense of humor, Grant,\" I replied with a polite smile. \"Although after all these years, I would have expected your manners to improve a little.\"\n\nSloane's smile quickly faded.\n\nGrant looked offended, apparently surprised that his words no longer had the effect he had anticipated.\n\nBefore either of them could say anything further, a familiar little voice called out from the lounge entrance.\n\n\"Mom! You'll never believe what I just saw!\"\n\nMy seven-year-old son, Jasper, hurried toward me, his soft brown hair slightly tousled by the ocean breeze and his white polo shirt looking a little untidy after his exciting adventure.\n\nHe threw his arms around my waist and immediately began telling me everything he had learned during his visit to the captain's bridge.\n\nWith enormous enthusiasm, he explained how the navigation screens worked and how the ship's equipment could locate other vessels far beyond the horizon.\n\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'SEA' comment below and give us a \"Like \" to get full story )",
+    "wp_media_id": 39403,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1200-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122158579647170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 15:00": {
    "langs": {},
@@ -21318,6 +21334,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-07 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122158579647170576": {
+   "fingerprint": "91e32b2a1fafa523db49",
+   "link": "https://www.facebook.com/share/14x7S7GmH4x/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-08 12:00",
+   "status": "reserved"
   },
   "post:61590114583400_122129125965337152": {
    "fingerprint": "0cbce7acd239af773161",

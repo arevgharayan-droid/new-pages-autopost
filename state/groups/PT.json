@@ -13585,7 +13585,23 @@
   "2026-12-08 12:00": {
    "langs": {},
    "slot_iso": "2026-12-08T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933409835_122158502643170576_1798729469075685453_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EC1VFhUPOD0Q7kNvwG1JPHo&_nc_oc=AdqsNi3DBvq1_YnS5i1R_G8fS5gLEcSIJfSeDaIrqewE23Z3oD8o1oR_gtS33eyEMEU&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=brS_HsrrN4hxQ20dsQ_Jlw&_nc_tpa=Q5bMBQLOxearjQ5f435KWxNZfdU0ZyiqeCIpwUVkjwzwINo5_KEd_odoD0cjMXtIdG5kznsNjJxzs_wi0w&oh=00_AQVeF-kjOLZoxnhrtVsmQJVoIHxBptcZcsi7DJR1sA3c7Q&oe=6B1D0301",
+    "link": "https://www.facebook.com/share/1E7qNBnqyA/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "At my sister’s medical gala, my mother dragged me away from the VIP table in front of nearly 400 guests. “You never even finished biology. Don’t embarrass us in front of real doctors,” she snapped, sending me to a plastic chair beside the kitchen.\n\nMy sister even joked that I should put on an apron. Later that night, the chief surgeon announced that an anonymous donor had pledged $200 million to pediatric rehabilitation. My family proudly expected my sister to be recognized—but instead, the chief surgeon and a Nobel Prize winner walked straight past her, stopped in front of me, and addressed me by a title that left the entire room speechless.\n\nPART 1: The Woman My Family Sent to the Kitchen\n\nMy mother had been happily posing for photographs when she suddenly noticed me standing beside the VIP table and hurried over to guide me away.\n\nNearly four hundred distinguished guests had gathered inside an elegant hotel ballroom in Philadelphia that evening, but my mother seemed more concerned about protecting her social reputation than considering how her actions might make me feel.\n\n\"You didn't even finish your biology degree, Delphine. Please don't embarrass us by sitting with people who have actually earned their medical qualifications.\"\n\nShe spoke quietly enough that the nearby physicians couldn't hear her, although the disappointment in her voice was painfully familiar.\n\nWithout waiting for an answer, she led me toward the swinging doors at the back of the ballroom, where elegant chandeliers and beautifully decorated tables were replaced by stainless-steel counters, busy catering employees, and the constant hum of commercial kitchen equipment.\n\nBeside a large ice machine stood an empty plastic chair.\n\nApparently, that was where she expected me to spend the evening.\n\nI looked down at the official gala program I was holding and pointed toward my assigned seating information.\n\n\"Mom, I'm supposed to be at Table One. The organizers personally reserved that seat for me.\"\n\nMy mother, Harriet Lawson, barely glanced at the program before shaking her head impatiently.\n\n\"Someone must have made a mistake. This is your sister's special evening, Delphine, and I won't allow you to distract from everything she's accomplished.\"\n\nMy younger sister, Bianca, had recently earned a place in a prestigious pediatric neurosurgery fellowship at the Larkspur Children's Medical Institute.\n\nIt was an impressive accomplishment, and I had been genuinely happy for her.\n\nMy mother, however, had spent the past six weeks treating the news as though it were the greatest achievement our family had ever known.\n\nShe mentioned it at charity luncheons, country club gatherings, neighborhood dinners, and practically every social event she attended.\n\nFor a woman who measured success through professional titles, influential friendships, and public recognition, having a daughter pursuing a medical career was everything she had ever wanted.\n\nUnfortunately, having another daughter whose life hadn't followed the same traditional path was something she preferred not to discuss.\n\nA moment later, Bianca appeared beside the kitchen entrance, wearing a magnificent royal-blue evening gown and a delicate diamond brooch shaped like a stethoscope.\n\nOur father had given her the brooch after she completed her medical licensing examinations, and she wore it proudly that evening.\n\nHer eyes traveled over my understated burgundy dress, simple black heels, and the vintage silver watch our grandmother had left me years earlier.\n\n\"Mom, there's no need to make this uncomfortable for everyone,\" she said before turning toward me with a faint, condescending smile.\n\n\"Delphine, why don't you stay here? I'm sure someone can find you an apron. The catering staff probably needs some extra help, and you won't have to worry about anyone asking what you do for a living.\"\n\nMy mother nodded approvingly.\n\nI looked at my sister for a moment, wondering whether she remembered all the years I had encouraged her, celebrated her accomplishments, and quietly helped her whenever she needed me.\n\nThen I folded my gala program, walked over to the plastic chair, and sat down.\n\nI didn't argue with either of them.\n\nThere was no reason to.\n\nNeither my mother nor my sister knew why the hospital's chief surgeon had personally invited me that evening, why my name appeared at the most prestigious table in the ballroom, or why the organizers had kept the identity of their largest benefactor confidential.\n\nBut before the evening was over, nearly four hundred guests would learn the answers.\n\nAnd my family would finally discover what I had been doing during all those years they believed I had accomplished nothing...\n\nAre you curious about what would happen next? If so, don’t forget to type “GALA” and press LIKE to let us know, so we’ll update full story for you soon 😉👇",
+    "wp_media_id": 39401,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1200-pt.jpg"
+   },
+   "source_key": "post:61585117295331_122158502661170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 15:00": {
    "langs": {},
@@ -14187,6 +14203,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-07 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122158502661170576": {
+   "fingerprint": "6e7df5a84bd3c77b3800",
+   "link": "https://www.facebook.com/share/1E7qNBnqyA/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-08 12:00",
+   "status": "reserved"
   },
   "post:61589490035610_122128861851316334": {
    "fingerprint": "117275a5cda1084dfc40",

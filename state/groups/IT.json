@@ -19067,7 +19067,23 @@
   "2026-12-08 12:00": {
    "langs": {},
    "slot_iso": "2026-12-08T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935414093_122158516815170576_7441036128853549606_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=oDj9oOMt2-wQ7kNvwHDTlP6&_nc_oc=Adpzonl6re7Q1i4AM50NujFf90Q2bX4UU19iwoNHW2jFYLfRpCvWsMcKBEinWVwgue0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=WBcUXSo2nU5_lLA5vMHqdQ&_nc_tpa=Q5bMBQLDe2_a1oW2rWPAa0Xt-zXyX9zmF6AqmUg2injaecKVRJo8ogz6oqujeB-_TpgXXjNBAY6AODT0OA&oh=00_AQUIS6RD52y8qA4hy0U6IoORXne76sRuGUynWvhgxVQ3oA&oe=6B1D0DC2",
+    "link": "https://www.facebook.com/share/1K7UDL2bP2/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "I came home earlier than expected and found my 9-year-old daughter standing on a stool, washing dishes, her beautiful blonde braid gone. My mother-in-law was enjoying a beach vacation with my husband and texted me, “Don't be dramatic. Her hair will grow back.” I immediately called my lawyer. Then my daughter handed me a bank card and a phone containing a recording that changed everything.\n\nPart 1\n\nWhen Colleen returned from working the flood emergency in eastern Iowa, she found her 9-year-old daughter with her head practically shaved, standing on a stool and washing dishes from a party she hadn't even been invited to.\n\nThe suitcase dropped beside the kitchen door.\n\n\"Addie! What happened to you?\"\n\nThe little girl jumped.\n\nShe wore a purple polka-dot dress, her hands were red from the water, and only a few blond wisps remained of the beautiful braid that used to reach her waist.\n\n\"I'm sorry, Mom.\n\nI'm not finished yet.\n\nGrandma said I had to leave everything spotless.\"\n\nColleen felt the air leave her lungs.\n\nThat braid was never just a hairstyle.\n\nBen, her first husband, had been a firefighter in Cedar Rapids.\n\nWhen Addie was 3, he had learned to braid her hair by watching tutorials.\n\nEvery morning, while getting her ready for school, he told her lovingly:\n\n\"Your braid is like our safety rope.\n\nWhen you're scared, remember Daddy is always with you.\"\n\nBen had died during a rescue at a reservoir when Addie was 4.\n\nEver since, mother and daughter had kept up the ritual as a way of keeping him close.\n\nColleen, a 911 emergency dispatch coordinator, had rebuilt her life with Brent Sutton, a car salesman who seemed attentive and had promised to love them without trying to take Ben's place.\n\nFor the first few years, everything seemed to work.\n\nUntil Doris, Brent's mother, moved into their home, claiming money troubles.\n\nWhat was supposed to be 3 months became an endless stay.\n\nDoris took over Addie's bedroom because, she said, she needed a comfortable bed for her back.\n\nAddie ended up sleeping on a pull-out couch in the kitchen.\n\nWhen Colleen objected, Brent always had an excuse.\n\n\"She's my mother, honey.\n\nWe can't put her out on the street.\"\n\nDoris took advantage of her daughter-in-law's work absences to impose her own rules.\n\n\"Nobody here is a princess.\n\nLeast of all somebody who doesn't even share our blood.\"\n\nColleen had overheard that sentence once.\n\nShe argued with her husband and demanded respect for her daughter.\n\nDoris pretended to be deeply offended, and Brent managed to convince Colleen it had all been a misunderstanding.\n\nIn May, severe flooding forced Colleen to deploy for 5 days to a town upstream.\n\nDoris offered to look after Addie.\n\nBrent announced that he had to attend a professional training in Chicago.\n\nBut when Colleen came home early, she found the scene she would never forget.\n\nShe lifted her daughter off the stool, wrapped her in a blanket, and asked where the adults were.\n\n\"They left yesterday, Mom.\n\nUncle Brent came to get Grandma.\n\nThey took a cab.\"\n\nColleen texted Doris immediately.\n\nThe answer arrived with a photo in front of the ocean.\n\n\"We are enjoying a well-deserved vacation.\n\nThe girl misbehaved and got her punishment.\n\nDon't overreact. Hair grows back.\"\n\nBrent didn't seem worried either.\n\n\"Addie is a big girl.\n\nIt won't hurt her to be alone.\n\nWe'll talk when we get back.\"\n\nThen the little girl disappeared into the bedroom for a moment and returned with the box where she kept her memories of Ben.\n\nShe took out a green bank card and a cell phone with a cracked screen.\n\n\"Mom, Grandma wanted this.\n\nThat's why she cut my hair.\"\n\nColleen recognized her savings card at once.\n\nAddie handed her the phone, too.\n\n\"I recorded what Grandma and Uncle Brent were saying.\n\nThey want to take something from you that's way more important than money.\"\n\nAre you curious about what would happen next? If so, don’t forget to type “WASH” and press LIKE to let us know, so we’ll update full story for you soon",
+    "wp_media_id": 39402,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1200-it.jpg"
+   },
+   "source_key": "post:61585117295331_122158516839170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 15:00": {
    "langs": {},
@@ -19937,6 +19953,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-07 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122158516839170576": {
+   "fingerprint": "cfbef9b36fb2c31ca47a",
+   "link": "https://www.facebook.com/share/1K7UDL2bP2/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-08 12:00",
+   "status": "reserved"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
