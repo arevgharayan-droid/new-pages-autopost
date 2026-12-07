@@ -13763,7 +13763,10 @@
      "generated": true,
      "pages": {},
      "title": "Eine Woche nach der Scheidung stand mein Ex mit zwölf Verwandten und Koffern vor meiner Tür – doch in der Wohnung wartete eine Überraschung auf sie",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39463,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -13775,7 +13778,10 @@
      "generated": true,
      "pages": {},
      "title": "Una semana después del divorcio, mi exmarido llegó con doce familiares y maletas a \"su\" casa, pero el apartamento casi vacío les mostró la verdad",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39465,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -13791,7 +13797,10 @@
      "generated": true,
      "pages": {},
      "title": "Een week na de scheiding stond mijn ex met 12 familieleden voor mijn deur om \"zijn\" huis te betrekken, maar het appartement achter mij was bijna leeg",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39462,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -13803,7 +13812,10 @@
      "generated": true,
      "pages": {},
      "title": "Uma semana após o divórcio, meu ex apareceu às 6h30 com 12 parentes e malas, exigindo entrar na \"casa dele\", mas o apartamento vazio guardava a verdade",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39464,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -13822,6 +13834,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-08T04:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937258120_1740353964149962_6269275886808743825_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jFPDbsQSeWQQ7kNvwHc4pus&_nc_oc=AdrrGaJFzVMH5pceSxpxdSmeXuImcgs7PqNaZONwBAlvfe9B2mspThKiTN0E4uFGut8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YiSGmB8XIC24fL2IAil7uA&_nc_tpa=Q5bMBQK9wFeYrAfHXKC-c5tMSOO2SJcYfWnyAICWaDi4EjRtz-QATUVtADKGKTTrw2ANVMni9bGZjmAuUA&oh=00_AQXrRa6tiwUPzB14KFxrBFQFrsZz35wBr5tooY2h0d-2oA&oe=6B1D1EED",
@@ -13833,7 +13846,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0400-pt.jpg"
    },
    "source_key": "post:100045261260562_1740354000816625",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -15367,7 +15380,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 04:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
