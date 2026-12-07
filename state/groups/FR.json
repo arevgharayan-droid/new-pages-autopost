@@ -20999,7 +20999,23 @@
   "2026-12-08 18:00": {
    "langs": {},
    "slot_iso": "2026-12-08T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939673222_1584457657038579_7064992363207395715_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GnwB_lN_sUgQ7kNvwFjZvdy&_nc_oc=AdrANEG1IPVdabO-82avZByJzBv600V9QctJPVHjIqr8Jx7IwovjevYdgPrqM8xoGfM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=coDbMoxrWLUiXwjt9IbLVg&_nc_tpa=Q5bMBQIvKVyYlVtr8h2YZiYR8sFkYrRID7k6n-Tlx_hWgoHQ4T7noec0tFogbPv2QZYaImrCqMtbHI72jA&oh=00_AQV27vuXPPxZQlCef6e9kp0zhUFAjgLYpBCS5y70_gCXDw&oe=6B1D16C4",
+    "link": "https://www.facebook.com/share/1DtRbqDKvo/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "I stared at my husband and issued one final w3rning. “If your mother interferes with my salary again, she'll have to face the consequences. What I earn belongs to ME!” He laughed dismissively. “You seem to have forgotten who makes the rules in this family.”\n\nThe following morning, my mother-in-law demanded my bank card in front of everyone. Rather than arguing, I handed her a sealed envelope with a smile. As she examined its contents, her face went pale. Neither she nor my husband realized that their comfortable lives were about to change forever…\n\nMy mother-in-law insisted that I surrender my bank card over breakfast, completely unaware that the documents hidden inside my handbag could threaten everything her family had built.\n\nMy husband watched with an amused expression, fully expecting me to comply.\n\n“Give me the card, Emily,” Margaret Whitmore demanded. “A married woman has no business controlling her own money.”\n\nTwelve relatives surrounded the dining table inside their magnificent Connecticut mansion. Not a single person spoke up.\n\nI glanced at Andrew, my husband.\n\n“Do you actually agree with her?”\n\nHe sighed impatiently.\n\n“Mother understands what's best for us. Stop thinking only about yourself.”\n\nFor eighteen months, I had endured Margaret's unreasonable demands, humiliating remarks, and relentless interference in my life.\n\nShe criticized my wardrobe, questioned my purchases, and complained whenever I sent financial assistance to my elderly father.\n\nApparently, she believed becoming Andrew's wife meant surrendering my independence.\n\nThe previous evening, I had finally reached my limit.\n\n“If your mother mentions my earnings again, don't expect me to remain silent.”\n\nAndrew had simply laughed.\n\n“You're part of my family now, Emily. You don't decide how things work.”\n\nBack at the breakfast table, Margaret tapped her expensive manicure against the polished surface.\n\n“I'm waiting for your card.”\n\nWith a composed smile, I retrieved a white envelope from my handbag and placed it before her.\n\nShe frowned.\n\n“What's this supposed to be?”\n\n“I suggest you open it somewhere private.”\n\nNaturally, Margaret ignored my advice.\n\nShe immediately tore it open and examined the documents inside.\n\nHer confident expression vanished.\n\n“Where did you find these?”\n\nAndrew quickly snatched the papers from her.\n\nThe documents revealed $86,000 in unauthorized withdrawals from our joint household account.\n\nThe money had financed Margaret's luxury handbags, extravagant vacations, and accumulated gambling debts.\n\n“Those funds belong to this family!” she exclaimed.\n\n“Funds that came primarily from my paycheck,” I answered.\n\nAndrew angrily dropped the documents onto the table.\n\n“You've been spying on my mother?”\n\n“No. I've been trying to find out where my money disappeared.”\n\nMargaret abruptly rose from her chair.\n\n“You're an ungrateful woman! Everything you have is because my son married you!”\n\nSeveral family members nodded approvingly.\n\nI quietly collected my belongings.\n\n“In that case, you should all manage perfectly well without me.”\n\nAndrew grabbed my wrist.\n\n“Sit down. You're making us look ridiculous.”\n\nI withdrew my hand.\n\n“You're doing a perfectly good job of that yourself.”\n\nAs I walked toward the entrance, Margaret called after me.\n\n“Don't forget who provides the roof over your head!”\n\nI could barely suppress a smile.\n\nSix months earlier, an independent investment firm had rescued their struggling construction company from the brink of bankruptcy.\n\nNeither Andrew nor Margaret knew the identity of the person controlling that investment firm.\n\nThey were equally unaware of who had acquired the mortgage on their precious mansion.\n\nTo them, I was merely a quiet financial consultant earning a respectable salary.\n\nThroughout our marriage, Andrew had never cared enough about my career to discover the full extent of my professional success.\n\nHis mother had been too busy counting my money to understand where it actually came from.\n\nOnce I stepped outside, I retrieved my phone and contacted my attorney.\n\n“Rachel, I've given them enough chances.”\n\n“Are you certain you want to proceed?”\n\nI turned toward the mansion one final time. Andrew stood behind the enormous windows, watching me leave.\n\n“Absolutely. Prepare the divorce documents.”\n\nRachel paused briefly.\n\n“What about their construction company?”\n\nI smiled as I unlocked my car.\n\n“Commission an independent financial audit. It's time we discovered exactly what they've been hiding.”\n\nThey thought I was walking away from everything.\n\nThey had no idea how much of everything actually belonged to me.\n\nTo be continued in the C0mments 👇",
+    "wp_media_id": 39431,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1800-fr.jpg"
+   },
+   "source_key": "post:100064230806326_1584458010371877",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 21:00": {
    "langs": {},
@@ -21458,6 +21474,14 @@
    "page_id": "100064230806326",
    "slot": "2026-12-06 21:00",
    "status": "used"
+  },
+  "post:100064230806326_1584458010371877": {
+   "fingerprint": "e65940d8e10192d92b96",
+   "link": "https://www.facebook.com/share/1DtRbqDKvo/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-08 18:00",
+   "status": "reserved"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
