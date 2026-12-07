@@ -37,6 +37,7 @@
   "6cdf4610086caa791abb": "2026-11-27T23:36:42+00:00",
   "6d6bdf51d93380845d54": "2026-12-01T07:24:12+00:00",
   "6ef40a8b8f7ef5850210": "2026-11-27T23:21:11+00:00",
+  "708309695052bfea3773": "2026-12-07T22:44:39+00:00",
   "716ecef38bc3e0cc3b2c": "2026-12-05T13:05:38+00:00",
   "736aa1cfbb9b2e814796": "2026-11-26T21:40:18+00:00",
   "7c072dee19a92016f9d8": "2026-12-07T22:23:30+00:00",
@@ -19101,7 +19102,72 @@
   },
   "2026-12-08 08:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Twelve-Year-Old Builds a Ramp So His Disabled Neighbor Can Play Outside, Then a Furious Woman Destroys It and Gets a Shock the Next Morning",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39469,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T08:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936448374_1739921630859862_5212395742034213152_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hwTg718DFLkQ7kNvwHopg93&_nc_oc=AdoxcPKQPjFvdFt9UBnncjqQuvZZyic_ZZmDrpMop6mjfycDwQOejCrm-wej-Ge2v8Q&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=7lV9DMS-_K8xxtzzCqv71Q&_nc_tpa=Q5bMBQKbO-2uJ2303Bok5xWLTAMnBUZhED-GOPD8NG1isR_jkzHJHWph-uiYY6goMieSfQKsPXxTEK55JQ&oh=00_AQUFTChU9aPFSpi7YqyOz1ITEkfGJmWbOqB7AKmuQbUoZw&oe=6B1D23BF",
@@ -19113,7 +19179,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0800-en.jpg"
    },
    "source_key": "post:100045261260562_1740004254184933",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20650,7 +20716,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-08 08:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1740564110795614": {
    "fingerprint": "7afd6740f88468bab0b2",
