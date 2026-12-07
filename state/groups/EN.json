@@ -18091,12 +18091,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128706157419554_2306872746775745",
        "error": null,
        "last_attempt": "2026-12-07T01:48:31+04:00",
        "mode": "schedule",
        "photo_id": "122128706127419554",
        "post_id": "1332465683280302_122128706157419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My Husband Stepped Out of the Delivery Room and Whispered, \"It's a Girl. Switch to Plan B.\" What I Did Next Changed Everything",
@@ -18161,7 +18163,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1800-en.jpg"
    },
    "source_key": "post:100092275336698_1122740334145134",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
