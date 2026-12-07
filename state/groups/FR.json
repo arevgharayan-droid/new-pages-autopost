@@ -19826,12 +19826,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135485305478092_4778504859098906",
        "error": null,
        "last_attempt": "2026-12-07T01:56:42+04:00",
        "mode": "schedule",
        "photo_id": "122135485251478092",
        "post_id": "1359229170603183_122135485305478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il a abandonné sa femme et leurs cinq enfants noirs à la maternité en 1995, mais trente ans plus tard, la vérité qu'il fuyait lui a explosé au visage",
@@ -19886,7 +19888,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1800-fr.jpg"
    },
    "source_key": "post:61590114583400_122129125965337152",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
