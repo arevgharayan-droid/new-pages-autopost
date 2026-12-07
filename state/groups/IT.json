@@ -19495,7 +19495,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-08T08:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937399981_1740230137495678_3830453133563751635_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=L3mHVqeM3FsQ7kNvwGEsHoi&_nc_oc=AdoZ2L2bpi0QKZCvi79-4d_YzSiEkvQRza2FykvZD-xv9Z4l-izd_3XyBkhL7WPIcPo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SpzlloewXH-xSCcFF3QFSw&_nc_tpa=Q5bMBQLWISaUBNxTXKbgNz_GXRFNvR5veeImAlFDEGY2GMiSLFu_fripAFWUS7A53vvRQJ8tAP-I_hbqAA&oh=00_AQUhJOFdXebkS2I2BRZkjr5lfIOWlikjUp8RuqK01rAL9Q&oe=6B1D214B",
+    "link": "https://www.facebook.com/share/1FhEKSmu1e/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My New Husband Had No Idea Our Ring Doorbell Recorded Sound Too — But When I Heard What He Told My Son, I Couldn't Hold Back My Tears\n\nI married Michael six months ago. I have a twelve-year-old son, Ethan, from my previous marriage, and although I adore my new husband, helping Ethan accept him has been difficult.\n\nEthan was eight when his father and I separated. For years, we'd lived alone together, and he'd grown comfortable having my attention to himself.\n\nWhen Michael first became part of our lives, Ethan remained courteous but reserved.\n\nHe answered Michael's questions, thanked him for presents, then retreated to his bedroom.\n\nOnce, while we were talking about living together, Ethan looked directly at Michael.\n\n\"\"Just so you know, I'm not calling you Dad.\"\"\n\nMichael responded without hesitation.\n\n\"\"That's fine, buddy. Michael works.\"\"\n\nSo Ethan continued calling him Michael.\n\nWhenever he felt irritated, though, he sometimes called him \"\"your guy.\"\"\n\n\"\"Mom, your guy left his shoes in the hallway.\"\"\n\n\"\"Can you tell your guy to stop touching my Xbox?\"\"\n\nMichael usually laughed at those remarks, although I occasionally noticed they hurt his feelings.\n\nStill, he never complained.\n\nHe helped Ethan finish his schoolwork, took him to soccer practice, and memorized exactly how he preferred his pancakes.\n\nHe never attempted to replace Ethan's biological father or pressure him into becoming closer.\n\nYet even after our wedding, Ethan remained somewhat distant.\n\nA few weeks earlier, Michael and I decided to reorganize our household responsibilities.\n\nSince Ethan was getting older, we agreed he could contribute more.\n\nSaturday grocery shopping became a task for Michael and Ethan to handle together.\n\nMichael would drive, Ethan would help select the groceries, and they'd bring everything into the house afterward.\n\nNaturally, Ethan protested at first.\n\n\"\"Why do I have to go? Can't you just order everything?\"\"\n\n\"\"Because you're twelve, not royalty,\"\" I told him.\n\nMichael smiled.\n\n\"\"Come on, man. You can control the music in the car.\"\"\n\nApparently, that was enough to convince Ethan.\n\nLast Saturday, I was visiting my sister when they left for their shopping trip.\n\nAround midday, my phone displayed an alert from our Ring doorbell.\n\nI opened the notification and saw Michael and Ethan walking up the porch steps, each carrying several grocery bags.\n\nI was about to exit the app when one of Ethan's bags suddenly tore apart.\n\n\"\"Oh, seriously?\"\" Ethan said, looking down at the scattered groceries.\n\nMichael stopped beside him.\n\n\"\"Well, that's unfortunate.\"\"\n\n\"\"Why do they even make bags this thin?\"\"\n\n\"\"I think you put about twelve pounds of apples in one.\"\"\n\n\"\"There were four apples.\"\"\n\n\"\"Very heavy apples.\"\"\n\nEthan shook his head, but I noticed a small smile.\n\nMichael placed his bags on the porch and knelt to help him.\n\n\"\"Check the eggs. I'll get the stuff that rolled.\"\"\n\nThey spent the next minute quietly collecting everything that had fallen.\n\nThen Ethan spoke again, asking something I hadn't expected.\n\n\"\"Hey, Michael?\"\"\n\n\"\"Yeah?\"\"\n\n\"\"Can I ask you something kind of weird?\n\nRead full story in the comments 👇\"",
+    "wp_media_id": 39468,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0800-it.jpg"
+   },
+   "source_key": "post:100045261260562_1740230204162338",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 12:00": {
    "langs": {
@@ -21093,6 +21109,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-03 22:35",
    "status": "used"
+  },
+  "post:100045261260562_1740230204162338": {
+   "fingerprint": "8acc48897452642ab7c5",
+   "link": "https://www.facebook.com/share/1FhEKSmu1e/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-08 08:00",
+   "status": "reserved"
   },
   "post:100045261260562_1740656660786359": {
    "fingerprint": "c69b6263ddd1bd55cc2f",
