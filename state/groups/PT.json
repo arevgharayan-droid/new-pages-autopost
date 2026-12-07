@@ -8,7 +8,9 @@
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
+  "0a3ada6ecea298bbc53b": "2026-12-07T22:16:27+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
+  "0b6bb5067f41327c5175": "2026-12-07T22:16:27+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
@@ -54,6 +56,7 @@
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
+  "4d628df36c461c20e5d2": "2026-12-07T22:16:27+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
@@ -155,6 +158,7 @@
   "d0a6652378182d8ad0ec": "2026-12-03T11:45:37+00:00",
   "d169458a14e0b6ff8c63": "2026-12-03T11:33:57+00:00",
   "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
+  "d37d79a6170057760cd5": "2026-12-07T22:16:27+00:00",
   "d4d8c91da62db499fda4": "2026-12-06T23:18:20+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
@@ -14123,9 +14127,117 @@
    }
   },
   "2026-12-08 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er brüllte die Putzfrau an, die seine Drillinge in den Schlaf gesungen hatte – doch dann erfuhr er, für wen sie seit 16 Jahren zwei Tassen Kaffee kocht",
+     "warnings": [
+      "длина текста FB 746 слов (исходник 883, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39425,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Un multimillonario echó a una empleada de limpieza por calmar a sus trillizos, hasta que descubrió para quién preparaba dos tazas de café cada día",
+     "warnings": [
+      "длина текста FB 748 слов (исходник 883, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39427,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een miljardair joeg de kamermeisje weg die zijn drieling eindelijk liet slapen, maar toen Gabe naar adem snakte, stond ze weer in de deur",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39424,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "O bilionário humilhou a camareira que fez seus trigêmeos dormirem após 17 noites, até descobrir para quem ela preparava duas xícaras de café havia 16 anos",
+     "warnings": [
+      "длина текста FB 732 слов (исходник 883, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39426,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/933917017_122143083339244044_8169394904960645859_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ReB1Cc4YddsQ7kNvwHM6iz4&_nc_oc=Adq8LLUNA2CbvfIu1mE8AQPXkG5sp8eOqezAbXjbICWnki1Czm3iMUHhLN3vVE-7sUc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VQsPPJT0xifH47pTSeVSpw&_nc_tpa=Q5bMBQLPyE7qT-0Q2CfBu-kk-sM17p850wqNFt06VbxRxiTl8Ic0qIq-e0Pg-5Dz8rtvOeswqp93hGTuZQ&oh=00_AQU97e8ajnpNkXTminM1FlFNpKaJPxEyUOlzrXWcQIX73A&oe=6B1D1DA5",
+    "link": "https://www.facebook.com/share/1N1ojPYHxb/",
+    "origin": "manual",
+    "page_id": "61587321322233",
+    "text": "À 2 h 46 du matin, un milliardaire découvrit une femme de ménage assise près de ses triplés, qui dormaient paisiblement pour la première fois depuis 17 nuits. Il les réveilla en hurlant et l’humilia devant tout le monde.\n\n« Mes enfants n’ont pas besoin des conseils d’une femme de ménage ! »\n\nLa jeune femme ne répondit rien. Elle laissa son uniforme de rechange derrière elle et quitta les lieux. Mais quelques heures plus tard, sa nounou le força à poser une question au sujet de sa marraine… et il découvrit pour qui cette jeune femme préparait chaque jour deux tasses de café depuis maintenant 16 ans.\n\nPARTIE 1\n\n« Ne touchez plus jamais à mes enfants ! Vous êtes renvoyée ! »\n\nLe cri d’Adrian Voss réveilla les trois bébés, qui, pour la première fois en dix-sept nuits, avaient enfin réussi à dormir tous en même temps.\n\nIl était 2 h 46 du matin, dans le penthouse d’un hôtel de luxe situé dans l’Upper East Side de Manhattan.\n\nAdrian, un homme d’affaires de quarante et un ans propriétaire de six hôtels, venait de découvrir la jeune employée de maison assise à côté des berceaux de ses triplés.\n\nElle avait vingt-quatre ans, portait un uniforme gris et tenait délicatement la minuscule main de Gabe, le plus petit des trois.\n\nElle s’appelait Rosie Callahan.\n\nElle ne travaillait là que depuis deux jours.\n\n« Monsieur, je peux vous expliquer… » murmura-t-elle en se levant immédiatement.\n\n« Vous n’avez aucune autorisation de toucher à mes fils ! Je paie des professionnels pour s’occuper d’eux ! »\n\nRosie baissa les yeux.\n\nLes bébés, Mason, Dylan et Gabe, n’avaient que trois mois.\n\nLeur mère, Ellen, était décédée après l’accouchement à la suite de complications inattendues.\n\nDepuis cette nuit-là, Adrian vivait entouré de spécialistes, de personnel qualifié et d’équipements hors de prix. Pourtant, il osait à peine prendre ses propres enfants dans ses bras.\n\nEn moins d’un mois, il avait déjà engagé cinq nounous.\n\nToutes avaient fini par abandonner, épuisées par les pleurs nocturnes des bébés et les exigences incessantes du milliardaire.\n\nDans la chambre des enfants se trouvaient trois berceaux intelligents, des caméras de surveillance, des capteurs et des jouets importés.\n\nPourtant, aucune machine n’avait réussi à remplacer ce dont ces bébés avaient réellement besoin.\n\nUne présence à leurs côtés.\n\nCette nuit-là, Rosie était entrée dans la chambre pour récupérer quelques serviettes, tandis que l’infirmière de nuit préparait les prochains biberons dans la pièce voisine.\n\nLes trois bébés pleuraient sans parvenir à se calmer.\n\nLa jeune femme s’était lavé les mains, avait vérifié qu’aucun d’eux n’avait besoin d’être changé et, après avoir prévenu l’infirmière, avait demandé la permission de les réconforter.\n\nElle les avait pris dans ses bras l’un après l’autre, tout en leur chantant une vieille berceuse.\n\nLorsqu’ils s’étaient calmés, elle avait installé chacun d’eux sur le dos dans son propre berceau.\n\nPuis elle était restée assise à leurs côtés.\n\n« Je ne leur ai absolument rien donné, monsieur », expliqua-t-elle. « Je leur ai simplement parlé et chanté. Ils avaient besoin de sentir une présence près d’eux. »\n\nCes paroles irritèrent encore davantage Adrian.\n\n« Mes fils n’ont pas besoin des conseils d’une femme de ménage. »\n\n« Je ne voulais pas vous manquer de respect. »\n\n« Alors rassemblez vos affaires et partez. »\n\nRosie jeta un regard aux berceaux avant de répondre.\n\n« Quand Gabe pleure, Mason se réveille généralement aussi. Dylan, lui, se calme lorsqu’on lui parle doucement. Ils sont différents, même s’ils sont nés ensemble. »\n\nAdrian ressentit quelque chose d’insupportable.\n\nCette inconnue semblait mieux connaître ses fils que lui-même.\n\nEt cela fit définitivement exploser sa colère.\n\n« Sortez de chez moi ! »\n\nRosie déposa son uniforme de rechange sur une petite table et partit sans discuter.\n\nAdrian alluma toutes les lumières pour vérifier que tout était à sa place.\n\nMason se mit à pleurer.\n\nPuis ce fut au tour de Dylan.\n\nGabe agita ses petites mains dans tous les sens et poussa un cri aigu.\n\nL’homme essaya de le calmer, mais ses gestes étaient maladroits.\n\nTout en faisant les cent pas dans la pièce, il appela l’infirmière.\n\nSoudain, les pleurs de Gabe s’arrêtèrent.\n\nLe bébé ouvrit la bouche pour essayer de reprendre son souffle, et sa respiration devint irrégulière.\n\n« Gabe ! Mon petit, regarde-moi ! »\n\nL’infirmière accourut immédiatement.\n\nÀ peine eut-elle regardé le bébé qu’elle saisit son téléphone et appela les secours au 911.\n\n« Nous avons besoin d’une assistance médicale d’urgence. Il s’agit d’un nourrisson de trois mois qui présente des difficultés respiratoires. »\n\nAdrian fixait son fils, incapable de comprendre ce qui était en train de se passer.\n\nPuis il entendit une voix dans le couloir.\n\n« Monsieur Voss, qu’est-ce qui arrive au bébé ? »\n\nC’était Rosie.\n\nLa jeune femme qu’il venait d’humilier était revenue.\n\nEt cette nuit-là, Adrian allait découvrir qu’il avait renvoyé la seule personne capable de lui apprendre quelque chose qu’aucune fortune au monde ne pourrait jamais acheter…\n\n(Je sais que vous êtes tous impatients de découvrir la suite ! Si vous souhaitez lire la prochaine partie, laissez un commentaire avec le mot « PAIX » juste en dessous !) 👇👇",
+    "wp_media_id": 39423,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1800-pt.jpg"
+   },
+   "source_key": "post:61587321322233_122143083363244044",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-08 21:00": {
    "langs": {},
@@ -14732,6 +14844,14 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-08 12:00",
+   "status": "used"
+  },
+  "post:61587321322233_122143083363244044": {
+   "fingerprint": "429bb18e1f317cbb9212",
+   "link": "https://www.facebook.com/share/1N1ojPYHxb/",
+   "origin": "manual",
+   "page_id": "61587321322233",
+   "slot": "2026-12-08 18:00",
    "status": "used"
   },
   "post:61589490035610_122128861851316334": {
