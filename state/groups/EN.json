@@ -1960,7 +1960,7 @@
   "1332465683280302_122128534185419554": "2026-12-06T14:14:01+00:00",
   "1332465683280302_122128534833419554": "2026-12-06T17:05:21+00:00",
   "1332465683280302_122128565877419554": "2026-12-06T20:14:17+00:00",
-  "1332465683280302_122128705521419554": "2026-12-06T21:42:56+00:00",
+  "1332465683280302_122128705521419554": "2026-12-07T08:13:57+00:00",
   "1332465683280302_122128706157419554": "2026-12-06T21:48:34+00:00",
   "1332465683280302_122128706775419554": "2026-12-06T21:54:03+00:00",
   "1332465683280302_122128707135419554": "2026-12-06T21:59:54+00:00"
@@ -17810,21 +17810,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145264777384397_1930757125022812",
        "error": null,
        "last_attempt": "2026-12-07T01:46:10+04:00",
        "mode": "schedule",
        "photo_id": "122145264747384397",
        "post_id": "1305129636009664_122145264777384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128705521419554_2601721300338261",
        "error": null,
        "last_attempt": "2026-12-07T01:42:53+04:00",
        "mode": "schedule",
        "photo_id": "122128705485419554",
        "post_id": "1332465683280302_122128705521419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Mother Pulled Me From the VIP Table at My Sister's Medical Gala and Sent Me to a Plastic Chair by the Ice Machine, Until a Nobel Winner Knelt Before Me",
@@ -17887,7 +17891,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1200-en.jpg"
    },
    "source_key": "post:61585117295331_122158352301170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
