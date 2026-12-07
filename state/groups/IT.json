@@ -34,6 +34,7 @@
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
   "78e72bc64a0807e94614": "2026-12-03T20:28:06+00:00",
+  "7e59f60db7f87cd91dc2": "2026-12-07T22:30:18+00:00",
   "7e729a0ad73dbb714e8a": "2026-12-05T17:14:36+00:00",
   "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "86bf3da260767f46360a": "2026-12-03T23:11:04+00:00",
@@ -20167,7 +20168,74 @@
    }
   },
   "2026-12-09 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Un giovane Marine ha deriso la mia uniforme in aeroporto, ma non si era accorto del generale a quattro stelle alle sue spalle",
+     "warnings": [
+      "длина текста FB 622 слов (исходник 780, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39447,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/930153191_122142459543244044_6276427418044767772_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4vNJ4RAkSHUQ7kNvwFzBvAv&_nc_oc=AdoLDLTX7fnpZn59Pqltvx7RmvbQqvQAgQ6zLCJA_TWCrgY2_n9519wxQqFTMT-nbE4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=31CEgjIfzkkCQX7fLonKmw&_nc_tpa=Q5bMBQKzLzbltw5bbjIPmdmtheXRKWGjB5BhLBL5URUpvtn3jcsA_YgIrbd5Ce6ffdHVSCeoYPUN6IRh0Q&oh=00_AQVwVEdfHnaZEv4FrV_fPldH0rvfQteXYglWh9ewZNWubQ&oe=6B1CF95A",
@@ -20179,7 +20247,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-0000-it.jpg"
    },
    "source_key": "post:61587321322233_122142459567244044",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21074,7 +21142,7 @@
    "origin": "manual",
    "page_id": "61587321322233",
    "slot": "2026-12-09 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122143083363244044": {
    "fingerprint": "429bb18e1f317cbb9212",
