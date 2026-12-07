@@ -33,6 +33,7 @@
   "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
   "46b9660f38ca458a54b1": "2026-12-03T18:35:14+00:00",
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
+  "4a058a170c32aba53a83": "2026-12-07T22:12:28+00:00",
   "4ab4ca4a42b644bf6122": "2026-12-06T22:04:47+00:00",
   "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
   "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
@@ -20722,7 +20723,72 @@
    }
   },
   "2026-12-08 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Poignardé en protégeant sa maîtresse, il m'a demandé de m'occuper de lui : cette nuit-là, j'ai acheté un billet pour Montréal",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39422,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-08T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938106627_1474985744762293_6463097837516105486_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ASxi71wskkIQ7kNvwE3wIBc&_nc_oc=AdrmSWyLgCm67TVtHjtCj5cQu1waPwfbmgHb2fIbFheOzZgPYdAHoJVQZ7wF-v4mDX4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=73GHEvf3SH0xAyf7Gz0zDA&_nc_tpa=Q5bMBQLS0uJHOze7-vQJRp_7j_yXRH5cqHL7w-VTile1FlP26GxTviaR7sQi7BL-SEcB6CIpnAnf9bqV9Q&oh=00_AQWx36pkK2D2bEwhN0UKezXStGekgjkMrF87EKWLPSDwDA&oe=6B1D0EC7",
@@ -20734,7 +20800,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1475031891424345",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21427,7 +21493,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
