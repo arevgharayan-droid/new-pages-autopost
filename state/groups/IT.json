@@ -17874,6 +17874,7 @@
       },
       "1414792101710154": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-07T01:48:25+04:00",
        "mode": "schedule",
