@@ -19551,12 +19551,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135484537478092_1879861333141349",
        "error": null,
        "last_attempt": "2026-12-07T01:50:28+04:00",
        "mode": "schedule",
        "photo_id": "122135484507478092",
        "post_id": "1359229170603183_122135484537478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari PDG a caché notre mariage pendant six ans et interdit à notre fils de l'appeler papa : le jour où il nous a chassés pour sa secrétaire, nous avons disparu",
@@ -19611,7 +19613,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261207-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1471704175090450",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
