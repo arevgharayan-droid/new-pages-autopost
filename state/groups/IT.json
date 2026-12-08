@@ -76,10 +76,8 @@
   "fc492cca445de9207501": "2026-12-06T21:43:28+00:00"
  },
  "outputs": {
-  "1035164619687310_122141001758737943": "2026-11-24T10:02:42+00:00",
   "1035164619687310_122141002178737943": "2026-11-24T14:09:10+00:00",
   "1035164619687310_122141002586737943": "2026-11-24T17:07:38+00:00",
-  "1035164619687310_122141002916737943": "2026-11-24T11:07:40+00:00",
   "1035164619687310_122141160638737943": "2026-11-24T20:09:02+00:00",
   "1035164619687310_122141222546737943": "2026-11-25T08:08:27+00:00",
   "1035164619687310_122141244644737943": "2026-11-25T11:42:14+00:00",
@@ -153,7 +151,6 @@
   "1035164619687310_122142939830737943": "2026-12-07T22:30:59+00:00",
   "1035164619687310_122142940682737943": "2026-12-08T00:08:56+00:00",
   "1035164619687310_122142941618737943": "2026-12-08T04:08:13+00:00",
-  "1075563472306859_122113122632586586": "2026-11-24T10:02:56+00:00",
   "1075563472306859_122113122878586586": "2026-11-24T14:09:20+00:00",
   "1075563472306859_122113123124586586": "2026-11-24T17:07:50+00:00",
   "1075563472306859_122113123424586586": "2026-11-24T11:07:53+00:00",
@@ -231,7 +228,6 @@
   "1075563472306859_122114002832586586": "2026-12-07T22:30:48+00:00",
   "1075563472306859_122114003300586586": "2026-12-08T00:09:19+00:00",
   "1075563472306859_122114003528586586": "2026-12-08T04:08:37+00:00",
-  "1082025904991944_122118754190628580": "2026-11-24T10:03:10+00:00",
   "1082025904991944_122118754490628580": "2026-11-24T14:09:30+00:00",
   "1082025904991944_122118754742628580": "2026-11-24T17:08:02+00:00",
   "1082025904991944_122118755084628580": "2026-11-24T11:08:05+00:00",
@@ -365,7 +361,6 @@
   "1085252044675686_122128157295305013": "2026-12-07T22:32:09+00:00",
   "1085252044675686_122128158735305013": "2026-12-08T00:10:01+00:00",
   "1085252044675686_122128159491305013": "2026-12-08T04:09:21+00:00",
-  "1096862213506417_122120708564456031": "2026-11-24T10:03:26+00:00",
   "1096862213506417_122120708828456031": "2026-11-24T14:09:43+00:00",
   "1096862213506417_122120709098456031": "2026-11-24T17:08:19+00:00",
   "1096862213506417_122120709482456031": "2026-11-24T11:08:23+00:00",
@@ -547,7 +542,6 @@
   "1177245925475914_122136828993375368": "2026-12-07T22:32:21+00:00",
   "1177245925475914_122136830031375368": "2026-12-08T00:11:08+00:00",
   "1177245925475914_122136830553375368": "2026-12-08T04:10:29+00:00",
-  "1183130064891004_122127400413431627": "2026-11-24T10:03:43+00:00",
   "1183130064891004_122127401019431627": "2026-11-24T14:10:00+00:00",
   "1183130064891004_122127401685431627": "2026-11-24T17:08:37+00:00",
   "1183130064891004_122127402093431627": "2026-11-24T11:08:40+00:00",
@@ -624,7 +618,6 @@
   "1183130064891004_122129403735431627": "2026-12-07T22:30:37+00:00",
   "1183130064891004_122129404551431627": "2026-12-08T00:11:30+00:00",
   "1183130064891004_122129405151431627": "2026-12-08T04:10:52+00:00",
-  "1217618344768420_122154638583389381": "2026-11-24T10:04:00+00:00",
   "1217618344768420_122154638919389381": "2026-11-24T14:10:17+00:00",
   "1217618344768420_122154639243389381": "2026-11-24T17:08:56+00:00",
   "1217618344768420_122154639963389381": "2026-11-24T11:08:59+00:00",
@@ -1813,7 +1806,6 @@
   "1257144714139972_122152191369389043": "2026-12-07T22:33:07+00:00",
   "1257144714139972_122152192521389043": "2026-12-08T00:12:16+00:00",
   "1257144714139972_122152193127389043": "2026-12-08T04:11:41+00:00",
-  "1278654352005636_122124305205490936": "2026-11-24T10:04:18+00:00",
   "1278654352005636_122124305715490936": "2026-11-24T14:10:33+00:00",
   "1278654352005636_122124306075490936": "2026-11-24T17:09:14+00:00",
   "1278654352005636_122124306987490936": "2026-11-24T11:09:16+00:00",
@@ -2234,175 +2226,6 @@
   "522563040946534_122196089576740204": "2026-12-08T04:14:09+00:00"
  },
  "slots": {
-  "2026-11-24 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141002916737943_1156921430251844",
-       "error": null,
-       "last_attempt": "2026-11-24T02:36:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122141002886737943",
-       "post_id": "1035164619687310_122141002916737943",
-       "status": "done"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113123424586586_4577269479256140",
-       "error": null,
-       "last_attempt": "2026-11-24T02:36:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122113123394586586",
-       "post_id": "1075563472306859_122113123424586586",
-       "status": "done"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118755084628580_1131875833161062",
-       "error": null,
-       "last_attempt": "2026-11-24T02:37:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122118755054628580",
-       "post_id": "1082025904991944_122118755084628580",
-       "status": "done"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120709482456031_1161285216639822",
-       "error": null,
-       "last_attempt": "2026-11-24T02:36:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122120709452456031",
-       "post_id": "1096862213506417_122120709482456031",
-       "status": "done"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127402093431627_1719522276268857",
-       "error": null,
-       "last_attempt": "2026-11-24T02:36:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122127402063431627",
-       "post_id": "1183130064891004_122127402093431627",
-       "status": "done"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122154639963389381_1869393697408065",
-       "error": null,
-       "last_attempt": "2026-11-24T02:37:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122154639921389381",
-       "post_id": "1217618344768420_122154639963389381",
-       "status": "done"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124306987490936_1915642682934957",
-       "error": null,
-       "last_attempt": "2026-11-24T02:36:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122124306957490936",
-       "post_id": "1278654352005636_122124306987490936",
-       "status": "done"
-      },
-      "1325095617363023": {
-       "attempts": 0,
-       "status": "no_access"
-      }
-     },
-     "title": "Mi sono addormentata per sbaglio in una Mercedes dopo 24 ore di turno e lui mi ha cacciata con disprezzo: il mattino dopo, nella stanza 407, l'ho rivisto",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38437,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-24T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/910178756_122236249172328214_4939532182960859007_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CL3E8KvuDxMQ7kNvwEAFatD&_nc_oc=Adqh5Bv-e2dKabMfocGjvQFtSNhDWXEPpPO04qZrcYTCtdlYcON4SJ1vQWT1dv7mFxs&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zT8K71w-8H5Cp417AZIYZg&_nc_tpa=Q5bMBQJxa_Ij_QOELGLSFfdcQuf-e-t8c1AfUULo2XQs8qBZjg_kRq39nCRbpa7POupv6YcnUZMGdxLq5w&oh=00_AQQQW6qn5Hn47T0mPnjoYQuRUuooVnwxZhbG9hcGGz1CxQ&oe=6B0A93D8",
-    "link": "https://www.facebook.com/share/1J1bbud5FR/",
-    "origin": "manual",
-    "page_id": "100064502274900",
-    "text": "After 24 hours of caring for patients, I accidentally climbed into a luxury car, and its owner looked at me with disgust. “Get out of my car!” he snapped as I struggled to stay on my feet. I stepped out without shedding a tear, closed the door, and walked away. The next morning, I entered hospital room 407 and discovered who that man really was...\nPART 1\n“Get out of my car! I’m not driving some stranger who doesn’t even know what she’s getting into!”\nThose were the first words Maggie Delgado heard after she fell asleep in the back seat of a black Mercedes parked outside a hospital in Boston.\nShe had been working for twenty-four hours straight. There was a coffee stain on her scrubs, and she could barely keep her eyes open.\nShe had mistaken the car for the rideshare she’d ordered to get home.\nThe man beside her wore a suit that probably cost more than her monthly paycheck. He looked at her with open contempt.\n“I’m sorry. I got the wrong car,” she murmured, gathering her backpack.\n“That much is obvious. What I don’t understand is how anyone can be so irresponsible.”\nMaggie looked up.\nShe was thirty-three, had been a nurse for nine years, and had spent that night caring for patients fighting serious illnesses. She had cleaned wounds, given medication, and sat with an elderly woman who couldn’t sleep because she was afraid she wouldn’t wake up.\nTo this stranger, she was just an inconvenience.\n“It was a mistake, sir. I’ve already apologized. There’s no need to humiliate anyone.”\n“Then get out.”\nMaggie opened the door, stepped out, and closed it without slamming it.\nBefore walking away, she turned back.\n“Someday you’ll need someone to treat you with more humanity than you just showed me.”\nThe man didn’t answer.\nHis name was Adrian Voss. He was thirty-nine and ran a major real estate firm. He was used to people following his orders without question.\nBut that morning, there was something all his money couldn’t control.\nHis mother, Constance Voss, seventy years old, had been in St. Isabel’s Hospital for twelve days. Her condition was delicate. And Adrian was terrified of losing her.\nAs his driver pulled away, he looked at the missed calls from the hospital. He had been sleeping little, canceling meetings, and pretending he could keep everything under control.\nMeanwhile, Maggie found her actual ride and went home to her small apartment in Dorchester. She showered, made toast, and laid out a clean uniform for her next shift. Before bed, she thought of the man’s words. She had dealt with difficult patients, desperate relatives, and people who mistook money for the right to give orders. She wouldn’t let one more stranger steal her peace.\nWhat she didn’t know was that the man was connected to one of the patients she’d grown fondest of.\nConstance, in Room 407.\nA kind widow who always asked about the nurses’ families, shared stories of her youth in Vermont, and kept lemon drops for the staff. Since her admission, Maggie had calmed her through the hardest nights.\nConstance talked constantly about her son.\n“My Adrian has a good heart, though for years now he seems to have forgotten where he keeps it.”\nMaggie had never met this busy son.\nUntil the next morning.\nWhen she walked into Room 407, Constance was smiling from the bed. By the window stood a man in a dark suit.\nMaggie said good morning and opened the chart.\nThen the man turned around.\nIt was the same man who had thrown her out of the Mercedes.\nConstance, unaware, beamed.\n“How wonderful that you’re both here! Adrian, dear, I want you to meet Maggie. She’s the woman who looked after me when you couldn’t come.”\nThen she added words that drained the color from her son’s face.\n“If I still have the strength to smile today, it’s largely thanks to her.”\nNEXT PART and the FULL ENDING are coming.  PLEASE type ‘YES’ and press ‘LIKE’ and I’ll send it immediately. 👇👇",
-    "wp_media_id": 38432,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261124-1500-it.jpg"
-   },
-   "source_key": "post:100064502274900_1609858591174201",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-24 18:00": {
    "langs": {
     "AR": {

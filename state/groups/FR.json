@@ -21490,12 +21490,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135766099478092_1142921705207524",
        "error": null,
        "last_attempt": "2026-12-08T02:13:57+04:00",
        "mode": "schedule",
        "photo_id": "122135766069478092",
        "post_id": "1359229170603183_122135766099478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Poignardé en protégeant sa maîtresse, il m'a demandé de m'occuper de lui : cette nuit-là, j'ai acheté un billet pour Montréal",
@@ -21550,7 +21552,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1475031891424345",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
