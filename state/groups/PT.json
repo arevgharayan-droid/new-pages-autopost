@@ -16626,7 +16626,23 @@
   "2026-12-10 00:00": {
    "langs": {},
    "slot_iso": "2026-12-10T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935413082_122154880149043653_4440120836725119117_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=urrourCWejsQ7kNvwHVF8tv&_nc_oc=AdqUTbiizyXgTH35xt8IJASvfIa7LCFNDNo7ZCZ80kiOR0svsbH0wm_rWwrQp9yBu98&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=huBru46ekiwb7rYTLS_7bg&_nc_tpa=Q5bMBQJuk68W7XFIYGC7PwovP1YQ1lIE3b3KWhjcjMtWpavRM2hzbIF4V9E9JsI-A-9xGNaeXH9ovhtlOw&oh=00_AQXF6hmsfoFYEt2pXiBYgvqYECJo3hIjUeSsEo_w99bu2Q&oe=6B1E48E7",
+    "link": "https://www.facebook.com/share/1QfNbi1hKV/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My 10-Year-Old Granddaughter Had Been Missing For Seven Days When I Heard Our Secret Knock At 2 A.M. She Was Shivering On My Porch, Her Blonde Hair Cut Off And Dyed Brown, Wearing Oversized Clothes And Only One Shoe. She Clutched My Robe, Begging Me Not To Call Her Parents. Six Days Later, Just Hours Before Her Custody Hearing, My 24 Years As An Army Medic Led Me To An Abandoned Farmhouse, Where I Discovered A Message She Had Hidden From Everyone. What She Had Written Would Turn A Custody Hearing Into A Criminal Investigation — But The Greatest Price Someone In Our Family Was About To Pay Would Be Something No Court Could Ever Give Back.\nThe Knock That Brought Her Home\n\nIt was a little after two on a cold November morning when someone knocked on the front door of my farmhouse outside Bedford, Indiana, and although the rain had been beating against the windows for most of the night, I recognized the familiar pattern before I was fully awake.\n\nThree quick knocks, a brief pause, and two more.\n\nMy late husband, Walter Bennett, had invented that little signal when our son was young, back when we lived on a military base and he sometimes came home long after everyone else had gone to bed. Over the years, it had become something of a family tradition, a private language shared among the people who knew that our home was always a place where they belonged.\n\nWalter had been gone for nearly a year and a half, and the only other person who still used that knock was my ten-year-old granddaughter, Lucy.\n\nBut Lucy had been missing for seven days.\n\nFor an entire week, volunteers had searched the surrounding countryside, officers had visited neighboring communities, and photographs of her smiling face had appeared in grocery store windows, gas stations, and church entrance halls. Every passing hour had made it harder to imagine an ordinary explanation for her disappearance, although I had refused to entertain the possibility that I might never hold her again.\n\nHaving served twenty-four years as a medic in the United States Army, I had learned to remain composed during emergencies, but nothing in my military training had prepared me for the sight that greeted me when I opened my front door.\n\nA little girl stood beneath the porch light, trembling inside an enormous gray sweatshirt that hung almost to her knees. Her beautiful golden hair, which had once reached the middle of her back, had been cut close to her ears and colored an unnatural shade of brown. She wore a purple gardening shoe on one foot, while the other was covered by nothing more than a muddy sock.\n\nFor one bewildering moment, I scarcely recognized her.\n\nThen she lifted her face, and I saw Walter's familiar blue eyes looking back at me.\n\n“Grandma, please help me,” she whispered, reaching for the front of my bathrobe with both hands. “Please don't tell Mommy and Daddy I'm here. Promise you won't send me back.”\n\nI gathered her into my arms, brought her inside, and wrapped her in the thickest blanket I could find, speaking gently while I examined her hands, checked her breathing, and tried to understand how a child who had disappeared without explanation could have arrived at my doorstep looking as though she had walked through miles of countryside alone.\n\nHer fingers were painfully cold, her palms were scraped, and tiny fragments of white paint were caught beneath her fingernails.\n\n“Sweetheart, you're home now,” I assured her. “I'm going to get somebody who can help us, and I'm staying right beside you.”\n\nWhen I reached for the telephone, she grabbed my wrist with surprising strength.\n\n“Not Mommy. Please, Grandma. They said I have to go away.”\n\nI explained that I was calling emergency services because she needed medical attention, promising that I would accompany her wherever she needed to go. Only after hearing those words several times did she loosen her grip.\n\nWhile we waited, I helped her change into one of Walter's old plaid shirts, which was so large that the sleeves covered her fingertips, and asked whether she could remember the place she had come from.\n\nShe stared toward the rain-streaked kitchen window for a long time before answering.\n\n“They're going to send me somewhere in the desert,” she finally murmured. “That's where little girls go when their families don't want them anymore.”\n\nOf everything I had witnessed throughout my years in uniform, few things had ever made me feel quite as helpless as hearing my granddaughter say those words.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39561,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-0000-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122154880221043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -17244,6 +17260,14 @@
    "page_id": "61576792898556",
    "slot": "2026-12-05 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122154880221043653": {
+   "fingerprint": "0197a79feb8b60bacd96",
+   "link": "https://www.facebook.com/share/1QfNbi1hKV/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 00:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
