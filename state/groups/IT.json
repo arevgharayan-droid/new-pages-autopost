@@ -62,6 +62,7 @@
   "d1a81a021519eeb38263": "2026-11-26T06:43:22+00:00",
   "d7d159339eb17b060dbd": "2026-12-05T20:15:02+00:00",
   "d938851e6da2679af0b6": "2026-11-27T23:16:49+00:00",
+  "daec294a028ddfa8efb8": "2026-12-08T21:26:00+00:00",
   "dd6a2e8668d59bc2c00f": "2026-11-27T23:22:04+00:00",
   "dfb4df94cb8729c0aa49": "2026-11-26T21:35:19+00:00",
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
@@ -20321,7 +20322,72 @@
    }
   },
   "2026-12-09 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito è sparito con i nostri gemelli durante una gita di pesca: sette anni dopo, mia figlia mi ha detto di guardare il video che lui le aveva mandato la notte prima",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39531,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/720739227_1006843375538260_2469369883792232491_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=A_LBHdmM2eMQ7kNvwGDjVUQ&_nc_oc=Adrn5jZWcmNd03_bPmtr4R2o91d1GNGum1NGA7ZelybF8c6dahUs80RkFDu2UurixmU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ADA2ikCdzpt4SmsDjDHbRQ&_nc_tpa=Q5bMBQIbnXGUOq6OTcR6HmSyFlpnTkY-uVaN7XCyX4x08aX-Yx35_p7_HELVpOcS1o9Kv8k7PB_N6Sa1Yg&oh=00_AQViwZwGvKo7rliUfyMMw7OleEengSr2tOZ-3yAn2DDc_w&oe=6B1E5A2B",
@@ -20333,7 +20399,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1200-it.jpg"
    },
    "source_key": "post:100086378217913_1006843655538232",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20988,7 +21054,7 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156344100653996": {
    "fingerprint": "e9887e9de5b78394dbc3",
