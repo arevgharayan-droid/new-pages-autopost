@@ -2152,7 +2152,7 @@
   "1332465683280302_122128839081419554": "2026-12-07T22:12:10+00:00",
   "1332465683280302_122128840365419554": "2026-12-07T22:18:06+00:00",
   "1332465683280302_122128841001419554": "2026-12-07T22:23:49+00:00",
-  "1332465683280302_122128842267419554": "2026-12-07T22:33:56+00:00",
+  "1332465683280302_122128842267419554": "2026-12-08T08:13:41+00:00",
   "1332465683280302_122128842837419554": "2026-12-08T00:14:15+00:00",
   "1332465683280302_122128843419419554": "2026-12-08T04:13:42+00:00"
  },
@@ -19595,21 +19595,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145460731384397_960468537001785",
        "error": null,
        "last_attempt": "2026-12-08T02:35:01+04:00",
        "mode": "schedule",
        "photo_id": "122145460701384397",
        "post_id": "1305129636009664_122145460731384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128842267419554_2197799704151774",
        "error": null,
        "last_attempt": "2026-12-08T02:33:53+04:00",
        "mode": "schedule",
        "photo_id": "122128842237419554",
        "post_id": "1332465683280302_122128842267419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Husband Left Me While I Was Pregnant With Twins, and 27 Years Later Our Sons Handed Him an Envelope at the Airport That Wiped the Smile Off His Face",
@@ -19672,7 +19676,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1200-en.jpg"
    },
    "source_key": "post:61585117295331_122158510521170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
