@@ -318,7 +318,6 @@
   "1123353334205600_122152695867386335": "2026-12-07T22:32:14+00:00",
   "1123353334205600_122152696887386335": "2026-12-08T04:08:53+00:00",
   "1123353334205600_122152698603386335": "2026-12-08T00:09:32+00:00",
-  "1148197895034656_122105693552574430": "2026-11-24T11:08:03+00:00",
   "1148197895034656_122105693810574430": "2026-11-24T14:09:37+00:00",
   "1148197895034656_122105694074574430": "2026-11-24T17:07:56+00:00",
   "1148197895034656_122105722436574430": "2026-11-24T20:09:28+00:00",
@@ -438,7 +437,6 @@
   "1159900437209294_122156502783387594": "2026-12-07T22:33:35+00:00",
   "1159900437209294_122156504337387594": "2026-12-08T04:09:39+00:00",
   "1159900437209294_122156505561387594": "2026-12-08T00:10:18+00:00",
-  "1173998629131613_122151817083389703": "2026-11-24T11:08:17+00:00",
   "1173998629131613_122151817287389703": "2026-11-24T14:09:55+00:00",
   "1173998629131613_122151817659389703": "2026-11-24T17:08:12+00:00",
   "1173998629131613_122152127793389703": "2026-11-24T20:09:45+00:00",
@@ -515,7 +513,6 @@
   "1173998629131613_122156174565389703": "2026-12-07T22:30:41+00:00",
   "1173998629131613_122156175921389703": "2026-12-08T04:10:01+00:00",
   "1173998629131613_122156177547389703": "2026-12-08T00:10:40+00:00",
-  "1218326538024602_122126790099368419": "2026-11-24T11:08:36+00:00",
   "1218326538024602_122126790483368419": "2026-11-24T14:10:12+00:00",
   "1218326538024602_122126791023368419": "2026-11-24T17:08:32+00:00",
   "1218326538024602_122126904321368419": "2026-11-24T20:10:02+00:00",
@@ -1728,7 +1725,6 @@
   "122156502753387594": "2026-12-07T22:33:35+00:00",
   "122156504301387594": "2026-12-07T22:44:24+00:00",
   "122156505531387594": "2026-12-07T22:51:35+00:00",
-  "1235065833020810_122138514069395705": "2026-11-24T11:08:52+00:00",
   "1235065833020810_122138514405395705": "2026-11-24T14:10:27+00:00",
   "1235065833020810_122138514807395705": "2026-11-24T17:08:49+00:00",
   "1235065833020810_122138714277395705": "2026-11-24T20:10:22+00:00",
@@ -1862,7 +1858,6 @@
   "1250958421438233_122133046923429922": "2026-12-07T22:32:40+00:00",
   "1250958421438233_122133047589429922": "2026-12-08T04:11:10+00:00",
   "1250958421438233_122133048735429922": "2026-12-08T00:11:48+00:00",
-  "1299659449898366_122128223157456471": "2026-11-24T11:09:09+00:00",
   "1299659449898366_122128223433456471": "2026-11-24T14:10:44+00:00",
   "1299659449898366_122128223871456471": "2026-11-24T17:09:08+00:00",
   "1299659449898366_122128418625456471": "2026-11-24T20:10:39+00:00",
@@ -2368,7 +2363,6 @@
   "1419259861265391_122117972265514001": "2026-11-27T14:11:43+00:00",
   "1419259861265391_122117973111514001": "2026-11-27T17:11:24+00:00",
   "1419259861265391_122117973477514001": "2026-11-27T20:10:53+00:00",
-  "1493487907172332_122115799059520102": "2026-11-24T11:09:30+00:00",
   "1493487907172332_122115799497520102": "2026-11-24T14:11:03+00:00",
   "1493487907172332_122115799935520102": "2026-11-24T17:09:24+00:00",
   "1493487907172332_122116085331520102": "2026-11-24T20:10:57+00:00",
@@ -2390,203 +2384,6 @@
   "1493487907172332_122116746573520102": "2026-11-27T20:11:04+00:00"
  },
  "slots": {
-  "2026-11-24 18:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116718918633559_2545298109294683",
-       "error": null,
-       "last_attempt": "2026-11-24T02:31:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122116718888633559",
-       "post_id": "1005151039357476_122116718918633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115122696358526_1489342239731728",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122115122666358526",
-       "post_id": "1056540504214867_122115122696358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105693810574430_1133019539537858",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122105693780574430",
-       "post_id": "1148197895034656_122105693810574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151817287389703_1900119811342705",
-       "error": null,
-       "last_attempt": "2026-11-24T02:29:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122151817257389703",
-       "post_id": "1173998629131613_122151817287389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126790483368419_1127793210049557",
-       "error": null,
-       "last_attempt": "2026-11-24T02:29:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122126790453368419",
-       "post_id": "1218326538024602_122126790483368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138514405395705_1022297893493961",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122138514369395705",
-       "post_id": "1235065833020810_122138514405395705",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128223433456471_1143483721711491",
-       "error": null,
-       "last_attempt": "2026-11-24T02:29:55+04:00",
-       "mode": "schedule",
-       "photo_id": "122128223403456471",
-       "post_id": "1299659449898366_122128223433456471",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 0,
-       "status": "no_access"
-      }
-     },
-     "title": "Ton héritage va enfin régler les problèmes de ma famille » : devant le cercueil de mon père, mon mari a dévoilé son vrai visage",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38422,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1419259861265391": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115799497520102_1794507204962992",
-       "error": null,
-       "last_attempt": "2026-11-24T02:31:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122115799461520102",
-       "post_id": "1493487907172332_122115799497520102",
-       "status": "done"
-      }
-     },
-     "title": "A sua herança vai finalmente resolver os problemas da minha família\", sussurrou meu marido diante do caixão do meu pai, mas ele não sabia o que o telefone de flip guardava",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38424,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-24T18:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/912375053_122132490021338804_1848392801494166536_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tYofiXRGZ_AQ7kNvwElmKxs&_nc_oc=Adob1VWHcn10YNOx9AuPewdJ_cI5-xu0wxO_ehUFo1HtWDsWMb1eDN4PA6gmJ8uDyaw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=eEjmdT8xRBa4KV2OolZpwQ&_nc_tpa=Q5bMBQKUfc9qrtOmZeziglaKfpV0I274YCFFYeROXcRB7-lusF3qPn5obqBezCQf5rpmSClAr4nSguT7qw&oh=00_AQQY2zu81X3Q64fYHQe5WKe7nq1IOCSNeW6S3pUPmTKgsg&oe=6B0A7A38",
-    "link": "https://www.facebook.com/share/p/1E73p2D7Kv/",
-    "origin": "manual",
-    "page_id": "61590164133438",
-    "text": "« Ton héritage va ENFIN régler les problèmes de ma famille », m'a soufflé mon mari devant le cercueil de mon père.\n\nJe n'ai pas bougé.\n\nJe ne sais pas expliquer ça : quelque chose, dans ma tête, est devenu très calme.\n\nÀ côté de nous, sa mère tamponnait ses yeux secs avec un mouchoir en dentelle.\n\nBéatrice avait pleuré plus fort que tout le monde à l'église. La même Béatrice qui appelait papa « un vieux mécano accroché à un terrain qu'il ne méritait pas ».\n\n« Ma pauvre Céline est effondrée, évidemment », disait-elle à une amie de la paroisse. « Mais Gérard était quelqu'un de pratique. Il aurait voulu que son argent serve. »\n\nJe savais ce que « servir » voulait dire pour elle.\n\nRembourser le prêt du restaurant du frère de Thibault. Vider ses cartes de crédit. Acheter la grande maison de maître au Vésinet qu'elle avait déjà visitée deux fois.\n\nL'annonce était restée ouverte la veille sur l'ordinateur de mon mari. Avec une véranda « parfaite pour se remettre ».\n\nAu repas, après la cérémonie, Thibault s'est assis tout contre moi.\n\n« Le notaire nous attend demain à dix heures. Évite de faire une scène, s'il te plaît. »\n\n« Mon père est mort il y a quatre jours. »\n\n« Et ma famille est dans les dettes depuis des années. »\n\nIl gardait un sourire poli à cause des gens. Sous la table, sa main serrait mon poignet.\n\n« Tu es ma femme. Ce qui est à toi est à nous. »\n\nBéatrice s'est penchée de l'autre côté, avec son odeur de rose et de poudre.\n\n« Ma chérie, le chagrin empêche de bien décider. Laisse Thibault s'occuper des papiers. »\n\nDepuis trois ans, ils prenaient mon silence pour de la faiblesse.\n\nJe tenais les comptes du garage de papa et je conduisais sa vieille camionnette bleue. Pour eux, je ne comprenais rien à l'argent.\n\nPapa, lui, avait compris bien avant moi.\n\nDeux mois avant d'entrer à l'hôpital, il m'avait fait rassembler tous les relevés du garage. Puis il avait mis son vieux téléphone à clapet dans ma main.\n\n« Si je n'ai pas le temps de finir… »\n\nIl avait toussé.\n\n« Donne-le à Maître Moreau. Pas à ton mari. Pas à sa mère. »\n\nJ'ai plié ma serviette et je me suis levée.\n\n« Je serai là à dix heures. »\n\nThibault a souri. Il croyait que j'avais tout accepté.\n\nLe lendemain, à neuf heures, j'ai glissé le téléphone dans la main de Maître Moreau, dans le couloir de l'étude, sans un mot.\n\nÀ dix heures, Thibault s'était installé dans le fauteuil en cuir, au bout de la grande table. Béatrice serrait son sac sur ses genoux.\n\nMaître Moreau n'a pas ouvert le testament.\n\nIl a posé le vieux téléphone à clapet de papa au milieu de la table.\n\n« C'est quoi, ça ? » a demandé Thibault.\n\n« Votre beau-père m'a demandé de vous le faire écouter avant toute lecture. »\n\nMaître Moreau a appuyé sur lecture.\n\nSix secondes plus tard, Thibault a bondi de son fauteuil en cuir en hurlant : « Éteignez ça ! »...\n\nL’histoire continue ! Rendez-vous dans le premier commentaire pour lire la suite 👇",
-    "wp_media_id": 38421,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261124-1800-fr.jpg"
-   },
-   "source_key": "post:61590164133438_122132547609338804",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-24 21:00": {
    "langs": {
     "AR": {
