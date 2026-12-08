@@ -16017,7 +16017,10 @@
      "generated": true,
      "pages": {},
      "title": "Llevé a mis trillizos de cinco años a la boda de mi exmarido millonario, y cuando su familia los vio, toda la mansión quedó en completo silencio",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39542,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -16070,6 +16073,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/707694952_122344907942010017_804231552354076752_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fF7q4dtN61AQ7kNvwG7eN8B&_nc_oc=AdqCxrgF7tjFEqlsFONnbWH4rjpBBjtKBGNYA_8xv2e9e-AdCjao354K4ymQoZ0nDlU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SgIkQGgA8rXYJkmjeZq3ag&_nc_tpa=Q5bMBQKeu17emq1Yrtu6aE5O55A2yhTel_DsG-h90mJZ4hJP8Ezxqv8YMjG-LxDCrsssjDWpTMmWlXxsPw&oh=00_AQW-GM5PfRfbAH13yZeHNN6JtY39d1e_SY1Pl6hqgF6F3A&oe=6B1E5BEB",
@@ -16081,7 +16085,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1500-pt.jpg"
    },
    "source_key": "post:61550300516548_122344653146010017",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -16655,7 +16659,7 @@
    "origin": "manual",
    "page_id": "61550300516548",
    "slot": "2026-12-09 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122234886008328214": {
    "fingerprint": "53f93cb76184c3c83cc0",
