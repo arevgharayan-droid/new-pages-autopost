@@ -66,6 +66,7 @@
   "d815167676ca5cfb4f98": "2026-12-03T11:33:49+00:00",
   "d8acd20fb588d0dd2220": "2026-12-07T22:05:53+00:00",
   "d9b04e59de334f403b20": "2026-11-26T06:45:33+00:00",
+  "dfe2a92d40f4a40d1adc": "2026-12-08T21:40:08+00:00",
   "e054035913a9449989cb": "2026-11-29T08:12:31+00:00",
   "e17b587e5b04ccc5ceba": "2026-11-26T21:31:41+00:00",
   "ee8ce4712db097379da1": "2026-12-02T08:13:31+00:00",
@@ -20505,9 +20506,90 @@
    }
   },
   "2026-12-09 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Father Left One Final Wish: I Had to Open His Locked Garage in Front of the Whole Family, and My Brother Went Pale",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39560,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/762372915_122355534110010017_2914564742391029789_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=k6_D6CSCUdwQ7kNvwF-8vA-&_nc_oc=AdrM9eS09dQHv2F--t6r2EScf6u5xAZWoGQvKyZV1qi6CraArSM6BswipyO4l-twxYw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=IE4OzzpsdAYKBV4rBHG7dQ&_nc_tpa=Q5bMBQIVCfRshJPadOxOYd4cc9c835ky1wTLM6bKXAQjY7V9J4anirwo1A_9jaYWWjgNgUFaZW-hKjzWvg&oh=00_AQWh7NJcADZBQ7RPgCI9H9SsASEfMPDYs9IHonFxrJAtzQ&oe=6B1E6738",
+    "link": "https://www.facebook.com/share/1CdVCf6UTW/",
+    "origin": "manual",
+    "page_id": "61550300516548",
+    "text": "My father's final wish was for me to open his garage in front of the whole family — what we found inside made my brother turn pale.\nI'm Chloe, 34. My father and I shared a quiet bond built on Sunday coffee and conversations that often required very few words.\nMy older brother, Greg, had always been Dad's golden child. Still, Greg never let Dad's preference come between us. He was a loving, protective brother, and we had always been close.\nOur mother had passed away years earlier.\nLast month, Dad died unexpectedly from a heart attack. Greg and I were devastated and leaned on each other throughout the funeral arrangements.\nFor the last five years of his life, Dad had kept his detached garage locked. He boarded up the windows, carried the only key with him, and refused to tell anyone what was inside.\nNaturally, everyone assumed Greg would inherit both the house and whatever Dad had hidden there.\nBut after the funeral, Dad's lawyer gathered us in his office and read one instruction our father had left behind.\nBefore the will could be opened, I had to unlock the garage in front of the entire family.\nDad had specifically written that Greg and every other close relative had to be present.\nYesterday, nearly twenty family members gathered in the driveway of our childhood home. Greg stood beside me with one arm around my shoulders and his phone raised to record everything.\n\"\"Let's see what Dad left us,\"\" he said with a smile.\nMy hands trembled as the lawyer gave me the key.\nI slid it into the old padlock, turned it, and slowly lifted the garage door.\nThe moment Greg looked inside, his phone slipped from his hand and hit the concrete.\nAll the color drained from his face.\nAround us, our relatives fell silent.\nThen I looked inside.\nMy breath caught, and my knees nearly gave way...\nIn that moment, I finally understood why Dad's final wish had been for me to open it in front of everyone. Continue⬇️",
+    "wp_media_id": 39559,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1800-en.jpg"
+   },
+   "source_key": "post:61550300516548_122344502012010017",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-09 21:00": {
    "langs": {},
@@ -21242,6 +21324,14 @@
    "origin": "manual",
    "page_id": "100092390714530",
    "slot": "2026-11-24 12:00",
+   "status": "used"
+  },
+  "post:61550300516548_122344502012010017": {
+   "fingerprint": "eea342399ce132062b0b",
+   "link": "https://www.facebook.com/share/1CdVCf6UTW/",
+   "origin": "manual",
+   "page_id": "61550300516548",
+   "slot": "2026-12-09 18:00",
    "status": "used"
   },
   "post:61559846438723_122235736226328214": {
