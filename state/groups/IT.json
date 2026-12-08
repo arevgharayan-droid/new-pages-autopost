@@ -20628,7 +20628,10 @@
      "generated": true,
      "pages": {},
      "title": "Ho annullato la carta di credito di lusso della mia ex suocera il giorno del divorzio: la mattina dopo, alle 6:42, qualcuno bussava alla mia porta come se volesse sfondarla",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39545,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -20659,6 +20662,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/727953497_1020190017536929_8875671405730640111_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VD18YYde35AQ7kNvwGaimkx&_nc_oc=AdqIjV4jcUGMqtNxFILV20Pcxh4oAW3RJtYJnm562qD9EBo-2rb6W9Ugt19v1l1W0iM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CLekWnwY1esaG4FzJmTYdQ&_nc_tpa=Q5bMBQLQ9DjX2kV_uwdluZf7wbxHKnL8FJapcYfbepBhayhyJS7WYnnaAirmqWIDTEhT3dbRunQo15D0RQ&oh=00_AQV6WYmKIU3NuEqfhNeHxVDVd-FPzU0JKQCHLMV1EoQ0HA&oe=6B1E5B7E",
@@ -20670,7 +20674,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1500-it.jpg"
    },
    "source_key": "post:100086378217913_971979759024622",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21328,7 +21332,7 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-12-09 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156344100653996": {
    "fingerprint": "e9887e9de5b78394dbc3",
