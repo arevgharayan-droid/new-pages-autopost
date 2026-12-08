@@ -2,11 +2,13 @@
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
+  "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
+  "07c20f18f99842af2005": "2026-12-08T21:42:50+00:00",
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
   "0a3ada6ecea298bbc53b": "2026-12-07T22:16:27+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
@@ -66,6 +68,7 @@
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
+  "5253ab2fcd13c7185223": "2026-12-08T21:42:50+00:00",
   "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
   "54d5423da87d3a479796": "2026-12-03T20:53:40+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
@@ -121,6 +124,7 @@
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
+  "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
@@ -16624,7 +16628,95 @@
    }
   },
   "2026-12-10 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine zehnjährige Enkelin war seit sieben Tagen vermisst, als es nachts um zwei an meiner Tür klopfte – mit unserem geheimen Klopfzeichen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39565,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi nieta de 10 años llevaba una semana desaparecida cuando oí a las 2 de la madrugada nuestro toque secreto en la puerta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39567,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vermiste kleindochter (10) klopte na zeven dagen om 2 uur 's nachts met ons geheime signaal aan: haar haar was afgeknipt en ze smeekte me haar ouders niet te bellen",
+     "warnings": [
+      "длина текста FB 702 слов (исходник 826, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39564,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha neta de 10 anos sumiu por sete dias, até que, às 2 da manhã, ouvi nossa batida secreta na porta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39566,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935413082_122154880149043653_4440120836725119117_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=urrourCWejsQ7kNvwHVF8tv&_nc_oc=AdqUTbiizyXgTH35xt8IJASvfIa7LCFNDNo7ZCZ80kiOR0svsbH0wm_rWwrQp9yBu98&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=huBru46ekiwb7rYTLS_7bg&_nc_tpa=Q5bMBQJuk68W7XFIYGC7PwovP1YQ1lIE3b3KWhjcjMtWpavRM2hzbIF4V9E9JsI-A-9xGNaeXH9ovhtlOw&oh=00_AQXF6hmsfoFYEt2pXiBYgvqYECJo3hIjUeSsEo_w99bu2Q&oe=6B1E48E7",
@@ -16636,7 +16728,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-0000-pt.jpg"
    },
    "source_key": "post:61581309613138_122154880221043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17267,7 +17359,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
