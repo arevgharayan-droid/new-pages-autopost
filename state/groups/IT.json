@@ -28,6 +28,7 @@
   "651cf77e21288ee162d4": "2026-11-25T07:42:15+00:00",
   "6bfceea20d30ab8e970a": "2026-12-03T20:48:39+00:00",
   "6f64fcde53055f61df0a": "2026-12-07T22:24:48+00:00",
+  "707dc70ead23fd5dde20": "2026-12-08T21:32:28+00:00",
   "73076a33b78969917157": "2026-11-25T11:40:45+00:00",
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
@@ -20596,7 +20597,68 @@
    }
   },
   "2026-12-09 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ho annullato la carta di credito di lusso della mia ex suocera il giorno del divorzio: la mattina dopo, alle 6:42, qualcuno bussava alla mia porta come se volesse sfondarla",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-09T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/727953497_1020190017536929_8875671405730640111_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VD18YYde35AQ7kNvwGaimkx&_nc_oc=AdqIjV4jcUGMqtNxFILV20Pcxh4oAW3RJtYJnm562qD9EBo-2rb6W9Ugt19v1l1W0iM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CLekWnwY1esaG4FzJmTYdQ&_nc_tpa=Q5bMBQLQ9DjX2kV_uwdluZf7wbxHKnL8FJapcYfbepBhayhyJS7WYnnaAirmqWIDTEhT3dbRunQo15D0RQ&oh=00_AQV6WYmKIU3NuEqfhNeHxVDVd-FPzU0JKQCHLMV1EoQ0HA&oe=6B1E5B7E",
