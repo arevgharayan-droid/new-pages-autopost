@@ -21694,12 +21694,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135772141478092_2792488767870491",
        "error": null,
        "last_attempt": "2026-12-08T02:31:14+04:00",
        "mode": "schedule",
        "photo_id": "122135772105478092",
        "post_id": "1359229170603183_122135772141478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle est arrivée en bus à son entretien, ses vêtements ont fait rire cinq dirigeants, mais le milliardaire silencieux a changé sa vie",
@@ -21754,7 +21756,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-0000-fr.jpg"
    },
    "source_key": "post:61587321322233_122142442629244044",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
