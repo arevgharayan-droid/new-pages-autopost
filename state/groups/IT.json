@@ -20342,12 +20342,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196087980740204_4697715903819642",
        "error": null,
        "last_attempt": "2026-12-08T02:29:36+04:00",
        "mode": "schedule",
        "photo_id": "122196087950740204",
        "post_id": "522563040946534_122196087980740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il miliardario umiliò la donna delle pulizie che faceva dormire i suoi triplette, ma poche ore dopo scoprì per chi preparava due tazze di caffè da 16 anni",
@@ -20400,7 +20402,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-2100-it.jpg"
    },
    "source_key": "post:61587321322233_122143083363244044",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
