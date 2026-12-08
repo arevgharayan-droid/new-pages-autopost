@@ -21554,12 +21554,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135766693478092_2238433640415379",
        "error": null,
        "last_attempt": "2026-12-08T02:20:30+04:00",
        "mode": "schedule",
        "photo_id": "122135766663478092",
        "post_id": "1359229170603183_122135766693478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma belle-mère a exigé ma carte bancaire devant toute la famille : je lui ai tendu une enveloppe, et son visage a blêmi",
@@ -21616,7 +21618,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-1800-fr.jpg"
    },
    "source_key": "post:100064230806326_1584458010371877",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

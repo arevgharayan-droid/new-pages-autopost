@@ -153,7 +153,6 @@
   "1035164619687310_122142941618737943": "2026-12-08T04:08:13+00:00",
   "1075563472306859_122113122878586586": "2026-11-24T14:09:20+00:00",
   "1075563472306859_122113123124586586": "2026-11-24T17:07:50+00:00",
-  "1075563472306859_122113123424586586": "2026-11-24T11:07:53+00:00",
   "1075563472306859_122113194026586586": "2026-11-24T20:09:22+00:00",
   "1075563472306859_122113227602586586": "2026-11-25T08:08:35+00:00",
   "1075563472306859_122113242122586586": "2026-11-25T11:41:57+00:00",
@@ -230,7 +229,6 @@
   "1075563472306859_122114003528586586": "2026-12-08T04:08:37+00:00",
   "1082025904991944_122118754490628580": "2026-11-24T14:09:30+00:00",
   "1082025904991944_122118754742628580": "2026-11-24T17:08:02+00:00",
-  "1082025904991944_122118755084628580": "2026-11-24T11:08:05+00:00",
   "1082025904991944_122118833648628580": "2026-11-24T20:09:33+00:00",
   "1082025904991944_122118863546628580": "2026-11-25T08:08:45+00:00",
   "1082025904991944_122118874520628580": "2026-11-25T11:42:32+00:00",
@@ -363,7 +361,6 @@
   "1085252044675686_122128159491305013": "2026-12-08T04:09:21+00:00",
   "1096862213506417_122120708828456031": "2026-11-24T14:09:43+00:00",
   "1096862213506417_122120709098456031": "2026-11-24T17:08:19+00:00",
-  "1096862213506417_122120709482456031": "2026-11-24T11:08:23+00:00",
   "1096862213506417_122120755970456031": "2026-11-24T20:09:50+00:00",
   "1096862213506417_122120781458456031": "2026-11-25T08:09:03+00:00",
   "1096862213506417_122120791514456031": "2026-11-25T11:41:23+00:00",
@@ -544,7 +541,6 @@
   "1177245925475914_122136830553375368": "2026-12-08T04:10:29+00:00",
   "1183130064891004_122127401019431627": "2026-11-24T14:10:00+00:00",
   "1183130064891004_122127401685431627": "2026-11-24T17:08:37+00:00",
-  "1183130064891004_122127402093431627": "2026-11-24T11:08:40+00:00",
   "1183130064891004_122127519711431627": "2026-11-24T20:10:09+00:00",
   "1183130064891004_122127581019431627": "2026-11-25T08:09:20+00:00",
   "1183130064891004_122127607707431627": "2026-11-25T11:41:41+00:00",
@@ -620,7 +616,6 @@
   "1183130064891004_122129405151431627": "2026-12-08T04:10:52+00:00",
   "1217618344768420_122154638919389381": "2026-11-24T14:10:17+00:00",
   "1217618344768420_122154639243389381": "2026-11-24T17:08:56+00:00",
-  "1217618344768420_122154639963389381": "2026-11-24T11:08:59+00:00",
   "1217618344768420_122154961773389381": "2026-11-24T20:10:28+00:00",
   "1217618344768420_122155086393389381": "2026-11-25T08:09:38+00:00",
   "1217618344768420_122155221435389381": "2026-11-25T11:42:49+00:00",
@@ -1808,7 +1803,6 @@
   "1257144714139972_122152193127389043": "2026-12-08T04:11:41+00:00",
   "1278654352005636_122124305715490936": "2026-11-24T14:10:33+00:00",
   "1278654352005636_122124306075490936": "2026-11-24T17:09:14+00:00",
-  "1278654352005636_122124306987490936": "2026-11-24T11:09:16+00:00",
   "1278654352005636_122124516549490936": "2026-11-24T20:10:45+00:00",
   "1278654352005636_122124612375490936": "2026-11-25T08:09:54+00:00",
   "1278654352005636_122124644733490936": "2026-11-25T11:41:06+00:00",
@@ -2226,175 +2220,6 @@
   "522563040946534_122196089576740204": "2026-12-08T04:14:09+00:00"
  },
  "slots": {
-  "2026-11-24 18:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141002178737943_1907914740360507",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122141002148737943",
-       "post_id": "1035164619687310_122141002178737943",
-       "status": "done"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113122878586586_1347073587622535",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122113122848586586",
-       "post_id": "1075563472306859_122113122878586586",
-       "status": "done"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118754490628580_1482602670643731",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122118754460628580",
-       "post_id": "1082025904991944_122118754490628580",
-       "status": "done"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120708828456031_1187807940572578",
-       "error": null,
-       "last_attempt": "2026-11-24T02:29:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122120708798456031",
-       "post_id": "1096862213506417_122120708828456031",
-       "status": "done"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127401019431627_1165844375975644",
-       "error": null,
-       "last_attempt": "2026-11-24T02:29:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122127400989431627",
-       "post_id": "1183130064891004_122127401019431627",
-       "status": "done"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122154638919389381_1135301832730436",
-       "error": null,
-       "last_attempt": "2026-11-24T02:30:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122154638889389381",
-       "post_id": "1217618344768420_122154638919389381",
-       "status": "done"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124305715490936_1648965720290666",
-       "error": null,
-       "last_attempt": "2026-11-24T02:29:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122124305685490936",
-       "post_id": "1278654352005636_122124305715490936",
-       "status": "done"
-      },
-      "1325095617363023": {
-       "attempts": 0,
-       "status": "no_access"
-      }
-     },
-     "title": "Ha firmato il divorzio e ha chiuso i bonifici alla suocera: quando il marito è arrivato con l'amante incinta, ad aspettarlo davanti alla villa c'era una sorpresa",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38423,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-24T18:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/915852464_122235473576325870_9034847536427442780_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JXLoVSUMPdUQ7kNvwFha34H&_nc_oc=Adrdho1gypMs8pjNofH7oyes4OefbGPlXEJN9H7B_2JapvjGd2ij7DOk_FfEFkHn-rw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1NRAFG_0jhrfH2HrD4D5ew&_nc_tpa=Q5bMBQLi_4iqu0xoGNDGPozZPJXOYtPT2cZwkInquypAcEMivI98dyq79XIg0BrpBNfnmRn6uz-0vgpjbw&oh=00_AQSUi8b4nsbQGNb4jX-nnpyI5DQjSvB9KHvHIzB9dphBcQ&oe=6B0A9F52",
-    "link": "https://www.facebook.com/share/1CRP6sfKSz/",
-    "origin": "manual",
-    "page_id": "100064230806326",
-    "text": "The day I signed my divorce papers, I immediately stopped the $65,000 monthly payments I'd been sending to my mother-in-law. My husband had coldly announced, “My girlfriend and our baby are taking over this house. You're the one who has to leave.”\n\nI didn't fight him. I quietly packed my belongings and contacted my attorney. But when he arrived a few days later with his pregnant mistress, ready to move into the mansion, the surprise waiting at the entrance wiped the smile right off his face.\n\nPart 1\n\n“My girlfriend is having my child, and I want you out of this house tonight. I'm not raising my baby around a miserable, resentful woman like you.”\n\nMy husband threw a stack of divorce documents across the marble dining table of our luxurious home in Paradise Valley, Scottsdale.\n\nThe satisfied grin on his face made it seem as though he'd just won an enormous fortune.\n\nWhat made the situation almost ridiculous was that I'd personally financed the mansion, the expensive watch around his wrist, and even the designer Italian shoes he was wearing.\n\nMy name is Harper Lawson. I'm thirty-eight years old, and I own a successful technology consulting business that I established entirely on my own.\n\nThroughout our five-year marriage, I'd paid nearly all our household expenses.\n\nMy husband, Trent, worked as an administrative clerk, earning roughly $1,000 a month.\n\nHis smaller salary had never bothered me.\n\nI hadn't married him because of his income.\n\nI'd married him because I believed we loved each other.\n\nAll I ever asked for was honesty, loyalty, and basic respect.\n\nThat evening, I realized he'd failed to give me even those simple things.\n\n“How long have you been cheating on me?” I asked.\n\nTrent shrugged dismissively.\n\n“That's irrelevant now. Brooke is young, loving, and knows how to make a man feel appreciated. Unlike you, who spends every waking moment thinking about business deals.”\n\nHe leaned back against our expensive leather couch and gestured toward the paperwork.\n\n“I want a divorce. And since I'm about to become a father, I'm keeping this house.”\n\nI stared at him, wondering whether I'd heard correctly.\n\n“You expect to stay here?”\n\n“Obviously. I'll also be taking the Mercedes SUV. Brooke needs a safe, comfortable vehicle during her pregnancy.”\n\nThen he raised three fingers, delivering his demands as casually as a businessman negotiating a contract.\n\n“And you'll continue transferring $3,500 every month to my parents. They've come to depend on your support, and it wouldn't be right to suddenly cut them off.”\n\nI could barely believe his audacity.\n\nFor years, I'd sent that money to Gloria and Walt, my in-laws, because Trent insisted they were struggling with medical bills and everyday living costs.\n\nI'd never questioned their requests.\n\nYet here was their son, ordering me to support his parents even after forcing me out of the home my own earnings had purchased.\n\n“And what exactly am I supposed to receive in exchange?” I asked quietly.\n\nTrent laughed.\n\n“A fresh start. Honestly, at your age, you should be thankful I stayed married to you for five years.”\n\nHis words wounded me more deeply than the revelation of his affair.\n\nI remembered countless nights spent working until three in the morning.\n\nThe vacations I'd canceled to secure important contracts.\n\nThe occasions when I'd defended him after friends questioned why he contributed so little financially.\n\nI'd always believed supporting the person you loved was part of marriage.\n\nBut somewhere along the way, I'd allowed generosity to become an expectation.\n\nAnd now the people I'd supported believed they were entitled to everything I'd built.\n\nI picked up the papers.\n\nThere was a divorce petition and a proposed financial settlement that would leave Trent with nearly all our valuable assets.\n\n“I agree that we should divorce,” I said calmly.\n\nI signed only the document acknowledging my willingness to separate.\n\nI deliberately left the property settlement unsigned.\n\nTrent was so confident in his supposed victory that he didn't notice.\n\n“I knew you'd finally see reason,” he replied smugly. “Now go upstairs and get your stuff.”\n\nWithout another word, I walked into our bedroom.\n\nI packed my laptop, essential paperwork, and enough clothes to last several days.\n\nI didn't destroy anything.\n\nI didn't raise my voice.\n\nAnd I certainly wasn't going to let him enjoy watching me break down.\n\nBy the time I returned downstairs, Trent was already on the phone with his mistress.\n\n“Sweetheart, everything's settled,” he announced excitedly. “The mansion is ours.”\n\nI continued toward the entrance.\n\nThen I overheard one final remark.\n\n“My mother says she's thrilled to finally have a daughter-in-law who can give her grandchildren.”\n\nFor a moment, I stopped walking.\n\nI'd treated Gloria like my own mother for five years.\n\nI'd paid for her medication, supported her household, and helped whenever she claimed to be struggling.\n\nApparently, none of that mattered anymore.\n\nI opened the door and left without looking back.\n\nLater that evening, while sitting alone in a hotel room, I received a text message from Gloria.\n\nHarper, even though you're getting divorced, make sure Monday's payment arrives as usual. Brooke will need our assistance getting settled into her new home.\n\nI read the message twice.\n\nThen I slowly placed my phone on the table.\n\nThey genuinely expected me to continue financing their lives while celebrating my replacement.\n\nBut there was something Trent, Brooke, and his parents had completely overlooked.\n\nThe beautiful Paradise Valley mansion wasn't registered in my husband's name.\n\nNeither was the Mercedes.\n\nBoth assets legally belonged to my company.\n\nAnd Trent had absolutely no ownership interest in that business.\n\nI opened my laptop and began reviewing the financial records connected to the monthly transfers I'd made to his parents.\n\nFor years, I'd trusted their explanations without asking questions.\n\nNow, for the first time, I examined where those payments had actually gone.\n\nAnd what I discovered made my husband's affair look like only a small part of a much larger deception.\n\nBecause the money I'd believed was paying for medical treatments and household necessities had apparently been supporting someone else.\n\nSomeone whose name I recognized immediately.\n\nBrooke.\n\nI stared at the transactions, feeling my shock slowly turn into determination.\n\nTrent thought he'd successfully discarded me while keeping the luxurious lifestyle I'd provided.\n\nHis parents assumed their monthly payments would continue indefinitely.\n\nAnd Brooke believed she was about to move into a multimillion-dollar mansion with a wealthy businessman.\n\nNone of them knew that I'd already contacted my lawyer.\n\nAnd none of them understood what was waiting for them when they returned to the house.\n\nAre you curious to know what happened when Trent brought his mistress to the mansion? Read the full story in the first comment. 😉👇",
-    "wp_media_id": 38420,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261124-1800-it.jpg"
-   },
-   "source_key": "post:100064230806326_1566120312205647",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-24 21:00": {
    "langs": {
     "AR": {
