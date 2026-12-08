@@ -21628,12 +21628,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135767839478092_1677222810805327",
        "error": null,
        "last_attempt": "2026-12-08T02:26:54+04:00",
        "mode": "schedule",
        "photo_id": "122135767809478092",
        "post_id": "1359229170603183_122135767839478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Au gala de charité, ma fiancée a exigé qu’on chasse un enfant de trois ans, jusqu’à ce qu’il me regarde dans les yeux",
@@ -21688,7 +21690,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-2100-fr.jpg"
    },
    "source_key": "post:61587321322233_122142971691244044",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
