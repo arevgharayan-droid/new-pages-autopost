@@ -37,7 +37,6 @@
   "5231dd89a275d9af343f": "2026-11-25T18:49:22+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
   "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
-  "57d223b1c83684235f0d": "2026-11-24T19:15:45+00:00",
   "63e63042766e6ddf2fc7": "2026-12-05T13:25:25+00:00",
   "64ce63ae4105f92fbc7e": "2026-12-07T22:25:30+00:00",
   "6985c000e4fab6cc95f7": "2026-12-05T16:23:40+00:00",
@@ -61,7 +60,6 @@
   "a811d961bc5a33bda5f4": "2026-11-26T06:39:33+00:00",
   "aa238e002bc36e03900f": "2026-12-01T07:19:20+00:00",
   "ac4381b0c916804e684c": "2026-12-05T13:05:54+00:00",
-  "aeb719ad1a91a2304dcb": "2026-11-24T19:15:45+00:00",
   "b340413f55143c639785": "2026-11-26T06:39:33+00:00",
   "b7ff965b2dba7092c0f2": "2026-11-26T06:48:29+00:00",
   "b98345a8b2e40031915d": "2026-12-05T13:31:41+00:00",
@@ -505,7 +503,6 @@
   "1173998629131613_122156174565389703": "2026-12-08T20:09:38+00:00",
   "1173998629131613_122156175921389703": "2026-12-08T04:10:01+00:00",
   "1173998629131613_122156177547389703": "2026-12-08T00:10:40+00:00",
-  "1218326538024602_122126791023368419": "2026-11-24T17:08:32+00:00",
   "1218326538024602_122126904321368419": "2026-11-24T20:10:02+00:00",
   "1218326538024602_122126966643368419": "2026-11-25T08:08:58+00:00",
   "1218326538024602_122126984457368419": "2026-11-25T11:41:12+00:00",
@@ -580,7 +577,6 @@
   "1218326538024602_122128597455368419": "2026-12-08T20:10:01+00:00",
   "1218326538024602_122128598163368419": "2026-12-08T04:10:23+00:00",
   "1218326538024602_122128600281368419": "2026-12-08T00:11:02+00:00",
-  "122105722406574430": "2026-11-24T19:16:15+00:00",
   "122105733914574430": "2026-11-25T08:09:50+00:00",
   "122105739170574430": "2026-11-25T11:42:21+00:00",
   "122105740598574430": "2026-11-25T12:46:42+00:00",
@@ -654,7 +650,6 @@
   "122106127184574430": "2026-12-07T22:31:39+00:00",
   "122106127526574430": "2026-12-07T22:40:43+00:00",
   "122106127982574430": "2026-12-07T22:50:32+00:00",
-  "122115171362358526": "2026-11-24T19:16:09+00:00",
   "122115199238358526": "2026-11-25T08:09:32+00:00",
   "122115206198358526": "2026-11-25T11:42:04+00:00",
   "122115208934358526": "2026-11-25T12:46:37+00:00",
@@ -728,7 +723,6 @@
   "122116012646358526": "2026-12-07T22:31:27+00:00",
   "122116012940358526": "2026-12-07T22:40:21+00:00",
   "122116013414358526": "2026-12-07T22:50:27+00:00",
-  "122116085301520102": "2026-11-24T19:16:44+00:00",
   "122116285371520102": "2026-11-25T08:10:37+00:00",
   "122116323615520102": "2026-11-25T11:43:44+00:00",
   "122116337043520102": "2026-11-25T12:47:10+00:00",
@@ -745,7 +739,6 @@
   "122116745481520102": "2026-11-26T21:40:50+00:00",
   "122116746195520102": "2026-11-26T21:43:59+00:00",
   "122116746543520102": "2026-11-26T21:45:55+00:00",
-  "122116768472633559": "2026-11-24T19:16:32+00:00",
   "122116794416633559": "2026-11-25T08:10:25+00:00",
   "122116804130633559": "2026-11-25T11:42:55+00:00",
   "122116807430633559": "2026-11-25T12:46:53+00:00",
@@ -910,7 +903,6 @@
   "122126853921508316": "2026-12-01T07:31:14+00:00",
   "122126855133508316": "2026-12-01T07:36:44+00:00",
   "122126856327508316": "2026-12-01T07:40:09+00:00",
-  "122126904291368419": "2026-11-24T19:15:57+00:00",
   "122126966619368419": "2026-11-25T08:08:58+00:00",
   "122126984433368419": "2026-11-25T11:41:12+00:00",
   "122126990973368419": "2026-11-25T12:46:21+00:00",
@@ -1022,7 +1014,6 @@
   "122128331181368419": "2026-12-05T16:28:06+00:00",
   "122128334385368419": "2026-12-05T17:15:13+00:00",
   "122128347933368419": "2026-12-05T20:15:25+00:00",
-  "122128418595456471": "2026-11-24T19:16:04+00:00",
   "122128468149368419": "2026-12-06T21:43:23+00:00",
   "122128468887368419": "2026-12-06T21:49:55+00:00",
   "122128469391368419": "2026-12-06T21:56:05+00:00",
@@ -1415,7 +1406,6 @@
   "122138548407427489": "2026-12-01T07:29:43+00:00",
   "122138549103427489": "2026-12-01T07:35:44+00:00",
   "122138549745427489": "2026-12-01T07:39:46+00:00",
-  "122138714247395705": "2026-11-24T19:16:20+00:00",
   "122138816817395705": "2026-11-25T08:10:07+00:00",
   "122138865873395705": "2026-11-25T11:42:38+00:00",
   "122138878629395705": "2026-11-25T12:46:47+00:00",
@@ -1577,7 +1567,6 @@
   "122151885249386335": "2026-12-03T21:04:11+00:00",
   "122151885909386335": "2026-12-03T21:07:37+00:00",
   "122151900081386335": "2026-12-03T23:12:49+00:00",
-  "122152127763389703": "2026-11-24T19:15:52+00:00",
   "122152188915386335": "2026-12-05T13:09:24+00:00",
   "122152192089386335": "2026-12-05T13:22:26+00:00",
   "122152194021386335": "2026-12-05T13:28:48+00:00",
@@ -1716,7 +1705,6 @@
   "122156502753387594": "2026-12-07T22:33:35+00:00",
   "122156504301387594": "2026-12-07T22:44:24+00:00",
   "122156505531387594": "2026-12-07T22:51:35+00:00",
-  "1235065833020810_122138514807395705": "2026-11-24T17:08:49+00:00",
   "1235065833020810_122138714277395705": "2026-11-24T20:10:22+00:00",
   "1235065833020810_122138816841395705": "2026-11-25T08:10:07+00:00",
   "1235065833020810_122138865903395705": "2026-11-25T11:42:38+00:00",
@@ -1848,7 +1836,6 @@
   "1250958421438233_122133046923429922": "2026-12-08T20:10:45+00:00",
   "1250958421438233_122133047589429922": "2026-12-08T04:11:10+00:00",
   "1250958421438233_122133048735429922": "2026-12-08T00:11:48+00:00",
-  "1299659449898366_122128223871456471": "2026-11-24T17:09:08+00:00",
   "1299659449898366_122128418625456471": "2026-11-24T20:10:39+00:00",
   "1299659449898366_122128556001456471": "2026-11-25T08:09:14+00:00",
   "1299659449898366_122128598799456471": "2026-11-25T11:41:28+00:00",
@@ -2352,7 +2339,6 @@
   "1419259861265391_122117972265514001": "2026-11-27T14:11:43+00:00",
   "1419259861265391_122117973111514001": "2026-11-27T17:11:24+00:00",
   "1419259861265391_122117973477514001": "2026-11-27T20:10:53+00:00",
-  "1493487907172332_122115799935520102": "2026-11-24T17:09:24+00:00",
   "1493487907172332_122116085331520102": "2026-11-24T20:10:57+00:00",
   "1493487907172332_122116285395520102": "2026-11-25T08:10:37+00:00",
   "1493487907172332_122116323639520102": "2026-11-25T11:43:44+00:00",
@@ -2372,203 +2358,6 @@
   "1493487907172332_122116746573520102": "2026-11-27T20:11:04+00:00"
  },
  "slots": {
-  "2026-11-25 00:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116768502633559_1451234163203619",
-       "error": null,
-       "last_attempt": "2026-11-24T23:16:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122116768472633559",
-       "post_id": "1005151039357476_122116768502633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115171392358526_981322167993039",
-       "error": null,
-       "last_attempt": "2026-11-24T23:16:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122115171362358526",
-       "post_id": "1056540504214867_122115171392358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105722436574430_30418886641034851",
-       "error": null,
-       "last_attempt": "2026-11-24T23:16:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122105722406574430",
-       "post_id": "1148197895034656_122105722436574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152127793389703_1497642148898842",
-       "error": null,
-       "last_attempt": "2026-11-24T23:15:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122152127763389703",
-       "post_id": "1173998629131613_122152127793389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126904321368419_2151555715568210",
-       "error": null,
-       "last_attempt": "2026-11-24T23:15:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122126904291368419",
-       "post_id": "1218326538024602_122126904321368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138714277395705_1097546926640364",
-       "error": null,
-       "last_attempt": "2026-11-24T23:16:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122138714247395705",
-       "post_id": "1235065833020810_122138714277395705",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128418625456471_1687186756432729",
-       "error": null,
-       "last_attempt": "2026-11-24T23:16:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122128418595456471",
-       "post_id": "1299659449898366_122128418625456471",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 0,
-       "status": "no_access"
-      }
-     },
-     "title": "Elle est entrée au bal en ailes de fée, tout le monde a ri, mais sept mots de sa fille de six ans ont fait s'agenouiller le milliardaire",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38457,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1419259861265391": {
-       "attempts": 0,
-       "status": "no_access"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116085331520102_1642286973581835",
-       "error": null,
-       "last_attempt": "2026-11-24T23:16:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122116085301520102",
-       "post_id": "1493487907172332_122116085331520102",
-       "status": "done"
-      }
-     },
-     "title": "Ela entrou no baile com asas de fada e todos riram, mas sete palavras da menina de 6 anos fizeram o bilionário cair de joelhos",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38458,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-25T00:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/928079908_122141002562737943_6108526988530490167_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ujIns4CvLdQQ7kNvwEQPBFa&_nc_oc=Adp2NC3Q4AIWesLNxxrbOfqtlpsmLpTDAe5-3rwz4ljnqlx5Tb9MbYZ_KkA8IsrtZQU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJfPMC4EAAAA&_nc_gid=Np1-_M0g_thoFikBqHnAKQ&_nc_tpa=Q5bMBQLeW-lIGGVPg_5ThnVKsNOtDtdYUHce6AYdS2M0Zhb98CP6GlmP22nyjwuPZ6OTGf4s-81GQW9DKQ&oh=00_AQRQ3dsfR4QJn23X_jKkheX7kJBOUzqpZ1VuGxRyQrSgmw&oe=6B0BC03C",
-    "link": "https://www.facebook.com/share/p/1Lc4jwJoFX/",
-    "origin": "manual",
-    "page_id": "1035164619687310",
-    "text": "IL GIORNO IN CUI MIA FIGLIA DI SEI ANNI È ENTRATA AL BALLO CON LE ALI DA FATA, TUTTI HANNO RISO. MA QUANDO HA PRONUNCIATO SETTE PAROLE DAVANTI A 300 INVITATI, IL MILIARDARIO CHE ORGANIZZAVA LA SERATA SI È INGINOCCHIATO… ED È SCOPPIATO IN LACRIME. 🦋✨\n\nQuando sono entrata nella sala da ballo con mia figlia Emma, di sei anni, le conversazioni si sono interrotte.\n\nIndossavamo abiti identici, rosa e turchese, con enormi ali scintillanti sulla schiena.\n\nIntorno a noi, trecento invitati in smoking e abiti firmati ci fissavano.\n\nPoi sono cominciate le risate.\n\n«Scherzano?» ha sussurrato una donna coperta di diamanti.\n\n«Sembrano due personaggi di un cartone animato!» ha sghignazzato un uomo.\n\nHo stretto la mano di mia figlia.\n\n«Emma, tesoro, se vuoi possiamo andare via.»\n\nMa lei ha scosso la testa.\n\n«No, mamma. Papà mi ha promesso che mi avrebbe riconosciuta.»\n\nIl cuore mi si è spezzato.\n\nPerché il padre di Emma, Gabriel Moreau, era l'uomo più ricco della città.\n\nE non sapeva assolutamente di avere una figlia.\n\nSette anni prima, Gabriel e io eravamo innamorati. Ma la sua potente famiglia ci aveva separati a colpi di bugie, minacce e una lettera falsificata.\n\nQuando aveva scoperto il mio presunto tradimento, Gabriel era scomparso dalla mia vita.\n\nPoche settimane dopo, avevo scoperto di essere incinta.\n\nPer sei anni avevo cresciuto Emma da sola, raccontandole che il suo papà era un uomo meraviglioso che aveva soltanto smarrito la strada.\n\nPoi, un mese prima, Emma aveva trovato una vecchia fotografia di Gabriel.\n\n«Mamma, è lui?»\n\nAvevo annuito.\n\nLei aveva posato il suo ditino sul suo volto.\n\n«Allora lo ritroverò.»\n\nQuando aveva saputo che Gabriel organizzava un grande ballo di beneficenza, aveva messo da parte la sua paghetta per comprare due paia di ali.\n\n«Le fate ritrovano sempre le persone che amano», mi aveva spiegato.\n\nEd eccoci lì.\n\nAll'improvviso le luci si sono abbassate.\n\nGabriel Moreau è apparso in cima alla grande scalinata.\n\nA quarantadue anni era ancora più imponente di come lo ricordavo.\n\nMa quando mi ha vista, si è bloccato.\n\n«Claire?»\n\nUn silenzio assoluto è calato sulla sala.\n\nEmma ha lasciato la mia mano.\n\nSi è avvicinata a lui, con le piccole ali rosa che tremavano appena.\n\nPoi ha pronunciato sette parole che hanno sconvolto l'intera sala:\n\n«Papà, perché non mi hai mai cercata?»\n\nIl volto di Gabriel è diventato cadaverico.\n\nHa guardato Emma, poi me.\n\n«Papà?» ha ripetuto con la voce strozzata.\n\nEmma ha tirato fuori dalla sua borsetta una fotografia ingiallita.\n\n«La mamma dice che mi amavi ancora prima di conoscermi.»\n\nGabriel ha preso la foto.\n\nEra un'immagine di noi due, scattata sette anni prima, la sera in cui mi aveva chiesto di sposarlo.\n\nLe sue mani tremavano.\n\nPoi sua madre si è precipitata verso di noi.\n\n«Gabriel! Questa donna sta cercando di manipolarti! Falle uscire immediatamente!»\n\nMa Gabriel non la stava più guardando.\n\nFissava una piccola busta che Emma gli aveva appena porto.\n\nDentro c'era una lettera.\n\nUna lettera che avevo scritto sette anni prima, quando avevo scoperto di essere incinta.\n\nUna lettera che non gli era mai arrivata.\n\nGabriel ha riconosciuto la mia scrittura.\n\nHa letto le prime righe.\n\nPoi ha alzato lo sguardo verso sua madre.\n\n«Mi avevi detto che se n'era andata con un altro uomo.»\n\nSua madre ha fatto un passo indietro.\n\n«Gabriel, posso spiegare…»\n\nMa lui aveva già capito.\n\nE quando Emma ha mormorato: «Papà, le mie ali sono abbastanza grandi per tutti e tre», Gabriel è crollato in ginocchio davanti a lei.\n\nPer la prima volta in vita sua, il miliardario che nessuno aveva mai visto piangere è scoppiato in singhiozzi.\n\nHa aperto le braccia.\n\nEmma vi si è lanciata dentro.\n\nE io, in piedi in mezzo a quella sala piena di persone che si erano prese gioco di noi, pensavo che finalmente fosse tutto finito.\n\nMa Gabriel ha tirato fuori all'improvviso il telefono e ha chiamato il suo avvocato.\n\n«Ritrovate tutti i documenti riguardanti la scomparsa di Claire. E soprattutto… verificate che cosa ha fatto mia madre sette anni fa.»\n\nPoi si è voltato verso di me.\n\n«Claire, c'è una cosa che non sai. Ti ho cercata per anni. E mi hanno mostrato un certificato di morte intestato a te.»\n\nHo sentito le gambe cedere.\n\nQualcuno non si era limitato a separarci. Qualcuno aveva fatto credere a Gabriel che fossi morta.\n\nE quella persona era lì, a pochi metri da noi, con il viso bianco quanto il suo abito da sera…\n\nContinua a leggere nel primo commento.",
-    "wp_media_id": 38455,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261125-0000-fr.jpg"
-   },
-   "source_key": "post:1035164619687310_122141002586737943",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-25 12:00": {
    "langs": {
     "AR": {

@@ -2205,7 +2205,7 @@
   "522563040946534_122196087350740204": "2026-12-08T11:13:41+00:00",
   "522563040946534_122196087650740204": "2026-12-08T14:14:20+00:00",
   "522563040946534_122196087980740204": "2026-12-08T17:14:14+00:00",
-  "522563040946534_122196088250740204": "2026-12-07T22:33:19+00:00",
+  "522563040946534_122196088250740204": "2026-12-08T20:14:09+00:00",
   "522563040946534_122196089084740204": "2026-12-08T00:14:49+00:00",
   "522563040946534_122196089576740204": "2026-12-08T04:14:09+00:00"
  },
@@ -20429,21 +20429,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122125569393497242_1673597277550123",
        "error": null,
        "last_attempt": "2026-12-08T02:31:53+04:00",
        "mode": "schedule",
        "photo_id": "122125569279497242",
        "post_id": "1429453570242845_122125569393497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196088250740204_2343499283168636",
        "error": null,
        "last_attempt": "2026-12-08T02:33:16+04:00",
        "mode": "schedule",
        "photo_id": "122196088220740204",
        "post_id": "522563040946534_122196088250740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Un giovane Marine ha deriso la mia uniforme in aeroporto, ma non si era accorto del generale a quattro stelle alle sue spalle",
@@ -20496,7 +20500,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-0000-it.jpg"
    },
    "source_key": "post:61587321322233_122142459567244044",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
