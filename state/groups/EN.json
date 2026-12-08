@@ -23,6 +23,7 @@
   "48e562f12076db493e89": "2026-11-29T08:32:31+00:00",
   "4922dd0339f1c3739c2d": "2026-11-25T15:12:24+00:00",
   "4af6e7c937e4bcb220cf": "2026-12-05T13:40:44+00:00",
+  "4b18763f2afb02ec8401": "2026-12-08T21:36:47+00:00",
   "4e17b03549595c4a3777": "2026-12-02T14:53:18+00:00",
   "4f6ad2df5f4f443133ed": "2026-12-07T22:38:16+00:00",
   "520c66496f23ab33228a": "2026-12-03T08:00:08+00:00",
@@ -20241,7 +20242,72 @@
    }
   },
   "2026-12-09 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Was a Single 29-Year-Old Fighting to Keep Five Siblings Together, Then the Judge Asked Him One Question",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39549,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/787218604_1076969005192363_2461537889352229052_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=u8mxXb0nwOEQ7kNvwEE5b7e&_nc_oc=Adr1AOxlM5PCffZj0K_4P9JWb4ypzjTz3HTXLpI7j2KdolGKsZSmtLGwTwTV4nfLW_4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RGS6bmIKPYePUcYrBdjHjQ&_nc_tpa=Q5bMBQJOllRrV3BIv6YyZRkcc6ju6vRQAceHijz9710iGOBhKAaQlwN8O08JiE3C0GpYnkuYvYtLTPteBQ&oh=00_AQXDgpAAYSXpO0kixtQu3vCjG3X5S--UF0GUfKtzP2BGTA&oe=6B1E5711",
@@ -20253,7 +20319,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1500-en.jpg"
    },
    "source_key": "post:100086378217913_962038976685367",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20975,7 +21041,7 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-12-09 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156949877260085": {
    "fingerprint": "eebe189c5b20c13e5827",
