@@ -2361,7 +2361,7 @@
   "1359229170603183_122135767839478092": "2026-12-07T22:26:57+00:00",
   "1359229170603183_122135772141478092": "2026-12-07T22:31:16+00:00",
   "1359229170603183_122135773389478092": "2026-12-07T22:39:59+00:00",
-  "1359229170603183_122135774547478092": "2026-12-07T22:50:22+00:00",
+  "1359229170603183_122135774547478092": "2026-12-08T00:14:42+00:00",
   "1419259861265391_122117600403514001": "2026-11-25T11:43:27+00:00",
   "1419259861265391_122117618049514001": "2026-11-25T14:11:12+00:00",
   "1419259861265391_122117643705514001": "2026-11-25T15:41:28+00:00",
@@ -20846,21 +20846,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140545573427489_1706749507714575",
        "error": null,
        "last_attempt": "2026-12-08T02:50:54+04:00",
        "mode": "schedule",
        "photo_id": "122140545543427489",
        "post_id": "1349968994863034_122140545573427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122135774547478092_893878493808372",
        "error": null,
        "last_attempt": "2026-12-08T02:50:19+04:00",
        "mode": "schedule",
        "photo_id": "122135774517478092",
        "post_id": "1359229170603183_122135774547478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mon père a menacé de faire fermer mon cabinet d'avocate devant mes clients, mais quand le propriétaire de l'immeuble a décroché, il a dit : « J'attendais cet appel",
@@ -20917,7 +20921,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0400-fr.jpg"
    },
    "source_key": "post:100045261260562_1740511510800874",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
