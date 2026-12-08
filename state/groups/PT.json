@@ -16357,7 +16357,23 @@
   "2026-12-09 21:00": {
    "langs": {},
    "slot_iso": "2026-12-09T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/934689073_122158712127170576_6835829891066417665_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LyhVjljCn4cQ7kNvwG2RmmF&_nc_oc=AdrkFm-ig9ultV_GVsjw-iVEDf7N-ayYnSasMWDLd4C4g7J-NX5zVccsCMh8E_bqJ2o&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zEnty37tqPS3T8TdIG3Ihg&_nc_tpa=Q5bMBQKFDIb2t9eMyimTODW7QR1NXQnBDPPE432SrNK-6bcKGC5htdbCyIIw9WE7aq_q72Vgz4okk3AEDw&oh=00_AQXG39dXN49q1xMd3PFVjzfyfAVtM84U46VgDRvY_Y4Vxg&oe=6B1E449E",
+    "link": "https://www.facebook.com/share/1CwJS6Ayf5/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "My 9-year-old daughter called from home and whispered: \"Dad, I can't hold the baby anymore.\" I raced back and found her exhausted on the kitchen floor with my 8-month-old son strapped to her chest—but the second phone hidden in a bedroom drawer revealed why she had really been left there.\nI was standing beside a fenced dog-training field outside Edmond, Oklahoma, when my phone rang. A young German Shepherd was clearing a ramp across the field, dirt kicking from its paws under the late-afternoon sun.\nAfter nearly 15 years training dogs, I was used to noise, pressure, and making fast decisions.\nThen I heard Tessa's voice.\n\"Dad?\"\nI turned away from the field immediately. Something about that one word was wrong.\n\"Tessa? What's going on?\"\nFor a few seconds, all I heard was her uneven breathing. Then a weak baby cry came through behind her.\nMiles.\nMy 8-month-old son.\n\"Tessa, talk to me. Where are you?\"\n\"Kitchen.\"\nHer voice cracked.\n\"I can't hold him anymore.\"\n\"You're doing okay. Sit on the floor if you're not already there. Don't try to carry him anywhere. I'm coming home.\"\nShe went quiet again.\nThen she whispered, \"She told me she'd only be gone for 17 minutes.\"\nI stopped walking.\nTheir mother was supposed to be home with them.\n\"When did she leave?\"\nTessa hesitated long enough for my stomach to tighten.\n\"Before lunch.\"\nI don't remember much about the drive back except gripping the wheel and keeping Tessa on speaker whenever the signal held. I told her to stay seated, keep Miles supported, and tell me if either of them felt worse.\nWhen I reached the house, I pushed through the door calling their names.\nTessa was exactly where she'd said she was.\nShe sat against the kitchen cabinets with her legs stretched awkwardly in front of her. Miles was secured to her chest in the baby carrier, squirming and crying, while Tessa's hands trembled from exhaustion.\nShe looked up at me and tried to apologize.\nThat hurt worse than anything.\n\"You don't apologize,\" I said as I knelt beside her. \"You called me. You did exactly what you were supposed to do.\"\nI unfastened Miles, lifted him against my shoulder, and helped Tessa sit more comfortably. She drank some water while I checked that both kids were alert and settling down.\nOnly then did I ask the question I had been holding back.\n\"Why didn't you call me sooner?\"\nTessa stared at the floor.\n\"Mom said not to. She said you'd get mad because she just needed to do something really quick.\"\n\"Did she say where she was going?\"\nTessa shook her head.\nThen she looked toward the hallway.\n\"But there's another phone.\"\nI thought I'd misunderstood her.\n\"Another phone?\"\nShe nodded. \"It keeps buzzing sometimes when you're not home. She told me I'm never supposed to touch it.\"\nTessa led me toward the bedroom while I carried Miles. She stopped beside the dresser and pointed at the top drawer.\nI opened it.\nUnder a folded T-shirt was a phone I had never seen before.\nThe screen lit up before I even touched it.\nA message preview appeared from a contact saved only as R.\n\"You said Grant wouldn't find out. Leave the kids with Tessa and come now.\"\nBelow it was an earlier notification stamped 1:17 p.m.\nWhatever had happened that afternoon hadn't been an emergency. It hadn't been an unexpected delay.\nSomeone had expected her to leave our 9-year-old daughter alone with an 8-month-old baby—and had expected me never to know.\nTessa reached into the drawer, picked up the buzzing phone with both hands, and placed it in mine.\n──────────────────────\nType PHONE and I'll continue.\n(I know you're curious about the next part, so please be patient and read on in the comments below.)",
+    "wp_media_id": 39553,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-2100-pt.jpg"
+   },
+   "source_key": "post:61585117295331_122158712151170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 00:00": {
    "langs": {},
@@ -17028,6 +17044,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-08 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122158712151170576": {
+   "fingerprint": "8c303d97584836e7239b",
+   "link": "https://www.facebook.com/share/1CwJS6Ayf5/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-09 21:00",
+   "status": "reserved"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
