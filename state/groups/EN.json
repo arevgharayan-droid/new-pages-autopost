@@ -19977,7 +19977,23 @@
   "2026-12-09 12:00": {
    "langs": {},
    "slot_iso": "2026-12-09T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/720739227_1006843375538260_2469369883792232491_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=A_LBHdmM2eMQ7kNvwGDjVUQ&_nc_oc=Adrn5jZWcmNd03_bPmtr4R2o91d1GNGum1NGA7ZelybF8c6dahUs80RkFDu2UurixmU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z-CPNJVUY0jteFUiqrfugw&_nc_tpa=Q5bMBQKPpYDpY_VdXxzATiMH4ksx10WZREi1O9y67mQ5W5J9rN6PYRJKz3pR8UUY2nde5b09F_hSUmZHnA&oh=00_AQXg-uWXstYdwqf7HLwsPVlMzII_L5OQemuhDpbDdzdiFg&oe=6B1E5A2B",
+    "link": "https://www.facebook.com/share/1EMxYqZwJx/",
+    "origin": "manual",
+    "page_id": "100086378217913",
+    "text": "MY HUSBAND DISAPPEARED WITH OUR TWIN BOYS DURING A FISHING TRIP — 7 YEARS LATER, MY DAUGHTER SAID, \"MOM, DAD SENT ME A VIDEO THE NIGHT BEFORE THEY LEFT AND ASKED ME NOT TO SHOW IT TO YOU. I'M SORRY. YOU NEED TO TAKE A LOOK.\"......😳😳😳.....\n\nMy husband, Ryan, cherished our children more than anything else..\n\nEvery summer, he took our twin boys, then 9 years old, Jack and Caleb, fishing at Lake Monroe. It was their beloved tradition.\n\nAt that time, our daughter Lily was just 6, and every summer she pleaded to join them. But Ryan always said she was too young, then promised, \"Next year, you're coming too.\"\n\nHowever, that following year never arrived.\n\nSeven years ago, Ryan and the boys ventured out on the boat early in the morning and vanished.😳\n...\nThe boat was discovered drifting near the north shore with their jackets still inside. The authorities suggested a sudden wave must have capsized them.\n\nTheir bodies were never recovered. Everyone told me the lake had claimed them.\n\nEven Ryan's best friend, Paul, who had assisted in the search, kept saying, \"You need to accept it, Anna. They drowned.\"\n\nYet, there was one thing I could never comprehend.\n\nThat morning, Ryan had called me before setting out, sounding as calm as ever, assuring me he would bring the boys back before dinner. He even joked that Jack would probably only catch weeds again.\n\nIt didn’t seem like the behavior of a man who would take risks on the water.\n\nAnd it certainly didn’t ring true for a man who knew something awful was on the horizon.\n\nLast weekend, while Lily was sorting through old boxes in her closet, she stumbled upon her first little phone — the one we had given her just to play games and contact us in emergencies.\n\nI hadn’t seen it in ages.\n\nThat night, she walked into my bedroom cradling it with both hands.\n\nHer expression was ashen.\n\n\"Mom,\" she whispered, \"I need to show you something.\"\n\nI sat up instantly.\n\n\"What is it?\"\n\nTears welled in her eyes.\n\n\"Dad sent me a video the night before he and the boys went fishing. I was six, Mom. I didn't understand it. He told me not to show it to you until ten years had passed.\"\n\nMy throat felt parched.\n\n\"Lily... what video?\"\n\nShe lowered her gaze to the screen.\n\n\"I'm sorry. I forgot it was even there. I found the phone while cleaning my closet. But I watched it tonight. You need to take a look.\"\n\nThen she passed it to me.\n\nThe video began playing on the screen, and a chill ran through my entire body. ⬇️..🙏...🙏",
+    "wp_media_id": 39538,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1200-en.jpg"
+   },
+   "source_key": "post:100086378217913_1006843655538232",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-09 15:00": {
    "langs": {},
@@ -20683,6 +20699,14 @@
    "page_id": "100078010841607",
    "slot": "2026-11-25 12:00",
    "status": "used"
+  },
+  "post:100086378217913_1006843655538232": {
+   "fingerprint": "6cb676a51d56d047bea1",
+   "link": "https://www.facebook.com/share/1EMxYqZwJx/",
+   "origin": "manual",
+   "page_id": "100086378217913",
+   "slot": "2026-12-09 12:00",
+   "status": "reserved"
   },
   "post:100088352495897_1156949877260085": {
    "fingerprint": "eebe189c5b20c13e5827",
