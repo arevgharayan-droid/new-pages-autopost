@@ -5,6 +5,7 @@
   "06abdfac3c16d6c7aa5e": "2026-12-06T21:48:20+00:00",
   "127cd22289204331ec7f": "2026-12-08T21:25:59+00:00",
   "15aa99ebaa6f86f69a2c": "2026-12-03T11:45:57+00:00",
+  "162b037eaf1d89dccd3d": "2026-12-08T21:32:14+00:00",
   "1ab125a24e1c7506a67d": "2026-12-07T22:05:23+00:00",
   "1bbcada051cf4ae49870": "2026-11-26T06:38:58+00:00",
   "1d3aed6acdcf54fe0187": "2026-12-05T16:17:56+00:00",
@@ -19975,7 +19976,74 @@
    }
   },
   "2026-12-09 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Vanished With Our Twin Boys on a Fishing Trip, and 7 Years Later My Daughter Handed Me an Old Phone and Whispered, \"Dad Asked Me Not to Show You This",
+     "warnings": [
+      "длина статьи 968 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 39544,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/720739227_1006843375538260_2469369883792232491_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=A_LBHdmM2eMQ7kNvwGDjVUQ&_nc_oc=Adrn5jZWcmNd03_bPmtr4R2o91d1GNGum1NGA7ZelybF8c6dahUs80RkFDu2UurixmU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z-CPNJVUY0jteFUiqrfugw&_nc_tpa=Q5bMBQKPpYDpY_VdXxzATiMH4ksx10WZREi1O9y67mQ5W5J9rN6PYRJKz3pR8UUY2nde5b09F_hSUmZHnA&oh=00_AQXg-uWXstYdwqf7HLwsPVlMzII_L5OQemuhDpbDdzdiFg&oe=6B1E5A2B",
@@ -19987,7 +20055,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1200-en.jpg"
    },
    "source_key": "post:100086378217913_1006843655538232",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20706,7 +20774,7 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1156949877260085": {
    "fingerprint": "eebe189c5b20c13e5827",
