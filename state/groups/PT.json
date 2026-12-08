@@ -76,6 +76,7 @@
   "5bb1ad859473a6b8b342": "2026-12-05T13:05:51+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
   "5befb5d595e31d4af1a0": "2026-12-08T21:36:54+00:00",
+  "5c5a5589fe64452bac5e": "2026-12-08T21:37:49+00:00",
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
@@ -98,6 +99,7 @@
   "7f099357d11434c85abd": "2026-12-01T07:19:32+00:00",
   "804ede20dae2107c87c4": "2026-12-08T21:26:02+00:00",
   "82c7484e1a192a525d3a": "2026-12-02T08:13:43+00:00",
+  "83c495649e62a4f6c7fd": "2026-12-08T21:37:49+00:00",
   "83c5ddf75e7fc3fc54e1": "2026-12-05T13:41:06+00:00",
   "83dff94c738c6e5d893a": "2026-12-05T13:29:19+00:00",
   "83ee90cc34a4f1b3e18c": "2026-11-30T10:59:50+00:00",
@@ -121,6 +123,7 @@
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
+  "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
   "9d83d0b74fed20418bf1": "2026-11-27T23:16:46+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
   "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
@@ -145,6 +148,7 @@
   "b1b50ce046837ebc05c4": "2026-12-05T17:21:03+00:00",
   "b2fd12d27ec02a5f4c41": "2026-11-29T08:02:22+00:00",
   "b4142ba7e5d01b509ef0": "2026-12-03T08:18:42+00:00",
+  "b5afbb7025ec4e429abf": "2026-12-08T21:37:49+00:00",
   "b5b3737b9c892724ca07": "2026-12-01T07:26:40+00:00",
   "b6cdc85263eeaef6db6c": "2026-12-07T22:44:40+00:00",
   "b76a73884ca94eb7531d": "2026-12-05T20:14:30+00:00",
@@ -16355,7 +16359,93 @@
    }
   },
   "2026-12-09 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Papa, ich kann das Baby nicht mehr halten“: Was ich im Haus und in der Schublade fand, ließ mich nicht mehr los",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39556,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hija de 9 años me llamó susurrando que ya no podía cargar al bebé, y lo que encontré en un cajón cambió mi vida",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39558,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Papa, ik kan de baby niet meer vasthouden\": een vader vindt thuis zijn uitgeputte dochter van 9 en een verborgen telefoon",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39555,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pai, não aguento mais segurar o bebê\": o sussurro da filha de 9 anos e o segundo celular escondido na gaveta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39557,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/934689073_122158712127170576_6835829891066417665_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LyhVjljCn4cQ7kNvwG2RmmF&_nc_oc=AdrkFm-ig9ultV_GVsjw-iVEDf7N-ayYnSasMWDLd4C4g7J-NX5zVccsCMh8E_bqJ2o&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zEnty37tqPS3T8TdIG3Ihg&_nc_tpa=Q5bMBQKFDIb2t9eMyimTODW7QR1NXQnBDPPE432SrNK-6bcKGC5htdbCyIIw9WE7aq_q72Vgz4okk3AEDw&oh=00_AQXG39dXN49q1xMd3PFVjzfyfAVtM84U46VgDRvY_Y4Vxg&oe=6B1E449E",
@@ -16367,7 +16457,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-2100-pt.jpg"
    },
    "source_key": "post:61585117295331_122158712151170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17051,7 +17141,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-09 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
