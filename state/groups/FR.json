@@ -42,6 +42,7 @@
   "6985c000e4fab6cc95f7": "2026-12-05T16:23:40+00:00",
   "69f4afa508502e9eb37f": "2026-12-03T11:34:06+00:00",
   "70febd60d5f0dcb2c14c": "2026-12-02T20:18:34+00:00",
+  "792facf8948ccf9051e3": "2026-12-08T21:26:11+00:00",
   "7c844712d46011082463": "2026-11-26T06:45:45+00:00",
   "7cb2dc40efe945133672": "2026-12-05T13:18:54+00:00",
   "8018da255f19a4840354": "2026-11-25T11:40:40+00:00",
@@ -21546,7 +21547,72 @@
    }
   },
   "2026-12-09 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma fille de 8 ans a disparu en Égypte. Vingt ans plus tard, une carte postale du Caire m'a menée vers un garage où tout a basculé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39536,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/716788581_1006078478948083_3998179282084894868_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WegyaqeCh3EQ7kNvwHg5QcX&_nc_oc=AdrffiHM9OZD0Jld__Zqimnql4gNNH_4snDrGNw7oqt1iX8nje2WPDB56y4fDDwM59k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2DLmbFWmYLGquxBoT6QzjA&_nc_tpa=Q5bMBQINgIlwphiEtZ24pUd6teCy1gLw6GbjrrRBo_8GsmxLoYWbGj9EFUTTQtgNcgEIQPTpOrV2nC7WKQ&oh=00_AQWdtM3hj0Pa35PXXzaBW-LJQLBNVou5OIHn-4NusYae3g&oe=6B1E3D53",
@@ -21558,7 +21624,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg"
    },
    "source_key": "post:100086378217913_1006079022281362",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22324,7 +22390,7 @@
    "origin": "manual",
    "page_id": "100086378217913",
    "slot": "2026-12-09 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100088352495897_1155091844112555": {
    "fingerprint": "76bc6b6cba2d46e38ef1",
