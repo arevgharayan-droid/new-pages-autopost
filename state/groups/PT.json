@@ -16254,7 +16254,23 @@
   "2026-12-09 18:00": {
    "langs": {},
    "slot_iso": "2026-12-09T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939650845_1585548380262840_1084864061274975392_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hExuku25aZsQ7kNvwGmuSI2&_nc_oc=Adq1vCuCKOvYVI9dmRKRi_nVJovymXf59MIWKcSSQXKSJS32Y-Rw3uIZIoci_YpBTeg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=h9PWd_zoOJhdTZuH-PlKug&_nc_tpa=Q5bMBQJI6M61-OV4EoZzyxwRebGNFG4YbiayL_spXGKNzUCnlQ-w8k6JXiBwaCfhkkM476xJHI5hY_EmIw&oh=00_AQVBs5yUB53DVSdsE5Wgfbe3BJzWniXlQkvwNyirfKEwJg&oe=6B1E36B1",
+    "link": "https://www.facebook.com/share/1AJNDwd84u/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "My Mother-in-Law Dyed My Five-Year-Old Twins' Hair Different Colors to Tell Them Apart — But That Evening, as I Was Washing Out the Dye, One of My Daughters Whispered, “Mommy, Grandma Made Us Promise Not to Tell You What Else Happened.”\n\nFaith and Hope are the greatest blessings of our lives.\n\nMy husband and I spent ten years praying for children before finally welcoming our beautiful twin daughters.\n\nThey're five years old now, and I still feel incredibly fortunate to be their mother.\n\nWith their golden curls, sparkling blue eyes, and adorable smiles, they look almost identical.\n\nThey absolutely love wearing matching outfits.\n\n“Mommy, we want the same dresses!”\n\n“Can you make our hairstyles match, too?”\n\nEven my husband and I occasionally confuse them when their backs are turned.\n\nWe always laugh about it.\n\nMy mother-in-law, Barbara, however, found their resemblance frustrating.\n\n“How am I supposed to know which one is which?” she'd complain.\n\n“They're identical twins, Barbara. You'll eventually learn.”\n\n“Why don't you give one of them a shorter haircut?”\n\n“Because neither of them wants one.”\n\nShe would shake her head in frustration.\n\n“You always make things more difficult than necessary.”\n\nOne afternoon, my husband and I needed to run several errands, so we left Faith and Hope with Barbara for a few hours.\n\nWhen we returned, both girls hurried toward us.\n\nBut something was clearly wrong.\n\nThe moment I saw them, I stopped in disbelief.\n\nTheir beautiful matching golden curls were gone.\n\nFaith's hair was now bright pink, while Hope's had been colored purple.\n\nBoth girls looked terribly disappointed.\n\n“Mommy, we want our normal hair back!”\n\nBarbara stepped outside behind them, wearing a satisfied smile.\n\n“There! Now nobody will ever get them mixed up again!”\n\nI couldn't believe what she'd done.\n\n“Barbara, you colored my five-year-old daughters' hair without even consulting me?”\n\n“Oh, calm down. It'll wash out.”\n\nThen she smiled proudly.\n\n“Quite frankly, you should have solved this problem years ago. Consider it a favor.”\n\nI gathered the girls' belongings and took them home.\n\nThat evening, I helped them into the bathtub and gently began washing the temporary color from their hair.\n\n“Did Grandma ask whether you wanted your hair colored?” I asked.\n\nInstead of answering immediately, the girls exchanged nervous glances.\n\nHope moved closer, making sure her sister was listening.\n\nThen she lowered her voice and whispered something that made me stop what I was doing.\n\n“Mommy, Grandma made us promise not to tell you what else happened today.” Full story in 1st comment 👇",
+    "wp_media_id": 39546,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1800-pt.jpg"
+   },
+   "source_key": "post:100064230806326_1585548473596164",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-09 21:00": {
    "langs": {},
@@ -16706,6 +16722,14 @@
    "page_id": "100064230806326",
    "slot": "2026-12-06 21:00",
    "status": "used"
+  },
+  "post:100064230806326_1585548473596164": {
+   "fingerprint": "1c1d8ac5bc800f1fcaa3",
+   "link": "https://www.facebook.com/share/1AJNDwd84u/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-09 18:00",
+   "status": "reserved"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
