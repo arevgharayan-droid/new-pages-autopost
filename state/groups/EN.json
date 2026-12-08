@@ -2153,7 +2153,7 @@
   "1332465683280302_122128840365419554": "2026-12-07T22:18:06+00:00",
   "1332465683280302_122128841001419554": "2026-12-07T22:23:49+00:00",
   "1332465683280302_122128842267419554": "2026-12-07T22:33:56+00:00",
-  "1332465683280302_122128842837419554": "2026-12-07T22:38:23+00:00",
+  "1332465683280302_122128842837419554": "2026-12-08T00:14:15+00:00",
   "1332465683280302_122128843419419554": "2026-12-07T22:44:45+00:00"
  },
  "slots": {
@@ -19066,21 +19066,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145461733384397_1146770247965080",
        "error": null,
        "last_attempt": "2026-12-08T02:42:14+04:00",
        "mode": "schedule",
        "photo_id": "122145461703384397",
        "post_id": "1305129636009664_122145461733384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128842837419554_1696580745444179",
        "error": null,
        "last_attempt": "2026-12-08T02:38:20+04:00",
        "mode": "schedule",
        "photo_id": "122128842807419554",
        "post_id": "1332465683280302_122128842837419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Son Laughed in Court, Sure He Would Leave Me With Nothing, Until the Judge Said My Name",
@@ -19143,7 +19147,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261208-0400-en.jpg"
    },
    "source_key": "post:100045261260562_1740564110795614",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
