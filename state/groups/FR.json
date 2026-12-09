@@ -41,6 +41,7 @@
   "792facf8948ccf9051e3": "2026-12-08T21:26:11+00:00",
   "7c844712d46011082463": "2026-11-26T06:45:45+00:00",
   "7cb2dc40efe945133672": "2026-12-05T13:18:54+00:00",
+  "834a0978b734f5013051": "2026-12-09T22:33:32+00:00",
   "85aee763dc327595b3a2": "2026-12-01T07:32:49+00:00",
   "86b8b8b11163f3f24649": "2026-11-26T06:36:27+00:00",
   "870215524ee73b2c73e0": "2026-11-29T08:15:23+00:00",
@@ -21945,7 +21946,72 @@
    }
   },
   "2026-12-10 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a arraché mon fils de 10 ans de son lit d'hôpital en pleine convalescence, mais le lendemain, un nom au-dessus de l'entrée du pavillon a fait taire ma famille",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39640,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936037509_122155278741043653_1654769901967161167_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=v89Vwlh9KpsQ7kNvwHEOz82&_nc_oc=AdpEXoQMxkRpRyK8y9MwJEiz7q9XoW8mmVGWwzDYjSaEYf-JWndfZchC88CTspo9iBg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Xtv_WMe9f9w2uj_V-iTAEA&_nc_tpa=Q5bMBQI122xW1oM4RtM4ZaD_ER9k02mkkyfiNu3SmodKPVs_IzXW76gCWfTZo-iX2SGi5fnebv4E8pW3ew&oh=00_AQUGmLDhrPJeDAAHLowN2onkK4PPbusdxnMwruH-A9XpLA&oe=6B1F99D3",
@@ -21957,7 +22023,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-fr.jpg"
    },
    "source_key": "post:61581309613138_122155278939043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22914,7 +22980,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155372161043653": {
    "fingerprint": "aca60f7df5663b0ae4d3",
