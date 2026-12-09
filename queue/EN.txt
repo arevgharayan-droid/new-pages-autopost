@@ -167,8 +167,7 @@ https://www.facebook.com/share/1CdVCf6UTW/
 https://www.facebook.com/share/18dC3cCM9T/
 # 10.12.2026: 00:00 (Ереван)
 https://www.facebook.com/share/195odZgFr8/
-# 10.12.2026: 04:00 (Ереван, внеочередной, только США)
-https://www.facebook.com/share/1Hn4Eju2ov/
+# 10.12.2026: 04:00 (Ереван, внеочередной, только США) — ссылка 1Hn4Eju2ov убрана: эта история уже выходила в США 08.12 18:00
 # 10.12.2026: 07:00 (Ереван, внеочередной, только США)
 https://www.facebook.com/share/1TcZvzUfe1/
 # 10.12.2026: 12:00 (Ереван)
