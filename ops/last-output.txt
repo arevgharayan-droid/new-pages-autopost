@@ -1,6 +1,10 @@
 ## Внеочередной выпуск
 
-- EN: выпуск 2026-12-09 04:00 — возьмёт ссылку из очереди и выйдет в 04:00
+- EN: выпуск 2026-12-10 04:00 — возьмёт ссылку из очереди и выйдет в 04:00
+
+## Внеочередной выпуск
+
+- EN: выпуск 2026-12-10 07:00 — возьмёт ссылку из очереди и выйдет в 07:00
 
 ## Очереди ссылок по группам
 
@@ -84,11 +88,16 @@
 - ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1AGyq6LTZC/
 - ⏭ уже взята (used, 2026-12-08 04:00): https://www.facebook.com/share/1FtoDVfWpo/
 - ⏭ уже взята (used, 2026-12-08 08:00): https://www.facebook.com/share/192SzuyeGS/
-- ✅ чужая страница · 2121 знаков, фото есть · «"My daughter vanished while we were living in Egypt. Twenty years later, a postcard arrived from Cai…»
-- ✅ чужая страница · 2625 знаков, фото есть · «"My six-year-old son gave away every dollar he had saved to help our elderly neighbor turn her elect…»
-- ✅ чужая страница · 4220 знаков, фото есть · «"I brought my five-year-old triplet sons to my millionaire ex-husband’s wedding, and the second his …»
-- ✅ чужая страница · 6614 знаков, фото есть · «My stepson destroyed the handmade airplane my eight-year-old son had built, stared straight into my …»
-- ✅ чужая страница · 2562 знаков, фото есть · «“You Couldn't Even Finish College. Don't Embarrass Us In Front Of Real Doctors!” My Mother Said, Sen…»
+- ⏭ уже взята (used, 2026-12-09 12:00): https://www.facebook.com/share/1ANYedwUU3/
+- ⏭ уже взята (used, 2026-12-09 15:00): https://www.facebook.com/share/18fXsLN34a/
+- ⏭ уже взята (used, 2026-12-09 18:00): https://www.facebook.com/share/1A3RSTh3ag/
+- ⏭ уже взята (used, 2026-12-09 21:00): https://www.facebook.com/share/1ADbjmTdfL/
+- ⏭ уже взята (used, 2026-12-10 00:00): https://www.facebook.com/share/18yV5RAgHN/
+- ✅ чужая страница · 4648 знаков, фото есть · «At 11:47 P.M. On Christmas Eve, My Husband Accidentally Sent Me A Photo Of Himself In A Hotel Bed Wi…»
+- ✅ чужая страница · 3931 знаков, фото есть · «My 10-Year-Old Son Was Recovering From Emergency Surgery When My Mother Pulled Him Out Of His Hospit…»
+- ✅ чужая страница · 3718 знаков, фото есть · «During My Night Shift At The ER, My Husband Was Rushed In After A Serious Road Incident. Behind Him,…»
+- ✅ чужая страница · 4267 знаков, фото есть · «18 Days After Giving Birth To Twins, I Woke Up To An Empty Bassinet. My 7-Year-Old Whispered, “Grand…»
+- ✅ чужая страница · 2591 знаков, фото есть · «My only son passed away shortly after he was born 18 years ago. Two weeks ago, I donated a kidney to…»
 
 ### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -169,13 +178,18 @@
 - ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1Gk17w8uin/
 - ⏭ уже взята (used, 2026-12-08 04:00): https://www.facebook.com/share/1A4d9eECYk/
 - ⏭ уже взята (used, 2026-12-08 08:00): https://www.facebook.com/share/1FhEKSmu1e/
-- ✅ чужая страница · 2468 знаков, фото есть · «MY HUSBAND DISAPPEARED WITH OUR TWIN BOYS DURING A FISHING TRIP — 7 YEARS LATER, MY DAUGHTER SAID, "…»
-- ✅ чужая страница · 2717 знаков, фото есть · «"The moment my divorce papers were officially signed, I canceled my ex-mother-in-law’s luxury credit…»
-- ✅ чужая страница · 2625 знаков, фото есть · «"My six-year-old son gave away every dollar he had saved to help our elderly neighbor turn her elect…»
-- ✅ чужая страница · 4968 знаков, фото есть · «For twenty-five Christmas Eves, I placed a sign on my fence that read, "Nobody eats alone tonight. D…»
-- ✅ чужая страница · 4858 знаков, фото есть · «At Christmas Eve Dinner, My Sister Proudly Announced That Our Parents Had Bought Her A $95,000 Luxur…»
+- ⏭ уже взята (used, 2026-12-09 12:00): https://www.facebook.com/share/1EMxYqZwJx/
+- ⏭ уже взята (used, 2026-12-09 15:00): https://www.facebook.com/share/1EHWESjfKU/
+- ⏭ уже взята (used, 2026-12-09 18:00): https://www.facebook.com/share/18fXsLN34a/
+- ⏭ уже взята (used, 2026-12-09 21:00): https://www.facebook.com/share/1Cri5YPW4K/
+- ⏭ уже взята (used, 2026-12-10 00:00): https://www.facebook.com/share/1CTeke7mZL/
+- ✅ чужая страница · 2000 знаков, фото есть · «“Your Father Fired Me, And Your Brother Locked Us Out. We Have Nowhere To Go.” At Midnight, I Found …»
+- ✅ чужая страница · 5160 знаков, фото есть · «On Valentine’s Day, After Three Years Of Waiting For My Husband To Come Home, I Watched Him Walk Out…»
+- ✅ чужая страница · 4726 знаков, фото есть · «“My Ex-Girlfriend And Her Son Are Here. There’s No Room For You And Our Daughter. Don’t Come And Rui…»
+- ✅ чужая страница · 4193 знаков, фото есть · «At 2:17 P.M., My 8-Year-Old Son Appeared In My Office Lobby Barefoot, Having Walked 14 Miles With Hi…»
+- ✅ чужая страница · 1997 знаков, фото есть · «My mother-in-law spent the money my daughter saved for her quinceañera dress on herself, claiming, "…»
 
-### EN (16 стр.) — ждут публикации: 6
+### EN (16 стр.) — ждут публикации: 7
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -253,12 +267,19 @@
 - ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1Gk17w8uin/
 - ⏭ уже взята (used, 2026-12-08 04:00): https://www.facebook.com/share/1EtFykN6hx/
 - ⏭ уже взята (used, 2026-12-08 08:00): https://www.facebook.com/share/1JjTxWoSkT/
-- ✅ чужая страница · 4536 знаков, фото есть · «I Was Sitting At My Mother's Birthday Party When My 10-Year-Old Daughter Called Me And Whispered, “M…»
-- ✅ чужая страница · 2468 знаков, фото есть · «MY HUSBAND DISAPPEARED WITH OUR TWIN BOYS DURING A FISHING TRIP — 7 YEARS LATER, MY DAUGHTER SAID, "…»
-- ✅ чужая страница · 2477 знаков, фото есть · «"A 29-year-old single man fought to keep five siblings under seven from being separated—and when the…»
-- ✅ чужая страница · 1916 знаков, фото есть · «My father's final wish was for me to open his garage in front of the whole family — what we found in…»
-- ✅ чужая страница · 3822 знаков, фото есть · «I called my housekeeper to fire her after she missed three days of work, but her 5-year-old son answ…»
-- ✅ чужая страница · 4308 знаков, фото есть · «On Christmas Eve, My Parents Showered My Nephew With Expensive Gifts, Handed My 6-Year-Old Twin Daug…»
+- ⏭ уже взята (used, 2026-12-09 04:00): https://www.facebook.com/share/1EJEuvS8Ah/
+- ⏭ уже взята (used, 2026-12-09 12:00): https://www.facebook.com/share/1EMxYqZwJx/
+- ⏭ уже взята (used, 2026-12-09 15:00): https://www.facebook.com/share/1DccS3iMYs/
+- ⏭ уже взята (used, 2026-12-09 18:00): https://www.facebook.com/share/1CdVCf6UTW/
+- ⏭ уже взята (used, 2026-12-09 21:00): https://www.facebook.com/share/18dC3cCM9T/
+- ⏭ уже взята (used, 2026-12-10 00:00): https://www.facebook.com/share/195odZgFr8/
+- ✅ чужая страница · 6476 знаков, фото есть · «À la banque, j’ai entendu mon mari, deux guichets plus loin, demander à la conseillère de transférer…»
+- ✅ чужая страница · 5239 знаков, фото есть · «À 2 h 46 du matin, un milliardaire découvrit une femme de ménage assise près de ses triplés, qui dor…»
+- ✅ чужая страница · 3026 знаков, фото есть · «“You're Beneath Me Now. Our Boys Deserve Better Than A Truck Driver,” My Husband Said The Day He Pas…»
+- ✅ чужая страница · 3949 знаков, фото есть · «On Christmas Eve, My Parents Gave My Nephew An Electric Bike, A Gaming Console, And A Mountain Of Ex…»
+- ✅ чужая страница · 4235 знаков, фото есть · «My Billionaire Husband Announced Our Divorce In Front Of 300 Guests At His Lavish Gala While His Mot…»
+- ✅ чужая страница · 4795 знаков, фото есть · «My 4-Year-Old Daughter Became So Weak After Just 20 Minutes In My In-Laws' Newly Renovated Sunroom T…»
+- ✅ чужая страница · 4719 знаков, фото есть · «My 10-Year-Old Granddaughter Had Been Missing For Seven Days When I Heard Our Secret Knock At 2 A.M.…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -318,10 +339,15 @@
 - ⏭ уже взята (used, 2026-12-09 00:00): https://www.facebook.com/share/1ePykzxv92/
 - ⏭ уже взята (used, 2026-12-08 04:00): https://www.facebook.com/share/1KyqdAkDgn/
 - ⏭ уже взята (used, 2026-12-08 08:00): https://www.facebook.com/share/1EYuu4tr3S/
-- ✅ чужая страница · 2717 знаков, фото есть · «"The moment my divorce papers were officially signed, I canceled my ex-mother-in-law’s luxury credit…»
-- ✅ чужая страница · 4220 знаков, фото есть · «"I brought my five-year-old triplet sons to my millionaire ex-husband’s wedding, and the second his …»
-- ✅ чужая страница · 2604 знаков, фото есть · «My Mother-in-Law Dyed My Five-Year-Old Twins' Hair Different Colors to Tell Them Apart — But That Ev…»
-- ✅ чужая страница · 3632 знаков, фото есть · «My 9-year-old daughter called from home and whispered: "Dad, I can't hold the baby anymore." I raced…»
-- ✅ чужая страница · 4719 знаков, фото есть · «My 10-Year-Old Granddaughter Had Been Missing For Seven Days When I Heard Our Secret Knock At 2 A.M.…»
+- ⏭ уже взята (used, 2026-12-09 12:00): https://www.facebook.com/share/1EHWESjfKU/
+- ⏭ уже взята (used, 2026-12-09 15:00): https://www.facebook.com/share/1A3RSTh3ag/
+- ⏭ уже взята (used, 2026-12-09 18:00): https://www.facebook.com/share/1AJNDwd84u/
+- ⏭ уже взята (used, 2026-12-09 21:00): https://www.facebook.com/share/1CwJS6Ayf5/
+- ⏭ уже взята (used, 2026-12-10 00:00): https://www.facebook.com/share/1QfNbi1hKV/
+- ✅ чужая страница · 3328 знаков, фото есть · «When My 9-Year-Old Son Was Rushed To The Emergency Room After Something Happened While He Was Crossi…»
+- ✅ чужая страница · 3544 знаков, фото есть · «Five Minutes After My Ex-Husband Walked Out Of Divorce Court Looking Like He'd Won Everything, My Fa…»
+- ✅ чужая страница · 6091 знаков, фото есть · «My Husband Accused Me Of Betraying His Company, Threw $30 At My Feet In The Pouring Rain, And Told M…»
+- ✅ чужая страница · 4509 знаков, фото есть · «I Found My 12-Year-Old Daughter Spending Her Christmas Money On Diapers For Her 10-Month-Old Twin Si…»
+- ✅ чужая страница · 7594 знаков, фото есть · «The evening before I was scheduled to donate a kidney to my husband, I stopped by his hospital room …»
 
 
