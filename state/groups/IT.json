@@ -22007,7 +22007,23 @@
   "2026-12-11 00:00": {
    "langs": {},
    "slot_iso": "2026-12-11T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/930531863_1041745875639031_2718886110343854237_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C6uPxphVkmwQ7kNvwHe12sx&_nc_oc=AdojhLo2v1RWkqoCQzmrW9ZH_B0R9jy3ZTB-UGCtUtxQMuCuvxKKffKSvLwQeyAgBUk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rSn3fsOOpjxDdIN3avWZHg&_nc_tpa=Q5bMBQJbzs5mJOoKfE5c2UsRY3H7lj2Vg8xrB2PIasXY0t081jObXI-41tYrKYC2wECgCXUIGs-couLZwQ&oh=00_AQVJScDVxrOSAS44LNzAubg8BbPYR7udOcIYRXttOinDiQ&oe=6B1FA9A3",
+    "link": "https://www.facebook.com/share/1ALT5MdYWT/",
+    "origin": "manual",
+    "page_id": "100094108842537",
+    "text": "My mother-in-law spent the money my daughter saved for her quinceañera dress on herself, claiming, \"It's ridiculous to spend that much on a dress she'll wear once!\" — but what happened at our family dinner had her protesting, \"That's not what I meant! You can't do that!\"\n\nCamila has longed for her quinceañera day for years. The celebration is huge in our family and her happiness over this new chapter was meaningful to me.\n\nShe had her heart set on a dress that was outside our price bracket. My husband and I thought it was a good teachable moment: she'd work to save as much as she could, and we'd help cover the difference.\n\nShe spent months babysitting and doing chores, making me so proud.\n\nMy MIL, with her tendency to want control, learned Camila had chosen a dress at a shop where she knew the owner and offered to join for a possible discount.\n\nCamila, eager, took her savings and went along.\n\nAt yesterday’s family dinner, we were organizing the last pieces for the party.\n\nMy MIL arrived in a new dress, with a matching purse in hand.\n\nMy sister asked about Camila's dress, but Camila just looked at her plate.\n\n\"Grandma said I couldn't get it.\"\n\nMIL let out a little laugh.\n\n\"Oh, honey, tell everyone about our agreement!\"\n\n\"But Grandma, you still have my money...\"\n\nI could hardly hold onto my fork.\n\nCamila explained how my MIL persuaded her to give over her savings to bargain for a better price.\n\nI addressed her.\n\n\"Where's Camila's money?\"\n\n\"Oh, I took the chance to get something for myself! No point buying an expensive dress for just one night!\"\n\n\"So why use her savings for your own dress?\"\n\n\"Grow up! I’ll get more use out of mine. Someone has to teach your daughter the world doesn’t revolve around her.\"\n\nShe turned to the family for validation.\n\nSince she made this a dinner topic, I brought up other things, too.\n\nI left the room briefly.\n\nTen minutes later, returning, I was met by my MIL jumping up and almost pleading.\n\n\"That's not what I meant! You can't do that!\"",
+    "wp_media_id": 39667,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-it.jpg"
+   },
+   "source_key": "post:100094108842537_1041745882305697",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -22689,6 +22705,14 @@
    "page_id": "100088352495897",
    "slot": "2026-12-04 03:11",
    "status": "used"
+  },
+  "post:100094108842537_1041745882305697": {
+   "fingerprint": "14f63b441c79ca01d9ae",
+   "link": "https://www.facebook.com/share/1ALT5MdYWT/",
+   "origin": "manual",
+   "page_id": "100094108842537",
+   "slot": "2026-12-11 00:00",
+   "status": "reserved"
   },
   "post:61559846438723_122236091870328214": {
    "fingerprint": "4da9ecb7529281fdc147",
