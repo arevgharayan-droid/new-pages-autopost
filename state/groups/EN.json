@@ -20370,7 +20370,10 @@
      "generated": true,
      "pages": {},
      "title": "A Billionaire Fired the Maid Who Finally Got His Triplets to Sleep, Then Learned Who She Had Been Making Two Cups of Coffee For",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39628,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -20413,6 +20416,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-10T07:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938056895_122147058885234210_7037255548795548254_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qsqop5jMuSgQ7kNvwHeSZk6&_nc_oc=Adoo-xiqzE0wLGpN25j0Thsy0ub66eY62xJbIWluvimjsFq24nUL9jGEsGdd9aCs33E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MrcRFaTalgcZgKTBIIaK7Q&_nc_tpa=Q5bMBQJqaejrPQDOrEFN56enB6wcwR6UYt83hTWNdzJ09mpvjRvz4czc-dLNGTTM4GMhnk1yNhfD1lpIeA&oh=00_AQWCzAHQXkyAn6juSSsFtvFFsinWlbxt0S3sAfcM6pTxRw&oe=6B1F8F66",
@@ -20424,7 +20428,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-0700-en.jpg"
    },
    "source_key": "post:61587026316282_122147058915234210",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21456,7 +21460,7 @@
    "origin": "manual",
    "page_id": "61587026316282",
    "slot": "2026-12-10 07:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122142459567244044": {
    "fingerprint": "b442e9d2bebd516f1cb7",
