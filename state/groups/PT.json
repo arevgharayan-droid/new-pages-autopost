@@ -7,6 +7,7 @@
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
+  "070f5b6338dd19b4a1e6": "2026-12-09T22:43:47+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "07c20f18f99842af2005": "2026-12-08T21:42:50+00:00",
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
@@ -41,6 +42,7 @@
   "2939085af38a0355c65e": "2026-11-29T08:02:22+00:00",
   "29a18c6648665c0a434c": "2026-12-08T21:31:53+00:00",
   "2a88add35c4df4cdd2b8": "2026-12-07T22:05:35+00:00",
+  "2baf5ebfebd21146eabf": "2026-12-09T22:43:47+00:00",
   "2c538b8fd6a7fd7fec86": "2026-12-05T17:21:03+00:00",
   "2ccb62a69a947104772c": "2026-12-03T20:41:56+00:00",
   "2d2ad77fd7b7c4c5878f": "2026-12-02T20:29:42+00:00",
@@ -121,6 +123,8 @@
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
   "8850255bb22038710594": "2026-12-02T14:53:36+00:00",
   "88f4f4a5d1eddc5a340a": "2026-12-02T08:13:43+00:00",
+  "8adb421ae7026ecd6da6": "2026-12-09T22:43:47+00:00",
+  "8cb98816f2adc8093530": "2026-12-09T22:43:47+00:00",
   "8cf01f2d4b870065469f": "2026-12-03T20:48:12+00:00",
   "8e69396fafab848f825c": "2026-12-01T07:25:35+00:00",
   "8ecb02ce83789dc04ef5": "2026-11-27T23:24:39+00:00",
@@ -18033,9 +18037,112 @@
    }
   },
   "2026-12-10 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich fand meine 12-jährige Tochter im Einkaufszentrum, wie sie von ihrem Weihnachtsgeld Windeln für ihre Zwillingsschwestern kaufte – und dann erfuhr ich, was mein Mann heimlich getan hatte",
+     "warnings": [
+      "длина текста FB 624 слов (исходник 756, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39653,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Encontré a mi hija de 12 años comprando pañales con su dinero de Navidad mientras mi suegra se hacía la manicura, y la carta que había escrito a Papá Noel me rompió el corazón",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39655,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik zag mijn 12-jarige dochter haar kerstgeld uitgeven aan luiers voor haar tweelingzusjes, terwijl haar oma aan de overkant een manicure kreeg",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Encontrei minha filha de 12 anos gastando o dinheiro de Natal em fraldas para as irmãs gêmeas, enquanto minha sogra fazia as unhas do outro lado do shopping",
+     "warnings": [
+      "длина текста FB 627 слов (исходник 756, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39654,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-10T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935906559_122155126119043653_2857776838571404118_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ldz66niocrgQ7kNvwHKa84A&_nc_oc=AdordAB1hWvG_sf-3WfpszryOi3OJdcVoq_WwTlnThHvDDbRzMbSMBv8_-ICHuvKtj0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=zqV9pmhP2cJXFqvkcQhwug&_nc_tpa=Q5bMBQJ_6pSrjf2uODQNLAx-6OrZw51i9LpWce0JLKnuZPni65cG6XyAi4ia50bdgvE2iWBbbf5xjE_SjQ&oh=00_AQX_tJAOrZ2smkg_6XLRUwTeC4RLAh0_Clztb6-CzbHQtA&oe=6B1F9A0E",
+    "link": "https://www.facebook.com/share/1MqPG78dRi/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "I Found My 12-Year-Old Daughter Spending Her Christmas Money On Diapers For Her 10-Month-Old Twin Sisters While My Mother-In-Law Enjoyed A Manicure Just Across The Mall. Then I Discovered My Husband Had Secretly Paid Her $4,200 Over Six Months — And My Daughter Had Written To Santa Asking For Just One Saturday When She Could Be A Child Again. I Thought Canceling The Payments Would End It. But On Christmas Eve, My Mother-In-Law Gave Her A Babysitting Planner Labeled “My Precious Little Mommy” In Front Of Our Entire Family. My Husband Finally Stood Up, And His Sister Revealed Why They Had Been Taking My Daughter Shopping All Those Months — A Truth Their Mother Could No Longer Explain Away...\nThe Christmas Wish My Daughter Was Afraid to Make\n\nI first noticed the little girl near the Christmas display at the shopping mall because there was something unusually familiar about the way she leaned over the double stroller, carefully tucking a blanket around one baby before reaching over to comfort the other. She wore a cranberry-colored winter coat, her brown hair had slipped from its ponytail, and a shopping bag hung awkwardly from her wrist as she tried to manage everything with two small hands.\n\nThen she turned her head, and I realized I was looking at my twelve-year-old daughter.\n\n“Natalie?”\n\nShe looked up immediately, but instead of running toward me with the cheerful excitement I would have expected, her expression changed to one of unmistakable worry.\n\n“Mom? I thought you were working until four.”\n\nMy name is Allison Bennett, and at thirty-eight, I was a mother of three living with my husband, Patrick, in a quiet suburb outside Indianapolis, Indiana. I worked as a physical therapy assistant at a rehabilitation clinic, while Patrick managed operations for a regional distribution company, a position that occasionally required him to work weekends.\n\nOur twin daughters, Sophie and Lucy, were ten months old, and their arrival had brought more happiness, considerably less sleep, and a whole new collection of financial responsibilities into our home.\n\nNatalie, who had spent eleven years as our only child, had welcomed her sisters with a tenderness that made me proud. She enjoyed choosing their little outfits, singing to them, and making colorful pictures to hang beside their cribs.\n\nBut she was still a child herself, a seventh grader who loved drawing, roller-skating, collecting miniature animal figurines, and spending afternoons with her closest friend, Hannah.\n\nThat Saturday morning, I had left all three girls with Patrick's mother, Linda, who assured me they would spend the afternoon making Christmas ornaments at her house.\n\nInstead, Natalie was standing in the middle of a crowded shopping center, holding a package of diapers and a handful of loose change.\n\n“Where's Grandma, sweetheart?” I asked, taking hold of the stroller.\n\nShe pointed toward an upscale beauty salon across the corridor.\n\nThrough its glass windows, I could see Linda sitting comfortably at a manicure station while Patrick's younger sister, Kimberly, enjoyed a hair treatment nearby. Several department store bags rested beside their chairs, and both women appeared to be enjoying a leisurely afternoon.\n\n“Grandma said I should keep walking until the babies stopped fussing,” Natalie explained.\n\nI noticed the receipt sticking out of her shopping bag.\n\n“Why did you need to buy diapers? I packed everything this morning.”\n\n“Grandma left some things at her house because she didn't want to carry the big bag. We ran out, and Lucy needed changing.”\n\nThe receipt totaled $27.64.\n\nWhen I asked Natalie where she had gotten the money, her eyes lowered toward the polished floor.\n\n“From the Christmas money Grandpa gave me. Please don't tell Grandma, Mom. She already thinks I'm not very good at handling things.”\n\nI looked at my daughter, who had apparently been worrying about the comfort of two infants while hundreds of strangers passed around her, and felt an ache that I could not begin to put into words.\n\nSomewhere between becoming a proud older sister and standing alone outside that little store, my daughter had been given responsibilities that should never have belonged to her.\n\nAnd I was about to discover that this was far from the first time.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39652,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-2100-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122155126191043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-11 00:00": {
    "langs": {},
@@ -18686,6 +18793,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155126191043653": {
+   "fingerprint": "94a97d64ed88927ea73d",
+   "link": "https://www.facebook.com/share/1MqPG78dRi/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 21:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155233069043653": {
    "fingerprint": "54f156ca5539ba53580e",
