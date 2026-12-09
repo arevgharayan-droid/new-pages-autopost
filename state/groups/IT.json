@@ -22,6 +22,7 @@
   "4a3c1d66844896b06c9d": "2026-12-02T08:13:26+00:00",
   "4c31793235d188abfc61": "2026-11-26T21:31:50+00:00",
   "4cda581c3ec843bfb7b5": "2026-12-02T20:37:28+00:00",
+  "4f4136c03ebac974d4c3": "2026-12-09T22:39:09+00:00",
   "51e759941434eb126f51": "2026-11-29T08:21:15+00:00",
   "58a24018281ae5237113": "2026-12-09T22:32:53+00:00",
   "58ff1d59c917ad9c999b": "2026-12-05T13:31:05+00:00",
@@ -21455,7 +21456,72 @@
    }
   },
   "2026-12-10 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Per te e tua figlia non c'è posto, non rovinare il Natale»: lui non sapeva che lei teneva in piedi tutta la sua vita",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39648,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936175357_122155254951043653_1077784654636408806_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ewupV70iDsAQ7kNvwFEhp9Y&_nc_oc=AdqIYJZ8GfH3ejMA36JZEFv07tIItcZkpExOLedIbaGtkNwL_H-rK2-dMTOfx_70HXI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QWZ0tYOx8Rpoz6giG0fYFg&_nc_tpa=Q5bMBQJR9F7e2Z-WqwXCfaPteqkzZ4v9Kfkrj2sk7WrVi8x2EsYMSp-xUf9NP17wJQgWSJpxVeISTFWGog&oh=00_AQWJQGPOuw9aRp1u7Q67ZF1cyxYx2utWXOU5ziXCb7edHA&oe=6B1F903A",
@@ -21467,7 +21533,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-it.jpg"
    },
    "source_key": "post:61581309613138_122155255209043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22292,7 +22358,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155288641043653": {
    "fingerprint": "e0b1976855c8bbc08771",

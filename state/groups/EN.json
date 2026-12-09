@@ -20899,7 +20899,23 @@
   "2026-12-10 18:00": {
    "langs": {},
    "slot_iso": "2026-12-10T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933391790_122155253937043653_5938972370512435196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d7PY-OPdFa0Q7kNvwGQyZBI&_nc_oc=Adrv-eNaR0G5WjDanduI67nLomlQxRUVBDwKu6Q8EW7uK-dDQeX3jlFFyeQgWVIw-FE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4MK_qPKc_iUMRFoEw-M68A&_nc_tpa=Q5bMBQLjWEG18dN4c8UcLFNRpZN-A2t_OCWUeQdBU3DnFVYyCnlsZ153_jE81WfvHijd9igRYTBGXfN8Dw&oh=00_AQVec5SalMNgMS7dtB0MkK8ToktYtjJ4L33hcPFlJpfSPA&oe=6B1FA395",
+    "link": "https://www.facebook.com/share/1DjcqKqxRi/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My Billionaire Husband Announced Our Divorce In Front Of 300 Guests At His Lavish Gala While His Mother Offered Me $5 Million To Disappear. “You Were Never Worthy Of Our Family,” She Declared. I Calmly Signed, Returned The Check, And Whispered To Him, “Enjoy Your Victory. You Have Two Hours.” They Raised Their Glasses As I Walked Away. Exactly Two Hours Later, A Breaking Military Broadcast Interrupted Their Celebration. My Face Appeared On Every Giant Screen, My Husband Went Pale, And Then Hundreds Of Phones Began Buzzing At Once…\nThe Woman He Never Really Knew\n\nThe night my husband announced our divorce in front of nearly three hundred guests, his mother placed a five-million-dollar check beside the documents she expected me to sign, apparently believing that the money would compensate for everything their family had put me through during the previous three years.\n\nNeither of them understood why I smiled.\n\nThey certainly didn't know that, before the evening was over, the very people who had gathered to celebrate their family's greatest business achievement would discover who I really was, what I had been doing beneath their roof, and why the future of their forty-billion-dollar corporation was no longer theirs to decide.\n\nBut to understand what happened that December evening, I should probably tell you about the woman they thought they knew.\n\nA Stranger Beneath Their Roof\n\nThe Whitfield family's country estate, situated outside Charlottesville, Virginia, looked particularly magnificent that winter evening, with thousands of tiny white Christmas lights illuminating the gardens, evergreen garlands winding around the marble staircase, and enormous arrangements of ivory roses decorating the ballroom where some of the country's wealthiest business executives had gathered.\n\nMy husband, Preston Whitfield, was celebrating what he described as the most important accomplishment of his professional life, a government partnership that would establish his corporation, Whitfield Aerospace Technologies, as one of the leading suppliers of advanced American defense equipment.\n\nAt thirty-eight, Preston possessed the handsome appearance, polished manners, and effortless confidence of someone who had never been required to wonder whether the next month's bills would be paid. Unfortunately, somewhere along the way, he had confused financial success with personal superiority, and he seemed incapable of recognizing value in anyone who couldn't contribute to his ambitions.\n\nI had spent three years married to him, and during those years, I had learned more about his character than he had ever bothered to discover about mine.\n\nStanding beside a tall ballroom window in a modest dusty-blue dress, I watched him circulate among investors, occasionally placing a reassuring hand on someone's shoulder or throwing his head back in laughter at a particularly flattering remark. He hadn't spoken to me since we arrived downstairs, although I wasn't particularly surprised.\n\nHis mother, however, rarely missed an opportunity to remind me of my shortcomings.\n\n“Audrey, surely you could have found something more appropriate to wear tonight.”\n\nI turned toward Eleanor Whitfield, who approached me wearing a burgundy silk gown and a diamond necklace that probably cost more than an entire neighborhood of modest American homes. At sixty-four, Eleanor remained remarkably elegant, although her expression usually suggested that elegance was a privilege she considered exclusive to people with substantial bank accounts.\n\n“Good evening, Eleanor. Everything looks beautiful tonight,” I replied.\n\nShe examined my dress with unmistakable disappointment.\n\n“That isn't what I asked. Do you understand how important this evening is for Preston? There are photographers everywhere, and you look as though you're attending a retirement dinner at a community center.”\n\n“I thought something simple would be appropriate.”\n\n“Simple seems to be the only thing you're capable of understanding.”\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39647,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-en.jpg"
+   },
+   "source_key": "post:61581309613138_122155254075043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 21:00": {
    "langs": {},
@@ -21783,6 +21799,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155254075043653": {
+   "fingerprint": "678c1665778cee31ee4e",
+   "link": "https://www.facebook.com/share/1DjcqKqxRi/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 18:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155278297043653": {
    "fingerprint": "4db38ed20318a5026cdc",
