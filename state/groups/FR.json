@@ -26,6 +26,7 @@
   "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
   "46b9660f38ca458a54b1": "2026-12-03T18:35:14+00:00",
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
+  "4942812ac1d00270f8ca": "2026-12-09T23:24:50+00:00",
   "4a058a170c32aba53a83": "2026-12-07T22:12:28+00:00",
   "4ab4ca4a42b644bf6122": "2026-12-06T22:04:47+00:00",
   "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
@@ -22279,7 +22280,72 @@
    }
   },
   "2026-12-10 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a été admis aux urgences après un accident, et derrière lui, une femme enceinte de sept mois criait « Sauvez-le, je suis sa femme ! » avec la même alliance que moi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39675,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935783182_122155252593043653_4638578964584292644_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=idVHGC4nW-wQ7kNvwGSeyye&_nc_oc=AdoA_BhOXGneebei3qByFHOJhkx2n9fEFCZtdIYEoR7WWS4dXDsILFnPBq7sUuIv3CA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=uPjNUuO7-Efj_WNmau5z2Q&_nc_tpa=Q5bMBQLSfYmN6xN5uq6ovKuCdm9dlPOe2n-eg8V_i4cFUMBaxHUkNG0wsZuaO_agItQZ5OBhiywBSXfmWw&oh=00_AQWtgptmT4gK6fsI9FGZdgQC6U0H-ylTf9ie7lpZiLy7Mw&oe=6B1FB910",
@@ -22291,7 +22357,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-fr.jpg"
    },
    "source_key": "post:61581309613138_122155252677043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23731,7 +23797,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155278939043653": {
    "fingerprint": "0e901dc86913468dfc81",
