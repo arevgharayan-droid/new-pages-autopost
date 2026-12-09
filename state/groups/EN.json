@@ -20616,7 +20616,15 @@
   "2026-12-10 12:00": {
    "langs": {},
    "slot_iso": "2026-12-10T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937157154_122155434837043653_390667342527209391_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FEZL4sQqQ4sQ7kNvwHT3V3v&_nc_oc=AdockEAwh736rjnbH7NvSzEaoXTe2uqVbElQSiLlFqeKlxDWvZAbwxla57E7QkJSAsM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=tDS7a1ToLGUPkPb18vTxVw&_nc_tpa=Q5bMBQI2GUn4ZC3zv4E7WkvrpKSbEUob-cWq-C3S85pvNnYbkC1Xi7fDUqaxi7ET9lpbvQ08OR5xcXTP9w&oh=00_AQUhgCPUj0GYYlBpElg3o6DObRK1Ek90ZJLbCElF4XPsGw&oe=6B1F8EB6",
+    "link": "https://www.facebook.com/share/1A64tKF9dk/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“You're Beneath Me Now. Our Boys Deserve Better Than A Truck Driver,” My Husband Said The Day He Passed The Bar Exam. For Six Years, I Had Driven Fuel Tankers Through Freezing Nights And Paid $74,000 For His Law School Education. I Brought Home A Celebration Cake. He Handed Me Divorce Papers And Demanded Our House And Custody Of Our Two Sons. His Father Actually Applauded. I Didn't Argue. At Our Court Hearing, I Handed The Judge A White Envelope. He Read One Line, Looked At My Smug Husband, And Laughed Until Tears Ran Down His FaceThe Promise \n\nI Never Thought He Would Forget\nMy name is Marla Whitcomb. For six long years, I worked through the coldest nights in Missouri to help my husband achieve the future he had always wanted.\n\nBefore I became a commercial truck driver, I spent five years serving in the United States Army as a transportation specialist.\n\nAfter completing my military service, I accepted a warehouse position near Columbia, Missouri, where I earned $18 an hour.\n\nIt was during that period of my life that I met Spencer Hensley.\n\nI was twenty-six, and he was twenty-three.\n\nSpencer worked at a university library while completing his undergraduate studies. He was bright, determined, and passionate about his dream of becoming a successful lawyer.\n\nI could listen to him talk about his ambitions for hours.\n\nEighteen months after we met, we exchanged vows in a modest courthouse ceremony. His father, Leonard Hensley, was our only wedding guest.\n\nLeonard ran a title insurance company and had spent decades working as a notary public.\n\nFrom the earliest days of our relationship, he rarely bothered to conceal his dissatisfaction with the woman his son had chosen to marry.\n\nStill, I trusted that Spencer loved me for the person I was, regardless of what his father thought.\n\nThirteen months after our wedding, we welcomed our first son, Wyatt.\n\nAround the same time, Spencer received an acceptance into an evening law program in Jefferson City.\n\nAlthough he had earned a partial scholarship, the remaining tuition and educational expenses were more than we could comfortably afford.\n\nOne evening, I walked into the kitchen and found Spencer sitting at the table with our sleeping baby in his arms.\n\nIn front of him were several student loan documents.\n\nHe looked overwhelmed as he studied the paperwork.\n\n“Marla, we'll spend the rest of our lives trying to pay this money back. Maybe becoming a lawyer just isn't meant to happen.”\n\nI took a seat beside him.\n\n“Don't give up on your dream, Spencer. I'll figure out how to cover the cost of your education.”\n\nHe looked at me, clearly uncertain about how I could possibly keep that promise.\n\n“But how, Marla? We're already struggling to keep up with our regular bills.”\n\n------------------------\n\nTo our dear readers, thank you from the bottom of our hearts for staying with us this far! ❤️ Your time and support mean so much to us. There’s still more to uncover, so if you’re curious to see how it all ends, leave a little “L00k” in the c0mments! 💕👇"
+   },
+   "source_key": "post:61581309613138_122155435005043653",
+   "status": "preparing"
   },
   "2026-12-10 15:00": {
    "langs": {},
@@ -21510,6 +21518,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155435005043653": {
+   "fingerprint": "d8f6b9147dac3cca57ce",
+   "link": "https://www.facebook.com/share/1A64tKF9dk/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 12:00",
+   "status": "reserved"
   },
   "post:61585117295331_122157800631170576": {
    "fingerprint": "4547f0744c45d4f2bd7d",
