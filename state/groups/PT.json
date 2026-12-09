@@ -49,6 +49,7 @@
   "32ea9113363b3c5ea976": "2026-11-27T23:32:28+00:00",
   "33b7967ef04dfe896675": "2026-12-05T17:21:03+00:00",
   "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
+  "34b33ac41eabf3eb832e": "2026-12-09T22:38:20+00:00",
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
   "36a65e31a33d67369f19": "2026-12-03T11:45:37+00:00",
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
@@ -77,6 +78,7 @@
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
   "5752b412e416cea9f808": "2026-12-01T07:26:40+00:00",
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
+  "5a0e2da1e1dca8f3a30f": "2026-12-09T22:38:20+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
   "5a4aa4c248d2d3d31ade": "2026-12-06T21:54:45+00:00",
   "5a4faf4c7951da99f2d5": "2026-12-09T22:32:46+00:00",
@@ -116,6 +118,7 @@
   "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
+  "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
   "8850255bb22038710594": "2026-12-02T14:53:36+00:00",
   "88f4f4a5d1eddc5a340a": "2026-12-02T08:13:43+00:00",
   "8cf01f2d4b870065469f": "2026-12-03T20:48:12+00:00",
@@ -176,6 +179,7 @@
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
   "c0d3f47f54ca5d007b9a": "2026-11-27T23:24:39+00:00",
   "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
+  "c3c1ad8c9592b84d6087": "2026-12-09T22:38:20+00:00",
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
@@ -17764,9 +17768,104 @@
    }
   },
   "2026-12-10 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er warf mir 30 Dollar vor die Füße und schickte mich in den Regen – zehn Jahre später bereute er im Fernsehen, nie Vater geworden zu sein",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39643,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me echó bajo la lluvia con 30 dólares sin saber que esperaba gemelos; diez años después, lo vi llorar en televisión y entré a su gala con nuestros hijos de la mano",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hij gooide dertig dollar voor haar voeten in de stromende regen en zei dat ze nooit terug moest komen, tien jaar later hoorde ze hem op tv zeggen dat hij nooit vader was geworden",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39642,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele jogou 30 dólares aos meus pés na chuva sem saber que eu esperava gêmeos. Dez anos depois, confessou na TV que seu maior arrependimento era não ter filhos",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-10T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932044820_122155232991043653_5489868379711536078_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b3di25bl6QMQ7kNvwFCCrew&_nc_oc=Adopr6Mc7ZRHgjEhpx3G5_sgc8TXONV0nxfflC9kkHN5_I-wVBQ9oiqVVrfZDK0E1_c&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zw6J3opTLHSDbAbgjcUQNg&_nc_tpa=Q5bMBQLYMXJ8XPdM2JKp_BmFX-SBD8eVVeqpIl480WMHmeUgCM8PF2JygWMZbVbDrNbaxrhUeNIvFFtZPA&oh=00_AQXlMEXXR1viGo4v0cb-Ehvu6GLToVK3uqBeBAXtTyPklA&oe=6B1FBFEC",
+    "link": "https://www.facebook.com/share/1D3o2uU312/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My Husband Accused Me Of Betraying His Company, Threw $30 At My Feet In The Pouring Rain, And Told Me Never To Return — Unaware That I Was Carrying His Twins. Ten Years Later, I Watched Him Break Down On National Television, Confessing That His Greatest Regret Was Having No Children To Inherit His Billion-Dollar Empire. That Saturday, I Walked Into His Corporate Gala Holding Our 10-Year-Old Twins’ Hands Before 800 Guests. He Dropped His Microphone And Fell To His Knees, While His Mother Frantically Ordered Security To Remove Us. But The Letter She Had Hidden For Ten Years Was Only The Beginning — A Second Document Would Reveal Why The Birth Of My Children Was The One Thing She Had Spent A Decade Trying To Keep From Her Son, And Why Their Tenth Birthday Had Changed Everything.\nPART 1: The Thirty Dollars He Left Me With\n\nThe evening I heard my former husband tell a national television audience that his greatest regret was never becoming a father, our ten-year-old twins were asleep beside me on the living room couch, completely unaware that the man whose face appeared on the screen was responsible for half the features they saw whenever they looked in the mirror.\n\nIt was a cold November evening in Philadelphia, and I had just finished reviewing a financial report for one of my clients when the television interview caught my attention. I recognized the man's voice before I looked up, although ten years had passed since I had last heard him speak in person.\n\nSpencer Harrington, the chairman and CEO of Harrington Industries, had become one of the most celebrated businessmen in the country, overseeing a multibillion-dollar enterprise specializing in industrial manufacturing, renewable energy systems, and commercial construction.\n\nThe television host congratulated him on his company's extraordinary growth before asking whether his professional accomplishments had brought him the personal happiness he had hoped to find.\n\nSpencer remained silent for several seconds, looking down at his hands before answering.\n\n“I've accomplished almost everything I set out to accomplish professionally, but somewhere along the way, I neglected the things that actually make a life meaningful.”\n\nThe interviewer leaned closer.\n\n“Is there anything you wish you could change?”\n\nHis expression softened, and for the first time that evening, I recognized something of the young man I had once married.\n\n“I wish I'd had children. I would give almost anything to know what it feels like to come home to a son or daughter who is happy to see me. Building a company means remarkably little when you have nobody to share your life with.”\n\nI looked down at my son, Benjamin, whose dark brown hair had fallen across his forehead, and then at his twin sister, Abigail, who was sleeping with her fingers curled around the sleeve of my cardigan.\n\nBenjamin possessed his father's thoughtful expression and remarkably analytical mind, while Abigail had inherited the same gray-blue eyes and distinctive smile that had once made me believe I was the luckiest woman in Pennsylvania.\n\nThere they were, the two children Spencer claimed he had spent his life wishing for, sleeping peacefully in an apartment he had never visited.\n\nI turned off the television.\n\nTen years earlier, Spencer had stood beneath the covered entrance of our beautiful home in Bryn Mawr, accusing me of providing confidential manufacturing documents to a competing corporation.\n\nAt the time, I worked as an internal financial controls specialist for his company, and although I repeatedly insisted that someone must have accessed my employee account without permission, he refused to consider anything that contradicted the evidence his mother had placed before him.\n\n“Spencer, please look at the access records again. I wasn't even in the office when those documents were transferred. You know me better than this.”\n\n“Apparently, I never knew you at all.”\n\nWhen I reached for his arm, hoping that some part of our marriage still mattered enough for him to listen, he stepped away, removed three ten-dollar bills from his wallet, and tossed them onto the wet pavement.\n\n“There's enough for a ride somewhere. Take it and stay away from me. I'm finished supporting someone who only married me for what I could provide.”\n\nI remembered bending down to retrieve those bills while rain soaked my dress, not because I wanted his money, but because I had nowhere to go and no idea how I would afford a place to sleep.\n\nTwo mornings later, in the bathroom of an inexpensive roadside motel, I discovered that I was expecting a baby.\n\nSeveral weeks afterward, an ultrasound revealed that I was carrying twins.\n\nI had attempted to contact Spencer, but his telephone number had changed, his assistants refused to transfer my calls, and the security staff at his corporate headquarters had been instructed not to admit me.\n\nEventually, his mother, Vivian Harrington, agreed to accept a handwritten letter explaining everything.\n\n“I'll make certain Spencer receives it, Caroline,” she had promised. “Whatever happened between you, children deserve consideration.”\n\nI believed her because, at twenty-seven years old, frightened and facing motherhood alone, I desperately needed to believe somebody.\n\nSpencer never responded.\n\nFor ten years, I assumed that he had knowingly chosen a company over his own children.\n\nNow, sitting beside those sleeping children, I picked up my telephone and sent a message to my attorney, Andrew Whitaker.\n\n“I watched the interview. Let's move forward.”\n\nHis response arrived shortly afterward.\n\n“Everything is ready. We'll meet tomorrow morning.”\n\nI remained on the couch for a long time, listening to the familiar sounds of our comfortable little home, wondering how different our lives might have been if a single letter had reached the person for whom it was intended.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39641,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122155233069043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 21:00": {
    "langs": {},
@@ -18422,6 +18521,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155233069043653": {
+   "fingerprint": "54f156ca5539ba53580e",
+   "link": "https://www.facebook.com/share/1D3o2uU312/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 18:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155277517043653": {
    "fingerprint": "ed6b05d97494a658264b",
