@@ -21672,7 +21672,23 @@
   "2026-12-10 12:00": {
    "langs": {},
    "slot_iso": "2026-12-10T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935781868_122155371903043653_123143650898198173_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nFvkD1jJ5t4Q7kNvwEJcdSZ&_nc_oc=AdrzOuKlVXHoQ0m1jDP4-jJvHVF9eeyBDIjy81J1JZ_TnQIIt7UPRQJvWsYRosz-AsM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kw-o1iBIICAzYLuHQlWa8Q&_nc_tpa=Q5bMBQJo4FwSgl8H9nh-ttk8RS72YKES7AUqNu4RM9MbfmotC548l25T_MUUeyVv2M3a1lc6yuKQMsZIjw&oh=00_AQVSnYs_Lx8DR5Gf8SqViSYt2RIl8Q1t7dMb0k189gNfoA&oe=6B1FC1DF",
+    "link": "https://www.facebook.com/share/1KUpgwqEkk/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "At 11:47 P.M. On Christmas Eve, My Husband Accidentally Sent Me A Photo Of Himself In A Hotel Bed With Another Woman While I Held Our Feverish 10-Month-Old Son And Comforted Our Crying 5-Year-Old Daughter. I Said Nothing, But While Searching His Coat For The Children's Medicine, I Found A $4,850 Necklace That Wasn't For Me. By 2:04 A.M., I Had Taken Our Children And Left. When He Returned Home On Christmas Morning, He Had No Idea That One Phone Call To My Grandmother's Attorney Had Exposed A Secret Far Bigger Than His Affair…\nThe Christmas Eve That Changed Everything\n\nAt 11:47 p.m. on Christmas Eve, while snow was settling over the quiet residential streets of suburban Boston, Massachusetts, my husband accidentally sent me a photograph that brought seven years of marriage into painfully clear focus.\n\nI was sitting on the living room carpet beneath our Christmas tree, holding my ten-month-old son, Oliver, whose little forehead felt unusually warm against my neck, while my five-year-old daughter, Emma, lay beside me in her Christmas pajamas, crying softly because she wasn't feeling well.\n\nMy husband, Andrew Prescott, had left several hours earlier, insisting that an important meeting with prospective business partners could not be postponed.\n\nBefore leaving, he had stood in front of our bedroom mirror, adjusting his expensive watch while I asked whether he could reconsider his plans.\n\n“Both children have fevers, Andrew. I could really use your help tonight.”\n\nHe glanced at me through the mirror, looking more inconvenienced than concerned.\n\n“Natalie, you're their mother. You should be able to manage without turning everything into a family emergency.”\n\nI reminded him that it was Christmas Eve, that Emma had been looking forward to spending the evening with him, and that I had already spoken with the children's pediatrician.\n\nNevertheless, he collected his overnight bag and headed downstairs, where Emma was waiting with her stuffed teddy bear tucked beneath one arm.\n\n“Daddy, will you be home when Santa comes?”\n\nAndrew bent down, kissed her forehead, and promised that he would be there when she woke up.\n\nShe smiled because, at five years old, she still believed that a promise from her father was something she could count on.\n\nSeveral hours later, my phone illuminated with a message from him.\n\n“Don't stay awake waiting for me. Important business tonight. Please don't interrupt.”\n\nAttached to the message was a photograph of Andrew reclining against the pillows of an elegant hotel bed, his arm wrapped affectionately around a blonde woman whose face I recognized immediately.\n\nHer name was Vanessa Caldwell, and she was a regional sales executive at the corporate equipment distribution company where Andrew worked as a business development director.\n\nI had met her on several occasions, and she had always been remarkably friendly, asking about my children, complimenting my clothes, and telling me how fortunate Andrew was to have such a beautiful family.\n\nNow, beside two champagne glasses and beneath the warm lighting of an expensive hotel suite, she was smiling at the camera with my husband's arm around her.\n\nFor several minutes, I couldn't move.\n\nI had spent countless evenings explaining away Andrew's late arrivals, defending his demanding schedule to my older sister, and reminding myself that a successful marriage required patience during difficult seasons.\n\nYet there was nothing about that photograph that required an explanation.\n\n“Mommy, is Daddy coming home soon?” Emma whispered.\n\nI placed my phone facedown and drew her closer, careful not to disturb her sleeping brother.\n\n“Let's get you feeling better first, sweetheart.”\n\nShe looked up at me with tired blue eyes.\n\n“I'll be really good tomorrow, Mommy. I promise.”\n\nThose words affected me more deeply than the photograph itself, because I suddenly wondered how often my little girl had watched me quietly absorb disappointment and concluded that love was something a person had to earn by behaving perfectly.\n\nI kissed her forehead and told her that she never needed to earn my love.\n\nThen, after checking Oliver's temperature again, I saved the photograph and Andrew's message somewhere secure, choosing not to call him or ask for an explanation that I already knew would somehow become another argument about my supposed shortcomings.\n\nI had no idea that the photograph was only the beginning.\n\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “To” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39621,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-fr.jpg"
+   },
+   "source_key": "post:61581309613138_122155372161043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 15:00": {
    "langs": {},
@@ -22621,6 +22637,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155372161043653": {
+   "fingerprint": "aca60f7df5663b0ae4d3",
+   "link": "https://www.facebook.com/share/1KUpgwqEkk/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 12:00",
+   "status": "reserved"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",

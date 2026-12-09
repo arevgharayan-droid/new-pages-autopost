@@ -17224,7 +17224,23 @@
   "2026-12-10 12:00": {
    "langs": {},
    "slot_iso": "2026-12-10T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938802741_122155289301043653_4001849790237662066_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EPUVR8ZY9N4Q7kNvwHG2AHc&_nc_oc=AdoyaDORo80Eiw99Bx4DzgJknZdj4h_GdTEEnB94g9S7eH9qzK_w4drJSHUn8rYkls0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-IXEwjRuL0vTmqW8j-Q6HQ&_nc_tpa=Q5bMBQJEn92pffwZxuRQ24tMZ4WyhK0jRK_qRL0H4cvKXeS-g3vBGRRkrZkvqwt-seqKpyRYHFYJS5edyA&oh=00_AQXeuVsyiT6DzisuZjeVzU8V8HF0rfYQxzUUsK-zxbMcCg&oe=6B1FBC51",
+    "link": "https://www.facebook.com/share/1TKfZyESeS/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "When My 9-Year-Old Son Was Rushed To The Emergency Room After Something Happened While He Was Crossing The Street, My Mother Coldly Said, “Don't Ruin Your Sister's Engagement Party.” Then She Asked About His Yellow Raincoat—Something I Had Never Mentioned. My Sister Refused To Help, So I Simply Replied, “Understood.” At 6 A.M. The Next Morning, The News Revealed A White Pickup Truck's License Plate, And My Mother Called Me 12 Times. By 4 P.M., My Family Was Offering Me $20,000 To Sign A Private Agreement. But Before I Touched The Pen, I Placed A Timeline In Front Of Them And Asked My Mother One Question She Had Spent The Entire Weekend Avoiding.\nThe Morning My Family Chose a Celebration Over My Son\n\nWhen I called my mother from the emergency department to tell her that my nine-year-old son had been struck by a vehicle, she seemed more concerned about the empty chairs at my younger sister's engagement brunch than the little boy waiting for another medical examination.\n\n“Natalie, please don't ruin your sister's engagement celebration over a traffic accident. You're already at the hospital, and there are doctors there to take care of him.”\n\nI could hear the cheerful conversation of her guests in the background, along with the familiar sound of silverware against porcelain plates, and for a moment, I wondered how two people belonging to the same family could be experiencing such entirely different realities.\n\n“Mom, Owen came here in an ambulance. His collarbone is fractured, and they're checking him for a head injury. I don't even know when we'll be able to go home.”\n\n“There are nearly forty people here, sweetheart. Paige has been looking forward to this morning for months. Surely you understand that.”\n\nThen, just as I was about to end the conversation, my mother asked a question that seemed strangely insignificant at the time.\n\n“Was he wearing his yellow raincoat?”\n\nI glanced at the torn jacket lying inside a clear hospital bag beside my purse.\n\n“Yes. Why?”\n\n“Oh, nothing. I just remember how often he wears it when it's raining. We'll talk later.”\n\nLess than fifteen minutes afterward, I sent a message to our family group, asking whether someone could stop by my townhouse to collect Owen's inhaler and a change of clothes.\n\nMy younger sister was the first to respond.\n\n“I'm celebrating my engagement today, Natalie. Your problems can't become everyone else's responsibility.”\n\nMy father remained silent, while my mother instructed me not to create unnecessary tension in the family group.\n\nI looked at my sleeping son, whose small arm had been carefully secured against his chest, and typed a single response.\n\n“Understood.”\n\nThe following morning, shortly after six, a local television station broadcast footage of the white pickup truck involved in the accident, displaying an enlarged image of its license plate.\n\nWithin thirty minutes, my mother called me twelve times.\n\nBy then, however, I understood why she had been so reluctant to leave the restaurant the previous morning, and why she had asked about a yellow raincoat I had never mentioned.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39619,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122155289499043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 15:00": {
    "langs": {},
@@ -17890,6 +17906,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155289499043653": {
+   "fingerprint": "d85c083349698c059afb",
+   "link": "https://www.facebook.com/share/1TKfZyESeS/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 12:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
