@@ -62,6 +62,7 @@
   "b915ee57193030a0c57d": "2026-11-30T13:07:47+00:00",
   "b9b83734df295aac4f81": "2026-12-05T13:29:28+00:00",
   "bd68f4ba023cc15fa0aa": "2026-11-29T08:27:02+00:00",
+  "c105bb8020200166b7cd": "2026-12-09T22:45:35+00:00",
   "c13b6c104345938bab55": "2026-12-03T18:34:52+00:00",
   "c9d66b0204bfeeee1086": "2026-11-26T06:42:07+00:00",
   "d815167676ca5cfb4f98": "2026-12-03T11:33:49+00:00",
@@ -21161,7 +21162,72 @@
    }
   },
   "2026-12-10 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Daughter Collapsed in My In-Laws' New Sunroom, a Stranger in Scrubs Jumped Into My Truck, and by Sunrise My Father-in-Law Handed Me a Brass Key",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39665,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935831206_122155145133043653_730462174609937345_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RUl-dg4wkTQQ7kNvwFFAeHl&_nc_oc=Adruk0TG3cL-UQjo304S6GP2fis7Cbmpth8CURKv83iGIqKDEl4ffsWo-2n0O4rGgk4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8qoziWmSxrpPD9HJcTpBAw&_nc_tpa=Q5bMBQIcCdXYPdwPo3DHzKHukjGRARel-b6mNXbmJxGznLRB9w9xad_ZRJ4JEt2R8ryN6adEokpaFi6dAQ&oh=00_AQVP0UEd4E-c2D09U6c1axbwRCr19ygPtMh87CbVjtY1bg&oe=6B1F94A8",
@@ -21173,7 +21239,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-2100-en.jpg"
    },
    "source_key": "post:61581309613138_122155145235043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22065,7 +22131,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155254075043653": {
    "fingerprint": "678c1665778cee31ee4e",

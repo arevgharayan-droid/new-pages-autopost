@@ -22516,7 +22516,23 @@
   "2026-12-11 00:00": {
    "langs": {},
    "slot_iso": "2026-12-11T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931884581_122133726170893096_2525812786721187330_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TbvsNTWmx0UQ7kNvwEEsGDn&_nc_oc=AdpEHR4gP7B-pBQAL4ihtQBknE2F7aPj9IVodUQ9OSAd6dyY_IXhDdZCiQTIzijtK-k&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=973PuQJ2-ssGtWA6LGsXgw&_nc_tpa=Q5bMBQJIa2O93RG1T5g6MFOHUjcCxptH-ZUCpY75WhZtTlBXW_yXBrWwUigAx3HEyg4B-pFDP3h1xSSZXg&oh=00_AQVdJLsRh-MAzfPmKF5hlWA3sEq0DD_KaMMCkgHXfwHybw&oe=6B1FABE4",
+    "link": "https://www.facebook.com/share/1bBiYnZPB1/",
+    "origin": "manual",
+    "page_id": "61576792898556",
+    "text": "My only son passed away shortly after he was born 18 years ago. Two weeks ago, I donated a kidney to a young boy who looked exactly like I imagine my son would have looked if he'd lived.\n\nI was just 18 years old when I gave birth to my only child, a little boy named Owen.\n\nMy parents, Deborah and Kenneth, were horrified by my pregnancy. For months, they pressured me to put him up for adoption, but I stood my ground and refused.\n\nTwo days after delivering him at Cedar Grove Medical Center, while I was still recovering from a difficult C-section, my mother walked into my hospital room with tears streaming down her face.\n\n\"There were complications during the night, sweetheart. They couldn't save him.\"\n\nMy father took care of all the arrangements, including the funeral at Pleasant View Cemetery. He insisted that I hold on to the memory of my son exactly as I'd last seen him, alive and peacefully asleep in my arms.\n\nFor the next eighteen years, I couldn't stop wondering what my little boy might have looked like as he grew older. Would he have had my green eyes? Would he have inherited the tiny dimple on my chin?\n\nEvery year on his birthday, I bought him a gift and tucked it away in a box under my bed.\n\nI never went on to have another child.\n\nI had been a nurse at Northstar General Hospital for eleven years when an eighteen-year-old boy suffering from severe kidney failure was brought into our hospital.\n\nThe moment I heard his name, I found myself paying attention.\n\nOwen.\n\nThen I checked his birth date.\n\nIt matched my son's birthday exactly.\n\nStill, I wasn't prepared for what happened when I entered his room. Standing before me was a young man who resembled the eighteen-year-old version of myself so closely that I struggled to even introduce myself.\n\nLater, his mother, Brenda, told me that Owen had been adopted shortly after birth.\n\nNeither she nor her husband, Gregory, could donate a kidney, and both were terrified that their only child might not survive.\n\nI kept my suspicions to myself and offered to undergo the necessary tests.\n\nWhen the results confirmed that I was a compatible donor, I made the decision to give him one of my kidneys anonymously.\n\nSadly, Owen's condition remained critical even after the transplant. Meanwhile, complications following my own surgery left me confined to bed for several weeks.\n\nI had only just managed to settle back into my home in Minneapolis when someone suddenly knocked on my front door.\n\nPart 2 is already in the first comment 😉 Type “GOOD” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39664,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-fr.jpg"
+   },
+   "source_key": "post:61576792898556_122133726248893096",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -23437,6 +23453,14 @@
    "page_id": "61575232821594",
    "slot": "2026-11-29 12:00",
    "status": "used"
+  },
+  "post:61576792898556_122133726248893096": {
+   "fingerprint": "a9ff8447fdf0c8547643",
+   "link": "https://www.facebook.com/share/1bBiYnZPB1/",
+   "origin": "manual",
+   "page_id": "61576792898556",
+   "slot": "2026-12-11 00:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155128687043653": {
    "fingerprint": "99df7ae771906cd80e80",
