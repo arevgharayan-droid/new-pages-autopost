@@ -2486,7 +2486,7 @@
   "1359229170603183_122135773389478092": "2026-12-08T04:14:04+00:00",
   "1359229170603183_122135774547478092": "2026-12-08T00:14:42+00:00",
   "1359229170603183_122136003831478092": "2026-12-09T08:13:26+00:00",
-  "1359229170603183_122136024153478092": "2026-12-09T00:09:38+00:00",
+  "1359229170603183_122136024153478092": "2026-12-09T11:14:10+00:00",
   "1359229170603183_122136025173478092": "2026-12-09T00:13:31+00:00",
   "1359229170603183_122136026097478092": "2026-12-09T00:15:54+00:00",
   "1359229170603183_122136026673478092": "2026-12-09T00:18:49+00:00",
@@ -21988,21 +21988,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140747341427489_1172013751962295",
        "error": null,
        "last_attempt": "2026-12-09T04:11:16+04:00",
        "mode": "schedule",
        "photo_id": "122140747311427489",
        "post_id": "1349968994863034_122140747341427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136024153478092_1450115087286413",
        "error": null,
        "last_attempt": "2026-12-09T04:09:36+04:00",
        "mode": "schedule",
        "photo_id": "122136024123478092",
        "post_id": "1359229170603183_122136024153478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mon fils de 6 ans a donné toutes ses économies à notre voisine de 81 ans pour qu'elle retrouve l'électricité. Le lendemain, des tirelires couvraient notre jardin et la police bloquait la rue",
@@ -22060,7 +22064,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1500-fr.jpg"
    },
    "source_key": "post:100086378217913_970292835859981",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
