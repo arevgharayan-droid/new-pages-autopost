@@ -21925,12 +21925,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136003831478092_1178728638450838",
        "error": null,
        "last_attempt": "2026-12-09T01:27:40+04:00",
        "mode": "schedule",
        "photo_id": "122136003795478092",
        "post_id": "1359229170603183_122136003831478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma fille de 8 ans a disparu en Égypte. Vingt ans plus tard, une carte postale du Caire m'a menée vers un garage où tout a basculé",
@@ -21985,7 +21987,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1200-fr.jpg"
    },
    "source_key": "post:100086378217913_1006079022281362",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
