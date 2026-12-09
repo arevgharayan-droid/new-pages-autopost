@@ -21182,7 +21182,23 @@
   "2026-12-10 15:00": {
    "langs": {},
    "slot_iso": "2026-12-10T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936365399_122155288563043653_8941620201716742369_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=t2w3AQ3M5D0Q7kNvwFUCs1P&_nc_oc=AdoO07j1KbAo_-clhnUjEMtjitT9EIAAwV2a_llJ8CdafsYrsjZ_-Q2wXY7o37R1Cxg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jhTCXtnxSR6Fz2XGCAYrzg&_nc_tpa=Q5bMBQIU5iKLLZ8RnIKKVpx3GzP8aepBTgUq3RvTzki5mEbG_LWeDiDx2o6sbLMXb9AXLDsxVtjzUeyflg&oh=00_AQVrP0_FsRc4dXCqwYQ4t-cufcIFQFIzyM17Y_Ye6P8qeg&oe=6B1F91D4",
+    "link": "https://www.facebook.com/share/1e7nFoVmsU/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "On Valentine’s Day, After Three Years Of Waiting For My Husband To Come Home, I Watched Him Walk Out Of The Airport With Another Woman And Their Two-Year-Old Twins. He Looked Me In The Eyes, Asked For A Divorce, And Expected Me To Welcome All Three Into The Luxury Condo I Had Paid For Myself. I Didn't Shed A Tear In Front Of Him. At 7:30 That Evening, He Arrived With Four Suitcases, Only To Find His Access Code Rejected And His Fingerprint Denied. When He Finally Admitted Why He Desperately Needed To Get Inside, I Opened My Laptop And Discovered My Signature On A Financial Agreement I Had Never Signed.\nThe Valentine’s Day I Stopped Waiting\n\nOn the morning of February 14, I stood in the international arrivals terminal at Boston Logan International Airport, holding a bouquet of crimson tulips and wearing the cream-colored wool coat my husband had given me for our third wedding anniversary. I had spent nearly an hour getting ready that morning, carefully arranging my hair and choosing the perfume he used to compliment whenever we went out to dinner, because after three years of living on opposite sides of the Atlantic, I wanted our reunion to feel like the beginning of something wonderful.\n\nAt thirty-six, I was still sentimental enough to believe that a marriage could survive considerable distance if two people remained faithful to the promises they had made.\n\nMy husband, Dr. Andrew Bennett, had accepted a research position in Copenhagen three years earlier, where he was helping develop an innovative orthopedic implant designed to improve recovery following complex joint procedures. I worked as a strategic partnerships director for a medical technology investment firm in Massachusetts, and because our professional interests occasionally overlapped, I had also helped him establish connections with American healthcare organizations.\n\nWe had been married for six years, and although the separation had been difficult, Andrew had repeatedly assured me that everything we were sacrificing would eventually lead to a better life together.\n\nThe previous evening, I had prepared his favorite dinner, purchased fresh linens, and placed a framed photograph from our wedding on his nightstand. I had even bought a bottle of sparkling wine that I intended to open when we finally had the privacy to celebrate his return.\n\nThen the automatic doors opened, and I saw him carrying a sleeping little boy.\n\nFor several seconds, I assumed he was helping another passenger, perhaps a mother who had struggled through the long flight with too much luggage. But the beautiful young woman walking beside him was carrying a little girl of approximately the same age, and when she reached over to straighten Andrew's scarf before affectionately kissing his cheek, something inside me went terribly still.\n\nThe children appeared to be twins, with matching sandy-blond hair, rosy cheeks, and the same delicate features I recognized from photographs of Andrew as a little boy.\n\n“Daddy, can I have some juice?” the little girl asked.\n\nAndrew stopped, opened his backpack, and handed her a small juice bottle with the practiced ease of a father who had performed that simple task hundreds of times.\n\nI cannot adequately describe what it feels like to discover that someone you have been missing every day has been building an entirely different life without you. There was no dramatic outburst, no sudden rush toward him demanding explanations; instead, I stood motionless among the waiting families, trying to reconcile the man before me with the husband who had called me sweetheart less than twelve hours earlier.\n\nWhen Andrew finally noticed me, his expression changed, although what I saw in his face was not the guilt or embarrassment I might have expected.\n\nIt was irritation.\n\n“Caroline, please don't make this more difficult than it needs to be.”\n\nI looked at the woman beside him, who appeared to be in her early thirties, and then at the children.\n\n“Andrew, who are they?”\n\nThe woman hesitantly extended her hand.\n\n“I'm Paige Holloway. Andrew and I have been working together in Denmark. These are our children, Oliver and Sophie.”\n\nI lowered my gaze to the bouquet I was holding, suddenly embarrassed by the little Valentine's Day ribbon wrapped around the stems.\n\nAndrew adjusted the sleeping boy against his shoulder and spoke with a remarkable absence of tenderness.\n\n“They're two years old, Caroline. I've been meaning to explain everything, but there's no point pretending anymore. I want a divorce.”\n\nAround us, people continued embracing their loved ones, airport announcements echoed through the terminal, and a little girl somewhere behind me laughed as her grandfather lifted her into his arms. The ordinary happiness of strangers made the moment feel even more unbearable.\n\nPaige studied my expression before turning uncertainly toward Andrew.\n\n“You told me the two of you had already separated.”\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Pin” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39631,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-it.jpg"
+   },
+   "source_key": "post:61581309613138_122155288641043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 18:00": {
    "langs": {},
@@ -21999,6 +22015,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155288641043653": {
+   "fingerprint": "e0b1976855c8bbc08771",
+   "link": "https://www.facebook.com/share/1e7nFoVmsU/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 15:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155432365043653": {
    "fingerprint": "835a3c1e3c42d335c2ba",
