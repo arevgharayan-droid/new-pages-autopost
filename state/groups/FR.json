@@ -21947,7 +21947,15 @@
   "2026-12-10 15:00": {
    "langs": {},
    "slot_iso": "2026-12-10T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936037509_122155278741043653_1654769901967161167_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=v89Vwlh9KpsQ7kNvwHEOz82&_nc_oc=AdpEXoQMxkRpRyK8y9MwJEiz7q9XoW8mmVGWwzDYjSaEYf-JWndfZchC88CTspo9iBg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Xtv_WMe9f9w2uj_V-iTAEA&_nc_tpa=Q5bMBQI122xW1oM4RtM4ZaD_ER9k02mkkyfiNu3SmodKPVs_IzXW76gCWfTZo-iX2SGi5fnebv4E8pW3ew&oh=00_AQUGmLDhrPJeDAAHLowN2onkK4PPbusdxnMwruH-A9XpLA&oe=6B1F99D3",
+    "link": "https://www.facebook.com/share/1CZEskzwn3/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My 10-Year-Old Son Was Recovering From Emergency Surgery When My Mother Pulled Him Out Of His Hospital Bed, Put Her Hands On Him, And Told Him To Stop Acting Like A Baby. The Charge Nurse Rushed In And Called Security. At 9 A.M. The Next Morning, My Parents And Brother Arrived, Threatening To Get Me Fired Unless I Withdrew My Report. I Let Them Finish, Then Placed Two Sets Of Legal Documents On The Table — Just As The Hospital Chairman Stepped Forward And Directed Their Attention To The Name Above The Pediatric Pavilion Entrance.\nThe Kind of Strength That Matters\n\n“Get out of that bed right now, young man. You're ten years old, and it's about time you stopped behaving like a helpless little baby!”\n\nI recognized my mother's voice before I reached the doorway of Room 326 at Meadowbrook Regional Medical Center in Lancaster, Pennsylvania, but nothing could have prepared me for what I saw when I stepped inside.\n\nMy ten-year-old son, Oliver, who had undergone emergency abdominal surgery less than two days earlier, was curled up on the hospital floor, holding his little hands protectively over his surgical dressing while tears streamed down his pale cheeks. Standing above him was my sixty-seven-year-old mother, Lorraine Bennett, wearing the same neatly pressed lavender cardigan she usually wore to Sunday church services.\n\n“Grandma, please. The doctor said I'm not supposed to get up by myself. It really hurts,” Oliver pleaded.\n\nRather than comforting him, my mother accused him of exaggerating his discomfort, and when she raised her hand again, I hurried forward and stopped her.\n\n“Don't you dare put your hands on my son again!” I cried, positioning myself between them.\n\nAt almost the same moment, Patricia Dawson, the senior charge nurse responsible for the pediatric surgical unit, rushed into the room, activated the emergency assistance button, and knelt beside Oliver.\n\n“Ma'am, step away from this child immediately. I've worked in pediatric nursing for twenty-three years, and I have never seen anything that justifies treating a recovering child this way. Hospital security is on its way.”\n\nMy mother looked offended rather than concerned, as though we had interrupted an ordinary lesson in table manners.\n\n“This is a private family matter. I'm his grandmother, and I have every right to teach him some discipline.”\n\nPatricia looked up from Oliver's surgical dressing, her expression becoming increasingly serious.\n\n“Being his grandmother does not give you the right to disregard his medical restrictions. He is our patient, and we have a responsibility to protect him.”\n\nAs additional nurses arrived and carefully attended to my son, I noticed something beneath the cushion of the visitor's chair that made my stomach tighten.\n\nIt was Oliver's emergency call button, disconnected from the wall and deliberately placed beyond his reach.\n\nMy mother had spent years convincing me that her behavior was simply an expression of traditional family values, but standing in that hospital room, watching strangers provide the compassion my own child should have received from his grandmother, I finally understood how terribly wrong I had been.\n\nWhat Lorraine did not know was that her supposedly struggling daughter was the founder and chief executive of a successful healthcare technology company, that my private foundation had contributed $4 million toward the construction of this pediatric facility, and that an investment company under my ownership held the outstanding loans on both my parents' home and my younger brother's failing business.\n\nUntil that morning, I had kept those matters separate from our family relationships.\n\nThat separation was about to end.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇"
+   },
+   "source_key": "post:61581309613138_122155278939043653",
+   "status": "preparing"
   },
   "2026-12-10 18:00": {
    "langs": {},
@@ -22891,6 +22899,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155278939043653": {
+   "fingerprint": "0e901dc86913468dfc81",
+   "link": "https://www.facebook.com/share/1CZEskzwn3/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 15:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155372161043653": {
    "fingerprint": "aca60f7df5663b0ae4d3",
