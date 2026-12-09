@@ -20917,7 +20917,10 @@
      "generated": true,
      "pages": {},
      "title": "My Billionaire Husband Announced Our Divorce in Front of 300 Guests, and His Mother Offered Me $5 Million to Disappear. I Whispered, \"You Have Two Hours.",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39649,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -20960,6 +20963,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-10T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933391790_122155253937043653_5938972370512435196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d7PY-OPdFa0Q7kNvwGQyZBI&_nc_oc=Adrv-eNaR0G5WjDanduI67nLomlQxRUVBDwKu6Q8EW7uK-dDQeX3jlFFyeQgWVIw-FE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4MK_qPKc_iUMRFoEw-M68A&_nc_tpa=Q5bMBQLjWEG18dN4c8UcLFNRpZN-A2t_OCWUeQdBU3DnFVYyCnlsZ153_jE81WfvHijd9igRYTBGXfN8Dw&oh=00_AQVec5SalMNgMS7dtB0MkK8ToktYtjJ4L33hcPFlJpfSPA&oe=6B1FA395",
@@ -20971,7 +20975,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-en.jpg"
    },
    "source_key": "post:61581309613138_122155254075043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21868,7 +21872,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155278297043653": {
    "fingerprint": "4db38ed20318a5026cdc",
