@@ -2276,7 +2276,7 @@
   "1332465683280302_122128961601419554": "2026-12-09T00:10:39+00:00",
   "1332465683280302_122128962483419554": "2026-12-09T08:13:21+00:00",
   "1332465683280302_122128963215419554": "2026-12-09T11:13:47+00:00",
-  "1332465683280302_122128964295419554": "2026-12-08T21:40:27+00:00",
+  "1332465683280302_122128964295419554": "2026-12-09T14:13:34+00:00",
   "1332465683280302_122128965267419554": "2026-12-08T21:43:54+00:00",
   "1332465683280302_122128966257419554": "2026-12-08T21:48:21+00:00"
  },
@@ -20656,21 +20656,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145678447384397_1152512727383208",
        "error": null,
        "last_attempt": "2026-12-09T01:42:20+04:00",
        "mode": "schedule",
        "photo_id": "122145678417384397",
        "post_id": "1305129636009664_122145678447384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128964295419554_1773333200399303",
        "error": null,
        "last_attempt": "2026-12-09T01:40:23+04:00",
        "mode": "schedule",
        "photo_id": "122128964253419554",
        "post_id": "1332465683280302_122128964295419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Father Left One Final Wish: I Had to Open His Locked Garage in Front of the Whole Family, and My Brother Went Pale",
@@ -20733,7 +20737,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1800-en.jpg"
    },
    "source_key": "post:61550300516548_122344502012010017",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
