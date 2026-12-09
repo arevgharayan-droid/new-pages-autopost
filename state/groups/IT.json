@@ -33,6 +33,7 @@
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
   "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
   "78e72bc64a0807e94614": "2026-12-03T20:28:06+00:00",
+  "7c7d80bfbf0d09b00b22": "2026-12-09T22:51:29+00:00",
   "7e59f60db7f87cd91dc2": "2026-12-07T22:30:18+00:00",
   "7e729a0ad73dbb714e8a": "2026-12-05T17:14:36+00:00",
   "7ea7c275c17a7a0f3c69": "2026-12-07T22:45:00+00:00",
@@ -22005,7 +22006,72 @@
    }
   },
   "2026-12-11 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia suocera ha speso i risparmi di mia figlia per il vestito della quinceañera e si è comprata un abito nuovo, ma a cena ha capito di aver esagerato",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39669,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/930531863_1041745875639031_2718886110343854237_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=C6uPxphVkmwQ7kNvwHe12sx&_nc_oc=AdojhLo2v1RWkqoCQzmrW9ZH_B0R9jy3ZTB-UGCtUtxQMuCuvxKKffKSvLwQeyAgBUk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rSn3fsOOpjxDdIN3avWZHg&_nc_tpa=Q5bMBQJbzs5mJOoKfE5c2UsRY3H7lj2Vg8xrB2PIasXY0t081jObXI-41tYrKYC2wECgCXUIGs-couLZwQ&oh=00_AQVJScDVxrOSAS44LNzAubg8BbPYR7udOcIYRXttOinDiQ&oe=6B1FA9A3",
@@ -22017,7 +22083,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-it.jpg"
    },
    "source_key": "post:100094108842537_1041745882305697",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22712,7 +22778,7 @@
    "origin": "manual",
    "page_id": "100094108842537",
    "slot": "2026-12-11 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122236091870328214": {
    "fingerprint": "4da9ecb7529281fdc147",
