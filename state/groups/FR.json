@@ -21847,7 +21847,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "last_attempt": "2026-12-09T04:08:44+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Mon fils de 6 ans a donné toutes ses économies à notre voisine de 81 ans pour qu'elle retrouve l'électricité. Le lendemain, des tirelires couvraient notre jardin et la police bloquait la rue",
      "warnings": [
       "длина текста FB 580 слов (исходник 488, цель ±10%)",
