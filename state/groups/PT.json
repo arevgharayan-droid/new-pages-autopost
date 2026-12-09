@@ -18181,7 +18181,10 @@
      "title": "La noche antes de donarle un riñón a mi esposo, lo oí prometerle a mi hermana que se divorciaría de mí en cuanto se recuperara",
      "warnings": [
       "длина текста FB 1131 слов (исходник 1349, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 39661,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18212,7 +18215,10 @@
      "generated": true,
      "pages": {},
      "title": "Na véspera de doar um rim ao marido, ouvi a promessa que ele fez à minha irmã e cancelei tudo por causa de um menino de 12 anos",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39659,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -18231,6 +18237,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739983_1631148845711842_33189578654803282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZInKEQbNvRMQ7kNvwETjycd&_nc_oc=AdrEwBvVe3XIcOIiLkIwXJeagHgg48RvYr0hhdqcugmObODKujWNzOSDmUL1jvUzI1M&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GNbOvPdt2vLzcC8zSXT5Aw&_nc_tpa=Q5bMBQJ-5sBlDR7fxsdxWUnTy83jqbKPKELLEcc0Un9mQOvfs991GYyDvzd33c-1KqeWoK6VMzE7AFlyJQ&oh=00_AQUfb_pedqzniHNxdNcPhaND82irZf_H1mZQ-sdof77swQ&oe=6B1F99F9",
@@ -18242,7 +18249,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-pt.jpg"
    },
    "source_key": "post:100064502274900_1631396592353734",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18725,7 +18732,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-11 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
