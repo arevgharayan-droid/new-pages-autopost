@@ -75,6 +75,7 @@
   "f2c1d57785d405de629b": "2026-12-01T06:52:53+00:00",
   "f6b73a9cb365e06371fc": "2026-11-30T10:58:06+00:00",
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
+  "fb0a7db4f79674499008": "2026-12-09T22:51:41+00:00",
   "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00",
   "ff6116e22330c7190d8c": "2026-12-06T21:53:46+00:00"
  },
@@ -21425,7 +21426,72 @@
    }
   },
   "2026-12-11 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Missing 10-Year-Old Granddaughter Knocked Our Secret Knock at 2 A.M. With Her Hair Cut Off and Begged Me Not to Call Her Parents",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39670,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935413082_122154880149043653_4440120836725119117_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=urrourCWejsQ7kNvwFqWoEb&_nc_oc=AdoAdhXqAVSSvIq4vRpqfTkuCOErVuZroJ4KmoaeG62Lx1sr1GTDbEV4UPdBLeUVMC8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RGyfjZit2y9Ipa6PSV7bqA&_nc_tpa=Q5bMBQJisIPbwpk9PBCSbvwk49NmVCnpAvrpQPROz4rAiIiVSgj4vLLBBTj525K4mYs3r9KXXBaA3oMCxA&oh=00_AQUHy1gFP2onpOApzk_ZGaWJL2YhZRR_1vw7RF376aOAdg&oe=6B1F9A67",
@@ -21437,7 +21503,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-en.jpg"
    },
    "source_key": "post:61581309613138_122154880221043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22316,7 +22382,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-11 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155119387043653": {
    "fingerprint": "61fbd23d2e12ede12aac",
