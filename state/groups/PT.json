@@ -17497,7 +17497,23 @@
   "2026-12-10 15:00": {
    "langs": {},
    "slot_iso": "2026-12-10T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935781827_122155277439043653_2332392989972221282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LgDKtLcuhI0Q7kNvwESmJRc&_nc_oc=AdpEm0WC2veWboExlwoJCcDOjKTENK3LufgPKPQUtjEbYM-wNFnzgwzVcXSYTsxPc0g&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=pF_qxSIoEfXnGI7zokcBww&_nc_tpa=Q5bMBQLN43pcNUfLrANwFAwPDkF-L1PMBSuQ7Y2CJkyrSEWmA2I_utSZO75jW88uobKtTN23ymznt-ij5w&oh=00_AQVCtO9YckHWiEM1mKSm8Ey0tqHl4q5hN8f-j3b2rgjOkQ&oe=6B1FA78A",
+    "link": "https://www.facebook.com/share/1ALzqS8BRu/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "Five Minutes After My Ex-Husband Walked Out Of Divorce Court Looking Like He'd Won Everything, My Father Pulled Me Aside And Said, “Change Every PIN On Your Bank Cards. Remove His Access To Everything. Do It Now.” I Obeyed Without Asking Questions. That Evening, My Ex-Husband And His New Girlfriend Celebrated At An Exclusive Private Club, Confidently Running Up A $990,000 Bill On My Accounts. When Every Payment Was Declined, He Demanded That I Stop Embarrassing Him. Then The Club Manager Called About A $150,000 Sapphire Necklace He Had Purchased Using My Signature Without Permission. My Father Opened A File He Had Been Quietly Preparing For Three Weeks. My Ex-Husband Had No Idea That His Expensive Celebration Had Just Exposed The Very Thing He Had Spent Years Hiding From Me.\nThe Day My Father Told Me to Change My PINs\n\nFive minutes after my marriage officially ended, my father stopped me on the courthouse steps, took my arm, and asked me to do something that seemed remarkably unimportant considering everything I had endured over the previous nine months.\n\n“Natalie, I want you to change the PINs on every bank card you own, and while you're at it, remove Russell's access to every account that belongs to you.”\n\nI looked at him with a mixture of exhaustion and confusion. It was a Friday afternoon in Philadelphia, the December air was cold enough to make my eyes water, and all I wanted was to go somewhere quiet where nobody would ask me to sign another document or explain why my marriage had failed.\n\n“Dad, can't we do that when we get home?”\n\n“No, sweetheart. I need you to do it now.”\n\nThere was something about the seriousness in his expression that persuaded me not to argue. My father, Arthur Bennett, was a retired financial crimes investigator who had spent more than thirty years examining complicated transactions and discovering the things people hoped nobody would ever notice. He was not a man who worried unnecessarily, and he had certainly never interfered in my financial decisions without good reason.\n\nWe walked to a small coffee shop across the street, where I opened my banking applications, changed my security credentials, removed the remaining authorized users, and contacted my private banking representative to make certain that my former husband's access to my personal and corporate cards had been permanently revoked.\n\nMy father waited patiently, stirring his coffee while I worked through the accounts, and when I finally put my phone down, he asked whether I had completed everything.\n\n“Every single one,” I assured him.\n\nHe nodded, looking considerably more relaxed than he had outside the courthouse.\n\n“Good. Now we can go home.”\n\nAt the time, I assumed that he was simply being protective, the way fathers sometimes are when their daughters have been disappointed by someone they once trusted. I had no idea that several hours later, Russell would walk into one of Philadelphia's most exclusive private clubs with another woman on his arm, order nearly a million dollars' worth of luxuries, and discover that the woman whose intelligence he had underestimated for years was no longer available to finance his ambitions.\n\nAnd I certainly didn't know that the evening would uncover a financial arrangement that had begun long before our marriage ended.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39630,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122155277517043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 18:00": {
    "langs": {},
@@ -18158,6 +18174,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155277517043653": {
+   "fingerprint": "ed6b05d97494a658264b",
+   "link": "https://www.facebook.com/share/1ALzqS8BRu/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 15:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155289499043653": {
    "fingerprint": "d85c083349698c059afb",
