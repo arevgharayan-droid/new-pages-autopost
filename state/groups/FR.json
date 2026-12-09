@@ -27,6 +27,7 @@
   "40be56e15ebccd2f2e18": "2026-11-30T10:58:14+00:00",
   "4162e99606788667662f": "2026-11-30T13:04:52+00:00",
   "43b04edaa7c58f116abe": "2026-11-26T21:35:21+00:00",
+  "441605e6477d8af9ca96": "2026-12-09T00:13:09+00:00",
   "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
   "46b9660f38ca458a54b1": "2026-12-03T18:35:14+00:00",
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
@@ -22099,7 +22100,72 @@
    }
   },
   "2026-12-09 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'ai amené mes triplés de cinq ans au mariage de mon ex-mari milliardaire : quand sa famille les a vus, le silence est tombé sur tout le domaine",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39578,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-09T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/707694952_122344907942010017_804231552354076752_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fF7q4dtN61AQ7kNvwG7eN8B&_nc_oc=AdqCxrgF7tjFEqlsFONnbWH4rjpBBjtKBGNYA_8xv2e9e-AdCjao354K4ymQoZ0nDlU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cvq2nSHTOtF0Lfo4ydb-gg&_nc_tpa=Q5bMBQJJYyyopOPPOEdG3_WKfK6_jcIW-YXWsXnRtXqwn2oRBtM56OY_j8aFQhN0cc4258KUvBXncCts_Q&oh=00_AQWuPyy9uHthjIo0FJdPGXQ7S1smu5CQWoPC8OHCyEqyNw&oe=6B1E5BEB",
@@ -22111,7 +22177,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1800-fr.jpg"
    },
    "source_key": "post:61550300516548_122344653146010017",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22943,7 +23009,7 @@
    "origin": "manual",
    "page_id": "61550300516548",
    "slot": "2026-12-09 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61559846438723_122236084946328214": {
    "fingerprint": "0b23b6155c449124f6fa",
