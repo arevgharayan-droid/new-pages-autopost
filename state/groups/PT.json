@@ -23,6 +23,7 @@
   "15202c22205fa14f8571": "2026-12-08T21:31:53+00:00",
   "1592ad541609ae4653d3": "2026-12-05T13:05:51+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
+  "17edd4f9130c9a1741b2": "2026-12-09T22:26:52+00:00",
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
@@ -55,6 +56,7 @@
   "3ccdf82ff3d1ef006a33": "2026-12-05T14:21:11+00:00",
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
+  "3efe5dbc5397234038d7": "2026-12-09T22:26:52+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
@@ -76,6 +78,7 @@
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
   "5a4aa4c248d2d3d31ade": "2026-12-06T21:54:45+00:00",
+  "5b5929881525c90dc925": "2026-12-09T22:26:52+00:00",
   "5bb1ad859473a6b8b342": "2026-12-05T13:05:51+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
   "5befb5d595e31d4af1a0": "2026-12-08T21:36:54+00:00",
@@ -199,6 +202,7 @@
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "ddd2bf17ac5bab572733": "2026-12-05T20:14:30+00:00",
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
+  "e432e29acd64a7f61dc0": "2026-12-09T22:26:52+00:00",
   "e7180cd409cc2e7a6d4b": "2026-12-05T13:23:18+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e885b7c09f3b7069b2fe": "2026-11-27T23:16:46+00:00",
@@ -17222,7 +17226,97 @@
    }
   },
   "2026-12-10 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Sohn wurde angefahren, und meine Mutter fragte nur nach seinem gelben Regenmantel – am nächsten Tag boten sie mir 20.000 Dollar für mein Schweigen",
+     "warnings": [
+      "длина текста FB 484 слов (исходник 576, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39625,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi madre me pidió que no arruinara el compromiso de mi hermana mientras mi hijo de 9 años seguía en urgencias, y entonces preguntó por su impermeable amarillo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39627,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zoon (9) werd aangereden, maar mijn moeder wilde het verlovingsfeest van mijn zus niet verpesten, en toen vroeg ze naar zijn gele regenjas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39624,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu filho de 9 anos foi atropelado, e minha mãe pediu que eu não estragasse o noivado da minha irmã, mas ela sabia de algo que eu nunca tinha contado",
+     "warnings": [
+      "длина текста FB 444 слов (исходник 576, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39626,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938802741_122155289301043653_4001849790237662066_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EPUVR8ZY9N4Q7kNvwHG2AHc&_nc_oc=AdoyaDORo80Eiw99Bx4DzgJknZdj4h_GdTEEnB94g9S7eH9qzK_w4drJSHUn8rYkls0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-IXEwjRuL0vTmqW8j-Q6HQ&_nc_tpa=Q5bMBQJEn92pffwZxuRQ24tMZ4WyhK0jRK_qRL0H4cvKXeS-g3vBGRRkrZkvqwt-seqKpyRYHFYJS5edyA&oh=00_AQXeuVsyiT6DzisuZjeVzU8V8HF0rfYQxzUUsK-zxbMcCg&oe=6B1FBC51",
@@ -17234,7 +17328,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-pt.jpg"
    },
    "source_key": "post:61581309613138_122155289499043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17913,7 +18007,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
