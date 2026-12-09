@@ -141,6 +141,7 @@
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
   "a77c35ed5e3e251777e2": "2026-12-07T22:11:13+00:00",
   "a9ec2a82b3574b1ff4ab": "2026-12-07T22:22:21+00:00",
+  "ac39b959385fa5fe4b7c": "2026-12-09T11:14:34+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "ac6b4a4594ca29eebc67": "2026-12-06T21:54:45+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
@@ -16408,9 +16409,16 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 4,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra les tiñó el pelo de colores a mis gemelas de cinco años para distinguirlas, pero esa noche, mientras les lavaba el tinte, una me susurró algo que me paralizó",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39597,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -16463,6 +16471,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-09T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939650845_1585548380262840_1084864061274975392_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hExuku25aZsQ7kNvwGmuSI2&_nc_oc=Adq1vCuCKOvYVI9dmRKRi_nVJovymXf59MIWKcSSQXKSJS32Y-Rw3uIZIoci_YpBTeg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=h9PWd_zoOJhdTZuH-PlKug&_nc_tpa=Q5bMBQJI6M61-OV4EoZzyxwRebGNFG4YbiayL_spXGKNzUCnlQ-w8k6JXiBwaCfhkkM476xJHI5hY_EmIw&oh=00_AQVBs5yUB53DVSdsE5Wgfbe3BJzWniXlQkvwNyirfKEwJg&oe=6B1E36B1",
@@ -16474,7 +16483,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1800-pt.jpg"
    },
    "source_key": "post:100064230806326_1585548473596164",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17410,7 +17419,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-09 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
