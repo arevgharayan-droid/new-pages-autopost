@@ -84,6 +84,7 @@
   "f3cbfb01b33430e7d993": "2026-12-07T22:38:31+00:00",
   "f4d614fb0162f9dde0ff": "2026-12-07T22:49:59+00:00",
   "f77321eae7a19eb0f065": "2026-11-30T11:05:10+00:00",
+  "fcd330f1e89429c7057e": "2026-12-09T22:46:08+00:00",
   "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00",
   "ff95cd0ff010bdb64c37": "2026-11-26T06:33:10+00:00"
  },
@@ -22514,7 +22515,74 @@
    }
   },
   "2026-12-11 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils est « mort » à la naissance il y a 18 ans, jusqu'au jour où j'ai donné un rein à un garçon qui lui ressemblait trait pour trait",
+     "warnings": [
+      "длина статьи 1082 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 39666,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931884581_122133726170893096_2525812786721187330_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TbvsNTWmx0UQ7kNvwEEsGDn&_nc_oc=AdpEHR4gP7B-pBQAL4ihtQBknE2F7aPj9IVodUQ9OSAd6dyY_IXhDdZCiQTIzijtK-k&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=973PuQJ2-ssGtWA6LGsXgw&_nc_tpa=Q5bMBQJIa2O93RG1T5g6MFOHUjcCxptH-ZUCpY75WhZtTlBXW_yXBrWwUigAx3HEyg4B-pFDP3h1xSSZXg&oh=00_AQVdJLsRh-MAzfPmKF5hlWA3sEq0DD_KaMMCkgHXfwHybw&oe=6B1FABE4",
@@ -22526,7 +22594,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-fr.jpg"
    },
    "source_key": "post:61576792898556_122133726248893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23460,7 +23528,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-11 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155128687043653": {
    "fingerprint": "99df7ae771906cd80e80",
