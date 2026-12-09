@@ -4,14 +4,12 @@
   "00de020aebcd90910fc5": "2026-11-26T21:31:48+00:00",
   "03dc83b4e918bac5a7ac": "2026-12-03T20:27:48+00:00",
   "07c3d67d3a6fd6d20efb": "2026-12-02T20:20:02+00:00",
-  "080b877e675679c403a3": "2026-11-25T15:07:49+00:00",
   "0a14a42163fd571b276b": "2026-11-26T21:41:32+00:00",
   "0e8108f1db301884cb16": "2026-12-07T22:19:06+00:00",
   "137a0801b160b1f660d0": "2026-12-05T13:40:49+00:00",
   "1411cae2748e3f4db997": "2026-11-25T17:15:45+00:00",
   "179fa0836fb43f2d4743": "2026-12-02T12:51:04+00:00",
   "1c5feb647797ec273aac": "2026-11-26T21:35:21+00:00",
-  "1d2d078220d7489dc249": "2026-11-25T15:07:49+00:00",
   "205b2dbbe4012ab7ee7d": "2026-11-27T23:36:54+00:00",
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
   "2a65dbf8ec80a33c4b9c": "2026-11-29T08:17:34+00:00",
@@ -91,8 +89,6 @@
   "ff95cd0ff010bdb64c37": "2026-11-26T06:33:10+00:00"
  },
  "outputs": {
-  "1005151039357476_122116807460633559": "2026-11-25T14:10:17+00:00",
-  "1005151039357476_122116811864633559": "2026-11-25T15:38:59+00:00",
   "1005151039357476_122116816928633559": "2026-11-25T17:18:09+00:00",
   "1005151039357476_122116820204633559": "2026-11-25T20:08:22+00:00",
   "1005151039357476_122116842698633559": "2026-11-26T08:08:29+00:00",
@@ -167,8 +163,6 @@
   "1005151039357476_122117566196633559": "2026-12-09T14:08:02+00:00",
   "1005151039357476_122117566526633559": "2026-12-09T17:08:18+00:00",
   "1005151039357476_122117566856633559": "2026-12-09T00:19:12+00:00",
-  "1056540504214867_122115208964358526": "2026-11-25T14:10:25+00:00",
-  "1056540504214867_122115214592358526": "2026-11-25T15:39:18+00:00",
   "1056540504214867_122115218666358526": "2026-11-25T17:17:16+00:00",
   "1056540504214867_122115221978358526": "2026-11-25T20:08:35+00:00",
   "1056540504214867_122115246554358526": "2026-11-26T08:08:47+00:00",
@@ -243,8 +237,6 @@
   "1056540504214867_122116061870358526": "2026-12-09T14:08:08+00:00",
   "1056540504214867_122116062230358526": "2026-12-09T17:08:32+00:00",
   "1056540504214867_122116062548358526": "2026-12-09T00:18:55+00:00",
-  "1123353334205600_122150020821386335": "2026-11-25T14:10:29+00:00",
-  "1123353334205600_122150044245386335": "2026-11-25T15:39:31+00:00",
   "1123353334205600_122150061111386335": "2026-11-25T17:18:26+00:00",
   "1123353334205600_122150087541386335": "2026-11-25T20:08:50+00:00",
   "1123353334205600_122150182509386335": "2026-11-26T08:08:59+00:00",
@@ -319,8 +311,6 @@
   "1123353334205600_122152921917386335": "2026-12-09T14:08:27+00:00",
   "1123353334205600_122152922271386335": "2026-12-09T17:08:52+00:00",
   "1123353334205600_122152922637386335": "2026-12-09T00:19:18+00:00",
-  "1148197895034656_122105740628574430": "2026-11-25T14:10:35+00:00",
-  "1148197895034656_122105742734574430": "2026-11-25T15:39:48+00:00",
   "1148197895034656_122105745728574430": "2026-11-25T17:17:33+00:00",
   "1148197895034656_122105748344574430": "2026-11-25T20:09:05+00:00",
   "1148197895034656_122105760926574430": "2026-11-26T08:09:16+00:00",
@@ -443,8 +433,6 @@
   "1159900437209294_122156740095387594": "2026-12-09T14:09:14+00:00",
   "1159900437209294_122156740659387594": "2026-12-09T17:09:37+00:00",
   "1159900437209294_122156741151387594": "2026-12-09T00:20:03+00:00",
-  "1173998629131613_122152463643389703": "2026-11-25T14:10:40+00:00",
-  "1173998629131613_122152490637389703": "2026-11-25T15:40:07+00:00",
   "1173998629131613_122152511961389703": "2026-11-25T17:16:10+00:00",
   "1173998629131613_122152526991389703": "2026-11-25T20:09:21+00:00",
   "1173998629131613_122152652739389703": "2026-11-26T08:09:35+00:00",
@@ -519,8 +507,6 @@
   "1173998629131613_122156461455389703": "2026-12-09T14:09:38+00:00",
   "1173998629131613_122156462709389703": "2026-12-09T17:10:01+00:00",
   "1173998629131613_122156463189389703": "2026-12-09T00:18:34+00:00",
-  "1218326538024602_122126991003368419": "2026-11-25T14:10:46+00:00",
-  "1218326538024602_122127003129368419": "2026-11-25T15:40:23+00:00",
   "1218326538024602_122127019725368419": "2026-11-25T17:16:26+00:00",
   "1218326538024602_122127026205368419": "2026-11-25T20:09:40+00:00",
   "1218326538024602_122127078453368419": "2026-11-26T08:09:51+00:00",
@@ -595,7 +581,6 @@
   "1218326538024602_122128709931368419": "2026-12-09T14:09:59+00:00",
   "1218326538024602_122128710321368419": "2026-12-09T17:10:24+00:00",
   "1218326538024602_122128710789368419": "2026-12-09T00:18:39+00:00",
-  "122105742704574430": "2026-11-25T15:08:57+00:00",
   "122105745704574430": "2026-11-25T17:17:33+00:00",
   "122105748314574430": "2026-11-25T18:50:33+00:00",
   "122105760896574430": "2026-11-26T06:34:56+00:00",
@@ -670,7 +655,6 @@
   "122106156824574430": "2026-12-09T00:13:43+00:00",
   "122106157136574430": "2026-12-09T00:16:05+00:00",
   "122106157394574430": "2026-12-09T00:19:00+00:00",
-  "122115214556358526": "2026-11-25T15:08:45+00:00",
   "122115218642358526": "2026-11-25T17:17:16+00:00",
   "122115221948358526": "2026-11-25T18:50:21+00:00",
   "122115246524358526": "2026-11-26T06:34:38+00:00",
@@ -745,7 +729,6 @@
   "122116061840358526": "2026-12-09T00:13:38+00:00",
   "122116062200358526": "2026-12-09T00:16:00+00:00",
   "122116062518358526": "2026-12-09T00:18:55+00:00",
-  "122116365129520102": "2026-11-25T15:09:32+00:00",
   "122116396425520102": "2026-11-25T17:28:21+00:00",
   "122116409871520102": "2026-11-25T18:51:14+00:00",
   "122116611939520102": "2026-11-26T06:35:46+00:00",
@@ -758,7 +741,6 @@
   "122116745481520102": "2026-11-26T21:40:50+00:00",
   "122116746195520102": "2026-11-26T21:43:59+00:00",
   "122116746543520102": "2026-11-26T21:45:55+00:00",
-  "122116811834633559": "2026-11-25T15:09:16+00:00",
   "122116816904633559": "2026-11-25T17:18:09+00:00",
   "122116820168633559": "2026-11-25T18:50:56+00:00",
   "122116842668633559": "2026-11-26T06:35:24+00:00",
@@ -833,7 +815,6 @@
   "122117566166633559": "2026-12-09T00:13:55+00:00",
   "122117566496633559": "2026-12-09T00:16:17+00:00",
   "122117566826633559": "2026-12-09T00:19:12+00:00",
-  "122117643675514001": "2026-11-25T15:09:26+00:00",
   "122117666289514001": "2026-11-25T17:28:16+00:00",
   "122117683377514001": "2026-11-25T18:51:08+00:00",
   "122117801919514001": "2026-11-26T06:35:41+00:00",
@@ -927,7 +908,6 @@
   "122126853921508316": "2026-12-01T07:31:14+00:00",
   "122126855133508316": "2026-12-01T07:36:44+00:00",
   "122126856327508316": "2026-12-01T07:40:09+00:00",
-  "122127003099368419": "2026-11-25T15:08:12+00:00",
   "122127019695368419": "2026-11-25T17:16:26+00:00",
   "122127026175368419": "2026-11-25T18:49:46+00:00",
   "122127078423368419": "2026-11-26T06:33:44+00:00",
@@ -1055,7 +1035,6 @@
   "122128623429508316": "2026-12-07T22:33:11+00:00",
   "122128625409508316": "2026-12-07T22:43:43+00:00",
   "122128626333508316": "2026-12-07T22:51:19+00:00",
-  "122128636899456471": "2026-11-25T15:08:23+00:00",
   "122128654839483953": "2026-12-02T12:55:40+00:00",
   "122128667493456471": "2026-11-25T17:16:43+00:00",
   "122128677375483953": "2026-12-02T14:56:44+00:00",
@@ -1287,7 +1266,6 @@
   "122132208237429922": "2026-12-02T14:56:27+00:00",
   "122132248023429922": "2026-12-02T20:24:12+00:00",
   "122132249013429922": "2026-12-02T20:34:07+00:00",
-  "122132306289478092": "2026-11-25T15:08:35+00:00",
   "122132318679429922": "2026-12-03T08:03:42+00:00",
   "122132327565496699": "2026-12-02T08:26:52+00:00",
   "122132332497478092": "2026-11-25T17:16:59+00:00",
@@ -1462,7 +1440,6 @@
   "122138548407427489": "2026-12-01T07:29:43+00:00",
   "122138549103427489": "2026-12-01T07:35:44+00:00",
   "122138549745427489": "2026-12-01T07:39:46+00:00",
-  "122138897997395705": "2026-11-25T15:09:08+00:00",
   "122138913915395705": "2026-11-25T17:17:50+00:00",
   "122138927349395705": "2026-11-25T18:50:44+00:00",
   "122138928225427489": "2026-12-02T08:26:35+00:00",
@@ -1580,7 +1557,6 @@
   "122141587461395705": "2026-12-09T00:13:49+00:00",
   "122141587797395705": "2026-12-09T00:16:11+00:00",
   "122141588337395705": "2026-12-09T00:19:07+00:00",
-  "122150044215386335": "2026-11-25T15:09:20+00:00",
   "122150061081386335": "2026-11-25T17:18:26+00:00",
   "122150087511386335": "2026-11-25T18:51:02+00:00",
   "122150182479386335": "2026-11-26T06:35:35+00:00",
@@ -1643,7 +1619,6 @@
   "122152482003386335": "2026-12-06T21:58:26+00:00",
   "122152482777386335": "2026-12-06T22:03:33+00:00",
   "122152483197386335": "2026-12-06T22:05:40+00:00",
-  "122152490595389703": "2026-11-25T15:08:01+00:00",
   "122152511937389703": "2026-11-25T17:16:10+00:00",
   "122152526955389703": "2026-11-25T18:49:34+00:00",
   "122152652709389703": "2026-11-26T06:33:29+00:00",
@@ -1778,8 +1753,6 @@
   "122156740059387594": "2026-12-09T00:14:47+00:00",
   "122156740629387594": "2026-12-09T00:17:11+00:00",
   "122156741121387594": "2026-12-09T00:20:03+00:00",
-  "1235065833020810_122138878659395705": "2026-11-25T14:10:52+00:00",
-  "1235065833020810_122138898075395705": "2026-11-25T15:40:42+00:00",
   "1235065833020810_122138913939395705": "2026-11-25T17:17:50+00:00",
   "1235065833020810_122138927379395705": "2026-11-25T20:09:56+00:00",
   "1235065833020810_122139016527395705": "2026-11-26T08:10:08+00:00",
@@ -1916,8 +1889,6 @@
   "1250958421438233_122133199815429922": "2026-12-09T14:10:46+00:00",
   "1250958421438233_122133200175429922": "2026-12-09T17:11:08+00:00",
   "1250958421438233_122133200487429922": "2026-12-09T00:19:30+00:00",
-  "1299659449898366_122128611507456471": "2026-11-25T14:10:59+00:00",
-  "1299659449898366_122128636923456471": "2026-11-25T15:40:58+00:00",
   "1299659449898366_122128667517456471": "2026-11-25T17:16:43+00:00",
   "1299659449898366_122128691103456471": "2026-11-25T20:10:13+00:00",
   "1299659449898366_122128823829456471": "2026-11-26T08:10:25+00:00",
@@ -2364,8 +2335,6 @@
   "1349968994863034_122140747815427489": "2026-12-09T14:13:30+00:00",
   "1349968994863034_122140748301427489": "2026-12-09T17:13:53+00:00",
   "1349968994863034_122140749063427489": "2026-12-09T00:19:24+00:00",
-  "1359229170603183_122132273451478092": "2026-11-25T14:11:05+00:00",
-  "1359229170603183_122132306325478092": "2026-11-25T15:41:15+00:00",
   "1359229170603183_122132332527478092": "2026-11-25T17:16:59+00:00",
   "1359229170603183_122132352801478092": "2026-11-25T20:10:31+00:00",
   "1359229170603183_122132517669478092": "2026-11-26T08:10:42+00:00",
@@ -2440,8 +2409,6 @@
   "1359229170603183_122136025173478092": "2026-12-09T14:13:46+00:00",
   "1359229170603183_122136026097478092": "2026-12-09T17:14:05+00:00",
   "1359229170603183_122136026673478092": "2026-12-09T00:18:49+00:00",
-  "1419259861265391_122117618049514001": "2026-11-25T14:11:12+00:00",
-  "1419259861265391_122117643705514001": "2026-11-25T15:41:28+00:00",
   "1419259861265391_122117666313514001": "2026-11-25T17:28:16+00:00",
   "1419259861265391_122117683407514001": "2026-11-25T20:10:43+00:00",
   "1419259861265391_122117801949514001": "2026-11-26T08:10:55+00:00",
@@ -2454,8 +2421,6 @@
   "1419259861265391_122117972265514001": "2026-11-27T14:11:43+00:00",
   "1419259861265391_122117973111514001": "2026-11-27T17:11:24+00:00",
   "1419259861265391_122117973477514001": "2026-11-27T20:10:53+00:00",
-  "1493487907172332_122116337175520102": "2026-11-25T14:11:18+00:00",
-  "1493487907172332_122116365159520102": "2026-11-25T15:41:40+00:00",
   "1493487907172332_122116396455520102": "2026-11-25T17:28:21+00:00",
   "1493487907172332_122116409907520102": "2026-11-25T20:10:56+00:00",
   "1493487907172332_122116611969520102": "2026-11-26T08:11:08+00:00",
@@ -2470,443 +2435,6 @@
   "1493487907172332_122116746573520102": "2026-11-27T20:11:04+00:00"
  },
  "slots": {
-  "2026-11-25 19:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116811864633559_1936890507057220",
-       "error": null,
-       "last_attempt": "2026-11-25T19:09:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122116811834633559",
-       "post_id": "1005151039357476_122116811864633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115214592358526_1907101723779376",
-       "error": null,
-       "last_attempt": "2026-11-25T19:08:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122115214556358526",
-       "post_id": "1056540504214867_122115214592358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150044245386335_1641571790787870",
-       "error": null,
-       "last_attempt": "2026-11-25T19:09:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122150044215386335",
-       "post_id": "1123353334205600_122150044245386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105742734574430_4306885912788120",
-       "error": null,
-       "last_attempt": "2026-11-25T19:08:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122105742704574430",
-       "post_id": "1148197895034656_122105742734574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152490637389703_1785607382499355",
-       "error": null,
-       "last_attempt": "2026-11-25T19:07:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122152490595389703",
-       "post_id": "1173998629131613_122152490637389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127003129368419_1007047325193129",
-       "error": null,
-       "last_attempt": "2026-11-25T19:08:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122127003099368419",
-       "post_id": "1218326538024602_122127003129368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138898075395705_2931702730547507",
-       "error": null,
-       "last_attempt": "2026-11-25T19:09:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122138897997395705",
-       "post_id": "1235065833020810_122138898075395705",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128636923456471_4614301682222844",
-       "error": null,
-       "last_attempt": "2026-11-25T19:08:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122128636899456471",
-       "post_id": "1299659449898366_122128636923456471",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132306325478092_1692813845572026",
-       "error": null,
-       "last_attempt": "2026-11-25T19:08:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122132306289478092",
-       "post_id": "1359229170603183_122132306325478092",
-       "status": "done"
-      }
-     },
-     "title": "À 65 ans, elle est allée retirer les 3 000 $ de son ex-mari après cinq ans sans y toucher, et la banquière a blêmi en voyant son compte",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38492,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117643705514001_1543256210968297",
-       "error": null,
-       "last_attempt": "2026-11-25T19:09:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122117643675514001",
-       "post_id": "1419259861265391_122117643705514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116365159520102_2319135078849557",
-       "error": null,
-       "last_attempt": "2026-11-25T19:09:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122116365129520102",
-       "post_id": "1493487907172332_122116365159520102",
-       "status": "done"
-      }
-     },
-     "title": "Aos 65 anos, fui sacar os 3.000 dólares que meu ex-marido me deixou ao me abandonar, mas a gerente do banco apareceu com um envelope lacrado com o meu nome",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38493,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-25T19:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/925637018_1612754214217972_7945899738354263413_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0WIXwsPf8PUQ7kNvwFoZP4X&_nc_oc=AdojfQB59khmmaP3lVJk2pmfqq39K1LK4Sp1wEIdI8jS67mzWFPjRZmOcIXamDrTH0I&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pA6FIN8KR-NmZu-9SDrE6w&_nc_tpa=Q5bMBQK6ib0KQoAsCH0-mMxe6W0ZhkleaNgUqGBLehSDCrr-Zk-krX19I29nzZD2hp6leM77UzVsNxue5Q&oh=00_AQSRCdTy-mSgzcxqeH9ehADrRRqV_84vRAS2Q4jZ_IMg_w&oe=6B0CD9DB",
-    "link": "https://www.facebook.com/share/195rQLmcwd/",
-    "origin": "manual",
-    "page_id": "100064502274900",
-    "text": "At 65, I walked into a bank to withdraw the $3,000 my ex-husband had given me when he abandoned our 37-year marriage. I hadn't touched a penny in five years, even when I was starving. But when the teller checked the account, her face went pale. “Ma'am, there's something you need to know.” Minutes later, the manager appeared holding a sealed envelope with my full name on it.\n Five years earlier, Gregory had walked away from me as though nearly four decades together meant absolutely nothing.\n Outside a Minneapolis courthouse, moments after our divorce became final, he pressed a bank card into my trembling hand. “Keep it,” he said coldly. “There's $3,000 on there. It should help you get by.”\n I stared at the man I'd loved, cooked for, cared for, and built a family with. He turned and walked down the courthouse hallway without looking back once.\n I refused to let him see me cry.\n That afternoon, I packed what little I owned and moved into a tiny rented room with water stains on the ceiling. Every winter, icy air slipped through the rattling window, and I slept beneath two worn blankets to stay warm.\n I cleaned strangers' kitchens until my hands cracked. I watched parked cars outside a pharmacy for spare change and collected empty bottles and cardboard whenever I couldn't afford groceries.\n Some nights, dinner was nothing but hot tea.\n My children helped whenever they could, but they had mortgages, children, and bills of their own. Whenever they asked how I was managing, I forced a smile and whispered, “I'm doing just fine, sweetheart.”\n But I wasn't fine.\n Through every hungry night and every overdue bill, Gregory's bank card remained untouched inside an old wooden box. That $3,000 felt like the price he'd placed on 37 years of my love, sacrifice, and loyalty.\n I would rather go hungry than let him believe he'd bought his way out of everything we'd shared.\n Then, five years later, my body finally gave me a warning I couldn't ignore.\n I nearly collapsed outside my front door. At the clinic, the doctor studied my test results and said, “You can't keep putting off treatment. Your condition could become much harder to manage.”\n That evening, I opened the wooden box and held Gregory's card beneath my kitchen lamp. Its edges were worn, and my hands looked older than I remembered.\n For the first time, I considered using his money.\n Perhaps $3,000 could cover the first hospital payment, buy my prescriptions, or give me enough time to get proper treatment. Pride suddenly seemed less important than staying alive.\n The next morning, I put on my carefully mended shoes, picked up my patched handbag, and entered the bank.\n Everyone around me looked comfortable and confident. I felt painfully out of place as I approached the counter and handed the young teller my card.\n “I'd like to withdraw everything,” I said quietly.\n She typed something into her computer, paused, and tried again. Her expression changed so suddenly that my stomach tightened.\n “Ma'am... this account doesn't contain $3,000.”\n My chest went cold. Had Gregory deceived me one final time?\n “Then how much is there?” I whispered.\n Instead of answering, she picked up the telephone. Moments later, the bank manager approached in a navy suit, carrying a sealed envelope bearing my full name.\n She looked at me with an expression I couldn't understand.\n Then she placed the envelope on the counter, and I noticed her hands were trembling too.\n Whatever Gregory had hidden from me had been waiting in this bank for five years.\n\n❤️ If you want to see the full story, please comment “YES” below and give us a LIKE, so you don’t miss the rest of the story! 👇 Thank you for your understanding and support!",
-    "wp_media_id": 38489,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261125-1930-fr.jpg"
-   },
-   "source_key": "post:100064502274900_1614648984028495",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-11-25 21:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116816928633559_3271553133028749",
-       "error": null,
-       "last_attempt": "2026-11-25T21:18:05+04:00",
-       "mode": "immediate",
-       "photo_id": "122116816904633559",
-       "post_id": "1005151039357476_122116816928633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115218666358526_1856836342173775",
-       "error": null,
-       "last_attempt": "2026-11-25T21:17:12+04:00",
-       "mode": "immediate",
-       "photo_id": "122115218642358526",
-       "post_id": "1056540504214867_122115218666358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150061111386335_5680422262182401",
-       "error": null,
-       "last_attempt": "2026-11-25T21:18:22+04:00",
-       "mode": "immediate",
-       "photo_id": "122150061081386335",
-       "post_id": "1123353334205600_122150061111386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105745728574430_969870169268218",
-       "error": null,
-       "last_attempt": "2026-11-25T21:17:29+04:00",
-       "mode": "immediate",
-       "photo_id": "122105745704574430",
-       "post_id": "1148197895034656_122105745728574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152511961389703_1139473935734281",
-       "error": null,
-       "last_attempt": "2026-11-25T21:16:03+04:00",
-       "mode": "immediate",
-       "photo_id": "122152511937389703",
-       "post_id": "1173998629131613_122152511961389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127019725368419_1172855855205396",
-       "error": null,
-       "last_attempt": "2026-11-25T21:16:21+04:00",
-       "mode": "immediate",
-       "photo_id": "122127019695368419",
-       "post_id": "1218326538024602_122127019725368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138913939395705_41516934251239092",
-       "error": null,
-       "last_attempt": "2026-11-25T21:17:46+04:00",
-       "mode": "immediate",
-       "photo_id": "122138913915395705",
-       "post_id": "1235065833020810_122138913939395705",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128667517456471_2540744016407497",
-       "error": null,
-       "last_attempt": "2026-11-25T21:16:39+04:00",
-       "mode": "immediate",
-       "photo_id": "122128667493456471",
-       "post_id": "1299659449898366_122128667517456471",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132332527478092_2240679816518323",
-       "error": null,
-       "last_attempt": "2026-11-25T21:16:56+04:00",
-       "mode": "immediate",
-       "photo_id": "122132332497478092",
-       "post_id": "1359229170603183_122132332527478092",
-       "status": "done"
-      }
-     },
-     "title": "La veille de mon opération du cœur, j'ai surpris mon mari trinquer à ma mort et à mes 350 millions de dollars, puis une phrase sur l'accident de mes parents m'a glacée",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38505,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117666313514001_2072106143474570",
-       "error": null,
-       "last_attempt": "2026-11-25T21:28:12+04:00",
-       "mode": "immediate",
-       "photo_id": "122117666289514001",
-       "post_id": "1419259861265391_122117666313514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116396455520102_4718587511715669",
-       "error": null,
-       "last_attempt": "2026-11-25T21:28:17+04:00",
-       "mode": "immediate",
-       "photo_id": "122116396425520102",
-       "post_id": "1493487907172332_122116396455520102",
-       "status": "done"
-      }
-     },
-     "title": "Na véspera da minha cirurgia no coração, ouvi meu marido brindar à minha morte e revelar um segredo sobre o acidente dos meus pais",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38506,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-25T21:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/915666985_1570603371757341_1589164296940894180_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z5TXE9DQ6kMQ7kNvwGzDWVT&_nc_oc=AdpiTEaO6CPOOMVFbSSoEooVFhEuos6kEFAs9OytHBY3qCdUwcDUddLsTnY6V75uze4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wYyN3emkASoMhk1BCCNbwg&_nc_tpa=Q5bMBQJ5GPQAzkeY36xjRygQXv2opLjUmMdLcVBcWDlqxFrtInPMxG7YcWeEWX-_CYv6zrMalTna3vAMPQ&oh=00_AQQXnr8B8fPGwRTiwC46Dph0wY05dffOwfWRxs029d_sqA&oe=6B0CF57D",
-    "link": "https://www.facebook.com/share/19gu1oqHxi/",
-    "origin": "manual",
-    "page_id": "100064230806326",
-    "text": "The Night Before My Heart Surgery, I Overheard My Husband Raise His Glass and Declare, “By Tomorrow, She’ll Be Gone, and Her $350 Million Fortune Will Be Ours!” I Quietly Recorded His Celebration—But What He Revealed About My Parents' Tragic Accident Left Me Speechless...\n\n“By nine tomorrow morning, my wife will be gone. And her entire $350 million inheritance will finally belong to our family!”\n\nMy husband lifted his champagne glass.\n\nThirty guests responded with enthusiastic applause.\n\nI stood motionless outside the French doors of our mansion, gripping my mother's gold locket in one hand and my phone in the other.\n\nMy name is Camille Hargrove. I'm thirty-six years old, and in less than eight hours, I was supposed to undergo heart surgery.\n\nThe man celebrating my impending demise was my husband of seven years, Dr. Nathaniel Cross, a highly respected cardiovascular surgeon.\n\nFor months, he had repeatedly assured me that my health and safety were his greatest priorities.\n\nNow, I was discovering his true intentions.\n\n“Are you absolutely certain nothing will go wrong?” his father, Marshall, asked.\n\nNathaniel chuckled confidently.\n\n“Dad, I've dedicated fifteen years of my life to cardiovascular medicine. Everyone will believe it was an unfortunate surgical complication.”\n\nMarshall raised his champagne glass.\n\n“Here's to the most profitable decision our family ever made!”\n\nThe room filled with laughter.\n\nStanding beside an extravagant celebration cake, my mother-in-law, Lorraine, wore a victorious smile.\n\n“Finally! After seven exhausting years of pretending to care about that woman!”\n\nMy sister-in-law, Brianna, laughed.\n\n“Do you remember when Camille covered Dad's business debts? She genuinely thought we loved her like family!”\n\n“Thirty-two million dollars,” Marshall announced proudly. “And she didn't ask for a single dollar back.”\n\nMy stomach tightened.\n\nThat money had come from the inheritance my parents left me. Nathaniel had persuaded me that supporting his relatives was part of my responsibility as his wife.\n\nThen Brianna mentioned a woman whose name was completely unfamiliar to me.\n\n“What about Lydia? Is she coming tomorrow?”\n\nNathaniel smiled.\n\n“She's already six months pregnant. I don't want her anywhere near the hospital.”\n\nLorraine clapped her hands excitedly.\n\n“I can hardly wait to meet my first real grandchild!”\n\nMy knees nearly gave way.\n\nFor four painful years, Nathaniel had supported me through unsuccessful fertility treatments and countless disappointments.\n\nHe had repeatedly promised that we would eventually become parents together.\n\nAll the while, he had been building a separate life with another woman.\n\n“Once Camille is out of the picture,” Nathaniel continued, “Lydia and I won't have to hide anymore. Our little boy will inherit the entire fortune.”\n\nWith trembling fingers, I discreetly began recording the conversation on my phone.\n\nThen Marshall made a remark that sent a chill through my entire body.\n\n“Your timing has always been impressive, son. First, her parents' aircraft accident, and now this heart operation.”\n\nNathaniel's smile disappeared instantly.\n\n“Don't bring up the plane.”\n\nMarshall laughed dismissively.\n\n“Calm down. That was three years ago.”\n\n“I told you not to discuss it!”\n\nThe room suddenly became quiet.\n\nThree years earlier, my parents, Thomas and Rebecca Hargrove, had tragically lost their lives when their private aircraft crashed during a business trip.\n\nThe official investigation attributed the accident to a maintenance-related failure.\n\nFollowing their passing, I inherited approximately $350 million in property, investments, and family assets.\n\nNathaniel had been my greatest source of comfort during that devastating period.\n\nHe arranged their funeral.\n\nHeld me through countless sleepless nights.\n\nAnd promised that I would never have to face life's difficulties alone.\n\nHad every comforting word been part of an elaborate deception?\n\nSuddenly, Lorraine interrupted the uncomfortable silence.\n\n“That's enough unpleasant conversation! Tonight is supposed to be a celebration!”\n\nNathaniel glanced at his watch.\n\n“Just make sure nobody contacts Camille tonight. She's supposed to be resting, and I don't expect her to wake up until morning.”\n\nMy hands began trembling uncontrollably.\n\nEarlier that evening, Nathaniel had visited my hospital room and offered me medication.\n\n“Take these, darling. They'll help you relax before tomorrow.”\n\nFortunately, a nurse entered before I took anything.\n\nI had left the medication untouched.\n\nLater, an unsettling feeling convinced me to return home unexpectedly.\n\nNow I understood why my husband had been so confident that I wouldn't interrupt his celebration.\n\nWithout warning, an outdoor security light illuminated the patio.\n\nNathaniel immediately turned toward the French doors.\n\n“Did anyone see something moving outside?”\n\nI quickly stepped out of sight.\n\nMarshall walked toward the windows.\n\n“It was probably nothing.”\n\nBut Nathaniel continued staring into the darkness.\n\nThen my phone began vibrating.\n\nINCOMING CALL: NATHANIEL.\n\nI immediately silenced it.\n\nThrough the glass, I watched him slowly lower his phone.\n\n“She's not picking up.”\n\nLorraine looked confused.\n\n“Didn't you say she was resting?”\n\nNathaniel's expression became increasingly uneasy.\n\n“I'll ask someone at the hospital to check on her.”\n\nI knew I couldn't remain there any longer.\n\nI quietly left the property, climbed into my waiting car, and instructed the driver to take me straight back to the hospital.\n\nThen I contacted Oliver Whitlock, the attorney who had represented my late father for years.\n\n“Camille?” he answered, sounding surprised.\n\n“Oliver, I need you to protect my inheritance and notify the authorities immediately.”\n\n“What happened? Are you all right?”\n\nI stared at the recording saved on my phone.\n\n“Nathaniel is planning something terrible during tomorrow's surgery. I have a video of him discussing it with his family.”\n\nOliver remained silent for several seconds.\n\nWhen he finally responded, his voice was serious.\n\n“Go directly to hospital security. Do not return to your room. I'll meet you there with the chief medical officer.”\n\nBefore ending the call, I asked the question that had been haunting me since Marshall mentioned the aircraft.\n\n“Oliver, did my parents ever have suspicions about Nathaniel?”\n\nAnother uncomfortable silence followed.\n\nEventually, he answered.\n\n“Camille, six months before your parents passed away, your father hired a private investigator.”\n\nMy heart began pounding.\n\n“Why would he do that?”\n\n“Because he had discovered suspicious financial connections between Nathaniel and someone associated with your parents' aircraft maintenance.”\n\nI felt as though the entire world had stopped moving.\n\nMy husband wasn't merely interested in taking possession of my inheritance.\n\nHe might also have been hiding the truth behind the tragedy that had taken my parents away from me.\n\nAnd suddenly, I realized that protecting myself from tomorrow's surgery was only the beginning.\n\nI was about to uncover a devastating secret that had remained buried for three years—and discover how far the man I married had been willing to go for my family's fortune.\n\nTHE FULL STORY IS BELOW. 👇",
-    "wp_media_id": 38502,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261125-2100-fr.jpg"
-   },
-   "source_key": "post:100064230806326_1570604038423941",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-25 21:30": {
    "adhoc": true,
    "langs": {},
