@@ -22058,12 +22058,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122136026097478092_1716447453541542",
        "error": null,
        "last_attempt": "2026-12-09T04:15:52+04:00",
        "mode": "schedule",
        "photo_id": "122136026067478092",
        "post_id": "1359229170603183_122136026097478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon beau-fils a brisé l'avion en bois de mon fils de 8 ans et m'a lancé que je n'étais pas sa vraie mère : ce soir-là, j'ai tout arrêté",
@@ -22118,7 +22119,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-2100-fr.jpg"
    },
    "source_key": "post:100053521322779_1687262506401111",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
