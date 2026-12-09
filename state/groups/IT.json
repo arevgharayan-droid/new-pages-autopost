@@ -2348,7 +2348,7 @@
   "522563040946534_122196185552740204": "2026-12-09T11:14:15+00:00",
   "522563040946534_122196185984740204": "2026-12-08T21:41:42+00:00",
   "522563040946534_122196186458740204": "2026-12-08T21:46:36+00:00",
-  "522563040946534_122196194036740204": "2026-12-09T00:12:44+00:00"
+  "522563040946534_122196194036740204": "2026-12-09T14:13:55+00:00"
  },
  "slots": {
   "2026-11-25 15:39": {
@@ -21055,12 +21055,13 @@
       "1429453570242845": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122125860213497242_976498361985659",
        "error": null,
        "last_attempt": "2026-12-09T04:11:22+04:00",
        "mode": "schedule",
        "photo_id": "122125860183497242",
        "post_id": "1429453570242845_122125860213497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
@@ -21069,7 +21070,7 @@
        "mode": "schedule",
        "photo_id": "122196194006740204",
        "post_id": "522563040946534_122196194036740204",
-       "status": "scheduled"
+       "status": "published"
       }
      },
      "title": "Mio figlio di sei anni ha dato tutti i suoi risparmi alla vicina anziana per pagare la luce: la mattina dopo il nostro giardino era pieno di salvadanai e la polizia bloccava la strada",

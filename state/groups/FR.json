@@ -22256,12 +22256,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136025173478092_2176628812941519",
        "error": null,
        "last_attempt": "2026-12-09T04:13:29+04:00",
        "mode": "schedule",
        "photo_id": "122136025137478092",
        "post_id": "1359229170603183_122136025173478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "J'ai amené mes triplés de cinq ans au mariage de mon ex-mari milliardaire : quand sa famille les a vus, le silence est tombé sur tout le domaine",
@@ -22316,7 +22318,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-1800-fr.jpg"
    },
    "source_key": "post:61550300516548_122344653146010017",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
