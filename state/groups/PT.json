@@ -23,6 +23,7 @@
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "15202c22205fa14f8571": "2026-12-08T21:31:53+00:00",
   "1592ad541609ae4653d3": "2026-12-05T13:05:51+00:00",
+  "16ab6c6630b3644deee7": "2026-12-09T22:44:40+00:00",
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
   "17edd4f9130c9a1741b2": "2026-12-09T22:26:52+00:00",
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
@@ -53,6 +54,7 @@
   "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
   "34b33ac41eabf3eb832e": "2026-12-09T22:38:20+00:00",
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
+  "35d6a0eab4067ee4f9fa": "2026-12-09T22:44:40+00:00",
   "36a65e31a33d67369f19": "2026-12-03T11:45:37+00:00",
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
   "3a0cc8856f7f718145cf": "2026-11-27T23:32:28+00:00",
@@ -104,6 +106,7 @@
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
+  "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
   "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
@@ -237,6 +240,7 @@
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
+  "fbc4d9e67b8aeafe5cce": "2026-12-09T22:44:40+00:00",
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
   "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00",
   "fe70de237853d0031287": "2026-12-07T22:38:32+00:00"
@@ -18145,7 +18149,88 @@
    }
   },
   "2026-12-11 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Abend vor der Nierenspende belauschte ich meinen Mann und meine Schwester – am nächsten Morgen fragte ich den Arzt nach einem zwölfjährigen Jungen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39658,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La noche antes de donarle un riñón a mi esposo, lo oí prometerle a mi hermana que se divorciaría de mí en cuanto se recuperara",
+     "warnings": [
+      "длина текста FB 1131 слов (исходник 1349, цель ±10%)"
+     ]
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "De avond voor de niertransplantatie zag ik mijn zus op het bed van mijn man zitten – de volgende ochtend zegde ik alles af",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39657,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na véspera de doar um rim ao marido, ouvi a promessa que ele fez à minha irmã e cancelei tudo por causa de um menino de 12 anos",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-11T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739983_1631148845711842_33189578654803282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZInKEQbNvRMQ7kNvwETjycd&_nc_oc=AdrEwBvVe3XIcOIiLkIwXJeagHgg48RvYr0hhdqcugmObODKujWNzOSDmUL1jvUzI1M&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GNbOvPdt2vLzcC8zSXT5Aw&_nc_tpa=Q5bMBQJ-5sBlDR7fxsdxWUnTy83jqbKPKELLEcc0Un9mQOvfs991GYyDvzd33c-1KqeWoK6VMzE7AFlyJQ&oh=00_AQUfb_pedqzniHNxdNcPhaND82irZf_H1mZQ-sdof77swQ&oe=6B1F99F9",

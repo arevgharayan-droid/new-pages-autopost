@@ -21163,7 +21163,15 @@
   "2026-12-10 21:00": {
    "langs": {},
    "slot_iso": "2026-12-10T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935831206_122155145133043653_730462174609937345_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RUl-dg4wkTQQ7kNvwFFAeHl&_nc_oc=Adruk0TG3cL-UQjo304S6GP2fis7Cbmpth8CURKv83iGIqKDEl4ffsWo-2n0O4rGgk4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8qoziWmSxrpPD9HJcTpBAw&_nc_tpa=Q5bMBQIcCdXYPdwPo3DHzKHukjGRARel-b6mNXbmJxGznLRB9w9xad_ZRJ4JEt2R8ryN6adEokpaFi6dAQ&oh=00_AQVP0UEd4E-c2D09U6c1axbwRCr19ygPtMh87CbVjtY1bg&oe=6B1F94A8",
+    "link": "https://www.facebook.com/share/1GWPUVXriu/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My 4-Year-Old Daughter Became So Weak After Just 20 Minutes In My In-Laws' Newly Renovated Sunroom That I Had To Carry Her To My Truck, Yet My Husband Kept Insisting We Stay Overnight. Suddenly, A Stranger In Hospital Scrubs Jumped Into My Passenger Seat And Begged Me To Drive Straight To The Hospital. My Husband Simply Smiled And Waved From The Porch. Exactly 6 Minutes Later, He Tried To Lure Me Back With A Message About A Stuffed Rabbit That Was Already In Our Daughter's Arms. By Sunrise, My Father-In-Law Had Put A Brass Key In My Hand And Confessed To A $1.9 Million Secret. Two Nights Later, My Husband Thought I Was Asleep In The Bedroom He Had Renovated For Me — He Had No Idea Who Else Was Listening...\nThe Room We Were Never Meant to Leave\n\nFor six years in the United States Army, I served as a combat engineer, learning to recognize dangers that most people would walk past without giving them a second thought, yet nothing in my military experience prepared me for the possibility that the greatest threat to my daughter and me would come from the people we trusted enough to call family.\n\nMy name is Natalie Bennett, and when I returned to civilian life in northern Michigan, I settled in a quiet lakeside community outside Traverse City, where I established a residential irrigation and outdoor property maintenance business. There was something deeply satisfying about working with my hands, spending my mornings beneath open skies, and returning home each evening to my four-year-old daughter, Sophie, who greeted me as though I had been away for months rather than a handful of hours.\n\nMy husband, Andrew Prescott, managed an upscale furniture showroom downtown, where his polished appearance and easy conversational manner made him exceptionally good at convincing people to spend more money than they had intended. When we first met, I had mistaken that effortless charm for kindness, and for several years, I believed that marrying him had been one of the best decisions of my life.\n\nHis parents, Margaret and Douglas Prescott, lived in a spacious waterfront house about twenty-five minutes from ours, and Sunday dinner at their home had become a family tradition that Margaret guarded with considerable determination.\n\nOn that particular November evening, freezing rain was expected to arrive before midnight, but Margaret had already prepared a beef roast, homemade biscuits, and an apple cobbler, and she insisted that canceling dinner because of a little winter weather was completely unnecessary.\n\nEverything seemed ordinary until I noticed Douglas repeatedly glancing toward the hallway.\n\nA retired heating and ventilation contractor, Douglas was normally the first person to ask for another helping of dinner, but that evening, he barely touched his food, and whenever Margaret mentioned the newly renovated sunroom at the back of the house, he lowered his eyes toward his plate.\n\n“We've finally turned that old sunroom into a proper guest bedroom,” Margaret announced, smiling across the table. “New carpeting, beautiful curtains, and a wonderful heating system. You and Sophie should spend the night there.”\n\nI explained that I had an early appointment the following morning and needed to return home before the roads became difficult to navigate.\n\nAndrew reached across the table and covered my hand with his.\n\n“Come on, sweetheart. You've been working too hard lately, and it's only one night. Mom's right. You and Sophie can sleep back there, and I'll take the living room couch.”\n\nHis insistence surprised me because Andrew had spent most of our marriage finding reasons not to stay overnight at his parents' house.\n\nBefore I could respond, Sophie rested her head against my arm.\n\nHer cheeks were unusually flushed, her little fingers felt weak, and the bright enthusiasm that ordinarily accompanied every family gathering had disappeared.\n\nTwenty minutes earlier, Margaret had taken her into the renovated room to show her a collection of stuffed animals arranged on the new bed.\n\nNow, my daughter could barely keep her eyes open.\n\n“Mommy, my head feels funny,” she whispered.\n\nI placed my hand against her forehead, wondering whether she was developing a fever, but something about her sudden change in behavior made me deeply uncomfortable.\n\n“We're going home,” I announced, gathering her belongings.\n\nMargaret stopped halfway through cutting the cobbler, Andrew's expression tightened, and Douglas closed his eyes as though he had been expecting those exact words.\n\nIt was the silence that frightened me most.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇"
+   },
+   "source_key": "post:61581309613138_122155145235043653",
+   "status": "preparing"
   },
   "2026-12-11 00:00": {
    "langs": {},
@@ -22042,6 +22050,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155145235043653": {
+   "fingerprint": "26095aa9a30c266c2cc8",
+   "link": "https://www.facebook.com/share/1GWPUVXriu/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 21:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155254075043653": {
    "fingerprint": "678c1665778cee31ee4e",
