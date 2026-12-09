@@ -25,6 +25,7 @@
   "1738c37c9601520c02f5": "2026-11-30T11:01:23+00:00",
   "17edd4f9130c9a1741b2": "2026-12-09T22:26:52+00:00",
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
+  "1a6e0a8454990382fcbf": "2026-12-09T22:32:46+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
@@ -78,6 +79,7 @@
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
   "5a2df558485635f4c90c": "2026-12-01T06:53:22+00:00",
   "5a4aa4c248d2d3d31ade": "2026-12-06T21:54:45+00:00",
+  "5a4faf4c7951da99f2d5": "2026-12-09T22:32:46+00:00",
   "5b5929881525c90dc925": "2026-12-09T22:26:52+00:00",
   "5bb1ad859473a6b8b342": "2026-12-05T13:05:51+00:00",
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
@@ -125,6 +127,7 @@
   "943baacc1878d81c482b": "2026-12-03T20:59:01+00:00",
   "947365145b1329782f66": "2026-11-29T08:09:04+00:00",
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
+  "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
@@ -194,6 +197,7 @@
   "d4d8c91da62db499fda4": "2026-12-06T23:18:20+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "d564567e379f9544c0c8": "2026-12-07T22:38:32+00:00",
+  "d707b51d04bd9876d6e5": "2026-12-09T22:32:46+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
@@ -17495,7 +17499,93 @@
    }
   },
   "2026-12-10 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fünf Minuten nach der Scheidung sagte mein Vater: „Ändere sofort alle PINs“ – am Abend platzte die Lüge meines Ex-Mannes",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39634,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre me dijo que cambiara todos mis PIN justo después del divorcio; esa noche mi exmarido gastó 990.000 dólares y descubrí lo que llevaba años ocultándome",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39636,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vijf minuten na de scheiding zei mijn vader: \"Verander al je pincodes, nu meteen.\" Die avond liep de rekening van mijn ex op tot $990.000",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39633,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cinco minutos após o divórcio, meu pai me mandou trocar todas as senhas dos cartões, e naquela noite meu ex-marido tentou gastar 990 mil dólares nas minhas contas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39635,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935781827_122155277439043653_2332392989972221282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LgDKtLcuhI0Q7kNvwESmJRc&_nc_oc=AdpEm0WC2veWboExlwoJCcDOjKTENK3LufgPKPQUtjEbYM-wNFnzgwzVcXSYTsxPc0g&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=pF_qxSIoEfXnGI7zokcBww&_nc_tpa=Q5bMBQLN43pcNUfLrANwFAwPDkF-L1PMBSuQ7Y2CJkyrSEWmA2I_utSZO75jW88uobKtTN23ymznt-ij5w&oh=00_AQVCtO9YckHWiEM1mKSm8Ey0tqHl4q5hN8f-j3b2rgjOkQ&oe=6B1FA78A",
@@ -17507,7 +17597,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-pt.jpg"
    },
    "source_key": "post:61581309613138_122155277517043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18181,7 +18271,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155289499043653": {
    "fingerprint": "d85c083349698c059afb",

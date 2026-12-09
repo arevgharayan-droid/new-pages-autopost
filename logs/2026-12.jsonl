@@ -7015,3 +7015,13 @@
 {"slot": "2026-12-10 12:00", "lang": "FR", "page": "1345721248628713", "action": "fb_schedule", "photo_id": "122129106087508316", "post_id": "1345721248628713_122129106117508316", "t": "2026-12-09T22:32:28+00:00", "group": "FR"}
 {"slot": "2026-12-10 07:00", "lang": "EN", "page": "113000141906246", "action": "fb_schedule", "photo_id": "122301160892088860", "post_id": "113000141906246_122301160922088860", "t": "2026-12-09T22:32:35+00:00", "group": "EN"}
 {"slot": "2026-12-10 12:00", "lang": "FR", "page": "1300785143126297", "action": "fb_schedule", "photo_id": "122125036125512508", "post_id": "1300785143126297_122125036155512508", "t": "2026-12-09T22:32:40+00:00", "group": "FR"}
+{"slot": "2026-12-10 15:00", "action": "wp_media", "id": 39632, "t": "2026-12-09T22:32:44+00:00", "group": "EN"}
+{"slot": "2026-12-10 15:00", "lang": "NL", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-09T22:32:46+00:00", "group": "PT"}
+{"slot": "2026-12-10 15:00", "lang": "DE", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-09T22:32:46+00:00", "group": "PT"}
+{"slot": "2026-12-10 15:00", "lang": "PT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-09T22:32:46+00:00", "group": "PT"}
+{"slot": "2026-12-10 15:00", "lang": "ES", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-09T22:32:46+00:00", "group": "PT"}
+{"slot": "2026-12-10 12:00", "lang": "FR", "page": "1327992080386870", "action": "fb_schedule", "photo_id": "122131879737402315", "post_id": "1327992080386870_122131879767402315", "t": "2026-12-09T22:32:47+00:00", "group": "FR"}
+{"slot": "2026-12-10 15:00", "lang": "NL", "action": "wp_post", "id": 39633, "status": "future", "t": "2026-12-09T22:32:47+00:00", "group": "PT"}
+{"slot": "2026-12-10 15:00", "lang": "DE", "action": "wp_post", "id": 39634, "status": "future", "t": "2026-12-09T22:32:48+00:00", "group": "PT"}
+{"slot": "2026-12-10 15:00", "lang": "PT", "action": "wp_post", "id": 39635, "status": "future", "t": "2026-12-09T22:32:49+00:00", "group": "PT"}
+{"slot": "2026-12-10 15:00", "lang": "ES", "action": "wp_post", "id": 39636, "status": "future", "t": "2026-12-09T22:32:50+00:00", "group": "PT"}
