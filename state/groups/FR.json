@@ -22222,7 +22222,15 @@
   "2026-12-10 18:00": {
    "langs": {},
    "slot_iso": "2026-12-10T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935783182_122155252593043653_4638578964584292644_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=idVHGC4nW-wQ7kNvwGSeyye&_nc_oc=AdoA_BhOXGneebei3qByFHOJhkx2n9fEFCZtdIYEoR7WWS4dXDsILFnPBq7sUuIv3CA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=uPjNUuO7-Efj_WNmau5z2Q&_nc_tpa=Q5bMBQLSfYmN6xN5uq6ovKuCdm9dlPOe2n-eg8V_i4cFUMBaxHUkNG0wsZuaO_agItQZ5OBhiywBSXfmWw&oh=00_AQWtgptmT4gK6fsI9FGZdgQC6U0H-ylTf9ie7lpZiLy7Mw&oe=6B1FB910",
+    "link": "https://www.facebook.com/share/1CZR5FFJg7/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "During My Night Shift At The ER, My Husband Was Rushed In After A Serious Road Incident. Behind Him, A Seven-Months-Pregnant Woman Was Sobbing, “Please Save Him! I’m His Wife!” She Was Wearing A Wedding Ring Identical To Mine. My Mother-In-Law Immediately Claimed The Girl Was Just A Coworker And Begged Me To Save Her Son. I Calmly Helped Both Patients. At 4:30 A.M., When The Surgeon Announced That My Husband Would Survive, I Showed His Mother A $190,450 Mortgage Document Bearing My Forged Signature. She Thought That Was The Worst Thing I Had Discovered. She Had No Idea What My Attorney Was Preparing To File In Just A Few Hours.\nThe Night My Husband Arrived in My Emergency Room\n\nThe first thing I recognized was the little patch of blue thread near the cuff of his brown work jacket, a repair I had made myself one Sunday afternoon while he sat across from me at the kitchen table, drinking coffee and complaining about how expensive everything had become.\n\nIt was the sort of insignificant detail a wife remembers after twelve years of marriage, and although the paramedics were still several yards away, pushing a stretcher through the automatic doors of the emergency department, I knew exactly who was lying beneath those blankets.\n\nMy husband, Russell Bennett, was forty-one years old.\n\nThat morning, he had stood in our kitchen in suburban Cincinnati, Ohio, eating buttered toast while our eleven-year-old son, Oliver, searched for his missing math homework. Russell had kissed my cheek before leaving, reminding me that he would be working late at the construction supply company where he supervised commercial accounts.\n\nNow, shortly before midnight, he was being brought into the hospital where I had worked as an emergency nurse for nearly fifteen years.\n\nOutside, a cold November rain had settled over the city, and the emergency department was already crowded with patients when the paramedics announced that Russell had been involved in a serious automobile accident near Interstate 71.\n\nHis condition was critical, with multiple fractures, internal injuries, and concerning changes in his vital signs.\n\n“Get the trauma team ready and notify surgery immediately,” I instructed, moving alongside the stretcher as my colleague, Natalie Foster, hurried toward us.\n\nNatalie had known my family for almost a decade. She had attended Oliver's seventh birthday party, shared Thanksgiving leftovers with me in the staff lounge, and once spent an entire afternoon helping Russell assemble furniture for a hospital fundraiser.\n\nWhen she recognized him, she looked at me with an expression that required no explanation.\n\n“Audrey, that's Russell.”\n\n“I know. Let's get him stabilized, and then I need you to take over his care.”\n\nThere was no time to consider what it meant to see my husband in such a condition, and whatever feelings might have surfaced under ordinary circumstances remained somewhere beyond the boundaries of my professional responsibilities.\n\nWe were preparing him for the physicians' assessment when another ambulance arrived, carrying a passenger from the same vehicle.\n\nThe young woman was perhaps twenty-five, with shoulder-length brown hair, a pale cream blouse, and a noticeably pregnant abdomen beneath the blanket covering her legs. She was frightened, struggling to catch her breath between sobs as she tried to look past the medical personnel surrounding her.\n\n“Please, somebody tell me where Russell is! I need to see him. I'm his wife!”\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇"
+   },
+   "source_key": "post:61581309613138_122155252677043653",
+   "status": "preparing"
   },
   "2026-12-10 21:00": {
    "langs": {},
@@ -23161,6 +23169,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155252677043653": {
+   "fingerprint": "edb4908b1fe0745212d3",
+   "link": "https://www.facebook.com/share/1CZR5FFJg7/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 18:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155278939043653": {
    "fingerprint": "0e901dc86913468dfc81",
