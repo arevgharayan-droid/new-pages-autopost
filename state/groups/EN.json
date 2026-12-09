@@ -2254,7 +2254,7 @@
   "1332465683280302_122128962483419554": "2026-12-09T08:13:21+00:00",
   "1332465683280302_122128963215419554": "2026-12-09T11:13:47+00:00",
   "1332465683280302_122128964295419554": "2026-12-09T14:13:34+00:00",
-  "1332465683280302_122128965267419554": "2026-12-08T21:43:54+00:00",
+  "1332465683280302_122128965267419554": "2026-12-09T17:13:56+00:00",
   "1332465683280302_122128966257419554": "2026-12-08T21:48:21+00:00"
  },
  "slots": {
@@ -20682,21 +20682,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145680085384397_2032715904055922",
        "error": null,
        "last_attempt": "2026-12-09T01:46:46+04:00",
        "mode": "schedule",
        "photo_id": "122145680031384397",
        "post_id": "1305129636009664_122145680085384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122128965267419554_1171499869186479",
        "error": null,
        "last_attempt": "2026-12-09T01:43:50+04:00",
        "mode": "schedule",
        "photo_id": "122128965201419554",
        "post_id": "1332465683280302_122128965267419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Called My Housekeeper to Fire Her, but Her 5-Year-Old Son Answered the Phone in Tears",
@@ -20759,7 +20763,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261209-2100-en.jpg"
    },
    "source_key": "post:61585117295331_122158735497170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
