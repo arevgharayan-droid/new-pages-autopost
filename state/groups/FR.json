@@ -62,6 +62,7 @@
   "bbc78331bbc5e0fa1d25": "2026-12-03T21:06:45+00:00",
   "c2b107f9185ff7f9b868": "2026-12-03T23:11:03+00:00",
   "c351b34db98f9ce1945e": "2026-12-09T00:08:35+00:00",
+  "c740168df3b54bf04494": "2026-12-09T22:27:21+00:00",
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "c8a8dc0880c6f133a6e6": "2026-12-07T22:30:32+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
@@ -21670,7 +21671,72 @@
    }
   },
   "2026-12-10 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La veille de Noël, mon mari m'a envoyé par erreur une photo de lui avec sa maîtresse, et un simple appel à l'avocat de ma grand-mère a révélé un secret bien plus grave",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39629,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-10T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935781868_122155371903043653_123143650898198173_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nFvkD1jJ5t4Q7kNvwEJcdSZ&_nc_oc=AdrzOuKlVXHoQ0m1jDP4-jJvHVF9eeyBDIjy81J1JZ_TnQIIt7UPRQJvWsYRosz-AsM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kw-o1iBIICAzYLuHQlWa8Q&_nc_tpa=Q5bMBQJo4FwSgl8H9nh-ttk8RS72YKES7AUqNu4RM9MbfmotC548l25T_MUUeyVv2M3a1lc6yuKQMsZIjw&oh=00_AQVSnYs_Lx8DR5Gf8SqViSYt2RIl8Q1t7dMb0k189gNfoA&oe=6B1FC1DF",
@@ -21682,7 +21748,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-fr.jpg"
    },
    "source_key": "post:61581309613138_122155372161043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22644,7 +22710,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
