@@ -21457,7 +21457,23 @@
   "2026-12-10 18:00": {
    "langs": {},
    "slot_iso": "2026-12-10T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936175357_122155254951043653_1077784654636408806_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ewupV70iDsAQ7kNvwFEhp9Y&_nc_oc=AdqIYJZ8GfH3ejMA36JZEFv07tIItcZkpExOLedIbaGtkNwL_H-rK2-dMTOfx_70HXI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QWZ0tYOx8Rpoz6giG0fYFg&_nc_tpa=Q5bMBQJR9F7e2Z-WqwXCfaPteqkzZ4v9Kfkrj2sk7WrVi8x2EsYMSp-xUf9NP17wJQgWSJpxVeISTFWGog&oh=00_AQWJQGPOuw9aRp1u7Q67ZF1cyxYx2utWXOU5ziXCb7edHA&oe=6B1F903A",
+    "link": "https://www.facebook.com/share/1A8oxyPXGE/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“My Ex-Girlfriend And Her Son Are Here. There’s No Room For You And Our Daughter. Don’t Come And Ruin Christmas,” My Husband Told Me On Christmas Eve, Just As I Finished Buttoning Our 4-Year-Old’s Velvet Dress. Then I Heard Her Little Boy Call Him “Daddy.” After Four Years Of Secretly Funding His Family’s Luxurious Lifestyle And Keeping His Company Afloat, I Calmly Replied, “Enjoy Your Evening.” I Packed One Suitcase, Took A Folder He Had Never Bothered To Open, And Left With My Daughter. When I Finally Turned On My Phone, There Were 49 Missed Calls. Weeks Later, At His Company’s Gala In Front Of 150 Guests, I Revealed What Was Inside That Folder — And Suddenly, My Husband Had Nothing Left To Say…\nThe Christmas Eve That Changed Everything\n\nOn Christmas Eve, after four years of marriage, I discovered that a woman could spend years taking care of an entire family and still find herself unwelcome at its dinner table.\n\nI was thirty-six years old, living in Minneapolis, Minnesota, with my husband, Nathaniel Foster, and our four-year-old daughter, Abigail. Outside, snow was gathering along the sidewalks, and the neighboring houses were illuminated with Christmas lights, while inside our home, the smell of freshly baked cinnamon cookies lingered in the kitchen.\n\nAbigail was sitting on the upholstered bench near our front door, wearing a beautiful burgundy velvet dress with a delicate ivory collar, while I carefully arranged her blonde curls and fastened the little silver buckle on her shoes.\n\n“Mommy, do you think Grandma will let me put the star on her Christmas tree?” she asked, looking up at me hopefully.\n\n“We'll have to ask her, sweetheart. But I think she'll be very happy to see you.”\n\nFor nearly a month, Abigail had been looking forward to Christmas at her grandparents' sprawling home in the countryside outside Minneapolis. I had spent almost as long preparing the celebration, ordering decorations, coordinating the catering, purchasing presents, and making several of the family's favorite desserts.\n\nMy mother-in-law, Patricia, enjoyed hosting impressive gatherings, although most of the work involved in making those gatherings impressive somehow became my responsibility.\n\nJust as I reached for Abigail's winter coat, my phone rang.\n\nIt was Nathaniel.\n\n“We're about to leave,” I told him cheerfully. “Everything's ready, and Abigail has been asking about the Christmas tree all afternoon.”\n\nRather than answering immediately, he seemed to move somewhere quieter, although I could still hear music and cheerful conversations behind him.\n\n“Actually, Vivian, there's been a change of plans.”\n\nSomething about his voice made me straighten.\n\n“What happened? Is everything all right?”\n\n“Vanessa came home for Christmas. She brought her little boy, and Mom invited them over. Everyone's having a wonderful time, but the house is crowded, and we really don't have room for you and Abigail tonight.”\n\nFor several seconds, I wondered whether I had misunderstood him.\n\nVanessa Collins was Nathaniel's former girlfriend, a woman his mother had always adored, even after their relationship ended and Vanessa moved to California.\n\n“Nathaniel, I arranged the seating myself. There are twenty chairs in that dining room.”\n\nHe released an impatient sigh.\n\n“Mom wants Vanessa sitting beside us. It's complicated, Vivian. Just stay home tonight, and please don't come over and make everyone uncomfortable.”\n\nBefore I could respond, a little boy's excited voice came through the telephone.\n\n“Daddy! Come help me with my Christmas train!”\n\nMy husband answered with a tenderness that felt painfully unfamiliar.\n\n“I'll be right there, buddy. Give me just a minute.”\n\nThen he returned to our conversation.\n\n“Anyway, I'll bring you some leftovers tomorrow. You understand, don't you?”\n\nI looked down at Abigail, who was carefully placing a handmade Christmas card inside her grandmother's gift bag.\n\nShe had spent an entire afternoon drawing that card.\n\n“Enjoy your evening, Nathaniel,” I replied.\n\nHe thanked me for being understanding, promised not to wake us when he returned, and ended the conversation.\n\nAbigail immediately looked up.\n\n“Can we go now, Mommy?”\n\nI sat beside her, gently taking her small hands in mine, and tried to find an explanation that wouldn't make a four-year-old wonder what she had done wrong.\n\n“We're going to have a different Christmas adventure this year, honey. How would you like to see the ocean?”\n\nHer disappointment gave way to curiosity.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Pin” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39646,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-it.jpg"
+   },
+   "source_key": "post:61581309613138_122155255209043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-10 21:00": {
    "langs": {},
@@ -22269,6 +22285,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122155255209043653": {
+   "fingerprint": "b5ee4b6515a0db6e766b",
+   "link": "https://www.facebook.com/share/1A8oxyPXGE/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-10 18:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155288641043653": {
    "fingerprint": "e0b1976855c8bbc08771",
