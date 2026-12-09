@@ -17798,7 +17798,10 @@
      "generated": true,
      "pages": {},
      "title": "Me echó bajo la lluvia con 30 dólares sin saber que esperaba gemelos; diez años después, lo vi llorar en televisión y entré a su gala con nuestros hijos de la mano",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39645,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -17829,7 +17832,10 @@
      "generated": true,
      "pages": {},
      "title": "Ele jogou 30 dólares aos meus pés na chuva sem saber que eu esperava gêmeos. Dez anos depois, confessou na TV que seu maior arrependimento era não ter filhos",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39644,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -17848,6 +17854,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-10T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/932044820_122155232991043653_5489868379711536078_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b3di25bl6QMQ7kNvwFCCrew&_nc_oc=Adopr6Mc7ZRHgjEhpx3G5_sgc8TXONV0nxfflC9kkHN5_I-wVBQ9oiqVVrfZDK0E1_c&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zw6J3opTLHSDbAbgjcUQNg&_nc_tpa=Q5bMBQLYMXJ8XPdM2JKp_BmFX-SBD8eVVeqpIl480WMHmeUgCM8PF2JygWMZbVbDrNbaxrhUeNIvFFtZPA&oh=00_AQXlMEXXR1viGo4v0cb-Ehvu6GLToVK3uqBeBAXtTyPklA&oe=6B1FBFEC",
@@ -17859,7 +17866,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-pt.jpg"
    },
    "source_key": "post:61581309613138_122155233069043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18528,7 +18535,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-10 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155277517043653": {
    "fingerprint": "ed6b05d97494a658264b",
