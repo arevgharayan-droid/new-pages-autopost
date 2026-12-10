@@ -5,6 +5,7 @@
   "06abdfac3c16d6c7aa5e": "2026-12-06T21:48:20+00:00",
   "127cd22289204331ec7f": "2026-12-08T21:25:59+00:00",
   "12ed233aaf6553014000": "2026-12-08T21:43:34+00:00",
+  "1401211132e614c44761": "2026-12-10T22:59:28+00:00",
   "15aa99ebaa6f86f69a2c": "2026-12-03T11:45:57+00:00",
   "162b037eaf1d89dccd3d": "2026-12-08T21:32:14+00:00",
   "19e89305334d0812be21": "2026-12-10T22:48:40+00:00",
@@ -21758,7 +21759,72 @@
    }
   },
   "2026-12-11 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Said There Was No Room at the Christmas Table for Us, Then I Heard a Little Boy Call Him \"Daddy",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39747,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938220002_1476164101311124_2456814972464162195_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r2EpUaWVmuoQ7kNvwG5T_oR&_nc_oc=AdpkS6f7_B3V6iVpmjaPkopKUrViXvltRA4jv-t8dtwZfNQjUknQ5tKAMV6TqXJCGy0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7d4r5TKCWrOHQavaDfIZJQ&_nc_tpa=Q5bMBQIMMekwNkjUSe9-t8i2hXsDoW8KIfnzAaa2EYNLi3drk4BhXfwzmzE5eIcZ74J9QZu_pGzhrMYCiQ&oh=00_AQVdin6UeyhjgUBbb-j2ERtDIfaBscRwEX-9yvxvd5JMEg&oe=6B20EA51",
@@ -21770,7 +21836,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-en.jpg"
    },
    "source_key": "post:100067526447776_1476164284644439",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22498,7 +22564,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1477360827858118": {
    "fingerprint": "caf0ff9cfed7058d7b13",
