@@ -60,6 +60,7 @@
   "c740168df3b54bf04494": "2026-12-09T22:27:21+00:00",
   "c76b4497987b059772a2": "2026-11-26T21:38:26+00:00",
   "c8a8dc0880c6f133a6e6": "2026-12-07T22:30:32+00:00",
+  "cc94494cce4467d64cb2": "2026-12-10T22:56:06+00:00",
   "cce1a6e5a71af345489e": "2026-11-26T21:41:32+00:00",
   "ce8f8f8b4fdf603bbdca": "2026-12-06T21:49:20+00:00",
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
@@ -22556,7 +22557,72 @@
    }
   },
   "2026-12-11 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le jour où j'ai découvert ma grossesse, j'ai demandé le divorce, mais ce dernier dîner chez mes beaux-parents a tout dévoilé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39743,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/936520532_1477348647859336_5060474032579444752_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Sf1Se3Gy4o4Q7kNvwFPMu-t&_nc_oc=Adofc6cit9t54_NkTJ5taWD1TNgUkLXv9AYf0z-8yFn4k5teh1SUCl_p9ZY8hoKkirA&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=lidm85oJiaWkeWQPpjNZbA&_nc_tpa=Q5bMBQJEisVd0TgI80sQI4DCUkQDX5mkG6fSez-eFXcuuTm-4eQuHwHKz-Q-xm1QDIa0CGHtlze0m5w9NQ&oh=00_AQVmr47wqSMAbtSZB-Xxy-NvBffBUVMhvgvKL_jl_IkZLw&oe=6B2106DE",
@@ -22568,7 +22634,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1478077191119815",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23364,7 +23430,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1478666447727556": {
    "fingerprint": "b60d04ab2ed342f326b3",
