@@ -8,6 +8,7 @@
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
+  "06a03a081b2889ecb951": "2026-12-10T23:05:41+00:00",
   "070f5b6338dd19b4a1e6": "2026-12-09T22:43:47+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "07c20f18f99842af2005": "2026-12-08T21:42:50+00:00",
@@ -15,6 +16,7 @@
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
   "0a3ada6ecea298bbc53b": "2026-12-07T22:16:27+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
+  "0b680bfbaf7c445bfc1a": "2026-12-10T23:05:41+00:00",
   "0b6bb5067f41327c5175": "2026-12-07T22:16:27+00:00",
   "0dc120d4d87c6dc8b9cb": "2026-11-27T23:28:31+00:00",
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
@@ -207,6 +209,7 @@
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
   "ca6c4d77a7eb601e6982": "2026-12-07T22:22:21+00:00",
   "ca88b29e9c8d4543aa07": "2026-12-06T21:54:45+00:00",
+  "cad532b5d8e79b47b760": "2026-12-10T23:05:41+00:00",
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
   "cf68a9ed0b3983db2c86": "2026-11-27T23:28:31+00:00",
@@ -258,6 +261,7 @@
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
   "fbc4d9e67b8aeafe5cce": "2026-12-09T22:44:40+00:00",
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
+  "fc497ee92162d14d3db4": "2026-12-10T23:05:41+00:00",
   "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00",
   "fe70de237853d0031287": "2026-12-07T22:38:32+00:00"
  },
@@ -19817,7 +19821,93 @@
    }
   },
   "2026-12-12 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er wollte die Scheidung für seine Jugendliebe – doch als ich ihm sagte, dass ich sein Kind nicht bekommen würde, verlor er die Beherrschung",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39760,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me pidió el divorcio embarazada para volver con su primer amor, firmé sin llorar, pero cuando le dije que no tendría a su bebé, perdió el control",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39762,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze tekende de scheidingspapieren zonder één traan, maar toen ze zei dat ze zijn kind niet zou houden, verloor hij alle controle",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39759,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Grávida, assinei o divórcio sem chorar para ele voltar ao primeiro amor, mas, quando falei que não teria o bebê, ele perdeu o controle",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39761,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/936433232_1474974864763381_7372334466682356680_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=l0sKrDMMus8Q7kNvwGuPyaE&_nc_oc=AdoJNRyILViNYxw8tfEI0rwrtDRR5EGcS5VD4NjxV7MeLh_LV4w-F61LJvI7TwOlRHo&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CsDobXx97QlZyCsk2h9cVg&_nc_tpa=Q5bMBQIuPmyrUcUlCr_Vg9oKuAfG1EAMtxHdiYs_FUahNlrnDsa76H5Wkhrco3YqldUCB4EUf1vv0yqcew&oh=00_AQVrBruIUvRivRUT3y6M0PKNiuwvoswA_7a0EdX0bI2Mog&oe=6B210A9A",
@@ -19829,7 +19919,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-0000-pt.jpg"
    },
    "source_key": "post:100067526447776_1476246641302870",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20428,7 +20518,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-12 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1476666777927523": {
    "fingerprint": "6eb397ba85d040084a88",
