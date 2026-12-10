@@ -21760,7 +21760,23 @@
   "2026-12-11 21:00": {
    "langs": {},
    "slot_iso": "2026-12-11T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938220002_1476164101311124_2456814972464162195_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r2EpUaWVmuoQ7kNvwG5T_oR&_nc_oc=AdpkS6f7_B3V6iVpmjaPkopKUrViXvltRA4jv-t8dtwZfNQjUknQ5tKAMV6TqXJCGy0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7d4r5TKCWrOHQavaDfIZJQ&_nc_tpa=Q5bMBQIMMekwNkjUSe9-t8i2hXsDoW8KIfnzAaa2EYNLi3drk4BhXfwzmzE5eIcZ74J9QZu_pGzhrMYCiQ&oh=00_AQVdin6UeyhjgUBbb-j2ERtDIfaBscRwEX-9yvxvd5JMEg&oe=6B20EA51",
+    "link": "https://www.facebook.com/share/1HFMBW7DRU/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I spent 4 years managing my husband’s wealthy family and quietly funding their lifestyle with my late father’s inheritance. On Christmas Eve, as I was buttoning my 4-year-old daughter’s velvet dress to head over, my husband called to tell me there was \"no room at the table\" for us because his old female friend surprised them - and in the background, I heard her little boy call him \"Daddy.\"\n\nI knelt on the cold stone tiles in our Denver entryway, buttoning my four-year-old daughter Maya’s green velvet dress while she carefully peeled a mandarin orange in one unbroken strip.\n\n“Look, Mommy,” she whispered, sticking the tip of her tongue out.\n\n“If it does not break, Grandma Evelyn will say I am a big girl, right?”\n\n“She will be very impressed, sweetheart,” I promised.\n\nMaya had been counting down the days to Christmas Eve at her grandparents' estate in Evergreen. My phone buzzed on the table beside me. It was my husband, Grant.\n\n“Hey,” I answered, holding the phone to my shoulder. “We are putting our boots on right now.”\n\nBehind his breathing, I heard wine glasses clinking and a party already in full swing.\n\n“Nora,” Grant said, his voice rushed and muffled. “Hold off on the boots. Paige and her brother just surprised us from the airport. Mom is thrilled because she has not seen Paige in six years, not since she moved to Dublin.”\n\n“Paige Miller?” I asked slowly. “Should I bring two more dinner plates?”\n\n“That is what I am calling about,” Grant sighed impatiently. “It is a full house. There is really no room at the table for you and Maya. Mom wants Paige next to her, and the cousins are squeezed onto the bench. You two just stay home tonight so things do not get awkward.”\n\nBefore I could catch my breath, a child’s bright voice spoke right next to my husband’s phone.\n\n“Daddy, come see the train! It went through the tunnel!”\n\nTime stopped in the quiet hallway.\n\n“One second, buddy,” Grant said, using a soft, loving tone I had not heard him use with his own daughter in months. Then the warmth vanished. “He is just shy, Nora. All these new people, you know how kids get. I will have Mom put a plate of roast beef in the fridge for you, okay?”\n\nMaya leaned forward, holding up a perfect coil of orange peel with quiet pride. “Mommy, look. It did not break.”\n\n“Okay,” I whispered into the phone.\n\nGrant exhaled in pure relief. “Thanks, babe. You always make things so easy. Do not wait up.”\n\nThe call ended. I stayed on my knees, staring at the fourteen red gift bags lined up on our hall table—gifts I had researched, bought, and wrapped myself. Out at Evergreen sat the holiday pies and sugar-free desserts I had baked from scratch. For four years, I had silently acted as the Vance family's unpaid personal assistant and ATM, using my late father’s half-million-dollar inheritance to cover their spa memberships, leases, and bills whenever Evelyn promised to \"pay me back after the holidays.\" I kept every receipt in a blue folder in my safe, believing that being indispensable meant being loved.\n\nSomething inside my chest snapped clean through.\n\nI stood up, opened my airline app, and booked two last-minute seats on a late-night flight from Denver to Seattle.\n\n“We are not going to Grandma Evelyn's tonight, sweetheart,” I told Maya calmly. “We are going to see the ocean.”\n\nI packed one suitcase with our passports, Maya's clothes, and her favorite quilt, then grabbed the blue folder of receipts from my safe. Before leaving, I placed my house key dead center on the hallway table next to the untouched gifts, and snipped a small green stem from my blooming Christmas cactus to tuck into my bag.\n\nOnce Maya was buckled into the taxi, I finally opened the family group chat. Evelyn had just posted a photo. Sitting in my chair next to Grant was Paige Miller, with her dark-haired little boy wrapped tightly around my husband's neck. Grant was laughing happily.\n\nBelow the photo, Grant’s aunt had commented: Oh my goodness, Evelyn, he looks just like Grant did at that age!\n\nI pressed and held the power button on my phone until the entire Vance family vanished into a black screen.\n\nNEXT PART and the FULL ENDING are coming. Type ‘GOOD’ and press ‘LIKE’ so we can post full story. Your [LIKE] helps these honest stories reach the people who need them most. Thank you for the support. ⬇️💬",
+    "wp_media_id": 39745,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-en.jpg"
+   },
+   "source_key": "post:100067526447776_1476164284644439",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-12 00:00": {
    "langs": {},
@@ -22475,6 +22491,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1476164284644439": {
+   "fingerprint": "be758d85e5d45f1d4706",
+   "link": "https://www.facebook.com/share/1HFMBW7DRU/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-11 21:00",
+   "status": "reserved"
   },
   "post:100067526447776_1477360827858118": {
    "fingerprint": "caf0ff9cfed7058d7b13",
