@@ -1,1 +1,1 @@
-{"id": "q-1012", "cmd": "batch", "args": {"steps": [{"cmd": "start-now", "args": {"at": "2026-12-10 04:00", "groups": ["EN"]}}, {"cmd": "start-now", "args": {"at": "2026-12-10 07:00", "groups": ["EN"]}}, {"cmd": "check-queue", "args": {}}]}}
+{"id":"check-queue-1112","cmd":"check-queue","args":{}}
