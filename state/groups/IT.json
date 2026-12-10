@@ -2386,7 +2386,7 @@
   "522563040946534_122196372830740204": "2026-12-10T11:13:42+00:00",
   "522563040946534_122196373316740204": "2026-12-10T14:13:40+00:00",
   "522563040946534_122196373700740204": "2026-12-10T17:13:26+00:00",
-  "522563040946534_122196374042740204": "2026-12-09T22:54:26+00:00"
+  "522563040946534_122196374042740204": "2026-12-10T20:13:38+00:00"
  },
  "slots": {
   "2026-11-27 00:00": {
@@ -21596,21 +21596,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126096673497242_1332225449049393",
        "error": null,
        "last_attempt": "2026-12-10T02:53:04+04:00",
        "mode": "schedule",
        "photo_id": "122126096643497242",
        "post_id": "1429453570242845_122126096673497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196374042740204_1203257262361056",
        "error": null,
        "last_attempt": "2026-12-10T02:54:24+04:00",
        "mode": "schedule",
        "photo_id": "122196374012740204",
        "post_id": "522563040946534_122196374042740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mia suocera ha speso i risparmi di mia figlia per il vestito della quinceañera e si è comprata un abito nuovo, ma a cena ha capito di aver esagerato",
@@ -21661,7 +21665,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-it.jpg"
    },
    "source_key": "post:100094108842537_1041745882305697",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
