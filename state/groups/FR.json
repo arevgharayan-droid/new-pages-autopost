@@ -22833,7 +22833,23 @@
   "2026-12-11 21:00": {
    "langs": {},
    "slot_iso": "2026-12-11T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938280174_1476093077984893_1865292232148628691_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pWb5i8wAR-sQ7kNvwGkRk2Q&_nc_oc=AdojOqSGxA6mgU0tB_aJwS80Qfqo4CuvGoY8JPPrV7-Zfr5ZKsJgwsBJF7O5CHY3QBE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9Vmo919RZcQXUJMfLBp0yQ&_nc_tpa=Q5bMBQIr22wsMpKGFsP1FJAB0cASJ8C1pjKfbVVC33v1ZMz99ysf4a4RLdu2k8ylVcxMKMBArejSPz76IQ&oh=00_AQVdaa5wYDT-vekWpSnvQP6zhwQt1q8UUPHJBGVO9rPkjQ&oe=6B210983",
+    "link": "https://www.facebook.com/share/19yueehdGo/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "“She's a bas:tard! Give her the scraps,” my younger brother sneered during our New Year's Eve celebration, dropping a chicken b0ne he'd already chewed on onto my daughter's plate. My parents immediately burst out laughing as tears welled up in her innocent eyes. I slowly rose from my chair. “Every single one of you will receive exactly what you've earned.” Their laughter only grew louder. But the next morning, when three black SUVs pulled into their driveway, their laughter turned into panicked screams.\n\n“She's a bastard! Give her the leftovers,” my younger brother shouted as he tossed a half-eaten chicken bone onto my eight-year-old daughter's plate. My parents laughed along with him, but when I noticed Daisy's lips trembling, something deep inside me finally broke.\n\nIt was New Year's Eve in Newport, Rhode Island. My parents' enormous mansion was decorated with glittering ornaments, crystal chandeliers, and tables filled with champagne glasses.\n\nMy brother, Gavin, leaned back in his chair with a smug grin.\n\n“What? I'm just showing her where she belongs.”\n\nDaisy turned to look at me.\n\n“Mommy, did I do something bad?”\n\nI carefully took the plate away from her.\n\n“No, sweetheart. You haven't done anything wrong.”\n\nMy mother gave an exasperated roll of her eyes.\n\n“Rachel, don't make such a big deal out of it. Gavin was only teasing.”\n\nMy father lifted his champagne glass.\n\n“Children have to understand their position. Particularly those born into unfortunate circumstances.”\n\nUnfortunate circumstances.\n\nThat was the phrase they had used to describe my pregnancy after my fiancé walked out on me nine years earlier.\n\nThey had never accepted my decision to turn down the wealthy businessman my father had chosen for me. Instead, I had raised Daisy by myself, established a career in financial consulting, and kept my professional achievements largely to myself.\n\nIn their eyes, I remained the daughter who had let the family down.\n\nGavin, on the other hand, was their favorite child.\n\nHe drove a Maserati, dressed in expensive designer clothing, and ran the family construction business despite having failed at almost every business venture he'd ever pursued.\n\n“Seriously, Rachel,” Gavin went on, “you should consider yourself lucky that we even bother inviting you.”\n\nMy mother agreed with a nod.\n\n“If it weren't for this family, you'd probably be stuck in some miserable little apartment.”\n\nI could barely suppress a laugh.\n\nThe very woman who had just insulted me was living in a mansion whose mortgage installments I had quietly paid for the past eighteen months.\n\nMy brother's business was still afloat thanks to emergency funding from an investment company, and he'd never even bothered to find out who owned it.\n\nAnd my father?\n\nThe comfortable retirement he enjoyed depended on financial arrangements that I could challenge with a single documented violation.\n\nThey had absolutely no idea.\n\nI'd continued protecting them simply because they were my family.\n\nBut seeing Daisy quietly brush tears from her cheeks with the sleeve of her clothes changed everything.\n\nI pushed my chair back and stood.\n\n“Every one of you is going to get exactly what you've earned.”\n\nGavin erupted into laughter.\n\n“What are you going to do? Stop sending us Christmas cards?”\n\nMy father gestured toward the entrance.\n\n“If you're so offended, then leave.”\n\nI picked up Daisy's coat and took her hand.\n\nOutside, snowflakes drifted through the light shining from the driveway lamps.\n\n“Mommy, are we poor?” she whispered.\n\nI crouched down so I could look her in the eyes.\n\n“No, sweetheart. Some people are simply poor when it comes to kindness.”\n\nOnce I'd helped her settle safely into my car, I called my attorney.\n\n“Hannah, go ahead with the notices. Send the audit findings to the investigators.”\n\nShe paused before responding.\n\n“Rachel, once we set this in motion, there won't be any way to shield them anymore.”\n\nI glanced back at the mansion.\n\n“That's exactly what I want.”\n\nInside, my family carried on with their celebration, blissfully unaware that the luxurious lives they enjoyed had been built on my generosity....\n\nDo you want to know what happens next? Type 'SNOW' and you'll see the the unexpected ending in the comments 👇👇",
+    "wp_media_id": 39752,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1476947771232757",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-12 00:00": {
    "langs": {},
@@ -23611,6 +23627,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1476947771232757": {
+   "fingerprint": "703c556aaa469abf6c85",
+   "link": "https://www.facebook.com/share/19yueehdGo/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-11 21:00",
+   "status": "reserved"
   },
   "post:100067526447776_1478077191119815": {
    "fingerprint": "b67035a54a954cd7bec5",
