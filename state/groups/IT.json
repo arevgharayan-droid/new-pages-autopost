@@ -21281,12 +21281,13 @@
       "522563040946534": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122196372278740204_2570466230127061",
        "error": null,
        "last_attempt": "2026-12-10T02:32:08+04:00",
        "mode": "schedule",
        "photo_id": "122196372248740204",
        "post_id": "522563040946534_122196372278740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Tuo padre mi ha licenziato e tuo fratello ci ha chiusi fuori»: a mezzanotte ho trovato mio marito con nostra figlia in una stazione di servizio, e il giorno dopo mi sono presentata in uniforme",
@@ -21337,7 +21338,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-it.jpg"
    },
    "source_key": "post:61581309613138_122155432365043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
