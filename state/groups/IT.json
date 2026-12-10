@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
   "075c2e0bbc13a748d913": "2026-12-05T13:40:36+00:00",
+  "10f42f1929f64a045b46": "2026-12-10T23:09:13+00:00",
   "11c20a8a9c2629709cfe": "2026-11-27T23:36:40+00:00",
   "152174f2192a80b4d6ea": "2026-11-27T23:27:32+00:00",
   "1872b1e280467b735cdf": "2026-12-03T11:33:58+00:00",
@@ -22590,7 +22591,72 @@
    }
   },
   "2026-12-12 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La Vigilia di Natale mio marito mi disse che per me e nostra figlia non c'era posto a tavola, poi sentii un bambino chiamarlo \"papà",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39766,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938220002_1476164101311124_2456814972464162195_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r2EpUaWVmuoQ7kNvwG5T_oR&_nc_oc=AdpkS6f7_B3V6iVpmjaPkopKUrViXvltRA4jv-t8dtwZfNQjUknQ5tKAMV6TqXJCGy0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MmWk2Urut65yyzCfIjIWmQ&_nc_tpa=Q5bMBQJeU6Lj1xn-DvequHrcUVLw5iWEOEjdaNeTKrihtZoF1VnqX4pOa1ljqKuEgg6hd1VsPsz4wMn3UA&oh=00_AQX-temJRlA6oT0w9txzurbcCtKfGgUwyofrRAEm3zbLKw&oe=6B20EA51",
@@ -22602,7 +22668,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-0000-it.jpg"
    },
    "source_key": "post:100067526447776_1476164284644439",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23285,7 +23351,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-12 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1477787151148819": {
    "fingerprint": "d8318b0a6b498819639e",
