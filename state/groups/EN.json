@@ -20557,6 +20557,7 @@
      "pages": {
       "1062496713623518": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-10T02:30:29+04:00",
        "mode": "schedule",
