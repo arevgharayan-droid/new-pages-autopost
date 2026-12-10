@@ -23,6 +23,7 @@
   "3b3e627270201dcb4616": "2026-12-05T16:21:47+00:00",
   "3e8e80ecfeedf22987a9": "2026-11-26T21:42:40+00:00",
   "44ee37c89c452e742057": "2026-12-09T22:33:15+00:00",
+  "4825e311c65439439cfb": "2026-12-10T23:05:10+00:00",
   "48e562f12076db493e89": "2026-11-29T08:32:31+00:00",
   "4af6e7c937e4bcb220cf": "2026-12-05T13:40:44+00:00",
   "4b18763f2afb02ec8401": "2026-12-08T21:36:47+00:00",
@@ -22022,7 +22023,72 @@
    }
   },
   "2026-12-12 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mom, It Hurts\": My Daughter's 1 AM Whisper and the ER Doctor Who Told Me to Call the Police",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39758,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939781524_1476156667978534_1841324826949697497_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qKDqHiYOCYwQ7kNvwGINPYS&_nc_oc=AdqEoEqdJJrp8GlUd6wVmt6fiaIyubO-6_v-sEXfPUigS7T5VJVMEbyBXryzq5OlLek&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=K3omPW7nz_eIPAvNrceU1Q&_nc_tpa=Q5bMBQIntRM0BxEfwzKl3bpskB5zcfJKKE660V-s-KXLyJ4AVtvriYhAvgfntkhiBdtc4BmOJcjPDdsBBQ&oh=00_AQU8q2d-kGiKDKAFV3Lnrxgk_UncxAaZ-Iev6owSoOFHpQ&oe=6B2116A2",
@@ -22034,7 +22100,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-0000-en.jpg"
    },
    "source_key": "post:100067526447776_1476156837978517",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22757,7 +22823,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-12 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1476164284644439": {
    "fingerprint": "be758d85e5d45f1d4706",
