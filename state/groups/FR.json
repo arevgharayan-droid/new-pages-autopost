@@ -23108,7 +23108,23 @@
   "2026-12-12 00:00": {
    "langs": {},
    "slot_iso": "2026-12-12T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/938191298_1476084237985777_5035917866553314220_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6G96avcDsyQQ7kNvwFe2yDw&_nc_oc=Adp5A0BiSsNuJdVmJFeU1fWK_E9uOAnlkSuKKiXNCLNhwaZYiqljS7k9q7dPXeNepFU&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=gpVRwNlIZAHOjyaRqSTEqQ&_nc_tpa=Q5bMBQJtTHu-114Meb6kyF7IMAlED4AlL-KRy4q3AEnyzXRfTC_1qGrr_vcJaRDNLG7ZWO_RVh0WRbdq6A&oh=00_AQXB_c9oknAx_Rn7MXDbOovIa-0NoZT21Xs5PjkaTvHedQ&oe=6B21037A",
+    "link": "https://www.facebook.com/share/1Qtwub5gzx/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My husband abandoned me after I was diagnosed with can:cer when I was seven months pregnant. But several months later, he appeared at the hospital. When I tried to make him leave, he asked me, “You honestly have no idea why I walked away, do you?”\n\nI was seven months pregnant with our first baby when my doctor delivered news that completely shattered my world.\n\nI had cancer.\n\nI can still remember sitting in that room with my hands resting on my stomach, struggling to catch my breath.\n\nAll I could think about was surviving long enough to see my little girl grow up.\n\nMy husband, David, was sitting beside me, gripping my hand.\n\n“We're going to get through this, sweetheart,” he whispered. “I promise you.”\n\nI believed every word.\n\nThere was no reason for me to question him. David and I had been together for eight years, and he was exactly the kind of man I'd always hoped to share my life with. He was thoughtful and loving, and when I told him I was expecting a baby, he'd been absolutely thrilled.\n\nBut then, things began to change.\n\nDavid started pulling away from me. He hardly spoke anymore, stopped showing any interest in the baby, and spent long stretches of time by himself in the garage.\n\nI found his behavior unusual, but I didn't want to pressure him. I understood that the news was difficult for him to process, too. I assumed he simply needed some time to come to terms with everything.\n\nThen, one evening, David entered our bedroom carrying a suitcase.\n\n“I'm sorry. I can't keep doing this. I'm leaving.”\n\nI was completely stunned. He didn't offer an explanation or even try to discuss what was happening. He simply gathered his belongings and walked out of my life.\n\nI sank onto the bed and burst into tears.\n\nIt felt as though the entire world had suddenly collapsed beneath my feet. I couldn't imagine how I was supposed to carry on.\n\nMy daughter would be born soon. I was frightened of the treatment I was about to face. And the person I had trusted more than anyone had abandoned me at the very moment I needed him most.\n\nAfter he left, my mother moved in with me. She took care of everything and helped me survive those difficult days.\n\nTwo months later, I gave birth to my daughter, Nora.\n\nDavid never showed up.\n\nNot long after delivering Nora, I began chemotherapy.\n\nThere were days when I was so weak that even getting out of bed felt impossible.\n\nBut whenever I looked at Nora, I reminded myself that I had to keep fighting.\n\nNearly six months later, my doctor came into my hospital room with wonderful news.\n\n“Congratulations. Your cancer is in remission.”\n\nI can't put into words how much happiness I felt at that moment. I pulled Nora close to me and cried with relief and joy.\n\nThe nurses encouraged me to ring the bell to mark the occasion.\n\nMy family gathered around me, and with Nora in my arms, I reached out and rang it.\n\nI couldn't hold back my tears. It was almost impossible to believe that I'd finally made it through treatment.\n\nAfter everyone began heading home, I returned to my room to collect a few belongings. That's when I spotted someone standing at the opposite end of the hallway.\n\nI looked more carefully, and my heart sank when I recognized David.\n\nMy stomach tightened. How could he possibly have the nerve to show up here?\n\nHe slowly made his way toward me.\n\nThere was no one else nearby. Mom had taken Nora outside to wait while I gathered my things.\n\n“What the hell are you doing here?” I shouted.\n\nDavid lowered his gaze.\n\n“I heard you'd finished your treatment. I wanted to come and congratulate you myself...”\n\nI struggled to control my anger.\n\n“How could you possibly know what's been happening in my life? You abandoned me! You couldn't handle the responsibility, so you ran away. Just leave, David.”\n\nHe shook his head, his eyes bloodshot.\n\n“That wasn't the reason I left.”\n\nI stared at him in disbelief.\n\n“What? What are you trying to say?”\n\nDavid held my gaze without looking away.\n\n“Something happened on the day you received your diagnosis. You really don't know why I left, do you?”\n\nHis eyes shifted past me.\n\nMy mother had returned to the hallway. She was standing behind me, holding Nora in her arms.\n\nDavid looked back at me.\n\n“If you truly want to understand why I walked away, you need to ask your mother.”\n\nPart 2 is already in the first comment 😉 Type “GOOD” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39763,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-0000-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1476462824614585",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -23881,6 +23897,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1476462824614585": {
+   "fingerprint": "2e1e974d8c741f677ce7",
+   "link": "https://www.facebook.com/share/1Qtwub5gzx/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-12 00:00",
+   "status": "reserved"
   },
   "post:100067526447776_1476947771232757": {
    "fingerprint": "703c556aaa469abf6c85",
