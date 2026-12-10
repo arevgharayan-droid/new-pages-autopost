@@ -22034,7 +22034,10 @@
      "generated": true,
      "pages": {},
      "title": "Surtout, ne viens pas à l'hôpital » : ce que j'ai entendu derrière cette porte a tout changé",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39718,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -22069,6 +22072,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-11T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/935937529_122159031099170576_3397244986322228788_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jo8r55Fly98Q7kNvwEv66_o&_nc_oc=AdovFYA_BgyuCP9rVYtf93XNDtSGIL2gZR5t4grU3DmPfoo3iXeaVjdFfhIPvKsXm2I&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gJnERJXMzweZ_Sdrp14z_w&_nc_tpa=Q5bMBQI7paKP0s7D45GQpkjAfpHutwe47rXL5XbGdlAt8BSwAbsXtcLaUKWsQI4JomTU5Xt3xvTL6KcZxA&oh=00_AQUegaUCm58PCOag6n1jq4FM3ZsVHvcvA4tQ-VXQJHVxtw&oe=6B20FC9B",
@@ -22080,7 +22084,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1200-fr.jpg"
    },
    "source_key": "post:61585117295331_122159031123170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23150,7 +23154,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-11 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
