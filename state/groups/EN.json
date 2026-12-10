@@ -2300,7 +2300,7 @@
   "1332465683280302_122129101263419554": "2026-12-10T03:09:23+00:00",
   "1332465683280302_122129102613419554": "2026-12-10T11:13:21+00:00",
   "1332465683280302_122129108301419554": "2026-12-10T14:13:27+00:00",
-  "1332465683280302_122129109081419554": "2026-12-09T22:45:54+00:00",
+  "1332465683280302_122129109081419554": "2026-12-10T17:13:21+00:00",
   "1332465683280302_122129110119419554": "2026-12-09T22:51:53+00:00",
   "1332465683280302_122129112345419554": "2026-12-10T08:13:14+00:00"
  },
@@ -21052,21 +21052,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145893085384397_1478327917063828",
        "error": null,
        "last_attempt": "2026-12-10T02:49:43+04:00",
        "mode": "schedule",
        "photo_id": "122145893055384397",
        "post_id": "1305129636009664_122145893085384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129109081419554_1814222506535762",
        "error": null,
        "last_attempt": "2026-12-10T02:45:51+04:00",
        "mode": "schedule",
        "photo_id": "122129109051419554",
        "post_id": "1332465683280302_122129109081419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Daughter Collapsed in My In-Laws' New Sunroom, a Stranger in Scrubs Jumped Into My Truck, and by Sunrise My Father-in-Law Handed Me a Brass Key",
@@ -21129,7 +21133,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-2100-en.jpg"
    },
    "source_key": "post:61581309613138_122155145235043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
