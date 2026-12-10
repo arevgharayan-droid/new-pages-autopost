@@ -20569,12 +20569,13 @@
       "1103608806180416": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122142377457374395_29628382210124125",
        "error": null,
        "last_attempt": "2026-12-10T02:27:49+04:00",
        "mode": "schedule",
        "photo_id": "122142377427374395",
        "post_id": "1103608806180416_122142377457374395",
-       "status": "published"
+       "status": "done"
       },
       "1115677061637169": {
        "attempts": 1,
