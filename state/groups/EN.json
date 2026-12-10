@@ -2290,7 +2290,7 @@
   "1332465683280302_122129102613419554": "2026-12-10T11:13:21+00:00",
   "1332465683280302_122129108301419554": "2026-12-10T14:13:27+00:00",
   "1332465683280302_122129109081419554": "2026-12-10T17:13:21+00:00",
-  "1332465683280302_122129110119419554": "2026-12-09T22:51:53+00:00",
+  "1332465683280302_122129110119419554": "2026-12-10T20:13:16+00:00",
   "1332465683280302_122129112345419554": "2026-12-10T08:13:14+00:00"
  },
  "slots": {
@@ -21096,21 +21096,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145893559384397_1681223966841912",
        "error": null,
        "last_attempt": "2026-12-10T02:53:56+04:00",
        "mode": "schedule",
        "photo_id": "122145893529384397",
        "post_id": "1305129636009664_122145893559384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129110119419554_1149346011069393",
        "error": null,
        "last_attempt": "2026-12-10T02:51:49+04:00",
        "mode": "schedule",
        "photo_id": "122129110089419554",
        "post_id": "1332465683280302_122129110119419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Missing 10-Year-Old Granddaughter Knocked Our Secret Knock at 2 A.M. With Her Hair Cut Off and Begged Me Not to Call Her Parents",
@@ -21173,7 +21177,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-en.jpg"
    },
    "source_key": "post:61581309613138_122154880221043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
