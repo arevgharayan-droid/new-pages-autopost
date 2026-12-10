@@ -22162,12 +22162,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136253635478092_1148799081399276",
        "error": null,
        "last_attempt": "2026-12-10T02:47:40+04:00",
        "mode": "schedule",
        "photo_id": "122136253599478092",
        "post_id": "1359229170603183_122136253635478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon fils est « mort » à la naissance il y a 18 ans, jusqu'au jour où j'ai donné un rein à un garçon qui lui ressemblait trait pour trait",
@@ -22224,7 +22226,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-fr.jpg"
    },
    "source_key": "post:61576792898556_122133726248893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
