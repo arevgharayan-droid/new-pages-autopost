@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
+  "01087528e1f77e26ec8e": "2026-12-10T22:54:25+00:00",
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
@@ -10,6 +11,7 @@
   "070f5b6338dd19b4a1e6": "2026-12-09T22:43:47+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "07c20f18f99842af2005": "2026-12-08T21:42:50+00:00",
+  "088580460bebdb9d0ed2": "2026-12-10T22:54:25+00:00",
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
   "0a3ada6ecea298bbc53b": "2026-12-07T22:16:27+00:00",
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
@@ -55,6 +57,7 @@
   "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
   "34b33ac41eabf3eb832e": "2026-12-09T22:38:20+00:00",
   "352df70a7ba28c966986": "2026-11-27T23:21:01+00:00",
+  "3535f95e3bf8396cd16c": "2026-12-10T22:54:25+00:00",
   "35d6a0eab4067ee4f9fa": "2026-12-09T22:44:40+00:00",
   "36a65e31a33d67369f19": "2026-12-03T11:45:37+00:00",
   "37585aad66baa0d656a3": "2026-11-30T11:00:36+00:00",
@@ -66,6 +69,7 @@
   "3efe5dbc5397234038d7": "2026-12-09T22:26:52+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
+  "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
   "461f5357afed9d65418d": "2026-12-05T14:21:11+00:00",
   "46226162e4cad9ce009a": "2026-12-06T23:18:20+00:00",
@@ -19275,7 +19279,95 @@
    }
   },
   "2026-12-11 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie tauschte den Namen des Bräutigams auf unseren Hochzeitseinladungen aus und lachte – doch ich entschied mich, genau den Mann zu heiraten, der darauf stand",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39738,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ella cambió el nombre del novio en nuestras invitaciones de boda, mi prometido se rio esperando que yo fuera a suplicarle, pero decidí casarme con el hombre cuyo nombre estaba impreso",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39740,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zij veranderde de naam van de bruidegom op onze trouwkaarten. Hij lachte erom, maar ik besloot te trouwen met de man die erop stond",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39737,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ela trocou o nome do noivo nos convites de casamento para me humilhar, e ele riu, certo de que eu viria implorar. Em vez disso, decidi me casar com o homem que estava impresso ali",
+     "warnings": [
+      "длина текста FB 765 слов (исходник 916, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39739,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/936792463_1477192141208320_341090226735041196_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pfmKhHD_9RAQ7kNvwH-9Wxn&_nc_oc=Adrvp4TYQLNFFN9bp3-PE2Q4Ahh8DT7g5419zcmYh_JBKGaVcO8bwMrKCxOpZPdoKqY&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Ne3dEsWOs5VIDexh-s7BWg&_nc_tpa=Q5bMBQKhm_6Lv5YSSV_VJE3F6XMVCPvlFyOg7G1xl9RnoB8DbZ7bXrrCGwkkSwLKvZ8hXQ0yQ-LxTtU5Fg&oh=00_AQUwOmJRqmIXy-wOvpK1rTabClelg666DQkMXaOorBBQNw&oe=6B20F55F",
@@ -19287,7 +19379,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1800-pt.jpg"
    },
    "source_key": "post:100067526447776_1477192314541636",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19896,7 +19988,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1477561047838096": {
    "fingerprint": "c8b3536fd6d9034b374a",
