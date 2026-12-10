@@ -21425,12 +21425,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196373316740204_1387565299997412",
        "error": null,
        "last_attempt": "2026-12-10T02:44:41+04:00",
        "mode": "schedule",
        "photo_id": "122196373286740204",
        "post_id": "522563040946534_122196373316740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Per te e tua figlia non c'è posto, non rovinare il Natale»: lui non sapeva che lei teneva in piedi tutta la sua vita",
@@ -21481,7 +21483,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-it.jpg"
    },
    "source_key": "post:61581309613138_122155255209043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
