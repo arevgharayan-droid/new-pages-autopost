@@ -65,6 +65,7 @@
   "3a8bbbc0d593738ca366": "2026-12-05T13:41:06+00:00",
   "3ccdf82ff3d1ef006a33": "2026-12-05T14:21:11+00:00",
   "3ddfde8e9289f8a9f3bc": "2026-12-02T20:18:38+00:00",
+  "3de0c71edf8c1f2d4781": "2026-12-10T22:59:54+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
   "3efe5dbc5397234038d7": "2026-12-09T22:26:52+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
@@ -77,6 +78,7 @@
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "491ac86ffd8451399569": "2026-12-08T21:31:53+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
+  "4bafed3831983d3167d5": "2026-12-10T22:59:54+00:00",
   "4d628df36c461c20e5d2": "2026-12-07T22:16:27+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
   "4e032c9271157073ac2b": "2026-12-01T07:19:32+00:00",
@@ -150,6 +152,7 @@
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
+  "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
@@ -199,6 +202,7 @@
   "c3c1ad8c9592b84d6087": "2026-12-09T22:38:20+00:00",
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
   "c8cbd786f1eea66df6af": "2026-11-27T23:21:01+00:00",
+  "c8dcbe8b0a220f4dfa19": "2026-12-10T22:59:54+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
   "ca6c4d77a7eb601e6982": "2026-12-07T22:22:21+00:00",
@@ -19546,7 +19550,95 @@
    }
   },
   "2026-12-11 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fünf Jahre war ich mit seinem Sohn verschwunden – als ich ihn anrief, waren seine ersten Worte: „Du wagst es also, dich noch einmal zu zeigen?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39749,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Desaparecí cinco años con su hijo. Cuando por fin lo llamé, sus primeras palabras fueron: «¿Ahora sí tienes el valor de dar la cara?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39751,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vijf jaar lang verdween ik met zijn zoon. Toen ik hem eindelijk belde, waren zijn eerste woorden: “Durf je eindelijk je gezicht te laten zien?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39748,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sumi por cinco anos com o filho dele. Quando finalmente liguei, ele disse: \"Então você teve coragem de aparecer?",
+     "warnings": [
+      "длина текста FB 690 слов (исходник 846, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39750,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/932700224_1476091787985022_2015236739379727869_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=L_XnSAHj9PsQ7kNvwGt1WWQ&_nc_oc=AdrCXbuACCuYJjrHz63fxy1tFiwYcuXHvHvuPft5GcwA2iipok1jQ-Ax-bMv0IHanc8&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Nb5YLhOI7xl_VKKGShSJow&_nc_tpa=Q5bMBQLfEfr82wa_4gJw0o-wiiHRpMhG4DOGgP0-71yUPPjSzSNW6lMe0EEYYs_vmDFRwS4D9yFDmoLRiA&oh=00_AQUQyHvtCTkxR4Yzhwv4sZo9vHh03z5seHvwfNzyIQNRNg&oe=6B2112EF",
@@ -19558,7 +19650,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-pt.jpg"
    },
    "source_key": "post:100067526447776_1476666777927523",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20162,7 +20254,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1477192314541636": {
    "fingerprint": "0c56c6ed3743e353a4cc",
