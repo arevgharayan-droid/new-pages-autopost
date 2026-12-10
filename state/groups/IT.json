@@ -21516,12 +21516,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196373700740204_1671144677886185",
        "error": null,
        "last_attempt": "2026-12-10T02:50:47+04:00",
        "mode": "schedule",
        "photo_id": "122196373670740204",
        "post_id": "522563040946534_122196373700740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio figlio di 8 anni è arrivato scalzo nel mio ufficio dopo 22 chilometri, con la sorellina di otto mesi avvolta in un lenzuolo: sul suo braccialetto c'era un altro cognome",
@@ -21572,7 +21574,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-2100-it.jpg"
    },
    "source_key": "post:61581309613138_122155122039043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
