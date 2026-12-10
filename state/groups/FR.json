@@ -49,6 +49,7 @@
   "8ec6e11b913e65050184": "2026-12-10T22:49:11+00:00",
   "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
   "9c3b4f910c7d477f7d0b": "2026-12-06T21:55:22+00:00",
+  "9f15fab7b839de2a0d52": "2026-12-10T23:02:24+00:00",
   "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
   "a4d6da9b527f2e1e9812": "2026-12-03T11:47:15+00:00",
   "aa238e002bc36e03900f": "2026-12-01T07:19:20+00:00",
@@ -22831,7 +22832,72 @@
    }
   },
   "2026-12-11 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon frère a jeté un os rongé dans l'assiette de ma fille de 8 ans en la traitant de bâtarde, et le lendemain, trois SUV noirs se garaient devant chez mes parents",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39754,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938280174_1476093077984893_1865292232148628691_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pWb5i8wAR-sQ7kNvwGkRk2Q&_nc_oc=AdojOqSGxA6mgU0tB_aJwS80Qfqo4CuvGoY8JPPrV7-Zfr5ZKsJgwsBJF7O5CHY3QBE&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9Vmo919RZcQXUJMfLBp0yQ&_nc_tpa=Q5bMBQIr22wsMpKGFsP1FJAB0cASJ8C1pjKfbVVC33v1ZMz99ysf4a4RLdu2k8ylVcxMKMBArejSPz76IQ&oh=00_AQVdaa5wYDT-vekWpSnvQP6zhwQt1q8UUPHJBGVO9rPkjQ&oe=6B210983",
@@ -22843,7 +22909,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-fr.jpg"
    },
    "source_key": "post:100067526447776_1476947771232757",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23634,7 +23700,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1478077191119815": {
    "fingerprint": "b67035a54a954cd7bec5",
