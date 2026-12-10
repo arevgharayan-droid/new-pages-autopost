@@ -31,7 +31,6 @@
   "6f64fcde53055f61df0a": "2026-12-07T22:24:48+00:00",
   "707dc70ead23fd5dde20": "2026-12-08T21:32:28+00:00",
   "740e34a05758fed2262f": "2026-11-26T21:38:07+00:00",
-  "7688b53f65997aaf2d7d": "2026-11-26T06:33:04+00:00",
   "78e72bc64a0807e94614": "2026-12-03T20:28:06+00:00",
   "7c7d80bfbf0d09b00b22": "2026-12-09T22:51:29+00:00",
   "7e59f60db7f87cd91dc2": "2026-12-07T22:30:18+00:00",
@@ -58,12 +57,10 @@
   "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
   "be3971affde38a3414e1": "2026-12-05T16:18:13+00:00",
   "bfbee7d9633257177ea1": "2026-12-05T16:27:33+00:00",
-  "c2d05cdce76d465961ba": "2026-11-26T06:40:52+00:00",
   "c7fdc6c9357cd5323a03": "2026-12-07T22:12:02+00:00",
   "cbf3abefcd4bed7bfea6": "2026-11-26T21:41:30+00:00",
   "cd7ef6ff5e0148271fa0": "2026-12-09T00:08:43+00:00",
   "d159d5bdc6fbed1d99d6": "2026-11-29T08:02:09+00:00",
-  "d1a81a021519eeb38263": "2026-11-26T06:43:22+00:00",
   "d7d159339eb17b060dbd": "2026-12-05T20:15:02+00:00",
   "d938851e6da2679af0b6": "2026-11-27T23:16:49+00:00",
   "daec294a028ddfa8efb8": "2026-12-08T21:26:00+00:00",
@@ -72,10 +69,8 @@
   "e4650c02272d8e27bb3f": "2026-12-08T21:42:27+00:00",
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
   "e94d975e1b6d4ff8445c": "2026-12-03T21:17:16+00:00",
-  "e98c015a48b315dbeed6": "2026-11-26T06:36:00+00:00",
   "ec5362d559d32cfb3521": "2026-12-02T14:54:23+00:00",
   "f20488fdaa20f382b86a": "2026-11-30T10:58:27+00:00",
-  "f3ef25117706aee3dd6a": "2026-11-26T06:38:42+00:00",
   "f67da0fee903cbefe82b": "2026-11-30T11:10:20+00:00",
   "fc492cca445de9207501": "2026-12-06T21:43:28+00:00"
  },
@@ -735,11 +730,6 @@
   "1217618344768420_122160354351389381": "2026-12-09T22:41:29+00:00",
   "1217618344768420_122160355059389381": "2026-12-09T22:47:32+00:00",
   "1217618344768420_122160355857389381": "2026-12-09T22:52:32+00:00",
-  "122113292198586586": "2026-11-26T06:33:56+00:00",
-  "122113292462586586": "2026-11-26T06:36:52+00:00",
-  "122113293152586586": "2026-11-26T06:39:15+00:00",
-  "122113293740586586": "2026-11-26T06:41:50+00:00",
-  "122113294022586586": "2026-11-26T06:43:49+00:00",
   "122113324274586586": "2026-11-26T21:32:59+00:00",
   "122113324442586586": "2026-11-26T21:36:17+00:00",
   "122113324994586586": "2026-11-26T21:38:58+00:00",
@@ -813,11 +803,6 @@
   "122114114630586586": "2026-12-09T22:40:19+00:00",
   "122114115152586586": "2026-12-09T22:46:21+00:00",
   "122114115500586586": "2026-12-09T22:51:58+00:00",
-  "122119003994628580": "2026-11-26T06:34:32+00:00",
-  "122119004294628580": "2026-11-26T06:37:23+00:00",
-  "122119004540628580": "2026-11-26T06:39:37+00:00",
-  "122119005062628580": "2026-11-26T06:42:13+00:00",
-  "122119005254628580": "2026-11-26T06:44:02+00:00",
   "122119046672628580": "2026-11-26T21:33:37+00:00",
   "122119046888628580": "2026-11-26T21:36:51+00:00",
   "122119047302628580": "2026-11-26T21:39:33+00:00",
@@ -890,11 +875,6 @@
   "122119865012628580": "2026-12-09T22:41:05+00:00",
   "122119865390628580": "2026-12-09T22:47:08+00:00",
   "122119865732628580": "2026-12-09T22:52:22+00:00",
-  "122120019801509673": "2026-11-26T06:35:07+00:00",
-  "122120020623509673": "2026-11-26T06:37:57+00:00",
-  "122120021199509673": "2026-11-26T06:40:12+00:00",
-  "122120022159509673": "2026-11-26T06:42:36+00:00",
-  "122120023455509673": "2026-11-26T06:44:14+00:00",
   "122120209209509673": "2026-11-26T21:34:12+00:00",
   "122120210007509673": "2026-11-26T21:37:20+00:00",
   "122120210901509673": "2026-11-26T21:40:02+00:00",
@@ -905,11 +885,6 @@
   "122120512011509673": "2026-11-27T23:29:41+00:00",
   "122120513067509673": "2026-11-27T23:38:44+00:00",
   "122120513613509673": "2026-11-27T23:42:28+00:00",
-  "122120836772456031": "2026-11-26T06:33:23+00:00",
-  "122120837054456031": "2026-11-26T06:36:22+00:00",
-  "122120837228456031": "2026-11-26T06:38:59+00:00",
-  "122120837756456031": "2026-11-26T06:41:25+00:00",
-  "122120837942456031": "2026-11-26T06:43:38+00:00",
   "122120857197509673": "2026-11-29T08:04:15+00:00",
   "122120859555509673": "2026-11-29T08:20:02+00:00",
   "122120860017509673": "2026-11-29T08:22:44+00:00",
@@ -1079,11 +1054,6 @@
   "122124480261497242": "2026-12-03T21:04:52+00:00",
   "122124482907497242": "2026-12-03T21:20:01+00:00",
   "122124496929497242": "2026-12-03T23:12:56+00:00",
-  "122124828999490936": "2026-11-26T06:33:13+00:00",
-  "122124829569490936": "2026-11-26T06:36:10+00:00",
-  "122124830013490936": "2026-11-26T06:38:54+00:00",
-  "122124830751490936": "2026-11-26T06:41:08+00:00",
-  "122124831543490936": "2026-11-26T06:43:32+00:00",
   "122124876957497242": "2026-12-05T13:09:38+00:00",
   "122124881313497242": "2026-12-05T13:22:21+00:00",
   "122124883893497242": "2026-12-05T13:28:43+00:00",
@@ -1281,11 +1251,6 @@
   "122127668703305013": "2026-12-02T15:07:15+00:00",
   "122127690333305013": "2026-12-02T20:22:00+00:00",
   "122127691437305013": "2026-12-02T20:38:30+00:00",
-  "122127723099431627": "2026-11-26T06:33:40+00:00",
-  "122127723543431627": "2026-11-26T06:36:35+00:00",
-  "122127723867431627": "2026-11-26T06:39:05+00:00",
-  "122127724443431627": "2026-11-26T06:41:37+00:00",
-  "122127724899431627": "2026-11-26T06:43:43+00:00",
   "122127744945305013": "2026-12-03T08:04:39+00:00",
   "122127747171502871": "2026-12-07T22:08:34+00:00",
   "122127748299502871": "2026-12-07T22:15:17+00:00",
@@ -1658,11 +1623,6 @@
   "122137138515375368": "2026-12-09T22:43:19+00:00",
   "122137139313375368": "2026-12-09T22:49:25+00:00",
   "122137139739375368": "2026-12-09T22:53:30+00:00",
-  "122141354660737943": "2026-11-26T06:34:13+00:00",
-  "122141355164737943": "2026-11-26T06:37:07+00:00",
-  "122141355506737943": "2026-11-26T06:39:25+00:00",
-  "122141356250737943": "2026-11-26T06:42:01+00:00",
-  "122141356718737943": "2026-11-26T06:43:55+00:00",
   "122141434826737943": "2026-11-26T21:33:19+00:00",
   "122141435132737943": "2026-11-26T21:36:35+00:00",
   "122141435648737943": "2026-11-26T21:39:15+00:00",
@@ -1793,11 +1753,6 @@
   "122152760175389043": "2026-12-09T22:44:28+00:00",
   "122152760871389043": "2026-12-09T22:50:31+00:00",
   "122152761321389043": "2026-12-09T22:54:15+00:00",
-  "122155539261389381": "2026-11-26T06:34:50+00:00",
-  "122155540377389381": "2026-11-26T06:37:39+00:00",
-  "122155540935389381": "2026-11-26T06:39:54+00:00",
-  "122155541469389381": "2026-11-26T06:42:25+00:00",
-  "122155542219389381": "2026-11-26T06:44:08+00:00",
   "122155845543389381": "2026-11-26T21:33:54+00:00",
   "122155846143389381": "2026-11-26T21:37:08+00:00",
   "122155846749389381": "2026-11-26T21:39:50+00:00",
@@ -2458,182 +2413,6 @@
   "522563040946534_122196374042740204": "2026-12-09T22:54:26+00:00"
  },
  "slots": {
-  "2026-11-26 12:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141354690737943_4839664379588320",
-       "error": null,
-       "last_attempt": "2026-11-26T10:34:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122141354660737943",
-       "post_id": "1035164619687310_122141354690737943",
-       "status": "done"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113292228586586_1090906270627005",
-       "error": null,
-       "last_attempt": "2026-11-26T10:33:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122113292198586586",
-       "post_id": "1075563472306859_122113292228586586",
-       "status": "done"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119004024628580_1643427720896488",
-       "error": null,
-       "last_attempt": "2026-11-26T10:34:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122119003994628580",
-       "post_id": "1082025904991944_122119004024628580",
-       "status": "done"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120836808456031_2607925433063324",
-       "error": null,
-       "last_attempt": "2026-11-26T10:33:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122120836772456031",
-       "post_id": "1096862213506417_122120836808456031",
-       "status": "done"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127723129431627_1710282343804831",
-       "error": null,
-       "last_attempt": "2026-11-26T10:33:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122127723099431627",
-       "post_id": "1183130064891004_122127723129431627",
-       "status": "done"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155539291389381_1497188192517463",
-       "error": null,
-       "last_attempt": "2026-11-26T10:34:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122155539261389381",
-       "post_id": "1217618344768420_122155539291389381",
-       "status": "done"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124829029490936_1546251670647838",
-       "error": null,
-       "last_attempt": "2026-11-26T10:33:10+04:00",
-       "mode": "schedule",
-       "photo_id": "122124828999490936",
-       "post_id": "1278654352005636_122124829029490936",
-       "status": "done"
-      },
-      "1325095617363023": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120019837509673_1748084150257977",
-       "error": null,
-       "last_attempt": "2026-11-26T10:35:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122120019801509673",
-       "post_id": "1325095617363023_122120019837509673",
-       "status": "done"
-      }
-     },
-     "title": "Mi hanno lasciata sola in terapia intensiva per 28 giorni, ma quando mio fratello ha voluto la mia casa da 2,8 milioni, mio padre si è presentato con due avvocati",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38522,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-26T12:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932135303_1727037955481563_3156365314094464553_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qoiHC6xeXBgQ7kNvwGehorA&_nc_oc=AdoHwfMzIZnoOe3ChZ6t-ODBOLofHEZ8DNFyW83xPCMp9GV1fWYfC9jVTNpOqsN34F8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=H8WkMqdfe_4G0V9UOsiSQA&_nc_tpa=Q5bMBQJtiP8ZUblG_Rsulrxxiqyl4tqQ_gUN9r5PtzeDtK8pKTm4VETuMTy46_e_hLwvE0FitdN8qe6-Dw&oh=00_AQQM8Uc1wT9Zk-Ne3pLlVKlb84qjoTDZYm4kQkpQNLDQMg&oe=6B0DADA6",
-    "link": "https://www.facebook.com/share/1LCBXt8eD9/",
-    "origin": "manual",
-    "page_id": "100045261260562",
-    "text": "I Spent Four Weeks in Intensive Care Fighting to Survive. Not a Single Relative Visited Me. One Month Later, Mom Messaged, “Kaelan needs your house for his new family. Sign it over today.” I Sent Her a Photo of a Toy Tent and Replied, “Tell him to move into this.” Then I Blocked Her. Three Hours Later, Dad Arrived With Two Lawyers—Unaware of the Shocking Surprise Waiting Inside My Home...\n\nFor twenty-eight days, I lay in intensive care struggling to stay alive, without a single visit from anyone in my family.\n\nYet the moment my brother wanted my $2.8 million home, my relatives suddenly remembered I was alive.\n\nI'm Emily Bennett, thirty-five, a commercial property attorney living in Connecticut, and apparently the easiest person for the Bennett family to discard.\n\nSix weeks earlier, an intoxicated driver had crashed into my vehicle on a rain-soaked highway.\n\nThe collision left me with a collapsed lung, several broken bones, and internal bleeding. Surgeons operated on me three times in emergencies.\n\nMy heart stopped twice.\n\nHospital staff repeatedly tried contacting my parents.\n\nMom answered the telephone once.\n\n“She's always been dramatic,” she told the nurse. “Call us when she's actually dying.”\n\nDad ignored every message.\n\nMeanwhile, my younger brother, Kaelan, was uploading vacation pictures from Miami as I lay unconscious on a ventilator.\n\nWhen I eventually regained consciousness, my best friend Olivia was the only person beside my hospital bed.\n\n“Your family knows,” she whispered when I asked about them.\n\nHer brief answer told me everything.\n\nAfter four weeks, I was discharged from the hospital with a walker.\n\nOlivia drove me back to my house, filled the refrigerator with groceries, and helped me manage the stairs.\n\nStill, my parents never contacted me.\n\nNot until Tuesday morning.\n\nI was sipping tea when my phone vibrated.\n\nMom: “Kaelan needs a home for his new family. His wife is pregnant, and your house has six bedrooms. We need you to sign your property over to him today.”\n\nI read the message in disbelief.\n\nNot a word about my health.\n\nNot even an apology for abandoning me.\n\nOnly another demand.\n\nI searched online for a photograph of a miniature children's camping tent and forwarded it to Mom.\n\n“Tell Kaelan to move into this.”\n\nThen I blocked her number.\n\nThree hours afterward, my security camera captured my father's black Mercedes entering the driveway.\n\nTwo men carrying leather briefcases climbed out behind him.\n\nDad strode toward my front entrance and repeatedly pressed the doorbell.\n\nI was still physically weak, but I felt no fear.\n\nBecause the property he was demanding wasn't merely where I lived.\n\nIt also served as the headquarters of Bennett Property Holdings, a private investment firm I'd discreetly established over twelve years.\n\nAnd three months before, my company had acquired the commercial mortgage backed by the property belonging to my father's financially troubled business.\n\nHe knew absolutely nothing about that transaction.\n\nI opened the front door.\n\nDad glanced at my walker and gave a smug smile.\n\n“Good. You're home. This shouldn't take long.”\n\nHe held a document out toward me.\n\n“Sign, Emily. Your brother deserves this house.”\n\nI glanced beyond him at the two attorneys.\n\n“Gentlemen,” I said evenly, “before anyone signs anything, there's something you should know.”\n\nThen I stepped aside...\n\n**To be continued in C0mments 👇**",
-    "wp_media_id": 38519,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261126-1200-it.jpg"
-   },
-   "source_key": "post:100045261260562_1727146262137399",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-26 15:00": {
    "langs": {
     "AR": {
