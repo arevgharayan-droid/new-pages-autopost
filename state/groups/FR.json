@@ -46,6 +46,7 @@
   "8b9e7d1642a535642c92": "2026-12-02T14:53:24+00:00",
   "8c6217dfabfde65ab8e2": "2026-12-09T00:15:32+00:00",
   "8c937fb384552db26524": "2026-12-06T22:01:38+00:00",
+  "8ec6e11b913e65050184": "2026-12-10T22:49:11+00:00",
   "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
   "9c3b4f910c7d477f7d0b": "2026-12-06T21:55:22+00:00",
   "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
@@ -22281,7 +22282,72 @@
    }
   },
   "2026-12-11 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je me suis effondrée en plein gala à Miami, mon mari m'a rattrapée devant des centaines d'invités… et quand ma manche a glissé, son visage a changé à jamais",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39732,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937038650_1477332427860958_213022823505695603_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ulwTDpWLUH8Q7kNvwGeiMMR&_nc_oc=AdpLkYT81pZtkM0Kkp8413MUGM4iK8rTOyrGID2WRjZ0CV5uoegM0Dn43OM-7vfMei0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YtRtFWi-d1yYfPe9JUojJQ&_nc_tpa=Q5bMBQJeqxfjjBglCwLWewIIao_vTctWy5YWM-r-Ya2kdKX16-dkMMdzbRKjcUJVUoN238IGmARhPuxAMw&oh=00_AQVdrx5e1XAJHkKGBiH8a9E_c9nDqjHI2HE1ku6HnrSRdw&oe=6B20F1C5",
@@ -22293,7 +22359,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1478666447727556",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23094,7 +23160,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
