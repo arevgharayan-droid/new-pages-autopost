@@ -21232,7 +21232,23 @@
   "2026-12-11 15:00": {
    "langs": {},
    "slot_iso": "2026-12-11T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/937451546_1477331411194393_1196240552845997615_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=DjAofNKVlYMQ7kNvwE2Uo0R&_nc_oc=Adp2-ajgCEou-dX42HGIN94KOKI4aLUSkGgip2IvzXeJ2bWfaTBucxpTUb4p4QVJP6s&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1RjkjbEet8TOtstefQ1Kmg&_nc_tpa=Q5bMBQLuh6w-zBPVMD0U8LzVnu3xeYGRs7zYuLS6kR5JbpNOHh_eETm7xEM8VPI2gw6dUT8M_k0HZ8QIFQ&oh=00_AQVrFSG9IvURi50Vr1MNrElJUPogrVdz88k3a2aYGmJGMg&oe=6B210D39",
+    "link": "https://www.facebook.com/share/197txDjoLr/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I Arrived at My Brother's Party Dressed Like a Poor Construction Worker. His Wife Humiliated Me in Front of Everyone and Demanded That He Choose Between Us. He Decided to Stand Up for Me, Never Imagining That the Luxurious Penthouse They Had Just Kicked Us Out Of Depended on My Signature.\n\n“Get that woman out of my house, Owen! If you let her sit at our table, our marriage is over!”\n\nThe glass Miranda Walsh had just snatched from my hand shattered against the floor. Twenty guests fell silent. Her mother pointed toward the penthouse door as if I were some dangerous intruder, while her father approached to force me out. Only my brother stayed by my side.\n\nMy name is Camille Gallagher. I'm forty-two years old and the CEO of Summit Horizon, a business group worth billions of dollars. However, that afternoon, I was wearing work boots, worn-out jeans, and a jacket covered in dust. I hadn't seen Owen in ten years, and I needed to find out whether he was still the brother I remembered. That's why I'd decided to visit him without revealing my fortune.\n\nTwo weeks earlier, real estate developer Russell Greer had asked me to approve a multimillion-dollar project. As part of our business agreement, I had made a 3,500-square-foot penthouse in Miami available to my brother. Owen and Miranda could live there as long as they complied with the terms of the contract. They didn't own the property. Apparently, she had forgotten that little detail.\n\n“Camille is my sister,” Owen replied, stepping in front of me. “I'm not throwing her out.”\n\n“Your sister?” Miranda burst out laughing. “We've been married for five days, and you already want to move in someone who can't even afford a decent pair of shoes!”\n\nI tried to speak. I explained that I'd just returned to the United States and only needed somewhere to sleep for the night. Miranda's mother looked me up and down and asked whether I also expected her daughter to support me. Her husband added that Owen, with the four thousand dollars he earned each month selling apartments, could barely afford to support a wife of Miranda's standing.\n\nMy brother picked up my old bag from the floor. “If necessary, I'll sleep on the couch so you can have a bed.”\n\nThose words moved me more than any contract I'd signed throughout my career. I could have called Miles, my chief of staff, right then and put an end to the charade. But just then, the doorman announced that Russell Greer had sent several bottles of champagne as a housewarming gift. Miranda's expression changed. She fixed her hair, took pictures of the bottles, and started a livestream, bragging about the supposed interest the businessman had shown in her.\n\nHer parents pulled her aside. From the hallway, I heard them saying that a man like Russell wouldn't give away a penthouse like that without expecting something in return. Miranda's mother even advised her not to waste her youth on a mere salesman. I waited for her to defend Owen. Instead, I heard her reply:\n\n“I married him because I needed stability. If Russell wants something from me, I'm not going to pass up the opportunity.”\n\nI stood frozen. My brother had spent years working hard to make something of himself without asking anyone for money. And this woman was already figuring out how to replace him in front of the very guests celebrating their wedding.\n\nWhen they returned to the living room, Miranda ordered Owen to choose between us. He looked first at his wife, then at me. His eyes were glistening. “I don't know what's gotten into you, Miranda, but I'm not abandoning my sister just to please you.”\n\nShe threw the door wide open. Her father tossed my bag into the hallway, and her mother began gathering Owen's keys. Several people tried to intervene, but Miranda raised her voice and announced that she wanted a divorce. She said she would gladly give up any of her husband's possessions because, according to her, he owned absolutely nothing.\n\nOwen removed his wedding ring with trembling fingers. Before leaving, he tried to retrieve some documents from his bedroom. Miranda stopped him and added something that sent a chill down my spine.\n\n“Tomorrow, I'll call my lawyer. And when Russell finds out I'm finally available, you'll understand who's really in charge of this city.”\n\nI took my phone out of my pocket. Miles had just sent me a message. Russell had requested an urgent meeting with me, scheduled for the very next morning. I looked at Miranda and realized that just two words would be enough to shatter all her illusions. But my brother gently grabbed my wrist.\n\n“Camille, let's go. I don't want us to owe them anything.”\n\nMiranda closed the door with a triumphant smile, completely unaware of what she had just lost.\n\nAs we rode down in the elevator, Owen still believed he'd lost his home and his future. I had proof in my pocket that this family had never owned a single thing. However, what happened next was something even I hadn't anticipated.\n\nPart 2 is already in the first comment 😉 Type “PARTY” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39723,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1500-en.jpg"
+   },
+   "source_key": "post:100067526447776_1478167957777405",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-11 18:00": {
    "langs": {},
@@ -21957,6 +21973,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1478167957777405": {
+   "fingerprint": "c5893690c2df201f975c",
+   "link": "https://www.facebook.com/share/197txDjoLr/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-11 15:00",
+   "status": "reserved"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",
