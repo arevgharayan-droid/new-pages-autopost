@@ -21522,7 +21522,10 @@
      "generated": true,
      "pages": {},
      "title": "La notte prima di donare il rene a mio marito, ho sentito lui e mia sorella pianificare il divorzio",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39717,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -21553,6 +21556,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-11T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/937461939_122159078907170576_2664168695890820112_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=V8SDKNR8HA4Q7kNvwHTUaEW&_nc_oc=AdoQDMKi6atX436lux-ujnJmSCqjQUq2GIthUvD0plulJaqHi5OANd_Dj79H9Oj-rMM&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BTvJ79wTGmqQTh7mgUBAnA&_nc_tpa=Q5bMBQLcRTzoyEZ4jvtHW_DynzIDUi9F8WbdTgrQEqc17l1v3JfYPe9ytq-hkcGEC2ieH8q_N4mZseoLVA&oh=00_AQX1YL3pipGrbYLZh0HWt35uei69nnOhfR6dIV0NWIXyMg&oe=6B20FD5B",
@@ -21564,7 +21568,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122159078931170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22635,7 +22639,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-11 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
