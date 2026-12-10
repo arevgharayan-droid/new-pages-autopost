@@ -2384,7 +2384,7 @@
   "1332465683280302_122129108301419554": "2026-12-09T22:39:39+00:00",
   "1332465683280302_122129109081419554": "2026-12-09T22:45:54+00:00",
   "1332465683280302_122129110119419554": "2026-12-09T22:51:53+00:00",
-  "1332465683280302_122129112345419554": "2026-12-09T23:24:47+00:00"
+  "1332465683280302_122129112345419554": "2026-12-10T08:13:14+00:00"
  },
  "slots": {
   "2026-11-26 12:00": {
@@ -20975,21 +20975,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122145896373384397_1247372191205033",
        "error": null,
        "last_attempt": "2026-12-10T03:27:36+04:00",
        "mode": "schedule",
        "photo_id": "122145896343384397",
        "post_id": "1305129636009664_122145896373384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129112345419554_4538884086326149",
        "error": null,
        "last_attempt": "2026-12-10T03:24:42+04:00",
        "mode": "schedule",
        "photo_id": "122129112315419554",
        "post_id": "1332465683280302_122129112345419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Called Me \"Beneath Him\" After I Paid $74,000 for His Law Degree, Then I Handed the Judge a White Envelope",
@@ -21052,7 +21056,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-en.jpg"
    },
    "source_key": "post:61581309613138_122155435005043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
