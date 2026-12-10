@@ -38,6 +38,7 @@
   "7ea7c275c17a7a0f3c69": "2026-12-07T22:45:00+00:00",
   "7f2e2933bfa97522268a": "2026-12-03T18:35:02+00:00",
   "7f44f587fb76a02006ba": "2026-12-09T22:26:41+00:00",
+  "813dbbca1d8d1974941c": "2026-12-10T22:49:21+00:00",
   "86bf3da260767f46360a": "2026-12-03T23:11:04+00:00",
   "87f2039cfe1c13d1d8d2": "2026-11-26T21:40:46+00:00",
   "8e327bdae57d5432c25f": "2026-12-03T11:47:08+00:00",
@@ -21765,7 +21766,72 @@
    }
   },
   "2026-12-11 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tornò a casa alle 3:26 dopo due giorni con l'amante: sul letto trovò la fede di sua moglie e un biglietto che diceva \"Non cercarmi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39733,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938251703_122158974543170576_1493207702891938890_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cV6OvGaZy_8Q7kNvwEWTUB6&_nc_oc=AdoYFsYlCwEUEvyebf3DS3z5-dZqY4CqgOajvdV789w4CUBqJbVc_h4eVpP6GVLm4dU&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FcR_R69dPJBBzyXgYvHiFQ&_nc_tpa=Q5bMBQK9wxQsWIpIpj2cVMZKpM5xFOkwUNHCsUByH55Qui1jQ0rtUjHmxWPxwYL4O3tIGrMRa30mbOCJ1g&oh=00_AQWSW_GifQL_v2eUFsyJH9Rwvj_YkP1kFdNyjW5QOeqbdQ&oe=6B210F79",
@@ -21777,7 +21843,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122158974567170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22843,7 +22909,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-11 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122159078931170576": {
    "fingerprint": "e24879db3d622119df8b",
