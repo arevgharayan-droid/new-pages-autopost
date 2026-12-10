@@ -21496,7 +21496,23 @@
   "2026-12-11 18:00": {
    "langs": {},
    "slot_iso": "2026-12-11T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937969587_1477349524525915_3446831074214401262_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PR3v3wsAyaAQ7kNvwGcN9fj&_nc_oc=AdoNcbCze22MIJ5gwibyNdJt6tAWGj80M8Zk4ZtxPHE0_hDYjLNfPk5Zlwy5Dl689mE&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=p-FjhtiSEZp6MeDrjL4tqQ&_nc_tpa=Q5bMBQKsIoflLeAzIKqZtCe_j4e2fyFo4LC4xVrxE2wCDM9CjA0ff2VFApYhpNy6ClC4ni1lVafNeG5f_g&oh=00_AQWJ_kdBeWcIHWpzRmxWIlTEB2IwV9CHNzu0Y7VmH_hFPA&oe=6B21108C",
+    "link": "https://www.facebook.com/share/1A3iY8wAC8/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I always suspected my husband had married me because of my money, especially since I weighed 330 pounds. But after I finally lost the weight, he placed divorce papers in front of me. The reason he gave me left me completely speechless.\n\nI was 35 years old and probably one of the most insecure women you'd ever meet.\n\nI weighed 330 pounds.\n\nI'd battled my weight since childhood, but every attempt to shed the pounds had ended in failure.\n\nSo when I met Connor, a charming barista at the coffee shop I regularly visited, and he began showing an interest in me, I couldn't help thinking he was attracted to my money.\n\nYou see, I came from a wealthy family. My parents owned several businesses, and I'd never experienced the kind of financial struggles that came with not having enough money.\n\nConnor, on the other hand, was struggling to get by while looking after his sick mother.\n\nWe came from two entirely different backgrounds.\n\nStill, he treated me with genuine kindness and affection, and before long, we became a couple.\n\nMy friends and relatives all had the same opinion. They were convinced he was dating me for my wealth.\n\nOne of my friends even told me,\n\n\"Seriously, he's obviously just putting on an act. All he wants is for you to take care of his financial problems.\"\n\nMy mother would make comments like,\n\n\"Are you certain you want to marry someone who's only interested in your bank account?\"\n\nEveryone around me had made me believe that a man as attractive as Connor would never have noticed me if I hadn't come from a rich family.\n\nAnd deep down, I believed them. But by that point, I was completely in love with him, and the thought of losing him terrified me. I never had the courage to ask whether money was the reason he'd chosen me. He might deny it, or he might admit it, and either answer could leave me heartbroken.\n\nSo when Connor finally proposed, I accepted without hesitation.\n\nEveryone tried to convince me not to go through with the marriage, but I ignored their warnings.\n\nAfter we got married, I decided it was time to make some serious changes in my life.\n\nI wanted to feel attractive, self-assured, and healthy. I wanted those things for myself. And if I'm being honest, I wanted to feel that way for him as well.\n\nI hired a personal trainer, completely changed the way I ate, and began exercising consistently.\n\nIt was far more difficult than I'd imagined.\n\nThere were moments when I felt ready to quit, but Connor was always there to motivate me and remind me not to give up.\n\nDuring the following three years, I managed to lose nearly 180 pounds.\n\nWhen I looked in the mirror, I could hardly recognize the person staring back at me.\n\nFor the first time ever, I felt at ease with my appearance. I could finally look at my reflection and genuinely feel happy.\n\nThen, just a few weeks later, my entire world came crashing down.\n\nI returned home from the store and discovered Connor sitting at the kitchen table.\n\nA folder was lying in front of him, and he looked completely worn out.\n\n“We need to have a conversation.”\n\nI opened the folder.\n\nInside were divorce papers.\n\nI actually let out a laugh because I assumed it had to be some awful joke.\n\nThen my stomach sank.\n\n“What is this? Are you saying you're leaving me?”\n\nHe nodded.\n\nI couldn't process what was happening. The words came pouring out before I could stop myself.\n\n“I knew it! I knew you were only with me because of my money! You never really loved me, did you?”\n\nConnor raised his eyes to meet mine. They were bloodshot.\n\n“I never married you for your money. I've loved you all along, Maddie.”\n\nAt that point, I could no longer keep my tears from falling.\n\n“Then what is going on?!”\n\nHe buried his face in his hands.\n\n“I can't go on living like this anymore. I've been carrying this around for years, and it's been destroying me.”\n\n“What are you talking about?” I asked.\n\nHe stared at me for what felt like an eternity.\n\n“Didn't your brother ever tell you what happened just before our wedding?”\n\nI went completely still.\n\n“My brother? What does he have to do with any of this?”\n\nConnor's face suddenly turned pale.\n\n“Oh my God. You honestly have no idea. Then I need to tell you something about your family.”\n\nPart 2 is already in the first comment 😉 Type “FAMILY” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39734,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1800-en.jpg"
+   },
+   "source_key": "post:100067526447776_1477360827858118",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-11 21:00": {
    "langs": {},
@@ -22216,6 +22232,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1477360827858118": {
+   "fingerprint": "caf0ff9cfed7058d7b13",
+   "link": "https://www.facebook.com/share/1A3iY8wAC8/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-11 18:00",
+   "status": "reserved"
   },
   "post:100067526447776_1478167957777405": {
    "fingerprint": "c5893690c2df201f975c",
