@@ -22072,12 +22072,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136257967478092_29901024979535324",
        "error": null,
        "last_attempt": "2026-12-10T03:25:56+04:00",
        "mode": "schedule",
        "photo_id": "122136257937478092",
        "post_id": "1359229170603183_122136257967478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari a été admis aux urgences après un accident, et derrière lui, une femme enceinte de sept mois criait « Sauvez-le, je suis sa femme ! » avec la même alliance que moi",
@@ -22132,7 +22134,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1800-fr.jpg"
    },
    "source_key": "post:61581309613138_122155252677043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
