@@ -29,6 +29,7 @@
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1a6e0a8454990382fcbf": "2026-12-09T22:32:46+00:00",
   "1aab69e8a3b0f31c0960": "2026-11-30T11:01:23+00:00",
+  "1be4de439a9fba4650c9": "2026-12-10T22:42:47+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
@@ -91,6 +92,7 @@
   "5bd7d8e7d7a343535974": "2026-11-30T10:59:50+00:00",
   "5befb5d595e31d4af1a0": "2026-12-08T21:36:54+00:00",
   "5c5a5589fe64452bac5e": "2026-12-08T21:37:49+00:00",
+  "5d137e4746c9acac4842": "2026-12-10T22:42:47+00:00",
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
@@ -106,6 +108,7 @@
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "6f214643e4deccd9a935": "2026-11-27T23:28:31+00:00",
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
+  "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
@@ -212,6 +215,7 @@
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
+  "dc577ac4696dace36045": "2026-12-10T22:42:47+00:00",
   "dccf249800013cb3184a": "2026-12-08T21:26:02+00:00",
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
@@ -18737,7 +18741,93 @@
    }
   },
   "2026-12-11 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Valentinstag wollte mein Verlobter mit seiner besten Freundin heiraten – angeblich nur als Wette. Ich stempelte die Papiere",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39720,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi prometido entró con su \"mejor amiga\" a pedir una licencia de matrimonio por una apuesta, y yo era quien tenía el sello",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39722,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op Valentijnsdag kwam mijn verloofde met zijn beste vriendin een huwelijksvergunning aanvragen, en ik was degene die de stempel zette",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39719,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ela Trabalhava no Cartório no Dia dos Namorados Quando o Noivo Apareceu com a \"Melhor Amiga\" para Pedir Certidão de Casamento, e a Resposta Dela Deixou Todos em Silêncio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39721,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-11T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/939817948_1478442954416572_1436610726457636910_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HxaiyWXTFXoQ7kNvwEzMZCc&_nc_oc=Adp4eqwFIug81YoNibIGrU5Wzf4TT5OHHM2x4Xp-V-MeLznCDgLEXfgHG5VO8JHJBBQ&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=u5YiGGp-OBK8mX9PDyrUHA&_nc_tpa=Q5bMBQI5czbbcPFhhRPuAHFLEiTMzSLonGbEmSkf-CQ8BQ46-bW5Qb2TA9DWnfrgaEsi5rG9mpUnf4rrXQ&oh=00_AQVPHL95GnPaOihYaiy2CAO3HTx10qw5pknsgBOMWAHTUA&oe=6B210C29",
@@ -18749,7 +18839,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1200-pt.jpg"
    },
    "source_key": "post:100067526447776_1478893351038199",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19368,7 +19458,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
