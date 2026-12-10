@@ -22028,12 +22028,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136251187478092_1665024708439236",
        "error": null,
        "last_attempt": "2026-12-10T02:34:57+04:00",
        "mode": "schedule",
        "photo_id": "122136251157478092",
        "post_id": "1359229170603183_122136251187478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle a arraché mon fils de 10 ans de son lit d'hôpital en pleine convalescence, mais le lendemain, un nom au-dessus de l'entrée du pavillon a fait taire ma famille",
@@ -22088,7 +22090,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-fr.jpg"
    },
    "source_key": "post:61581309613138_122155278939043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
