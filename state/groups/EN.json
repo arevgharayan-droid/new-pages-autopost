@@ -22024,7 +22024,23 @@
   "2026-12-12 00:00": {
    "langs": {},
    "slot_iso": "2026-12-12T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/939781524_1476156667978534_1841324826949697497_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qKDqHiYOCYwQ7kNvwGINPYS&_nc_oc=AdqEoEqdJJrp8GlUd6wVmt6fiaIyubO-6_v-sEXfPUigS7T5VJVMEbyBXryzq5OlLek&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=K3omPW7nz_eIPAvNrceU1Q&_nc_tpa=Q5bMBQIntRM0BxEfwzKl3bpskB5zcfJKKE660V-s-KXLyJ4AVtvriYhAvgfntkhiBdtc4BmOJcjPDdsBBQ&oh=00_AQU8q2d-kGiKDKAFV3Lnrxgk_UncxAaZ-Iev6owSoOFHpQ&oe=6B2116A2",
+    "link": "https://www.facebook.com/share/19yWKXRtyx/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "At 1 AM, my 6-year-old daughter cried: \"Mom, it hurts.\" My husband had claimed she just fell off the couch, but I rushed her to the ER. The doctor lifted her shirt, went pale, and whispered: \"Ma'am, this isn't an accident. Call the police now.\" Just as I froze in shock, my phone lit up with a text from my husband: \"Don't make this into something it isn't. Bring Maya home right now.\"\n\nThe sentence that destroyed my marriage came at precisely 1:43 in the morning, delivered in a trembling, six-year-old whisper:\n\n“Mom, it hurts.”\n\nI bolted upright in our temporary quarters near Fort Bragg. My daughter, Maya, stood beside the mattress, her small left hand clamped against her lower ribs.\n\n“Sweetheart, what hurts? Did you have a nightmare?” I murmured, dropping to my knees.\n\n“Daddy said it was just because I fell.”\n\nA sudden chill invaded my chest. My husband, Nathan, had claimed she took a spill off the couch that afternoon while I was on duty. I had accepted his excuse without question, nodding and rushing out to our battalion’s holiday gathering.\n\nTwenty minutes later, I was carrying Maya into the emergency room at Womack Army Medical Center. The attending physician, Dr. Thomas Vance, gently lifted the hem of her shirt, and his shoulders tightened almost imperceptibly. Beneath her pale skin were discolorations that made the room lose all its oxygen. He immediately ordered scans and pulled me into the corridor.\n\n“Major, did you observe this couch incident occur?” Dr. Vance asked, his jaw set.\n\n“No, I was in the operations center until eighteen hundred hours,” I replied. “Why? What are you seeing?”\n\n“I am seeing deep tissue contusions consistent with blunt force impact in multiple stages of healing, some two or three weeks old, along with an older healing fracture along her clavicle. A single slip from a couch does not generate systemic trauma. I am required by law to notify military and civilian police immediately. Do not leave this facility.”\n\nMy breath caught in my windpipe. Before I could speak, the smartphone inside my jacket vibrated against my ribs. The screen displayed Nathan’s name, followed by a text that arrived like a cold blade:\n\nWhere the hell are you? I woke up and the house is empty. Laura, do not make this into something it is not. Bring Maya home right now.\n\nDo you want to know what happens next? Type 'YES' and you'll see the FULL Story in the comments.👇👇👇",
+    "wp_media_id": 39756,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-0000-en.jpg"
+   },
+   "source_key": "post:100067526447776_1476156837978517",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -22734,6 +22750,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-08 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1476156837978517": {
+   "fingerprint": "f748b16f994e1b231a5f",
+   "link": "https://www.facebook.com/share/19yWKXRtyx/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-12 00:00",
+   "status": "reserved"
   },
   "post:100067526447776_1476164284644439": {
    "fingerprint": "be758d85e5d45f1d4706",
