@@ -21342,12 +21342,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129248851419554_29754835900813001",
        "error": null,
        "last_attempt": "2026-12-11T02:54:02+04:00",
        "mode": "schedule",
        "photo_id": "122129248821419554",
        "post_id": "1332465683280302_122129248851419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I Thought My Husband Married Me for My Money, Then He Handed Me Divorce Papers After I Lost 180 Pounds",
@@ -21410,7 +21412,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1800-en.jpg"
    },
    "source_key": "post:100067526447776_1477360827858118",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
