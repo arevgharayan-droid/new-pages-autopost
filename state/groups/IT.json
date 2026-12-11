@@ -21919,12 +21919,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196463430740204_2125312398092335",
        "error": null,
        "last_attempt": "2026-12-11T02:55:18+04:00",
        "mode": "schedule",
        "photo_id": "122196463376740204",
        "post_id": "522563040946534_122196463430740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Tornò a casa alle 3:26 dopo due giorni con l'amante: sul letto trovò la fede di sua moglie e un biglietto che diceva \"Non cercarmi",
@@ -21975,7 +21977,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122158974567170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
