@@ -22412,12 +22412,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136542841478092_2193337681258462",
        "error": null,
        "last_attempt": "2026-12-11T02:57:21+04:00",
        "mode": "schedule",
        "photo_id": "122136542811478092",
        "post_id": "1359229170603183_122136542841478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Le jour où j'ai découvert ma grossesse, j'ai demandé le divorce, mais ce dernier dîner chez mes beaux-parents a tout dévoilé",
@@ -22472,7 +22474,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1478077191119815",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
