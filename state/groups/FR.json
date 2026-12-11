@@ -22309,12 +22309,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136540759478092_1660925192144439",
        "error": null,
        "last_attempt": "2026-12-11T02:43:49+04:00",
        "mode": "schedule",
        "photo_id": "122136540705478092",
        "post_id": "1359229170603183_122136540759478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Surtout, ne viens pas à l'hôpital » : ce que j'ai entendu derrière cette porte a tout changé",
@@ -22369,7 +22371,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1200-fr.jpg"
    },
    "source_key": "post:61585117295331_122159031123170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
