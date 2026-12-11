@@ -21245,12 +21245,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129247639419554_1178633384817721",
        "error": null,
        "last_attempt": "2026-12-11T02:42:34+04:00",
        "mode": "schedule",
        "photo_id": "122129247585419554",
        "post_id": "1332465683280302_122129247639419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I Flew Home Early for Christmas and Found My 84-Year-Old Father Sleeping on the Couch, With a Keypad Lock on His Bedroom Door",
@@ -21313,7 +21315,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1200-en.jpg"
    },
    "source_key": "post:61585117295331_122158981023170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
