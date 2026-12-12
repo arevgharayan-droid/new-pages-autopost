@@ -22074,12 +22074,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137288965478092_1200434682322994",
        "error": null,
        "last_attempt": "2026-12-12T15:16:35+04:00",
        "mode": "schedule",
        "photo_id": "122137288935478092",
        "post_id": "1359229170603183_122137288965478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari refusait d'adopter mon fils trisomique depuis dix ans, jusqu'à ce que, le jour de ses 16 ans, j'en découvre enfin la raison déchirante",
@@ -22137,7 +22139,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-fr.jpg"
    },
    "source_key": "post:100067526447776_1479804000947134",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
