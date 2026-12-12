@@ -70,6 +70,8 @@
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
+  "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
+  "45b996297d1c0e655919": "2026-12-12T11:15:37+00:00",
   "461f5357afed9d65418d": "2026-12-05T14:21:11+00:00",
   "46226162e4cad9ce009a": "2026-12-06T23:18:20+00:00",
   "48934420fe7205de6c6a": "2026-11-30T11:00:36+00:00",
@@ -113,6 +115,7 @@
   "6e07886cb5c69394ff91": "2026-12-03T21:17:19+00:00",
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
+  "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
@@ -252,6 +255,7 @@
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
+  "f9c78301c1e413b5d055": "2026-12-12T11:15:37+00:00",
   "fbc4d9e67b8aeafe5cce": "2026-12-09T22:44:40+00:00",
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
   "fc497ee92162d14d3db4": "2026-12-10T23:05:41+00:00",
@@ -20577,7 +20581,93 @@
    }
   },
   "2026-12-12 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Tochter flehte mich an, mich heimlich im Haus zu verstecken – was ich in dieser Nacht über meinen Mann erfuhr, ließ mich erstarren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39825,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hija de 16 años me rogó que me escondiera en casa para descubrir qué pasaba cuando se quedaba a solas con su padrastro",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39827,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn tienerdochter smeekte me om me stiekem in ons eigen huis te verstoppen, en wat ik die avond hoorde, deed mijn bloed stollen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39824,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha filha de 16 anos me implorou que me escondesse em casa para descobrir o que acontecia quando ela ficava sozinha com o padrasto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39826,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/920787574_1588956286588716_7041677440764874336_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=emTWZ24WNWIQ7kNvwG8xNzK&_nc_oc=AdrKXJXYW_xr_BfGdAXma_kAtoWXbdZRWbWotPMMyrE--x2LFtiEv1aobWWASYsryNY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yaeZsIyKhrhnaEw1lPbdAA&_nc_tpa=Q5bMBQL68lnd4FxD_6qVGAXycQoXmulW1_QyxhDPdcamCRjD-uDX8Beu-wb58m5Sjb7uYGxCJM3Ie3ecyA&oh=00_AQVfup7-YluUwgaERpHI5nPTff7XNcPTbe8C46o2ar_4XA&oe=6B22EE0F",
@@ -20589,7 +20679,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1800-pt.jpg"
    },
    "source_key": "post:100064230806326_1588956499922028",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21122,7 +21212,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-12 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1631396592353734": {
    "fingerprint": "ca36f6987d1f9af15542",
