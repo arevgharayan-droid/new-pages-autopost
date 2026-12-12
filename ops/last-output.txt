@@ -90,13 +90,18 @@
 - ⏭ уже взята (used, 2026-12-10 18:00): https://www.facebook.com/share/1CZR5FFJg7/
 - ⏭ уже взята (used, 2026-12-10 21:00): https://www.facebook.com/share/1EyQY7Runp/
 - ⏭ уже взята (used, 2026-12-11 00:00): https://www.facebook.com/share/1bBiYnZPB1/
-- ✅ чужая страница · 4981 знаков, фото есть · «When my father-in-law was rushed to the hospital, my husband called me in a panic: “Transfer me $50,…»
-- ✅ чужая страница · 5340 знаков, фото есть · «I Collapsed During a Lavish Gala in Miami, and My Husband Caught Me in Front of Hundreds of Guests. …»
-- ✅ чужая страница · 4334 знаков, фото есть · «After three years of being treated with contempt, I discovered I was pregnant on the very same day I…»
-- ✅ чужая страница · 4238 знаков, фото есть · «“She's a bas:tard! Give her the scraps,” my younger brother sneered during our New Year's Eve celebr…»
-- ✅ чужая страница · 4415 знаков, фото есть · «My husband abandoned me after I was diagnosed with can:cer when I was seven months pregnant. But sev…»
+- ⏭ уже взята (used, 2026-12-11 12:00): https://www.facebook.com/share/1AE9XYdUzf/
+- ⏭ уже взята (used, 2026-12-11 15:00): https://www.facebook.com/share/1FVeiKCcM2/
+- ⏭ уже взята (used, 2026-12-11 18:00): https://www.facebook.com/share/1KYyeYtY81/
+- ⏭ уже взята (used, 2026-12-11 21:00): https://www.facebook.com/share/19yueehdGo/
+- ⏭ уже взята (used, 2026-12-12 00:00): https://www.facebook.com/share/1Qtwub5gzx/
+- ✅ чужая страница · 2571 знаков, фото есть · «Every morning in our rundown Texas rental, my husband dragged me to the backyard, tied my hands to t…»
+- ✅ чужая страница · 3200 знаков, фото есть · «My husband had treated my son, who has Down syndrome, as his own child but refused to legally adopt …»
+- ✅ чужая страница · 2462 знаков, фото есть · «My teenage daughter begged me to secretly stay inside our house to discover what happened whenever s…»
+- ✅ чужая страница · 4644 знаков, фото есть · «My husband asked for a divorce while I was pregnant so he could reunite with his first love. I signe…»
+- ✅ чужая страница · 6984 знаков, фото есть · «My husband h!t me at his company party and told me to go home because his mistress belonged beside h…»
 
-### IT (17 стр.) — ждут публикации: 5
+### IT (17 стр.) — ждут публикации: 4
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -185,11 +190,16 @@
 - ⏭ уже взята (used, 2026-12-10 18:00): https://www.facebook.com/share/1A8oxyPXGE/
 - ⏭ уже взята (used, 2026-12-10 21:00): https://www.facebook.com/share/1QzEwtEve7/
 - ⏭ уже взята (used, 2026-12-11 00:00): https://www.facebook.com/share/1ALT5MdYWT/
-- ✅ чужая страница · 4852 знаков, фото есть · «The night before I was supposed to donate a kidney to my husband, I arrived at the hospital and foun…»
-- ✅ чужая страница · 4406 знаков, фото есть · «After spending forty-eight hours with my mistress in a secret penthouse, I returned home at 3:26 A.M…»
-- ✅ чужая страница · 5780 знаков, фото есть · «I Went to My Wife's Grave and Found Two Soaked Little Girls Crying Beside Her Tombstone. One Whisper…»
-- ✅ чужая страница · 6477 знаков, фото есть · «Every time my husband and I were intimate, he would grab his pillow and go downstairs to sleep on th…»
-- ✅ чужая страница · 4317 знаков, фото есть · «I spent 4 years managing my husband’s wealthy family and quietly funding their lifestyle with my lat…»
+- ⏭ уже взята (used, 2026-12-11 12:00): https://www.facebook.com/share/1CanSKZ5v3/
+- ⏭ уже взята (used, 2026-12-11 15:00): https://www.facebook.com/share/19mRCsEmUr/
+- ⏭ уже взята (used, 2026-12-11 18:00): https://www.facebook.com/share/1K15BicwW8/
+- ⏭ уже взята (used, 2026-12-11 21:00): https://www.facebook.com/share/1dJW7UuYUV/
+- ⏭ уже взята (used, 2026-12-12 00:00): https://www.facebook.com/share/1HFMBW7DRU/
+- ✅ чужая страница · 3385 знаков, фото есть · «After my divorce, I was left with nothing and no one to help me. Pregnant and desperate, I swallowed…»
+- ✅ чужая страница · 2254 знаков, фото есть · «My aunt wanted to adopt my little sister after our parents died just to get her hands on the money —…»
+- ✅ чужая страница · 4334 знаков, фото есть · «After three years of being treated with contempt, I discovered I was pregnant on the very same day I…»
+- ✅ чужая страница · 2745 знаков, фото есть · «My Husband Had Loved and Raised My Son With Down Syndrome for Ten Years, Yet He Refused to Officiall…»
+- ❌ https://www.facebook.com/share/1CtfwHLCWF/: не удалось прочитать пост: 100044802900629_1700274591475955: нет текста или фото | 1700274591475955: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher | 1700274591475955: FB 12/None: (#12) singular statuses API is deprecated for versions v2.4 and higher
 
 ### EN (16 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -281,11 +291,16 @@
 - ⏭ уже взята (used, 2026-12-10 18:00): https://www.facebook.com/share/1DjcqKqxRi/
 - ⏭ уже взята (used, 2026-12-10 21:00): https://www.facebook.com/share/1GWPUVXriu/
 - ⏭ уже взята (used, 2026-12-11 00:00): https://www.facebook.com/share/1QKKkituuN/
-- ✅ чужая страница · 4699 знаков, фото есть · «I flew home 5 days early for Christmas. My 84-year-old father was sleeping on the living room couch.…»
-- ✅ чужая страница · 5083 знаков, фото есть · «I Arrived at My Brother's Party Dressed Like a Poor Construction Worker. His Wife Humiliated Me in F…»
-- ✅ чужая страница · 4340 знаков, фото есть · «I always suspected my husband had married me because of my money, especially since I weighed 330 pou…»
-- ✅ чужая страница · 4317 знаков, фото есть · «I spent 4 years managing my husband’s wealthy family and quietly funding their lifestyle with my lat…»
-- ✅ чужая страница · 2410 знаков, фото есть · «At 1 AM, my 6-year-old daughter cried: "Mom, it hurts." My husband had claimed she just fell off the…»
+- ⏭ уже взята (used, 2026-12-11 12:00): https://www.facebook.com/share/1Fbk3FbV9X/
+- ⏭ уже взята (used, 2026-12-11 15:00): https://www.facebook.com/share/197txDjoLr/
+- ⏭ уже взята (used, 2026-12-11 18:00): https://www.facebook.com/share/1A3iY8wAC8/
+- ⏭ уже взята (used, 2026-12-11 21:00): https://www.facebook.com/share/1HFMBW7DRU/
+- ⏭ уже взята (used, 2026-12-12 00:00): https://www.facebook.com/share/19yWKXRtyx/
+- ✅ чужая страница · 4852 знаков, фото есть · «The night before I was supposed to donate a kidney to my husband, I arrived at the hospital and foun…»
+- ✅ чужая страница · 4785 знаков, фото есть · «I INHERITED A FORTUNE WORTH 11 BILLION DOLLARS AND DISCOVERED THAT MY HUSBAND HAD BEEN MARRIED TO HI…»
+- ✅ чужая страница · 2510 знаков, фото есть · «My husband passed away unexpectedly. Seven days later, while shopping for groceries, I discovered hi…»
+- ✅ чужая страница · 4710 знаков, фото есть · «MY HUSBAND WAS STILL PULLING UP HIS PANTS WHEN I CAME HOME WITH OUR DAUGHTER’S ULTRASOUND—AND MY BES…»
+- ✅ чужая страница · 4603 знаков, фото есть · «I disappeared for five years with his son. The first time I finally called him again, he answered wi…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -355,10 +370,15 @@
 - ⏭ уже взята (used, 2026-12-10 18:00): https://www.facebook.com/share/1D3o2uU312/
 - ⏭ уже взята (used, 2026-12-10 21:00): https://www.facebook.com/share/1MqPG78dRi/
 - ⏭ уже взята (used, 2026-12-11 00:00): https://www.facebook.com/share/p/1CXQDS9Hyt/
-- ✅ чужая страница · 6721 знаков, фото есть · «On Valentine's Day, While Working at the Riverton County Clerk's Office, I Watched My Fiancé Walk In…»
-- ✅ чужая страница · 4965 знаков, фото есть · «I Came Home Early and Found a 3-Year-Old Girl Washing My Shirt. “Mommy Is Sick, but We Can't Afford …»
-- ✅ чужая страница · 5305 знаков, фото есть · «The woman who had been flirting with my fiancé changed the groom's name on our wedding invitations. …»
-- ✅ чужая страница · 4651 знаков, фото есть · «I Disappeared for Five Years With His Son. When I Finally Called Him, His First Words Were: “So You …»
-- ✅ чужая страница · 4549 знаков, фото есть · «My Husband Asked Me for a Divorce While I Was Pregnant So He Could Get Back Together With His First …»
+- ⏭ уже взята (used, 2026-12-11 12:00): https://www.facebook.com/share/1cxFaMpwwG/
+- ⏭ уже взята (used, 2026-12-11 15:00): https://www.facebook.com/share/1A8FWXBTJG/
+- ⏭ уже взята (used, 2026-12-11 18:00): https://www.facebook.com/share/19jSH4FVJa/
+- ⏭ уже взята (used, 2026-12-11 21:00): https://www.facebook.com/share/16W4SqwrAx8/
+- ⏭ уже взята (used, 2026-12-12 00:00): https://www.facebook.com/share/1FQF83zqXi/
+- ✅ чужая страница · 5552 знаков, фото есть · «My husband forced me to sign the divorce papers because his mistress was waiting for him downstairs.…»
+- ✅ чужая страница · 5340 знаков, фото есть · «I Collapsed During a Lavish Gala in Miami, and My Husband Caught Me in Front of Hundreds of Guests. …»
+- ✅ чужая страница · 2462 знаков, фото есть · «My teenage daughter begged me to secretly stay inside our house to discover what happened whenever s…»
+- ✅ чужая страница · 5460 знаков, фото есть · «I returned home five days before Christmas and discovered my 84-year-old father sleeping on the livi…»
+- ✅ чужая страница · 5998 знаков, фото есть · «My mother-in-law broke my leg, and instead of calling an ambulance, my husband told her, “Maybe now …»
 
 
