@@ -75,6 +75,7 @@
   "48bd49da21eeb0eca7b0": "2026-12-03T18:35:15+00:00",
   "491ac86ffd8451399569": "2026-12-08T21:31:53+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
+  "4b7252fe2b864ed6680c": "2026-12-12T11:08:45+00:00",
   "4bafed3831983d3167d5": "2026-12-10T22:59:54+00:00",
   "4d628df36c461c20e5d2": "2026-12-07T22:16:27+00:00",
   "4dfe277f74601ab60c18": "2026-11-29T08:02:22+00:00",
@@ -106,6 +107,7 @@
   "66f16e21261020ed8d63": "2026-12-08T21:36:54+00:00",
   "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
+  "6a4657995a5f3162c51c": "2026-12-12T11:08:45+00:00",
   "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6e07886cb5c69394ff91": "2026-12-03T21:17:19+00:00",
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
@@ -189,6 +191,7 @@
   "be57594234b8e8f03ceb": "2026-12-03T08:00:38+00:00",
   "bf13ff7c7824386af93d": "2026-12-03T18:35:15+00:00",
   "bfebfce953bcc60fe64c": "2026-11-30T11:01:23+00:00",
+  "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
   "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
   "c3c1ad8c9592b84d6087": "2026-12-09T22:38:20+00:00",
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
@@ -200,6 +203,7 @@
   "cad532b5d8e79b47b760": "2026-12-10T23:05:41+00:00",
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
+  "cf3977f8c69c7c7dcc08": "2026-12-12T11:08:45+00:00",
   "cf80f73d127cbad61505": "2026-11-29T08:08:17+00:00",
   "cf8bfc942f61c506bd91": "2026-12-05T14:21:11+00:00",
   "cfd6967193922d062846": "2026-12-02T08:13:43+00:00",
@@ -20197,7 +20201,92 @@
   },
   "2026-12-12 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er zwang mich, die Scheidungspapiere zu unterschreiben, weil seine Geliebte unten wartete – Stunden später krümmte ich mich im Bus vor Wehen, und ein Fremder nannte meinen Namen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39810,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me obligó a firmar el divorcio porque su amante lo esperaba abajo, pero horas después, en un autobús y con contracciones, un desconocido pronunció mi nombre",
+     "warnings": [
+      "длина текста FB 823 слов (исходник 1000, цель ±10%)"
+     ],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man dwong me de scheidingspapieren te tekenen omdat zijn minnares beneden wachtte, maar uren later, midden in de weeën in een bus, noemde een vreemdeling me bij mijn naam",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39809,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido me obrigou a assinar o divórcio porque a amante o esperava lá embaixo — horas depois, em um ônibus, com contrações, um desconhecido me chamou pelo nome",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39811,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-12T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935831724_1479542160973318_7694537143022944892_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z3ZM-FLgO4QQ7kNvwGyf6_-&_nc_oc=Ado07YU_42qKNl3zh6--XgamqSxUUfz0PIg8AYgIQpXi6b8mpPYHBUYQSp46eYWwsaI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=fC29XZj263apCaBQ3c8UOw&_nc_tpa=Q5bMBQJXxcWpXStZH25a1mZ-7lu8PMbCBm2pCDqbEFMkXRlpGfxzGl_clN1kFzLe0ZqnI7qbM4TnXHXwOA&oh=00_AQVQM_TrbXQbtuwMTZ-66uMEQ4gt7-eewlHxlHGjtMYhaA&oe=6B22EB61",
