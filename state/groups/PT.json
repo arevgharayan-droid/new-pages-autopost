@@ -20918,7 +20918,23 @@
   "2026-12-13 15:00": {
    "langs": {},
    "slot_iso": "2026-12-13T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935832129_1479538757640325_3043794864156240031_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=E_KZmp72xhoQ7kNvwHAw9OG&_nc_oc=Ado_1mY1CDotvm4FIpdfXIJWx6dIJx-gM9Q_X13lML7muSCbH49RmCv3L9FqyW1KkyE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2RJYN01-oWxZCcz0xEIruA&_nc_tpa=Q5bMBQLNyBsgmoMGISxyWwWRyTUa78hJZaBuiLR249E6rg-CaRGFENd5FhwHPjwY2piCG_sO4ug5wPB-VQ&oh=00_AQWGQskF8ZYircL3lhDdjWlWenofcVHpDLlKqArW7pX_dg&oe=6B23AD4F",
+    "link": "https://www.facebook.com/share/1MX1opetQ5/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My husband left his medication at home, so I took it to his office. But the receptionist told me, “Your husband has been on leave for a week.” The next morning, I followed him to an unfamiliar building. The person who walked out beside him was someone I hadn't hugged in two years… and when that person asked me about the 84,000 dollars they had given me to save my home, I realized my marriage was hiding a betrayal far worse than I had ever imagined.\n\nMy husband had forgotten his medication at home, so I decided to take it to his office before heading to work. But when I asked the receptionist to let him know I was there, she looked at me in confusion.\n\n“Ma'am, your husband has been on leave for a week.”\n\nI stood frozen in front of the reception desk, unable to process what I had just heard.\n\nThat very morning, Owen had followed exactly the same routine as always. He had gotten dressed, picked up his laptop, and kissed me goodbye before leaving our home in Minneapolis, as though he had another ordinary day at work ahead of him.\n\nNothing about his behavior had given me any reason to suspect anything.\n\nTen minutes after he left, I found his blood pressure pills beside the coffee maker.\n\nSince his office was on my way to work, I decided to stop by and bring them to him. I even bought his favorite coffee. I wanted to surprise him with a small gesture.\n\nBut when I reached the reception desk, one simple question changed everything.\n\n“Good morning. I'm Grace Dawson, Owen Bennett's wife. He forgot his medication this morning. Could you let him know I'm here so he can come down?”\n\nThe receptionist checked her computer. Her expression changed before she looked at me again.\n\n“I'm sorry, ma'am. Owen isn't here. He's been on leave since last week.”\n\nI smiled politely, thanked her, and walked out before my face could reveal what I was feeling.\n\nBut as soon as I sat inside my car, my hands began to tremble.\n\nFor five mornings in a row, my husband had left home dressed for work. Every evening, he came back telling me stories about endless meetings, difficult coworkers, and traffic problems.\n\nAnd according to the receptionist, he hadn't set foot in the office even once.\n\nThen the question I could no longer ignore came to mind.\n\nWhere had he really been going?\n\nOwen and I had been married for eleven years. I had always trusted him. I had never felt the need to check his messages, track his location, or demand an explanation for every hour of his day.\n\nBut that morning changed the way I looked at all the little details of our life together.\n\nI picked up my phone to call him, but stopped before dialing.\n\nIf he had been hiding the truth from me for five days, why would he suddenly tell me now?\n\nI decided to test him.\n\n“You forgot your pills this morning.”\n\nHis reply came within seconds.\n\n“Things are crazy at the office today. I'll take them when I get home.”\n\nI read those words twice.\n\nThere was no longer any way this could be a misunderstanding.\n\nMy husband was pretending to be somewhere he wasn't.\n\nThat evening, he came home and acted as though everything were normal. He hugged me, asked how my day had gone, and told me how exhausting his workday had been.\n\nI listened without telling him what I had discovered.\n\nThe next morning, I watched him get ready once again. He kissed my forehead and said he would probably have another difficult day.\n\n“Have a good day, sweetheart.”\n\nA few minutes after his car disappeared down the street, I grabbed my keys and followed him.\n\nFor the first time in eleven years of marriage, I was secretly following my own husband.\n\nAt first, he took his usual route. But when he reached the intersection where he normally turned toward his office, he kept driving straight.\n\nMy heart began pounding.\n\nTwenty minutes later, he arrived in an unfamiliar area on the outskirts of Minneapolis. He parked in front of a red-brick building.\n\nHe got out of the car with his laptop and walked inside with the confidence of someone who knew the place very well.\n\nI stayed in my vehicle, trying to make sense of what I was seeing.\n\nThen, a few minutes later, the door opened.\n\nOwen walked out.\n\nBut he wasn't alone.\n\nThe person who appeared beside him was someone I would never have imagined finding there.\n\nAnd the moment I recognized the person walking alongside my husband, I felt everything I thought I knew about our marriage come crashing down.\n\nPart 2 is already in the first comment 😉 Type “BEST” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39900,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1500-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1481111727483028",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-13 18:00": {
    "langs": {},
@@ -21647,6 +21663,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-13 12:00",
    "status": "used"
+  },
+  "post:100067526447776_1481111727483028": {
+   "fingerprint": "163b41d82c7dbe86dd25",
+   "link": "https://www.facebook.com/share/1MX1opetQ5/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-13 15:00",
+   "status": "reserved"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
