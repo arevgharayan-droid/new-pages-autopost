@@ -159,6 +159,7 @@
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
+  "9a3bb9862b7dc755e8db": "2026-12-12T22:20:47+00:00",
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
   "9bfd3bbb1bdbc33ec42c": "2026-12-12T22:19:51+00:00",
@@ -177,6 +178,7 @@
   "a37e09501a9e9b82a766": "2026-12-05T13:23:18+00:00",
   "a55a85c351c38923f176": "2026-12-03T11:33:57+00:00",
   "a77c35ed5e3e251777e2": "2026-12-07T22:11:13+00:00",
+  "a95713f13dacd06b5120": "2026-12-12T22:20:47+00:00",
   "a9ec2a82b3574b1ff4ab": "2026-12-07T22:22:21+00:00",
   "ac39b959385fa5fe4b7c": "2026-12-09T11:14:34+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
@@ -247,6 +249,7 @@
   "e040fdfd1505f41a86c5": "2026-12-12T11:28:06+00:00",
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e432e29acd64a7f61dc0": "2026-12-09T22:26:52+00:00",
+  "e5317556bc79336c5d1a": "2026-12-12T22:20:47+00:00",
   "e7180cd409cc2e7a6d4b": "2026-12-05T13:23:18+00:00",
   "e735ea5e2ff4206a422d": "2026-12-12T11:28:06+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
@@ -255,6 +258,7 @@
   "e9cab960315d5f204d0e": "2026-12-03T21:17:19+00:00",
   "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
   "ea4fc0d176bb210ef1c2": "2026-12-03T20:41:56+00:00",
+  "ea852d972c9a15dabbec": "2026-12-12T22:20:47+00:00",
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ed2f8972d8e58d0fad66": "2026-12-05T17:21:03+00:00",
   "ed7f7d5e0d070dc711e8": "2026-12-03T11:33:57+00:00",
@@ -21024,9 +21028,113 @@
    }
   },
   "2026-12-13 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Um Mitternacht fand ich meinen Mann zitternd an einer verlassenen Tankstelle – mit unserem Baby im Arm. Mein Vater und mein Bruder ahnten nicht, was sie angerichtet hatten",
+     "warnings": [
+      "длина статьи 569 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 39907,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre despidió a mi esposo y mi hermano los echó de casa en plena noche, pero no sabían quién era yo en realidad",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39910,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Om middernacht vond ik mijn man met onze baby bij een verlaten tankstation, nadat mijn vader en broer hem hadden buitengezet",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39906,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido foi demitido pelo meu pai e expulso de casa pelo meu irmão, mas na manhã seguinte eles descobririam com quem estavam lidando",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39908,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937504326_1478458651081669_7442152201774056364_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=neBw9Dn93ioQ7kNvwFosDVg&_nc_oc=Ado1VP3_kdHAVYU9XgqMId_xaPNq0w1MS6DdxGlEj2pK0IuhTsGIl6fbKjcFTClejYA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OZ8DqhdltUiKhktZ-gjKeg&_nc_tpa=Q5bMBQLZ-jTBFajhqQY-yWxd0C7UHQheuG8Gr4qRMzVIPWcWMYH0y-q3lmutxQcR2oTU9QpsORyRTr6K8Q&oh=00_AQXNIEF0rANR74simt-ovbsAaPUVIUgvJA2UffUUtHQfCw&oe=6B2383D1",
+    "link": "https://www.facebook.com/share/1HaHMotDsc/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "At midnight, I discovered my husband standing outside an abandoned gas station, trembling from the cold, with our baby in his arms and a lone suitcase beside him. “Your father fired me, and your brother ki:ck:ed us out,” he whispered, barely managing to hold back his tears. I took off my coat and wrapped it around him, lifted our baby into my arms, and told him, “Come home with me. It's time they found out who they've been dealing with.” My family believed they had finally managed to push my husband out of our lives. What they didn't realize was that the consequences of their cruelty were about to catch up with them...\n\nIt was midnight. The bitter wind blowing in from the Mississippi River slammed against the windows, almost like a warning of something much worse to come. Under the dim, flickering fluorescent lights of an isolated gas station near the interstate, I finally found my husband.\n\nOwen was hunched over behind the steering wheel of his old sedan, his whole body trembling as the freezing Minneapolis air penetrated the car. Our eighteen-month-old daughter, Maisie, was curled up in the backseat, sleeping beneath a thin fleece blanket. There were no suitcases or valuables, not even enough clothes for a proper change. Beside Owen's feet was a worn-out reusable shopping bag. Inside were a few diapers, an unopened tin of formula, and Maisie's faded stuffed rabbit.\n\nThat was everything my family had permitted him to take with him.\n\nI pulled open the passenger door and got inside, allowing a rush of freezing air to enter with me. Reaching across the center console, I placed my warm, gloved hand against Owen's icy cheek.\n\nHe slowly turned toward me. His dark eyes were filled with disbelief, humiliation, and exhaustion.\n\n“Owen, look at me,” I said softly. My voice was steady and composed, carrying the same controlled authority I'd developed as an Army Reserve Major and forensic auditor. “Tell me exactly what happened.”\n\nHe took a shaky, uneven breath, and his chest began to tremble.\n\n“Your father called me into his office at four this afternoon,” he said in a barely audible voice, fighting to control his emotions. “He didn't even bother getting up when I entered. Two massive private security guards were standing beside the door. Your father just slid a termination notice across his mahogany desk.”\n\nOwen paused and swallowed.\n\n“Effective immediately. No severance pay, no time to hand things over, and no proper explanation. Just two words hidden behind corporate language: ‘Corporate restructuring.’”\n\nHis fingers clenched around the steering wheel so tightly that his knuckles turned white.\n\n“They took my access card, the master keys, and my company laptop right there. I asked whether I could at least go back to my desk to get my winter coat and the framed photograph of Maisie. Your father didn't say a single word. He simply motioned to the guards.”\n\nHis voice broke.\n\n“They marched me across the entire main sales floor. Every account manager and every clerk stopped working just to watch me being escorted out. It was as if they were throwing a criminal out of the building. Maren, I've never experienced that kind of humiliation in my life.”\n\nI stayed silent, although my jaw had tightened.\n\nFor three years, Owen had been the person holding Summit Climate Supply's operations together. It was the regional heating and cooling distribution business my family liked to claim as their own. My father, Harlan, took great pleasure in presenting himself as an industrial powerhouse. In reality, he was little more than an arrogant figurehead whose entire operation relied on the knowledge and hard work of people like my husband.\n\n“And after they fired you, you went back home?” I asked, my voice noticeably colder.\n\n“I picked Maisie up from daycare and tried calling you, but I knew you were attending that classified Pentagon deposition and wouldn't be able to answer,” Owen continued. A tear finally rolled down his chapped, freezing cheek. “I got to the driveway at six-thirty. The wind was terrible. I carried Maisie up the steps to the carriage house, put my key into the deadbolt, and tried to open the door.”\n\nHe stopped and stared at the dashboard.\n\n“But the key wouldn't turn.”\n\nA cold knot tightened in my stomach.\n\n“Was the lock frozen?”\n\n“No, Maren.” His voice sank into a helpless whisper. “The old brass lock was missing. Someone had installed a brand-new brushed nickel deadbolt in its place. Damon... your brother had hired a locksmith to replace the locks while those guards were escorting me out of the office.”\n\nHe handed me his phone, which was almost out of battery.\n\nThe cracked display showed a message from Damon, the family's golden child and the presumed successor to the business. The wording was calculated, heartless, and unmistakably cruel:\n\n'The family is under enormous pressure following your termination. You should make arrangements to stay somewhere else and leave the estate tonight. Don't waste your time knocking on the main house door; we have no room for dead weight.'\n\n“I stood outside that door for fifteen minutes,” Owen said, covering his face with his shaking hands. “The temperature was fourteen degrees, and Maisie was crying because she was so cold. I didn't have my wallet or my winter coat. Our passports and laptops were still inside the house. Your father took away my job, your brother locked us out... Maren, we've lost everything. Where are we supposed to go tonight?”\n\nI sat completely still inside the dimly lit car, listening to the heater struggle to produce enough warmth.\n\nSomething inside me began to turn cold and hard. This wasn't simple anger. It was a controlled, deliberate fury, sharp enough to cut through every excuse they'd ever offered.\n\nThey thought Owen was nothing more than an outsider they could throw away whenever he stopped being useful. They still saw me as their quiet, compliant daughter, the soldier who buried herself in audit reports and endured their constant disrespect just to prevent the family from falling apart.\n\nThey believed that one carefully coordinated act of cruelty would destroy my husband and force us to come crawling back to them.\n\nThey had made a catastrophic miscalculation.\n\nI reached over and gently brushed the frozen tear from Owen's cheek. Looking through the windshield toward the distant Minneapolis skyline, I could make out the headquarters of Summit Climate Supply standing against the night.\n\nA small, razor-sharp smile appeared on my face.\n\n“Take the grocery bag and come with me to my truck, Owen,” I said. My voice was so calm that I almost didn't recognize it myself. “You and Maisie will never have to set foot in that carriage house again.”\n\nHe stared at me, unable to understand what I meant.\n\n“Maren, everything we own is still behind that door...”\n\n“Let them have the furniture and the clothes,” I answered, pushing open the car door as the freezing wind swept inside. “Because tomorrow morning, when the financial markets open, my father and brother are going to learn exactly who they've just picked a fight with...”\n\nPart 2 is already in the first comment 😉 Type “SNOW” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39904,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1800-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1480032334257634",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-13 21:00": {
    "langs": {},
@@ -21733,6 +21841,14 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-11 12:00",
+   "status": "used"
+  },
+  "post:100067526447776_1480032334257634": {
+   "fingerprint": "3c61c12039e8a456f64c",
+   "link": "https://www.facebook.com/share/1HaHMotDsc/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-13 18:00",
    "status": "used"
   },
   "post:100067526447776_1480129434247924": {
