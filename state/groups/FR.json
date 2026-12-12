@@ -22538,7 +22538,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-12T17:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938677980_1478442477749953_7745455347889974351_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H7eYXRFdw8UQ7kNvwHK54GF&_nc_oc=AdpvNX605RYLSFfEAHbeGaONgzeXu081hrRChMgCNulzL4c8C8TKPqOahe3dNy28iR8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3YwBslI1XKpezbFyCZQ_8w&_nc_tpa=Q5bMBQJPKLodnaJf4ct-1_o2utgwPvPIThxPSsHhkBEVqBT6Gns5vQWbdtLtDqMGHql91J5AVbR9oHYONA&oh=00_AQWVQOVGmYBEw2bqOjIzf-kpnKKwyI-8H-4wXFnY9nEkeQ&oe=6B2311A0",
+    "link": "https://www.facebook.com/share/1KXUcTpdBD/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My husband had treated my son, who has Down syndrome, as his own child but refused to legally adopt him for ten years. Then, on my son's 16th birthday, I finally discovered the heartbreaking reason behind his refusal.\n\nSam was six years old when I first met Mark. His biological father had walked out of our lives shortly after his birth, and for years, I'd worried that no man would ever be willing to accept the responsibility of raising a child with special needs.\n\nThen Mark entered our lives and showed me how wrong I'd been.\n\nI'll never forget coming home from work one evening and finding the two of them sitting together on the kitchen floor. Mark had removed the laces from his own sneakers so he could teach Sam how to tie his shoes. They'd already spent nearly an hour practicing, yet Mark was still just as patient as he'd been at the beginning.\n\nSam fell in love with him almost immediately. He had started calling Mark Dad even before our wedding.\n\nNaturally, I assumed that legally adopting Sam would be the next milestone in our relationship. But when I first suggested it, Mark gave me an answer that left me puzzled.\n\n“Why don't we just keep things the way they are? We're doing perfectly fine as a family.”\n\nInitially, I assumed he simply wasn't ready, and I was willing to give him more time. But even after we'd been married for several years, his response remained exactly the same.\n\nOne day, while Sam was out of the room, I finally gathered the courage to ask him directly:\n\n“Mark, are you ashamed of having a son with Down syndrome?”\n\nHe looked genuinely wounded by my question.\n\n“How could you possibly think that about me?”\n\n“Then explain it to me! Why does the thought of adopting him frighten you so much?”\n\n“Please, sweetheart. Can we just leave this alone?”\n\nI can't count the number of nights I spent lying beside him, wondering whether he truly considered us his family for life or whether he was deliberately leaving himself an escape route in case raising Sam ever became too difficult.\n\nAnd yet, this was the very same man who kept every Father's Day card Sam had ever given him tucked away in his bedside drawer.\n\nLast Saturday, we celebrated Sam's 16th birthday. We'd invited a small group of relatives and some of his friends, and Mark had spent most of the morning decorating our living room.\n\nAfter blowing out the candles on his cake, Sam caught us both by surprise when he reached into his pocket and pulled out a little card he'd made himself.\n\n“This is for you, Dad.”\n\nMark chuckled. “It's your birthday, buddy, not mine!”\n\n“I know. But you've been my dad for ten years now. That's something we should celebrate, too!”\n\nMark unfolded the card, and I watched the smile gradually fade from his face. He tried to respond, but his chin began to quiver.\n\nThen Sam looked up at him and asked with complete innocence:\n\n“Dad, am I finally old enough to ask you to adopt me?”\n\nMark buried his face in both hands and began to cry uncontrollably.\n\n“Buddy, there's something I should have told you and your mom a long, long time ago.”\n\nPart 2 is already in the first comment 😉 Type “AWESOME” and press LIKE if you want to continue reading till the end of this story 👇"
+   },
+   "source_key": "post:100067526447776_1479804000947134",
+   "status": "preparing"
   },
   "2026-12-12 18:00": {
    "langs": {},
@@ -23378,6 +23386,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-11 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1479804000947134": {
+   "fingerprint": "281d48fa00bb24671797",
+   "link": "https://www.facebook.com/share/1KXUcTpdBD/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-12 17:00",
+   "status": "reserved"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
