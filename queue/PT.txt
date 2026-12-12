@@ -144,3 +144,13 @@ https://www.facebook.com/share/19jSH4FVJa/
 https://www.facebook.com/share/16W4SqwrAx8/
 # 12.12.2026: 00:00 (Ереван)
 https://www.facebook.com/share/1FQF83zqXi/
+# 12.12.2026: 16:00 (Ереван) — история на 12:00, выходит позже
+https://www.facebook.com/share/19vQyQPqZZ/
+# 12.12.2026: 17:00 (Ереван) — история на 15:00, выходит позже
+https://www.facebook.com/share/19bpeRC6Bf/
+# 12.12.2026: 18:00 (Ереван)
+https://www.facebook.com/share/1Q5uckxJAM/
+# 12.12.2026: 21:00 (Ереван)
+https://www.facebook.com/share/1CZGeqt6eZ/
+# 13.12.2026: 00:00 (Ереван)
+https://www.facebook.com/share/1L8xyFh1nq/

@@ -21994,12 +21994,24 @@
   "2026-12-12 12:00": {
    "langs": {},
    "slot_iso": "2026-12-12T12:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
   },
   "2026-12-12 15:00": {
    "langs": {},
    "slot_iso": "2026-12-12T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-12 16:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-12T16:00:00+04:00",
+   "status": "new"
+  },
+  "2026-12-12 17:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-12T17:00:00+04:00",
+   "status": "new"
   },
   "2026-12-12 18:00": {
    "langs": {},
