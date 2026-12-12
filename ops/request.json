@@ -1,1 +1,1 @@
-{"id":"check-queue-1212","cmd":"check-queue","args":{}}
+{"id":"move-1212-1500story","cmd":"batch","args":{"steps":[{"cmd":"move-slot","args":{"from":"2026-12-12 17:00","to":"2026-12-12 16:20"}},{"cmd":"move-slot","args":{"from":"2026-12-12 16:00","to":"2026-12-12 17:00"}}]}}
