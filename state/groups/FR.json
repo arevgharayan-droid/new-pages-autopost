@@ -39,6 +39,7 @@
   "8b9e7d1642a535642c92": "2026-12-02T14:53:24+00:00",
   "8c6217dfabfde65ab8e2": "2026-12-09T00:15:32+00:00",
   "8c937fb384552db26524": "2026-12-06T22:01:38+00:00",
+  "8ce86884e577e2d34741": "2026-12-12T11:28:39+00:00",
   "8ec6e11b913e65050184": "2026-12-10T22:49:11+00:00",
   "91296eaa86efc6225b44": "2026-12-10T23:08:48+00:00",
   "9821f30e4f33fa0e2217": "2026-12-12T11:21:53+00:00",
@@ -23110,7 +23111,74 @@
    }
   },
   "2026-12-13 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il m'a frappée devant tout le monde pour imposer sa maîtresse, mais dix minutes plus tard, le nom du nouveau propriétaire de l'entreprise l'a rendu livide",
+     "warnings": [
+      "длина текста FB 1354 слов (исходник 1128, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39847,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933409635_122134067486893096_3411272325750241821_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ipBGpny6slMQ7kNvwGWj81d&_nc_oc=AdrEuM0z02K9YacwUWoZr6zbElYy9sQxVG3mYmVkHj9oHrtJQXsWuCuktsM6HY9czy0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=e1UfYbOkL2sxX1rGdxuSoA&_nc_tpa=Q5bMBQJVfttoYco3Os0XB6JTgdsSAFaRiPXc3XXcl2BMCU_8Q_dW4SqSiCEt0VoEZOOCjrmar5csjXfGOg&oh=00_AQV5RP0VRUK-WnmogwjOV3LupUoJdBdz2y4H5w80gALb7Q&oe=6B231985",
@@ -23122,7 +23190,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-0000-fr.jpg"
    },
    "source_key": "post:61576792898556_122134067558893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24160,7 +24228,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-13 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155128687043653": {
    "fingerprint": "99df7ae771906cd80e80",
