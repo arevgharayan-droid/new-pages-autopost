@@ -2535,7 +2535,7 @@
   "1359229170603183_122137281495478092": "2026-12-12T13:12:16+00:00",
   "1359229170603183_122137288965478092": "2026-12-12T12:33:31+00:00",
   "1359229170603183_122137290267478092": "2026-12-12T14:13:40+00:00",
-  "1359229170603183_122137291767478092": "2026-12-12T11:29:38+00:00",
+  "1359229170603183_122137291767478092": "2026-12-12T20:12:06+00:00",
   "1359229170603183_122137296753478092": "2026-12-12T17:13:32+00:00"
  },
  "slots": {
@@ -22632,21 +22632,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141447421427489_1702480074715223",
        "error": null,
        "last_attempt": "2026-12-12T15:31:14+04:00",
        "mode": "schedule",
        "photo_id": "122141447391427489",
        "post_id": "1349968994863034_122141447421427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137291767478092_3645242572320441",
        "error": null,
        "last_attempt": "2026-12-12T15:29:35+04:00",
        "mode": "schedule",
        "photo_id": "122137291719478092",
        "post_id": "1359229170603183_122137291767478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Il m'a frappée devant tout le monde pour imposer sa maîtresse, mais dix minutes plus tard, le nom du nouveau propriétaire de l'entreprise l'a rendu livide",
@@ -22703,7 +22707,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-0000-fr.jpg"
    },
    "source_key": "post:61576792898556_122134067558893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
