@@ -22632,12 +22632,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137290267478092_1209108948726882",
        "error": null,
        "last_attempt": "2026-12-12T15:23:20+04:00",
        "mode": "schedule",
        "photo_id": "122137290237478092",
        "post_id": "1359229170603183_122137290267478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma fille de 16 ans m'a suppliée de me cacher dans notre placard pour surprendre son beau-père, et ce que j'ai entendu m'a glacé le sang",
@@ -22695,7 +22697,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1800-fr.jpg"
    },
    "source_key": "post:100064230806326_1588956499922028",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
