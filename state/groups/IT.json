@@ -60,6 +60,7 @@
   "b60c8057c99f71769aa5": "2026-12-06T21:57:05+00:00",
   "b8a516f261cb6e1c2a91": "2026-12-03T08:00:31+00:00",
   "b92b6a68e4b11c20d202": "2026-11-30T11:05:05+00:00",
+  "ba16d80a2c1516ce104e": "2026-12-12T22:33:36+00:00",
   "be3971affde38a3414e1": "2026-12-05T16:18:13+00:00",
   "bfbee7d9633257177ea1": "2026-12-05T16:27:33+00:00",
   "c7fdc6c9357cd5323a03": "2026-12-07T22:12:02+00:00",
@@ -22812,7 +22813,72 @@
    }
   },
   "2026-12-13 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi ha costretta a firmare il divorzio perché l'amante lo aspettava di sotto, ma poche ore dopo, tra le contrazioni su un autobus, uno sconosciuto mi ha chiamata per nome",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39928,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935831724_1479542160973318_7694537143022944892_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z3ZM-FLgO4QQ7kNvwFgDfCc&_nc_oc=AdoPWYY3QxxLnkCiOCk6f_8Q3k_JImH0rUA1Kr0QBi2VHCu5oIhADVfXl2eYnZ4iTmw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kcuGPiKlm6oIYUSeRRu_zw&_nc_tpa=Q5bMBQKJd99W5VjfD3zvruZLb6Zv_7jXYJbghryaC9Ht0EiIeaFvvQxBjA2Zvq8o6YsQuEZ3XzOjqrUwxg&oh=00_AQV3Yk1EBlKGJpO1_AizMxHyBx-kh8BzEStua_MzvhWjKQ&oe=6B239421",
@@ -22824,7 +22890,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-2100-it.jpg"
    },
    "source_key": "post:100067526447776_1480129434247924",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23597,7 +23663,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-13 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1480489807545220": {
    "fingerprint": "661abc5b59bcf9ac50b1",
