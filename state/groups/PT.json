@@ -22,6 +22,7 @@
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
   "10af349cd3914c0905f5": "2026-12-05T13:17:42+00:00",
+  "1234e3a4063b7d8e83e0": "2026-12-12T22:25:23+00:00",
   "13cee3ad84bb2c320b8b": "2026-12-06T23:18:20+00:00",
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "15202c22205fa14f8571": "2026-12-08T21:31:53+00:00",
@@ -38,6 +39,7 @@
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
+  "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "239bb3c84e55d9deee4b": "2026-12-07T22:38:32+00:00",
@@ -163,6 +165,7 @@
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
   "9bfd3bbb1bdbc33ec42c": "2026-12-12T22:19:51+00:00",
+  "9bff868bb137a8cc5612": "2026-12-12T22:25:23+00:00",
   "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
@@ -267,6 +270,7 @@
   "ee08ee2f47722fe3bcf5": "2026-12-07T22:11:13+00:00",
   "eee3559749392b46de93": "2026-11-30T11:05:48+00:00",
   "eeeb3861bae2e6221a65": "2026-12-07T22:34:41+00:00",
+  "f042397ae959ae60234d": "2026-12-12T22:25:23+00:00",
   "f19d5022930928a0c403": "2026-12-12T11:09:32+00:00",
   "f23175f0391d225d2264": "2026-12-03T20:53:40+00:00",
   "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
@@ -21295,9 +21299,111 @@
    }
   },
   "2026-12-13 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mit Zwillingen im neunten Monat im Keller eingesperrt: Während mein Mann mit seiner Geliebten nach Paris flog, wählte ich den Code, von dem er nie etwas ahnte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39917,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Rompí aguas en un sótano cerrado con llave mientras mi esposo volaba a París con su amante, pero él no sabía quién era yo en realidad",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39919,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vliezen braken in een afgesloten kelder terwijl mijn man met zijn minnares naar Parijs vloog, tot er dertig zwarte helikopters boven het huis verschenen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39916,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Grávida de gêmeos e trancada num porão, ela ligou para o pai bilionário enquanto o marido voava para Paris com a amante",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39918,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/925701005_1636385808521479_2584888522241593398_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WKPlcZjZoL0Q7kNvwHtjJnI&_nc_oc=AdpfcJS5DfrDXrbjwIuD91vlsqSqdw69piLR8iCxO3mFRo2nAoqPrav-tnglO4npKBQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dKvCuWxmTgoLrx-Ad2fkbw&_nc_tpa=Q5bMBQKncnxuQVn-t7bFaiQAvRuNiGsfboFsQ3YSJ1P0e4teMckD99DkAQ4noxfpUGzPZdyPiweu5-khTA&oh=00_AQVn_MPtPx1skm_C1QyIIfvMoMYgbI5wIhsUav_vqHsrkw&oe=6B23B482",
+    "link": "https://www.facebook.com/share/1ADfEynqZD/",
+    "origin": "manual",
+    "page_id": "100064502274900",
+    "text": "Nine months pregnant with twins, my water broke in a locked basement while my husband flew first-class to Paris with his mistress. When I begged for help, he sneered, \"What kind of act are you putting on now?\" and hung up. He left me to die in the dark. He had no idea I was a hidden billionaire heiress. With 1% battery left, I dialed an encrypted emergency code. Minutes later, thirty black helicopters blotted out the sky, and his entire world was about to burn.\n\nThe cold concrete floor bit into my skin as I leaned against the damp basement wall of Villa 9 in Crestwood Hills. At nine months pregnant with twins, my cotton dress was soaked with warm amniotic fluid, and a sharp contraction tore through my lower back.\n\nIn the pitch darkness, my smartphone lay beside me at two percent battery, showing seventeen missed calls to my husband, Marcus Reid. With trembling hands, I called him an eighteenth time.\n\n\"You again? What kind of act are you putting on now?\" Marcus snapped over the roar of an airport terminal boarding for Paris.\n\n\"Open the door, Marcus. My water just broke.\"\n\nHe scoffed coldly. \"Evelyn, your due date is still three weeks away. This trip to France is a mandatory leadership summit for Apex Innovations. Since you threw a fit about coming along, I locked you downstairs to cool off. We will talk next week when I get back.\"\n\nBefore I could reply, a childish voice spoke right beside his phone.\n\n\"Uncle Marcus, Mommy wants to know if we can show our passports at the gate now!\"\n\nSwallowing down bitter bile, I forced every word out clearly. \"For a corporate summit, did you really need to charge your personal card ending in 4812 for three first-class tickets for Sienna Brooks and her daughter?\"\n\nSilence froze the line before Marcus erupted in anger. \"Have you been snooping through my private bills? Evelyn Cross, you have crossed the line! I am turning off my phone.\"\n\nThe line went dead, leaving me trapped in an unventilated tomb. Another violent contraction hit, spiking my blood pressure into fatal preeclampsia. Without an emergency cesarean, my babies and I would die right here.\n\nFor three years, I had concealed my identity as the sole heiress of the Cross Consortium to protect Marcus's fragile pride. I lived in cheap dresses, endured his mother Diane's insults, and secretly funneled massive contracts to make him Vice President. And he repaid me by leaving me to die while taking his mistress to Paris.\n\nRight then, my three years of patience snapped. I straightened my spine and picked up my phone, watching the screen flash one percent.\n\nBypassing Marcus's contact, I dialed a thirteen-digit encrypted satellite override code directly to the Cross Consortium command center. A faint click echoed, followed by the calm breathing of an older man.\n\n\"Father.\"\n\n\"Evelyn.\"\n\n\"Come get me,\" I said quietly, resting a hand over my swollen belly. \"Bring the full trauma and neonatal surgical team. The basement of Villa 9, Crestwood Hills, Oakridge. I have ten minutes.\"\n\n\"Understood.\"\n\nMy phone died completely. Sitting upright in the dark, I cradled my stomach and waited for my empire to arrive.\n\nType \"\"YES\"\" if you want PART 2, and don't forget to LIKE so you won't miss the rest of the story. ⬇️💬",
+    "wp_media_id": 39915,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-2100-pt.jpg"
+   },
+   "source_key": "post:100064502274900_1636385841854809",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-14 00:00": {
    "langs": {},
@@ -21863,6 +21969,14 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-13 00:00",
+   "status": "used"
+  },
+  "post:100064502274900_1636385841854809": {
+   "fingerprint": "5ffb21df3d5d98e469c6",
+   "link": "https://www.facebook.com/share/1ADfEynqZD/",
+   "origin": "manual",
+   "page_id": "100064502274900",
+   "slot": "2026-12-13 21:00",
    "status": "used"
   },
   "post:100067526447776_1452930026967865": {
