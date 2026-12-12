@@ -37,6 +37,7 @@
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
+  "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
   "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "239bb3c84e55d9deee4b": "2026-12-07T22:38:32+00:00",
@@ -101,6 +102,7 @@
   "5befb5d595e31d4af1a0": "2026-12-08T21:36:54+00:00",
   "5c5a5589fe64452bac5e": "2026-12-08T21:37:49+00:00",
   "5d137e4746c9acac4842": "2026-12-10T22:42:47+00:00",
+  "5d1c527069a1be74fbcf": "2026-12-12T22:13:27+00:00",
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "5f8fd122de8339b23e56": "2026-12-01T07:25:35+00:00",
@@ -231,6 +233,7 @@
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
+  "da68d7d9106bd2153fde": "2026-12-12T22:13:27+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
   "dc577ac4696dace36045": "2026-12-10T22:42:47+00:00",
   "dccf249800013cb3184a": "2026-12-08T21:26:02+00:00",
@@ -246,6 +249,7 @@
   "e8ec643a2b61b3b074d4": "2026-12-06T21:43:12+00:00",
   "e9b12e767c6304ef7b0a": "2026-12-10T22:48:58+00:00",
   "e9cab960315d5f204d0e": "2026-12-03T21:17:19+00:00",
+  "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
   "ea4fc0d176bb210ef1c2": "2026-12-03T20:41:56+00:00",
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ed2f8972d8e58d0fad66": "2026-12-05T17:21:03+00:00",
@@ -20647,7 +20651,93 @@
    }
   },
   "2026-12-13 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Tag der Scheidung kehrte die große Liebe meines Mannes zurück – ich ging mit unseren drei Kindern und er ahnte nicht, was er gerade verloren hatte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39897,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Firmé el divorcio el mismo día que volvió su primer amor y me fui con nuestros tres hijos, sin imaginar lo que me esperaba en la puerta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39899,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op de dag dat ik de scheidingspapieren tekende, kwam zijn eerste liefde terug. Ik vertrok met onze drie kinderen, maar hij had geen idee wat hij zojuist had verloren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39896,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Assinei o divórcio no mesmo dia em que o primeiro amor do meu marido voltou. Saí com nossos três filhos, mas ele não fazia ideia do que acabara de perder",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39898,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935783680_1479528317641369_5713786284303855824_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=YViWRK1BL9kQ7kNvwF-diQI&_nc_oc=Adr744FqqKOqdlZtvAz9cdDv4zd53ibPNdxOXZHRg2_kihNoKVuQK8mmuYHFomV9Mss&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tUsl7qoVrpudQ0ZX4vj5oQ&_nc_tpa=Q5bMBQIfhHfSVQ-PSiw6ro4NQNiadPKcyG3nmBGGFuYAMWxmHOZuOArx_kwZHHQUHjbDjOa97tNKVL5u9g&oh=00_AQVLGUwTNPfa6qrzQYeUIbEfj3hFST0_iL-OQ8Ijv8H1-Q&oe=6B239D3C",
@@ -20659,7 +20749,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1200-pt.jpg"
    },
    "source_key": "post:100067526447776_1480965357497665",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21398,7 +21488,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-13 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
