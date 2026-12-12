@@ -21989,7 +21989,15 @@
   "2026-12-13 12:00": {
    "langs": {},
    "slot_iso": "2026-12-13T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935727375_122159471625170576_3049828189492852051_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sFn96NbzJ9IQ7kNvwFBqu9N&_nc_oc=AdqUbNKtFy-YT6HIWj5-tJjrgkYukCwYEnmgfYhA3SkeCZnJD04wmoMjx_uuZrjlE6Q&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=VgoZJnrq5K7EX1pjqfCFGQ&_nc_tpa=Q5bMBQIAM2fYgXq-v9OQtKf7w2dcpuOm_YRGr3hPBhL0KgJWVoOeV16IH0xNNnjCVe5fddl7aPlpD1judg&oh=00_AQVQNbCzsssE2KHu3oh_9ol5DsES2FesLU670zQg6dP1pA&oe=6B23A9D9",
+    "link": "https://www.facebook.com/share/1JYvqZGoun/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "My mother-in-law arrived unexpectedly to surprise her grandchildren, but instead discovered that her own son had left us struggling in a tiny, neglected apartment. Her face drained of color as she whispered, “What has my son done?” I didn't answer. I simply placed a $20,000 receipt with his signature on the table. As soon as she saw it, she understood that her son might soon have to answer to a judge.\n\nPart 1\n\n“How could my son have left you living like this?”\n\nThose were the first words Evelyn managed to say as she stood motionless in the doorway of our cramped second-floor apartment. She held two grocery bags in one hand and a homemade tres leches cake in the other. Behind her stood Edward, her former husband and a retired military engineer, whose expression had grown increasingly troubled as he climbed the building's old, creaking staircase.\n\nThey had driven all the way from Boston to New York, hoping to surprise their grandchildren.\n\nFor eight months, Andrew had told his parents that my children and I were staying somewhere else because our house was supposedly undergoing extensive renovations. Every time they asked, he had another explanation ready—contractors running late, permits being delayed, plumbing problems, unexpected construction issues.\n\nBut one glance around our apartment exposed every lie.\n\nThis wasn't a temporary place.\n\nThe air carried the smell of damp plaster, reheated food, and exhaustion.\n\nEvelyn's eyes slowly moved down the narrow hallway. On the tiny shoe rack were Toby's battered sneakers, Sophia's faded pink shoes, and my worn black work heels.\n\nThere was nothing else.\n\n“Andrew doesn't live here anymore,” I finally said. “He left eight months ago.”\n\nThe cake almost slipped from Evelyn's hands.\n\nOur living room was divided from the bedroom by nothing more than a thin curtain. A folding table served as our dining area. The old stove worked whenever it decided to cooperate, and one peeling wall was covered by a crayon drawing Sophia had made.\n\nShe had drawn our family.\n\nA huge house.\n\nMe wearing a red dress and smiling.\n\nToby standing proudly beside me.\n\nSophia with her long pigtails.\n\nAnd in a distant corner, completely separated from everyone else...\n\nHer father.\n\nShe had drawn him in pale gray pencil.\n\nNo one said a word.\n\nI invited them inside and began heating water for instant coffee—the only coffee I could afford anymore. Edward quietly examined the apartment from corner to corner. After decades of studying buildings, blueprints, and structural failures, he recognized something far more painful this time.\n\nA family falling apart.\n\nDuring the day, I worked as an accountant at a small firm in Queens.\n\nAt night, I prepared tax returns, reconciled invoices, and accepted freelance bookkeeping jobs just to keep us afloat.\n\nRent.\n\nFood.\n\nSchool expenses.\n\nMedical bills.\n\nEvery responsibility had fallen onto me.\n\nSleep had become something I rarely experienced.\n\nAnd crying had become something I no longer had time for.\n\n“Andrew didn't simply leave me for another woman,” I finally said. “He had been preparing for this for months.”\n\nEvelyn stared at me in disbelief.\n\nThe woman he had been seeing was Brenda, a young legal assistant from Andrew's office.\n\nBy the time I uncovered the affair, Andrew had already reorganized our finances with disturbing precision.\n\nOur family house had been transferred through a forged deed that was supposedly dated before we were even married.\n\nThe lakeside cabin we had spent years building together had somehow been “given” to Brenda's mother.\n\nEven our SUV, valued at more than $40,000, had supposedly been sold to one of Andrew's college friends for just $5,000.\n\n“He made sure almost everything would be out of my reach during the divorce,” I explained. “At least, that's what he thought.”\n\nEvelyn slowly sank into a plastic chair. She didn't even touch the coffee I had made.\n\nEvery Sunday, Andrew called his parents.\n\nHe told them about renovations that didn't exist.\n\nHe talked about upcoming holidays.\n\nHe asked about the children.\n\nHe discussed his career.\n\nBut he never mentioned the divorce.\n\nNot once did he tell them their grandchildren were living in a borrowed apartment.\n\nHe never admitted that he had missed Toby's birthday.\n\nAnd he certainly never told them that his child support payments barely covered our groceries.\n\n“Why didn't you tell us?” Evelyn asked, her voice trembling.\n\nI looked directly at her.\n\n“Because he's your son. The truth should have come from him.”\n\nSay YES in the comments\nIf this post reaches 100 comments, I’ll upload the FULL story with the shocking ending you’ll never expect…\n\nThis isn't the kind of story you see every day. What do you think? The rest is right below"
+   },
+   "source_key": "post:61585117295331_122159471649170576",
+   "status": "preparing"
   },
   "2026-12-13 15:00": {
    "langs": {},
@@ -23164,6 +23172,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-12 16:00",
    "status": "used"
+  },
+  "post:61585117295331_122159471649170576": {
+   "fingerprint": "c1890cf5df53104e3d48",
+   "link": "https://www.facebook.com/share/1JYvqZGoun/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-13 12:00",
+   "status": "reserved"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
