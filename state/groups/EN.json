@@ -29,6 +29,7 @@
   "4f6ad2df5f4f443133ed": "2026-12-07T22:38:16+00:00",
   "520c66496f23ab33228a": "2026-12-03T08:00:08+00:00",
   "52b7c4405068eb67b5c6": "2026-12-03T20:27:50+00:00",
+  "5482a46ed350dc1b3b36": "2026-12-12T11:29:40+00:00",
   "566eee3e9148c6e3ca4c": "2026-12-03T21:16:56+00:00",
   "58638f5019070ae79c05": "2026-12-09T22:26:56+00:00",
   "596abb03218e6962409d": "2026-12-03T20:41:36+00:00",
@@ -229,6 +230,7 @@
   "1103608806180416_122142742455374395": "2026-12-12T11:15:08+00:00",
   "1103608806180416_122142743121374395": "2026-12-12T11:21:08+00:00",
   "1103608806180416_122142743625374395": "2026-12-12T11:26:07+00:00",
+  "1103608806180416_122142747789374395": "2026-12-12T11:30:29+00:00",
   "1115677061637169_122135547771364036": "2026-11-28T08:09:27+00:00",
   "1115677061637169_122135548233364036": "2026-11-28T11:09:34+00:00",
   "1115677061637169_122135548869364036": "2026-11-28T14:09:00+00:00",
@@ -306,6 +308,7 @@
   "1115677061637169_122137959795364036": "2026-12-12T11:15:47+00:00",
   "1115677061637169_122137960941364036": "2026-12-12T11:21:30+00:00",
   "1115677061637169_122137962183364036": "2026-12-12T11:27:16+00:00",
+  "1115677061637169_122137962825364036": "2026-12-12T11:31:21+00:00",
   "1126049690596224_122160981327348009": "2026-11-28T08:09:52+00:00",
   "1126049690596224_122160982605348009": "2026-11-28T11:09:57+00:00",
   "1126049690596224_122160983325348009": "2026-11-28T14:09:22+00:00",
@@ -808,6 +811,7 @@
   "1205426852659213_122129131503413913": "2026-12-12T11:15:01+00:00",
   "1205426852659213_122129132079413913": "2026-12-12T11:20:45+00:00",
   "1205426852659213_122129132661413913": "2026-12-12T11:25:45+00:00",
+  "1205426852659213_122129133051413913": "2026-12-12T11:30:13+00:00",
   "1209704262226975_122131501131370067": "2026-11-28T08:11:23+00:00",
   "1209704262226975_122131501515370067": "2026-11-28T11:11:31+00:00",
   "1209704262226975_122131502325370067": "2026-11-28T14:10:57+00:00",
@@ -885,6 +889,7 @@
   "1209704262226975_122133852849370067": "2026-12-12T11:16:09+00:00",
   "1209704262226975_122133853527370067": "2026-12-12T11:21:36+00:00",
   "1209704262226975_122133854301370067": "2026-12-12T11:27:33+00:00",
+  "1209704262226975_122133854799370067": "2026-12-12T11:31:40+00:00",
   "1213920861800041_122147436033359314": "2026-11-28T08:11:46+00:00",
   "1213920861800041_122147436705359314": "2026-11-28T11:11:54+00:00",
   "1213920861800041_122147437293359314": "2026-11-28T14:11:18+00:00",
@@ -962,6 +967,7 @@
   "1213920861800041_122150409033359314": "2026-12-12T11:15:30+00:00",
   "1213920861800041_122150409903359314": "2026-12-12T11:21:25+00:00",
   "1213920861800041_122150410881359314": "2026-12-12T11:26:54+00:00",
+  "1213920861800041_122150411673359314": "2026-12-12T11:31:06+00:00",
   "1214063815112570_122140439961363243": "2026-11-29T20:11:03+00:00",
   "1214063815112570_122140532565363243": "2026-11-30T14:13:41+00:00",
   "1214063815112570_122140532973363243": "2026-11-30T17:11:44+00:00",
@@ -1233,6 +1239,7 @@
   "122129131467413913": "2026-12-12T11:15:01+00:00",
   "122129132049413913": "2026-12-12T11:20:45+00:00",
   "122129132631413913": "2026-12-12T11:25:45+00:00",
+  "122129133015413913": "2026-12-12T11:30:13+00:00",
   "122129247585419554": "2026-12-10T22:42:37+00:00",
   "122129248125419554": "2026-12-10T22:48:46+00:00",
   "122129248821419554": "2026-12-10T22:54:05+00:00",
@@ -1242,6 +1249,7 @@
   "122129430423419554": "2026-12-12T11:14:55+00:00",
   "122129431623419554": "2026-12-12T11:20:23+00:00",
   "122129432331419554": "2026-12-12T11:25:23+00:00",
+  "122129432907419554": "2026-12-12T11:29:55+00:00",
   "122131676151370067": "2026-11-29T08:27:59+00:00",
   "122131676673370067": "2026-11-29T08:31:26+00:00",
   "122131677123370067": "2026-11-29T08:33:12+00:00",
@@ -1314,6 +1322,7 @@
   "122133852819370067": "2026-12-12T11:16:09+00:00",
   "122133853497370067": "2026-12-12T11:21:36+00:00",
   "122133854271370067": "2026-12-12T11:27:33+00:00",
+  "122133854769370067": "2026-12-12T11:31:40+00:00",
   "122135138985339015": "2026-11-29T08:28:32+00:00",
   "122135139765339015": "2026-11-29T08:31:44+00:00",
   "122135140161339015": "2026-11-29T08:33:28+00:00",
@@ -1535,6 +1544,7 @@
   "122137959753364036": "2026-12-12T11:15:47+00:00",
   "122137960905364036": "2026-12-12T11:21:30+00:00",
   "122137962153364036": "2026-12-12T11:27:16+00:00",
+  "122137962795364036": "2026-12-12T11:31:21+00:00",
   "122138098767372596": "2026-12-02T08:14:31+00:00",
   "122138131629372596": "2026-12-02T12:51:58+00:00",
   "122138147283372596": "2026-12-02T14:53:56+00:00",
@@ -1593,6 +1603,7 @@
   "122139409245372596": "2026-12-12T11:15:18+00:00",
   "122139410019372596": "2026-12-12T11:21:19+00:00",
   "122139410571372596": "2026-12-12T11:26:32+00:00",
+  "122139410991372596": "2026-12-12T11:30:48+00:00",
   "122140100415374395": "2026-11-29T08:27:20+00:00",
   "122140105605374395": "2026-11-29T08:31:00+00:00",
   "122140109049374395": "2026-11-29T08:32:48+00:00",
@@ -1733,6 +1744,7 @@
   "122142742419374395": "2026-12-12T11:15:08+00:00",
   "122142743091374395": "2026-12-12T11:21:08+00:00",
   "122142743595374395": "2026-12-12T11:26:07+00:00",
+  "122142747675374395": "2026-12-12T11:30:29+00:00",
   "122143729809384397": "2026-11-29T08:28:55+00:00",
   "122143730673384397": "2026-11-29T08:31:56+00:00",
   "122143731387384397": "2026-11-29T08:33:40+00:00",
@@ -1949,6 +1961,7 @@
   "122150409003359314": "2026-12-12T11:15:30+00:00",
   "122150409861359314": "2026-12-12T11:21:25+00:00",
   "122150410833359314": "2026-12-12T11:26:54+00:00",
+  "122150411643359314": "2026-12-12T11:31:06+00:00",
   "122153585751355481": "2026-11-29T08:28:10+00:00",
   "122153586717355481": "2026-11-29T08:31:31+00:00",
   "122153587257355481": "2026-11-29T08:33:17+00:00",
@@ -2233,6 +2246,7 @@
   "1230681516788381_122139409275372596": "2026-12-12T11:15:18+00:00",
   "1230681516788381_122139410055372596": "2026-12-12T11:21:19+00:00",
   "1230681516788381_122139410601372596": "2026-12-12T11:26:32+00:00",
+  "1230681516788381_122139411021372596": "2026-12-12T11:30:48+00:00",
   "1305129636009664_122143479321384397": "2026-11-28T08:12:27+00:00",
   "1305129636009664_122143479651384397": "2026-11-28T11:12:41+00:00",
   "1305129636009664_122143480113384397": "2026-11-28T14:11:58+00:00",
@@ -2386,7 +2400,8 @@
   "1332465683280302_122129429673419554": "2026-12-12T11:08:46+00:00",
   "1332465683280302_122129430453419554": "2026-12-12T11:14:55+00:00",
   "1332465683280302_122129431653419554": "2026-12-12T11:20:23+00:00",
-  "1332465683280302_122129432361419554": "2026-12-12T11:25:23+00:00"
+  "1332465683280302_122129432361419554": "2026-12-12T11:25:23+00:00",
+  "1332465683280302_122129432937419554": "2026-12-12T11:29:55+00:00"
  },
  "slots": {
   "2026-11-28 12:00": {
@@ -22277,9 +22292,154 @@
    }
   },
   "2026-12-13 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1103608806180416": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:30:27+04:00",
+       "mode": "schedule",
+       "photo_id": "122142747675374395",
+       "post_id": "1103608806180416_122142747789374395",
+       "status": "scheduled"
+      },
+      "1115677061637169": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:31:19+04:00",
+       "mode": "schedule",
+       "photo_id": "122137962795364036",
+       "post_id": "1115677061637169_122137962825364036",
+       "status": "scheduled"
+      },
+      "1205426852659213": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:30:11+04:00",
+       "mode": "schedule",
+       "photo_id": "122129133015413913",
+       "post_id": "1205426852659213_122129133051413913",
+       "status": "scheduled"
+      },
+      "1209704262226975": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:31:37+04:00",
+       "mode": "schedule",
+       "photo_id": "122133854769370067",
+       "post_id": "1209704262226975_122133854799370067",
+       "status": "scheduled"
+      },
+      "1213920861800041": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:31:03+04:00",
+       "mode": "schedule",
+       "photo_id": "122150411643359314",
+       "post_id": "1213920861800041_122150411673359314",
+       "status": "scheduled"
+      },
+      "1230681516788381": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:30:45+04:00",
+       "mode": "schedule",
+       "photo_id": "122139410991372596",
+       "post_id": "1230681516788381_122139411021372596",
+       "status": "scheduled"
+      },
+      "1332465683280302": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:29:52+04:00",
+       "mode": "schedule",
+       "photo_id": "122129432907419554",
+       "post_id": "1332465683280302_122129432937419554",
+       "status": "scheduled"
+      }
+     },
+     "title": "I Vanished for Five Years With His Son, and When I Finally Called, He Laughed Coldly Until He Heard Four Words",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39849,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/928442888_122133968360893096_7626330161371371000_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WgbiOKPuR8MQ7kNvwHJxQ6p&_nc_oc=AdoXpRFtKpbl3f_YGoAl-o-ym8HMz3bjkL0qVyVucHwPxiWgoNWNNn71yyJn5kJ_PKM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YU1c7u-9S9b5ZEq7qtJCZQ&_nc_tpa=Q5bMBQJ8BztWydr_iURlx2bPx5QijeLTU-yMtFwfPp02gEIzU-gLN0NeoaJLVcK8pFDPh6mZSHRFihP_PA&oh=00_AQVjmEfSiryLxM36gAes1P63mUqMs9cZqrcm16O8z766aQ&oe=6B230E85",
+    "link": "https://www.facebook.com/share/1GF2MAfVkp/",
+    "origin": "manual",
+    "page_id": "61576792898556",
+    "text": "I disappeared for five years with his son. The first time I finally called him again, he answered with a cold laugh and said, “So... you finally had the courage to show up?” He had no idea why I vanished—or what I was about to tell him.\n\nPART 1\n\nThe day I found out I was pregnant, I also found out my husband was still in love with another woman.\n\nWhile I was packing a suitcase to disappear from his life, he was escorting his old love to a gala, smiling at her with a tenderness he had never once given me.\n\nAnd then I saw the two red lines on the pregnancy test.\n\nI was pregnant.\n\nI didn't cry. I threw the test in the trash, zipped the suitcase, and left that same night.\n\nMy name is Joanna Hale. For three years, I was the woman Graham Sterling had paid to take another woman's place.\n\nThree years earlier, when my mother was in the hospital and I had no money to pay for her surgery, Graham showed up at my run-down apartment in Dorchester.\n\nHe was rich, powerful, and so cold he seemed incapable of feeling anything.\n\nHe put a contract in front of me.\n\n\"Stay with me for three years. Money won't be a problem.\"\n\nThe terms were simple: accompany him when needed, keep quiet, stay out of his private life, and above all, never fall in love with him.\n\nI accepted.\n\nLater, I understood why he had chosen me.\n\nMy eyes looked like Isabelle Marsh's, his first love.\n\nShe had spent three years abroad chasing a music career. I was only a stand-in while he waited for her to come home.\n\nAnd Isabelle finally did.\n\nThe night I discovered I was pregnant, Graham came home smelling of a perfume that wasn't mine. On his collar was a faint smear of peach-colored lipstick.\n\nIsabelle's favorite shade.\n\nThat same night, a financial news site published photographs of the two of them together at a gala.\n\nHe looked at her with the sweetness I had been waiting three years to see.\n\nSo I left.\n\nI settled in a small coastal town on Cape Ann, changed my number, and started over. I worked at a café, endured the nausea of pregnancy, and gave birth alone to a boy I named Miles.\n\nFor four years, my son was my whole life.\n\nThen, one winter, a stubborn fever turned into the worst diagnosis a mother can hear.\n\nAcute lymphoblastic leukemia.\n\nThe doctor explained that Miles needed chemotherapy, and that we had to find a compatible donor quickly for a possible bone marrow transplant.\n\nThe treatment would cost at least a hundred and twenty thousand dollars, even with the little insurance I had.\n\nI didn't have an eighth of that.\n\nAnd the best candidate might be a parent.\n\nMiles's father.\n\nGraham Sterling.\n\nI had vanished from his life five years ago without a trace. I had ignored every call he made and erased every link between us.\n\nBut now my son was lying in a hospital bed with an IV needle taped to his tiny arm.\n\n\"Mama... it hurts...\"\n\nI kissed his forehead, holding back tears.\n\n\"Hang in there, sweetheart. Mama's right here.\"\n\nI stepped into the hallway and switched on the old phone I had kept for five years.\n\nThere were dozens of missed calls.\n\nAlmost all of them from Graham.\n\nThe first messages were furious orders.\n\nThen came the questions.\n\nWhere are you?\n\nPick up the phone.\n\nAnd finally one that made me shiver, even after all this time:\n\nJoanna Hale, don't let me find you.\n\nWith trembling fingers, I dialed his number.\n\nIt rang for a long time.\n\nJust as I was about to hang up, someone answered.\n\nOn the other end, there was only silence.\n\n\"Graham... it's me. Joanna Hale.\"\n\nAfter five years, I heard his voice again.\n\nLow, cold, without a trace of emotion.\n\n\"So you finally dared to show yourself?\"\n\nI swallowed and looked through the glass of the hospital room. Little Miles slept, hooked up to an IV pole.\n\n\"Graham, I need to ask you for something.\"\n\n\"What do you want now? Money?\"\n\nI tightened my grip on the phone.\n\n\"Our son is sick.\"\n\nAbsolute silence.\n\nThen I heard his breathing change.\n\n\"What did you just say?\"\n\nMy tears fell onto the screen.\n\n\"We have a son. He's four years old and he needs a bone marrow transplant. Please... come to the hospital.\"\n\nOn the other end, Graham didn't answer right away.\n\nWhen he spoke again, his voice was so cold it made me tremble.\n\n\"Joanna, explain something to me.\"\n\nHe paused.\n\n\"Whose child is that?\"\n\nI couldn't hold back the sobs.\n\n\"He's yours.\"\n\nThen I heard a sharp thud on the other end of the line.\n\nGraham had dropped something.\n\nSeconds later, he said a sentence I never imagined I would hear from him:\n\n\"Tell me which hospital. I'm coming right now.\"\n\n(Part 2 gets even more sh0cking… Comment “FAMILY” if you want the next chapter 👇)",
+    "wp_media_id": 39848,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-0000-en.jpg"
+   },
+   "source_key": "post:61576792898556_122133968432893096",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -23232,6 +23392,14 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-05 00:00",
+   "status": "used"
+  },
+  "post:61576792898556_122133968432893096": {
+   "fingerprint": "03f1d06885dbb50a06ae",
+   "link": "https://www.facebook.com/share/1GF2MAfVkp/",
+   "origin": "manual",
+   "page_id": "61576792898556",
+   "slot": "2026-12-13 00:00",
    "status": "used"
   },
   "post:61581309613138_122154704859043653": {
