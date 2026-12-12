@@ -69,6 +69,7 @@
   "3efe5dbc5397234038d7": "2026-12-09T22:26:52+00:00",
   "3f0d5a99c887d71aa3c2": "2026-12-01T06:53:22+00:00",
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
+  "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
   "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
@@ -89,6 +90,7 @@
   "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
   "54d5423da87d3a479796": "2026-12-03T20:53:40+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
+  "56b5b24c70b7bd45894a": "2026-12-12T22:19:51+00:00",
   "5752b412e416cea9f808": "2026-12-01T07:26:40+00:00",
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
   "596834b5ecd35965bdab": "2026-12-12T11:22:03+00:00",
@@ -150,6 +152,7 @@
   "8f3450bc4cbf2af1d786": "2026-12-12T11:22:03+00:00",
   "8f9e598725c3842d51dc": "2026-12-05T13:29:19+00:00",
   "92224945258325b13dbe": "2026-12-10T22:48:58+00:00",
+  "931f663b315c4dee57a9": "2026-12-12T22:19:51+00:00",
   "943baacc1878d81c482b": "2026-12-03T20:59:01+00:00",
   "947365145b1329782f66": "2026-11-29T08:09:04+00:00",
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
@@ -158,6 +161,7 @@
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
+  "9bfd3bbb1bdbc33ec42c": "2026-12-12T22:19:51+00:00",
   "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
@@ -20916,7 +20920,90 @@
    }
   },
   "2026-12-13 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich brachte meinem Mann seine vergessenen Tabletten ins Büro, doch dort hieß es, er sei seit einer Woche beurlaubt – was ich danach entdeckte, zerstörte meine Ehe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39901,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le llevé las pastillas a mi marido a la oficina y la recepcionista me dijo que llevaba una semana de baja",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39903,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik bracht de medicijnen van mijn man naar zijn kantoor, maar de receptioniste zei dat hij al een week met verlof was",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Levei o remédio ao escritório do meu marido e a recepcionista disse que ele estava afastado havia uma semana. Quando o segui, descobri uma traição pior do que eu imaginava",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39902,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-13T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935832129_1479538757640325_3043794864156240031_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=E_KZmp72xhoQ7kNvwHAw9OG&_nc_oc=Ado_1mY1CDotvm4FIpdfXIJWx6dIJx-gM9Q_X13lML7muSCbH49RmCv3L9FqyW1KkyE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2RJYN01-oWxZCcz0xEIruA&_nc_tpa=Q5bMBQLNyBsgmoMGISxyWwWRyTUa78hJZaBuiLR249E6rg-CaRGFENd5FhwHPjwY2piCG_sO4ug5wPB-VQ&oh=00_AQWGQskF8ZYircL3lhDdjWlWenofcVHpDLlKqArW7pX_dg&oe=6B23AD4F",
