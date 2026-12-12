@@ -135,6 +135,7 @@
   "8427b6019e938de7d2ad": "2026-12-01T07:19:32+00:00",
   "8451c840f8a646f8be61": "2026-12-05T17:26:47+00:00",
   "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
+  "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
   "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
@@ -211,6 +212,7 @@
   "ca88b29e9c8d4543aa07": "2026-12-06T21:54:45+00:00",
   "cad532b5d8e79b47b760": "2026-12-10T23:05:41+00:00",
   "cb90fcc3dd6831f90fd3": "2026-12-03T11:45:37+00:00",
+  "cc4432c789795d96b6fa": "2026-12-12T11:28:06+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
   "cf3977f8c69c7c7dcc08": "2026-12-12T11:08:45+00:00",
   "cf80f73d127cbad61505": "2026-11-29T08:08:17+00:00",
@@ -235,9 +237,11 @@
   "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "ddd2bf17ac5bab572733": "2026-12-05T20:14:30+00:00",
+  "e040fdfd1505f41a86c5": "2026-12-12T11:28:06+00:00",
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e432e29acd64a7f61dc0": "2026-12-09T22:26:52+00:00",
   "e7180cd409cc2e7a6d4b": "2026-12-05T13:23:18+00:00",
+  "e735ea5e2ff4206a422d": "2026-12-12T11:28:06+00:00",
   "e81b85dc46a976681629": "2026-12-01T07:33:13+00:00",
   "e8ec643a2b61b3b074d4": "2026-12-06T21:43:12+00:00",
   "e9b12e767c6304ef7b0a": "2026-12-10T22:48:58+00:00",
@@ -21115,7 +21119,95 @@
    }
   },
   "2026-12-13 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Schwiegermutter brach mir das Bein, mein Mann sagte nur: „Vielleicht lernt sie jetzt zuzuhören“ – doch drei Tage später stand die Polizei in ihrem Haus",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39844,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra me rompió la pierna con un rodillo y mi esposo dijo: \"Quizás así aprenda a obedecer\". Lo que ninguno sabía era lo que yo estaba a punto de hacer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39846,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn schoonmoeder brak mijn been met een deegroller, mijn man zei: \"Misschien leert ze nu eindelijk luisteren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39843,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha sogra quebrou minha perna e meu marido disse: \"Talvez agora ela aprenda a ouvir\". Três dias depois, eles entraram no meu quarto de hospital e encontraram a surpresa que eu havia preparado",
+     "warnings": [
+      "длина текста FB 895 слов (исходник 1093, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39845,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/927542660_1632072782286115_3989458750464171580_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d5-sbX-nmVsQ7kNvwFQuIQs&_nc_oc=AdoNEj1MIfkXRufNM6mrIE_8sb53q6O8zgXYDkSVap6hl0hBoRL2Zp2rbqeXBYFEmlM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4aR42OVDTbxuz2qTbbJXpw&_nc_tpa=Q5bMBQJ62w-uvRm4dI0bBgU2xWAKpLk08wPz5JrrPkL4W00EWRPmZyUeWJt9G227G6nonIlUabq1pWITNA&oh=00_AQXmbFOJQJfPK8qg--R64WG6S3SyHH_oIxHNWrAgHSQV0g&oe=6B22F4A8",
@@ -21127,7 +21219,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-0000-pt.jpg"
    },
    "source_key": "post:100064502274900_1632819078878152",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21674,7 +21766,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-13 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
