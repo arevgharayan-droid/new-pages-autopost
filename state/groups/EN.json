@@ -43,6 +43,7 @@
   "708309695052bfea3773": "2026-12-07T22:44:39+00:00",
   "716ecef38bc3e0cc3b2c": "2026-12-05T13:05:38+00:00",
   "72cd87e2203d5e5be577": "2026-12-10T22:42:30+00:00",
+  "753e885c341e84e77941": "2026-12-12T22:21:12+00:00",
   "7c072dee19a92016f9d8": "2026-12-07T22:23:30+00:00",
   "803cd1165769832e2310": "2026-12-02T20:18:33+00:00",
   "8372f5431675aae8d57d": "2026-11-30T10:58:52+00:00",
@@ -21822,7 +21823,72 @@
    }
   },
   "2026-12-13 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Daughter-in-Law Told Me to Leave Before Christmas Dinner, So I Took My Ham Home With Me",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39912,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935215652_1479572984303569_9010228110554199495_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xidYYqEfq1EQ7kNvwGnYwku&_nc_oc=AdoiGDB4B8dPMm4qrfQ2AeeXmTGxz6b1oA8o6EZ3PopeTjB4PJgGexcWMIQvuzUxDeQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=36otZ7fpumSjSDgmEV557w&_nc_tpa=Q5bMBQJubk9XSAs9fnazAq9qAkJbyHv-D9oEbf8miIpVHnHiGNvGcR21Au2HTGw8TE7u-TP-KPDGEtxBVQ&oh=00_AQXxlxdHOf4bSliRDbw_Usn-8iMgK4l7Ywdziy5WANr04g&oe=6B238611",
@@ -21834,7 +21900,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1500-en.jpg"
    },
    "source_key": "post:100067526447776_1479573324303535",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22668,7 +22734,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-13 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",
