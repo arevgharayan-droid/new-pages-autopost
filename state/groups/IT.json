@@ -2496,7 +2496,7 @@
   "522563040946534_122196466208740204": "2026-12-12T01:39:28+00:00",
   "522563040946534_122196681860740204": "2026-12-12T13:12:05+00:00",
   "522563040946534_122196682778740204": "2026-12-12T12:33:41+00:00",
-  "522563040946534_122196683096740204": "2026-12-12T11:27:10+00:00",
+  "522563040946534_122196683096740204": "2026-12-12T17:13:28+00:00",
   "522563040946534_122196683822740204": "2026-12-12T14:13:50+00:00"
  },
  "slots": {
@@ -22416,21 +22416,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126809941497242_1793933241669517",
        "error": null,
        "last_attempt": "2026-12-12T15:24:40+04:00",
        "mode": "schedule",
        "photo_id": "122126809911497242",
        "post_id": "1429453570242845_122126809941497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196683096740204_2594418927718947",
        "error": null,
        "last_attempt": "2026-12-12T15:27:08+04:00",
        "mode": "schedule",
        "photo_id": "122196683066740204",
        "post_id": "522563040946534_122196683096740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mio marito ha cresciuto mio figlio con sindrome di Down per dieci anni, ma si è sempre rifiutato di adottarlo: al suo sedicesimo compleanno ho scoperto perché",
@@ -22481,7 +22485,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-2100-it.jpg"
    },
    "source_key": "post:100064230806326_1588471689970509",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
