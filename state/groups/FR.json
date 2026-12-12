@@ -22815,7 +22815,23 @@
   "2026-12-12 18:00": {
    "langs": {},
    "slot_iso": "2026-12-12T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/920787574_1588956286588716_7041677440764874336_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=emTWZ24WNWIQ7kNvwG8xNzK&_nc_oc=AdrKXJXYW_xr_BfGdAXma_kAtoWXbdZRWbWotPMMyrE--x2LFtiEv1aobWWASYsryNY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ApGedA8ai6gKvOrCMP6Pzg&_nc_tpa=Q5bMBQKWkCO4Yr2m5aB4lr7kgFXokTHwQwx_dj7MAevT9QOVT9JsMTgYCuuS71ZIP-nKoHitYoefY1NAEA&oh=00_AQXFOrqRsSXrk0pif4cZczniNrlsXDY2FmhHBeIOwZaTpw&oe=6B22EE0F",
+    "link": "https://www.facebook.com/share/1Q5uckxJAM/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "My teenage daughter begged me to secretly stay inside our house to discover what happened whenever she was alone with her stepfather. I hid in a storage closet, but what I heard that evening made my blood run cold.\n\nI'm 40 years old, and my husband, Richard, is 42. We'd been married for six months when this happened. Shortly after our wedding, he moved into the home I'd shared with my 16-year-old daughter, Emily, for years.\n\nAs a nurse at a local hospital, I frequently worked overnight shifts. Initially, I felt reassured knowing someone would be home with my daughter while I was away.\n\nHowever, Emily never appeared entirely comfortable around Richard.\n\nShe repeatedly mentioned that he behaved strangely whenever I left for work. But whenever I pressed her for details, she'd grow quiet or quickly change the subject.\n\nI assumed she was having difficulty adjusting to our new family dynamic.\n\nThen, one afternoon, Emily approached me while I was making dinner. Her expression was unusually serious.\n\n\"Mom, please put everything down and listen to me.\"\n\nI immediately stopped what I was doing.\n\n\"Something isn't right with Richard! Every time I try to explain what happens when you're working, you don't believe me. I need you to witness it yourself.\"\n\nI'd never seen my daughter so determined to make me understand something.\n\nWhen I asked what she wanted me to do, she suggested an unusual plan.\n\nShe wanted me to pretend I was leaving for my night shift, then secretly return and remain hidden inside the house.\n\nShe insisted it was the only way I'd understand her concerns.\n\nEventually, I agreed.\n\nThat Friday evening, I changed into my nursing uniform, collected my work bag, and informed Richard that I wouldn't return until morning.\n\nHe kissed me goodbye and assured me everything would be fine with Emily.\n\nI stepped outside, drove around the corner, and parked somewhere Richard wouldn't see my car.\n\nMinutes later, I quietly returned through the garage and concealed myself inside our downstairs storage closet.\n\nEmily was the only person who knew I hadn't actually left.\n\nFor nearly thirty minutes, I remained in complete darkness, carefully listening to every sound throughout the house.\n\nNothing seemed unusual.\n\nI was beginning to wonder whether we'd made a terrible mistake when my phone suddenly vibrated.\n\nA message from Emily appeared on the screen.\n\n\"Mom, come out immediately! Go straight to the bedroom!\" \n\nFull story in 1st comment 👇",
+    "wp_media_id": 39832,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1800-fr.jpg"
+   },
+   "source_key": "post:100064230806326_1588956499922028",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-12 21:00": {
    "langs": {},
@@ -23394,6 +23410,14 @@
    "page_id": "100064230806326",
    "slot": "2026-12-08 18:00",
    "status": "used"
+  },
+  "post:100064230806326_1588956499922028": {
+   "fingerprint": "5d3aa14daaba374531a6",
+   "link": "https://www.facebook.com/share/1Q5uckxJAM/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-12 18:00",
+   "status": "reserved"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
