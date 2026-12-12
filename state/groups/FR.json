@@ -26,6 +26,7 @@
   "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
   "5330566e832908287de1": "2026-12-12T11:08:41+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
+  "5ceee76ade4c06ddb6f4": "2026-12-12T22:40:00+00:00",
   "63e63042766e6ddf2fc7": "2026-12-05T13:25:25+00:00",
   "64ce63ae4105f92fbc7e": "2026-12-07T22:25:30+00:00",
   "69471054be8114c6f50f": "2026-12-09T00:18:28+00:00",
@@ -22558,7 +22559,72 @@
    }
   },
   "2026-12-13 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon ex m'a invitée à Noël pour que sa famille me plaigne, mais je suis arrivée en hélicoptère militaire avec les quatre enfants qu'il avait abandonnés",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39936,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935605818_122159454351170576_2015172195610834745_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0whV8iXJojkQ7kNvwEsFDqr&_nc_oc=AdrR1DKPg_Fs4yvtp4ZJgqFAafwpLvpONXulWT-3K0gqTdE46xrLKehMJ3ysumJwrek&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YLHAkiyRicq9Gc8_mjKZIA&_nc_tpa=Q5bMBQIUbQo59LNHVZvYdpuSNw-ar-zg19yrIk_hD492jSqYPPoOMU_vnfb-Kt_4xuL3sh9gG2sO4BPdww&oh=00_AQVi4IQs8mbdj8t0KpZ_vpprzuZ_BhY-Tr7Ve5LVOD3Lfg&oe=6B239766",
@@ -22570,7 +22636,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1200-fr.jpg"
    },
    "source_key": "post:61585117295331_122159454375170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24737,7 +24803,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-13 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
