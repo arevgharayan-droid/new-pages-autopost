@@ -68,7 +68,8 @@
   "f4d614fb0162f9dde0ff": "2026-12-07T22:49:59+00:00",
   "f77321eae7a19eb0f065": "2026-11-30T11:05:10+00:00",
   "fcd330f1e89429c7057e": "2026-12-09T22:46:08+00:00",
-  "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00"
+  "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00",
+  "fea80a269fd467eeb3ea": "2026-12-12T11:15:16+00:00"
  },
  "outputs": {
   "1005151039357476_122116943228633559": "2026-11-28T11:08:57+00:00",
@@ -22536,7 +22537,74 @@
   },
   "2026-12-12 17:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari refusait d'adopter mon fils trisomique depuis dix ans, jusqu'à ce que, le jour de ses 16 ans, j'en découvre enfin la raison déchirante",
+     "warnings": [
+      "длина статьи 1032 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 39823,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938677980_1478442477749953_7745455347889974351_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H7eYXRFdw8UQ7kNvwHK54GF&_nc_oc=AdpvNX605RYLSFfEAHbeGaONgzeXu081hrRChMgCNulzL4c8C8TKPqOahe3dNy28iR8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3YwBslI1XKpezbFyCZQ_8w&_nc_tpa=Q5bMBQJPKLodnaJf4ct-1_o2utgwPvPIThxPSsHhkBEVqBT6Gns5vQWbdtLtDqMGHql91J5AVbR9oHYONA&oh=00_AQWVQOVGmYBEw2bqOjIzf-kpnKKwyI-8H-4wXFnY9nEkeQ&oe=6B2311A0",
@@ -22548,7 +22616,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-fr.jpg"
    },
    "source_key": "post:100067526447776_1479804000947134",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23401,7 +23469,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-12 17:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
