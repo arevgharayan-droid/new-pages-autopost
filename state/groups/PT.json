@@ -21025,7 +21025,9 @@
      "pages": {},
      "title": "Ik bracht de medicijnen van mijn man naar zijn kantoor, maar de receptioniste zei dat hij al een week met verlof was",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39932,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -21059,6 +21061,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-13T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935832129_1479538757640325_3043794864156240031_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=E_KZmp72xhoQ7kNvwHAw9OG&_nc_oc=Ado_1mY1CDotvm4FIpdfXIJWx6dIJx-gM9Q_X13lML7muSCbH49RmCv3L9FqyW1KkyE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2RJYN01-oWxZCcz0xEIruA&_nc_tpa=Q5bMBQLNyBsgmoMGISxyWwWRyTUa78hJZaBuiLR249E6rg-CaRGFENd5FhwHPjwY2piCG_sO4ug5wPB-VQ&oh=00_AQWGQskF8ZYircL3lhDdjWlWenofcVHpDLlKqArW7pX_dg&oe=6B23AD4F",
@@ -21070,7 +21073,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1500-pt.jpg"
    },
    "source_key": "post:100067526447776_1481111727483028",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22294,7 +22297,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-13 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
