@@ -66,6 +66,7 @@
   "f2c1d57785d405de629b": "2026-12-01T06:52:53+00:00",
   "f6b73a9cb365e06371fc": "2026-11-30T10:58:06+00:00",
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
+  "fb057b86a07304b6277c": "2026-12-12T11:08:37+00:00",
   "fb0a7db4f79674499008": "2026-12-09T22:51:41+00:00",
   "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00",
   "ff6116e22330c7190d8c": "2026-12-06T21:53:46+00:00"
@@ -21220,7 +21221,72 @@
   },
   "2026-12-12 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "The Night Before I Was Set to Donate My Kidney to My Husband, I Heard Him Whisper Something to My Sister That Changed Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39807,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937461939_122159078907170576_2664168695890820112_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=V8SDKNR8HA4Q7kNvwE_mgXM&_nc_oc=AdpurUt2d6oEIBciBjTmx4aiEcRfrP6IkHbD6DHs8KK5ciR_7s5suYGDTkCKamTWWyI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jO85ZJQhbRjUuvLRqkH4mg&_nc_tpa=Q5bMBQIFmmGjWUKvOcY671UjmIXpxHegcujtXQBmKXNop9gvyJDdRgasREUBZTxdEBkHMrpMMrGt0gpTiQ&oh=00_AQXpX7zeL7BUecsi-TXeL0gUYvPnbeZNF0EwQrtDNF5aEA&oe=6B22F79B",
@@ -21232,7 +21298,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1600-en.jpg"
    },
    "source_key": "post:61585117295331_122159078931170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22300,7 +22366,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-12 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",

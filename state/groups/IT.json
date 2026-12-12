@@ -22033,7 +22033,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-12T15:08:37+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Partorì da sola dopo il divorzio, ma appena nacquero i suoi gemelli il medico impallidì e scoppiò in lacrime",
      "warnings": [
       "длина текста FB 514 слов (исходник 605, цель ±10%)"

@@ -8434,3 +8434,5 @@
 {"slot": "2026-12-12 16:00", "action": "wp_media", "id": 39805, "t": "2026-12-12T11:08:04+00:00", "group": "PT"}
 {"slot": "2026-12-12 16:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 514 слов (исходник 605, цель ±10%)"], "t": "2026-12-12T11:08:33+00:00", "group": "IT"}
 {"slot": "2026-12-12 16:00", "lang": "IT", "action": "wp_post", "id": 39806, "status": "future", "t": "2026-12-12T11:08:34+00:00", "group": "IT"}
+{"slot": "2026-12-12 16:00", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-12T11:08:37+00:00", "group": "EN"}
+{"slot": "2026-12-12 16:00", "lang": "EN", "action": "wp_post", "id": 39807, "status": "future", "t": "2026-12-12T11:08:38+00:00", "group": "EN"}
