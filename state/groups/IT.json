@@ -2483,7 +2483,7 @@
   "522563040946534_122196462926740204": "2026-12-11T08:14:36+00:00",
   "522563040946534_122196463430740204": "2026-12-11T11:13:32+00:00",
   "522563040946534_122196464912740204": "2026-12-11T14:13:26+00:00",
-  "522563040946534_122196465710740204": "2026-12-10T23:08:32+00:00",
+  "522563040946534_122196465710740204": "2026-12-12T01:33:23+00:00",
   "522563040946534_122196466208740204": "2026-12-10T23:13:04+00:00"
  },
  "slots": {
@@ -22090,21 +22090,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126385225497242_1802005047540869",
        "error": null,
        "last_attempt": "2026-12-11T03:05:52+04:00",
        "mode": "schedule",
        "photo_id": "122126385189497242",
        "post_id": "1429453570242845_122126385225497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196465710740204_2444143923058391",
        "error": null,
        "last_attempt": "2026-12-11T03:08:29+04:00",
        "mode": "schedule",
        "photo_id": "122196465680740204",
        "post_id": "522563040946534_122196465710740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Ogni volta che stavamo insieme, mio marito andava a dormire sul divano. Nel nostro anniversario ho scoperto il perché",
@@ -22155,7 +22159,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-it.jpg"
    },
    "source_key": "post:100067526447776_1478027877791413",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
