@@ -4,6 +4,7 @@
   "03dc83b4e918bac5a7ac": "2026-12-03T20:27:48+00:00",
   "07c3d67d3a6fd6d20efb": "2026-12-02T20:20:02+00:00",
   "0e8108f1db301884cb16": "2026-12-07T22:19:06+00:00",
+  "1143b305cc606cefa088": "2026-12-12T11:52:15+00:00",
   "137a0801b160b1f660d0": "2026-12-05T13:40:49+00:00",
   "179fa0836fb43f2d4743": "2026-12-02T12:51:04+00:00",
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
@@ -22566,7 +22567,74 @@
    }
   },
   "2026-12-12 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Enceinte, j'ai signé le divorce sans verser une larme, mais quand j'ai parlé de notre enfant, mon mari a perdu son sang-froid",
+     "warnings": [
+      "длина текста FB 905 слов (исходник 768, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39864,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-12T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/929674269_1587786646705680_1119975250344648237_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3aasfN6sjqUQ7kNvwGunvBu&_nc_oc=AdpuMb6JWveyRd3zrRUC7wljU-5q_1fwwIlZzqVuida_VuK3YnDfmPQKzKBWMo8cIjM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pnsrz9BIO6nkU0vPHQHWCg&_nc_tpa=Q5bMBQJoQ_-xcl76GOW9gqOylwIp02IFDUzoJasNIwaNhDJvzE6_hgZKuTQ2bJTSkyzT2c7w04bjDrQGnw&oh=00_AQVr03PTENIQ3_jKgN2d90vQSuqmSakGv36Nq5zCaqW5Vg&oe=6B23137B",
@@ -22578,7 +22646,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-2100-fr.jpg"
    },
    "source_key": "post:100064230806326_1587787066705638",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23412,7 +23480,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-12 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1588956499922028": {
    "fingerprint": "5d3aa14daaba374531a6",
