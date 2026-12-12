@@ -28,6 +28,7 @@
   "58a24018281ae5237113": "2026-12-09T22:32:53+00:00",
   "58ff1d59c917ad9c999b": "2026-12-05T13:31:05+00:00",
   "6402036facc10623c55b": "2026-12-01T07:25:36+00:00",
+  "644f80e4c9513556bcb5": "2026-12-12T22:13:18+00:00",
   "6bfceea20d30ab8e970a": "2026-12-03T20:48:39+00:00",
   "6f64fcde53055f61df0a": "2026-12-07T22:24:48+00:00",
   "707dc70ead23fd5dde20": "2026-12-08T21:32:28+00:00",
@@ -21987,7 +21988,72 @@
    "status": "missed"
   },
   "2026-12-13 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia suocera è arrivata a sorpresa e ha scoperto in che casa ci aveva lasciati suo figlio: davanti a una ricevuta da 20.000 dollari ha capito che avrebbe dovuto risponderne a un giudice",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39895,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935727375_122159471625170576_3049828189492852051_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sFn96NbzJ9IQ7kNvwFBqu9N&_nc_oc=AdqUbNKtFy-YT6HIWj5-tJjrgkYukCwYEnmgfYhA3SkeCZnJD04wmoMjx_uuZrjlE6Q&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=VgoZJnrq5K7EX1pjqfCFGQ&_nc_tpa=Q5bMBQIAM2fYgXq-v9OQtKf7w2dcpuOm_YRGr3hPBhL0KgJWVoOeV16IH0xNNnjCVe5fddl7aPlpD1judg&oh=00_AQVQNbCzsssE2KHu3oh_9ol5DsES2FesLU670zQg6dP1pA&oe=6B23A9D9",
@@ -21999,7 +22065,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122159471649170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23187,7 +23253,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-13 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
