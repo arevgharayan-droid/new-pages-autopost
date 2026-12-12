@@ -2394,7 +2394,7 @@
   "1332465683280302_122129429673419554": "2026-12-12T13:11:52+00:00",
   "1332465683280302_122129430453419554": "2026-12-12T12:33:22+00:00",
   "1332465683280302_122129431653419554": "2026-12-12T14:13:27+00:00",
-  "1332465683280302_122129432361419554": "2026-12-12T11:25:23+00:00",
+  "1332465683280302_122129432361419554": "2026-12-12T17:13:06+00:00",
   "1332465683280302_122129432937419554": "2026-12-12T11:29:55+00:00"
  },
  "slots": {
@@ -21670,21 +21670,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146388463384397_1586022349959186",
        "error": null,
        "last_attempt": "2026-12-12T15:28:12+04:00",
        "mode": "schedule",
        "photo_id": "122146388427384397",
        "post_id": "1305129636009664_122146388463384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129432361419554_1628949558900509",
        "error": null,
        "last_attempt": "2026-12-12T15:25:21+04:00",
        "mode": "schedule",
        "photo_id": "122129432331419554",
        "post_id": "1332465683280302_122129432361419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Came Home With Our Daughter's Ultrasound and Found My Best Friend Hiding Behind My Maternity Coats",
@@ -21747,7 +21751,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-2100-en.jpg"
    },
    "source_key": "post:100044802900629_1702164917953589",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
