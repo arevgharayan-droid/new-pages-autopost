@@ -23093,7 +23093,15 @@
   "2026-12-12 21:00": {
    "langs": {},
    "slot_iso": "2026-12-12T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/929674269_1587786646705680_1119975250344648237_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3aasfN6sjqUQ7kNvwGunvBu&_nc_oc=AdpuMb6JWveyRd3zrRUC7wljU-5q_1fwwIlZzqVuida_VuK3YnDfmPQKzKBWMo8cIjM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pnsrz9BIO6nkU0vPHQHWCg&_nc_tpa=Q5bMBQJoQ_-xcl76GOW9gqOylwIp02IFDUzoJasNIwaNhDJvzE6_hgZKuTQ2bJTSkyzT2c7w04bjDrQGnw&oh=00_AQVr03PTENIQ3_jKgN2d90vQSuqmSakGv36Nq5zCaqW5Vg&oe=6B23137B",
+    "link": "https://www.facebook.com/share/19xKgPA4J3/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "My husband asked for a divorce while I was pregnant so he could reunite with his first love. I signed the papers without shedding a single tear. But when I revealed what I was considering about our unborn child, his composure disappeared. Neither he nor his former sweetheart knew that I had uncovered a secret that could change everything.\n\nMy husband, Cole, was driving me to the hospital for a prenatal checkup when his phone automatically connected to the car’s Bluetooth.\n\nSuddenly, a woman's voice filled the vehicle.\n\n“Darling, I'm back. Would you leave your wife for me?”\n\nCole kept his eyes on the road and immediately disconnected the call.\n\nFor a moment, I naively believed his silence meant rejection.\n\nThat evening, however, his attorney arrived at our bedroom with divorce papers.\n\nI carefully reviewed the agreement, picked up a pen, and signed my name.\n\n“Would you like me to move out tonight?”\n\nCole stared at me in disbelief.\n\nPerhaps he had expected me to cry, beg, or remind him that I was carrying his child.\n\n“No. I'll transfer ownership of this house to you tomorrow.”\n\n“That's fine.”\n\nI'd learned long ago that walking away with dignity was better than fighting for someone who no longer wanted me.\n\nAs I turned to leave, he gently caught my wrist.\n\n“Hannah, aren't you even going to fight for our marriage?”\n\nI looked directly into his eyes.\n\n“Would refusing to sign change your decision?”\n\nHe slowly released my hand.\n\n“I'm sorry. I'll make sure you're financially secure.”\n\n“I trust you will.”\n\nCole remained awake throughout the night.\n\nBy morning, the divorce agreement included additional properties, company shares, investments, and a substantial financial settlement.\n\nAfter our separation became official, he suggested having lunch together.\n\n“I don't think that would be appropriate anymore, Mr. Mercer.”\n\nHe frowned.\n\n“We don't have to become strangers just because we're divorced.”\n\nThree years earlier, he had made me feel unworthy of standing beside him. Now, he was offering me friendship.\n\nEventually, I allowed him to drive me home.\n\nDuring the journey, I sensed he wanted to discuss something.\n\nI decided to speak first.\n\n“You don't need to worry about my pregnancy. I'm considering whether to continue it.”\n\nHis expression immediately hardened.\n\n“Does carrying my child really bother you that much?”\n\nI'd never seen him react with such anger.\n\n“Think about it, Cole. Once you marry Paige, what position will our child have in your new family? Will our baby always be treated as an unwanted reminder of your previous marriage?”\n\nHis face suddenly turned pale.\n\nCole understood that humiliation better than anyone.\n\nHis father had once brought another woman and their child into the family home, causing his mother years of emotional suffering before her tragic passing.\n\nCole had eventually taken control of the family business, but those painful memories had never disappeared.\n\n“Hannah, I want you to keep our baby,” he insisted.\n\nBefore I could answer, he noticed someone standing outside the house.\n\nIt was Paige, his first love.\n\nDressed elegantly in white, she wore the confident smile of someone who believed she had finally reclaimed everything she deserved.\n\nCole stepped outside, and Paige immediately embraced him.\n\nThen she approached my window.\n\n“I hope you understand, Hannah. Cole and I were always meant to be together.”\n\nI smiled politely.\n\n“Don't worry. The divorce papers have already been signed.”\n\nHer face brightened.\n\n“Then I suppose you'll be leaving this house soon?”\n\n“This property belongs to Hannah now,” Cole interrupted.\n\nPaige's smile vanished.\n\nI decided to clarify one more thing.\n\n“I also received some of his company shares. Hopefully, that won't cause any inconvenience.”\n\nPaige looked stunned, while Cole watched me silently.\n\nBefore either could respond, my phone rang.\n\nIt was the hospital.\n\n“Miss Cooper, we've reviewed your ultrasound results. There's something important regarding your pregnancy that we need to discuss.”\n\nI immediately muted the call.\n\nCole stepped closer, his expression filled with concern.\n\n“Hannah, is everything alright? Is something wrong with our baby?”\n\nI looked at the man who had willingly ended our marriage to return to another woman.\n\n“Mr. Mercer, my medical appointments are no longer your concern.”\n\nFor the first time, he seemed uncertain about the future he had chosen.\n\nPaige stood beside him, unaware that her apparent victory might not last.\n\nNeither of them knew what I had discovered earlier that morning.\n\nAnd that carefully hidden secret had the power to unravel far more than our marriage. Full story in 1st comment 👇"
+   },
+   "source_key": "post:100064230806326_1587787066705638",
+   "status": "preparing"
   },
   "2026-12-13 00:00": {
    "langs": {},
@@ -23667,6 +23675,14 @@
    "page_id": "100064230806326",
    "slot": "2026-12-08 18:00",
    "status": "used"
+  },
+  "post:100064230806326_1587787066705638": {
+   "fingerprint": "d64d5e3cd26f21158c74",
+   "link": "https://www.facebook.com/share/19xKgPA4J3/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-12 21:00",
+   "status": "reserved"
   },
   "post:100064230806326_1588956499922028": {
    "fingerprint": "5d3aa14daaba374531a6",
