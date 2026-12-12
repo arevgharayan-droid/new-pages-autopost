@@ -3,8 +3,6 @@
  "output_fps": {
   "075c2e0bbc13a748d913": "2026-12-05T13:40:36+00:00",
   "10f42f1929f64a045b46": "2026-12-10T23:09:13+00:00",
-  "11c20a8a9c2629709cfe": "2026-11-27T23:36:40+00:00",
-  "152174f2192a80b4d6ea": "2026-11-27T23:27:32+00:00",
   "1872b1e280467b735cdf": "2026-12-03T11:33:58+00:00",
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
   "20557b68dfe1715eaf2b": "2026-12-01T07:19:11+00:00",
@@ -16,7 +14,6 @@
   "382371dae30bb0d89540": "2026-12-02T12:51:01+00:00",
   "39ea55a7a0d29cd3f91c": "2026-12-03T21:02:28+00:00",
   "3aa9a3146c4a72bba15d": "2026-11-30T10:59:21+00:00",
-  "3b64dc1f6fddc16e4c32": "2026-11-27T23:41:43+00:00",
   "3f485016ab0b9db49381": "2026-12-07T22:18:24+00:00",
   "3fa8666d4f51219f2391": "2026-11-29T08:27:20+00:00",
   "438f58933e9e022d2619": "2026-12-08T21:37:23+00:00",
@@ -63,9 +60,7 @@
   "cd7ef6ff5e0148271fa0": "2026-12-09T00:08:43+00:00",
   "d159d5bdc6fbed1d99d6": "2026-11-29T08:02:09+00:00",
   "d7d159339eb17b060dbd": "2026-12-05T20:15:02+00:00",
-  "d938851e6da2679af0b6": "2026-11-27T23:16:49+00:00",
   "daec294a028ddfa8efb8": "2026-12-08T21:26:00+00:00",
-  "dd6a2e8668d59bc2c00f": "2026-11-27T23:22:04+00:00",
   "e4650c02272d8e27bb3f": "2026-12-08T21:42:27+00:00",
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
   "e94d975e1b6d4ff8445c": "2026-12-03T21:17:16+00:00",
@@ -75,9 +70,6 @@
   "fc492cca445de9207501": "2026-12-06T21:43:28+00:00"
  },
  "outputs": {
-  "1035164619687310_122141435678737943": "2026-11-27T14:09:18+00:00",
-  "1035164619687310_122141436350737943": "2026-11-27T20:08:19+00:00",
-  "1035164619687310_122141436896737943": "2026-11-27T17:08:58+00:00",
   "1035164619687310_122141584676737943": "2026-11-28T08:08:43+00:00",
   "1035164619687310_122141585408737943": "2026-11-28T11:08:57+00:00",
   "1035164619687310_122141585900737943": "2026-11-28T14:08:12+00:00",
@@ -150,9 +142,6 @@
   "1035164619687310_122143340972737943": "2026-12-11T14:07:52+00:00",
   "1035164619687310_122143341524737943": "2026-12-12T01:27:31+00:00",
   "1035164619687310_122143342088737943": "2026-12-12T01:35:24+00:00",
-  "1075563472306859_122113325024586586": "2026-11-27T14:09:28+00:00",
-  "1075563472306859_122113325348586586": "2026-11-27T20:08:34+00:00",
-  "1075563472306859_122113325600586586": "2026-11-27T17:09:19+00:00",
   "1075563472306859_122113392596586586": "2026-11-28T08:08:56+00:00",
   "1075563472306859_122113392950586586": "2026-11-28T11:09:04+00:00",
   "1075563472306859_122113393328586586": "2026-11-28T14:08:22+00:00",
@@ -226,9 +215,6 @@
   "1075563472306859_122114162240586586": "2026-12-11T14:08:03+00:00",
   "1075563472306859_122114162498586586": "2026-12-12T01:27:42+00:00",
   "1075563472306859_122114162876586586": "2026-12-12T01:35:45+00:00",
-  "1082025904991944_122119047332628580": "2026-11-27T14:09:39+00:00",
-  "1082025904991944_122119047578628580": "2026-11-27T20:08:44+00:00",
-  "1082025904991944_122119047836628580": "2026-11-27T17:09:35+00:00",
   "1082025904991944_122119109768628580": "2026-11-28T08:09:16+00:00",
   "1082025904991944_122119110164628580": "2026-11-28T11:09:23+00:00",
   "1082025904991944_122119110566628580": "2026-11-28T14:08:37+00:00",
@@ -373,9 +359,6 @@
   "1085252044675686_122128491411305013": "2026-12-11T14:08:36+00:00",
   "1085252044675686_122128491795305013": "2026-12-12T01:28:26+00:00",
   "1085252044675686_122128492479305013": "2026-12-12T01:36:28+00:00",
-  "1096862213506417_122120872196456031": "2026-11-27T14:09:51+00:00",
-  "1096862213506417_122120872526456031": "2026-11-27T20:09:02+00:00",
-  "1096862213506417_122120872742456031": "2026-11-27T17:09:51+00:00",
   "1096862213506417_122120922554456031": "2026-11-28T08:10:03+00:00",
   "1096862213506417_122120922956456031": "2026-11-28T11:10:08+00:00",
   "1096862213506417_122120923274456031": "2026-11-28T14:09:17+00:00",
@@ -583,9 +566,6 @@
   "1177245925475914_122137298895375368": "2026-12-11T14:09:43+00:00",
   "1177245925475914_122137299951375368": "2026-12-12T01:29:32+00:00",
   "1177245925475914_122137300473375368": "2026-12-12T01:37:27+00:00",
-  "1183130064891004_122127814131431627": "2026-11-27T14:10:09+00:00",
-  "1183130064891004_122127814491431627": "2026-11-27T20:09:19+00:00",
-  "1183130064891004_122127814959431627": "2026-11-27T17:10:09+00:00",
   "1183130064891004_122127973365431627": "2026-11-28T08:10:50+00:00",
   "1183130064891004_122127973839431627": "2026-11-28T11:10:56+00:00",
   "1183130064891004_122127974277431627": "2026-11-28T14:10:04+00:00",
@@ -658,9 +638,6 @@
   "1183130064891004_122129778891431627": "2026-12-11T14:10:05+00:00",
   "1183130064891004_122129779587431627": "2026-12-12T01:29:55+00:00",
   "1183130064891004_122129780031431627": "2026-12-12T01:37:45+00:00",
-  "1217618344768420_122155846779389381": "2026-11-27T14:10:27+00:00",
-  "1217618344768420_122155847169389381": "2026-11-27T20:09:36+00:00",
-  "1217618344768420_122155847793389381": "2026-11-27T17:10:26+00:00",
   "1217618344768420_122156202057389381": "2026-11-28T08:11:15+00:00",
   "1217618344768420_122156202507389381": "2026-11-28T11:11:21+00:00",
   "1217618344768420_122156203101389381": "2026-11-28T14:10:27+00:00",
@@ -733,11 +710,6 @@
   "1217618344768420_122160745629389381": "2026-12-11T14:10:29+00:00",
   "1217618344768420_122160746649389381": "2026-12-12T01:30:17+00:00",
   "1217618344768420_122160747945389381": "2026-12-12T01:37:57+00:00",
-  "122113392560586586": "2026-11-27T23:18:12+00:00",
-  "122113392914586586": "2026-11-27T23:23:24+00:00",
-  "122113393292586586": "2026-11-27T23:28:27+00:00",
-  "122113393718586586": "2026-11-27T23:37:32+00:00",
-  "122113393982586586": "2026-11-27T23:42:04+00:00",
   "122113475426586586": "2026-11-29T08:03:03+00:00",
   "122113477910586586": "2026-11-29T08:19:15+00:00",
   "122113478528586586": "2026-11-29T08:22:00+00:00",
@@ -806,11 +778,6 @@
   "122114162210586586": "2026-12-10T22:57:53+00:00",
   "122114162468586586": "2026-12-10T23:04:22+00:00",
   "122114162846586586": "2026-12-10T23:10:43+00:00",
-  "122119109738628580": "2026-11-27T23:19:01+00:00",
-  "122119110128628580": "2026-11-27T23:24:10+00:00",
-  "122119110536628580": "2026-11-27T23:29:01+00:00",
-  "122119111124628580": "2026-11-27T23:38:07+00:00",
-  "122119111574628580": "2026-11-27T23:42:17+00:00",
   "122119191062628580": "2026-11-29T08:03:39+00:00",
   "122119191926628580": "2026-11-29T08:19:38+00:00",
   "122119192346628580": "2026-11-29T08:22:20+00:00",
@@ -878,21 +845,11 @@
   "122119979738628580": "2026-12-10T22:58:41+00:00",
   "122119980038628580": "2026-12-10T23:05:01+00:00",
   "122119980620628580": "2026-12-10T23:11:05+00:00",
-  "122120510283509673": "2026-11-27T23:19:46+00:00",
-  "122120511219509673": "2026-11-27T23:24:44+00:00",
-  "122120512011509673": "2026-11-27T23:29:41+00:00",
-  "122120513067509673": "2026-11-27T23:38:44+00:00",
-  "122120513613509673": "2026-11-27T23:42:28+00:00",
   "122120857197509673": "2026-11-29T08:04:15+00:00",
   "122120859555509673": "2026-11-29T08:20:02+00:00",
   "122120860017509673": "2026-11-29T08:22:44+00:00",
   "122120860479509673": "2026-11-29T08:25:14+00:00",
   "122120861169509673": "2026-11-29T08:28:50+00:00",
-  "122120922524456031": "2026-11-27T23:17:29+00:00",
-  "122120922926456031": "2026-11-27T23:22:39+00:00",
-  "122120923244456031": "2026-11-27T23:28:06+00:00",
-  "122120923658456031": "2026-11-27T23:36:57+00:00",
-  "122120923892456031": "2026-11-27T23:41:54+00:00",
   "122120983736456031": "2026-11-29T08:02:27+00:00",
   "122120984276456031": "2026-11-29T08:18:51+00:00",
   "122120984486456031": "2026-11-29T08:21:37+00:00",
@@ -1000,11 +957,6 @@
   "122122859001509673": "2026-12-06T21:59:59+00:00",
   "122122866171509673": "2026-12-06T23:18:26+00:00",
   "122122866753509673": "2026-12-06T23:21:33+00:00",
-  "122123101701497242": "2026-11-27T23:20:31+00:00",
-  "122123102715497242": "2026-11-27T23:25:17+00:00",
-  "122123103513497242": "2026-11-27T23:30:22+00:00",
-  "122123104695497242": "2026-11-27T23:39:19+00:00",
-  "122123105793497242": "2026-11-27T23:42:41+00:00",
   "122123106135509673": "2026-12-07T22:08:10+00:00",
   "122123106951509673": "2026-12-07T22:14:56+00:00",
   "122123108013509673": "2026-12-07T22:21:11+00:00",
@@ -1067,16 +1019,6 @@
   "122124927783497242": "2026-12-05T16:29:11+00:00",
   "122124936759497242": "2026-12-05T17:16:16+00:00",
   "122124973809497242": "2026-12-05T20:17:55+00:00",
-  "122124998079502871": "2026-11-27T23:20:08+00:00",
-  "122124999279502871": "2026-11-27T23:25:00+00:00",
-  "122125000947502871": "2026-11-27T23:30:00+00:00",
-  "122125002957502871": "2026-11-27T23:39:02+00:00",
-  "122125003737502871": "2026-11-27T23:42:34+00:00",
-  "122125227723490936": "2026-11-27T23:17:07+00:00",
-  "122125228443490936": "2026-11-27T23:22:22+00:00",
-  "122125229145490936": "2026-11-27T23:27:54+00:00",
-  "122125229997490936": "2026-11-27T23:36:45+00:00",
-  "122125230651490936": "2026-11-27T23:41:48+00:00",
   "122125278165497242": "2026-12-06T21:47:14+00:00",
   "122125279407497242": "2026-12-06T21:54:14+00:00",
   "122125280583497242": "2026-12-06T22:00:34+00:00",
@@ -1147,14 +1089,9 @@
   "122126445849502871": "2026-12-02T20:38:19+00:00",
   "122126454555490936": "2026-12-03T18:35:12+00:00",
   "122126469723490936": "2026-12-03T20:28:26+00:00",
-  "122126470839500430": "2026-11-27T23:21:29+00:00",
-  "122126471739500430": "2026-11-27T23:26:46+00:00",
-  "122126472405500430": "2026-11-27T23:31:53+00:00",
   "122126472801490936": "2026-12-03T20:42:10+00:00",
   "122126473629490936": "2026-12-03T20:49:03+00:00",
-  "122126474535500430": "2026-11-27T23:40:22+00:00",
   "122126474631490936": "2026-12-03T20:55:30+00:00",
-  "122126475111500430": "2026-11-27T23:43:04+00:00",
   "122126475879490936": "2026-12-03T21:02:51+00:00",
   "122126478555490936": "2026-12-03T21:17:25+00:00",
   "122126490873490936": "2026-12-03T23:11:12+00:00",
@@ -1201,11 +1138,6 @@
   "122127209823502871": "2026-12-05T16:20:18+00:00",
   "122127210897502871": "2026-12-05T16:25:11+00:00",
   "122127212409502871": "2026-12-05T16:29:00+00:00",
-  "122127218649305013": "2026-11-27T23:20:48+00:00",
-  "122127219057305013": "2026-11-27T23:25:35+00:00",
-  "122127219711305013": "2026-11-27T23:30:44+00:00",
-  "122127220461305013": "2026-11-27T23:39:36+00:00",
-  "122127220707305013": "2026-11-27T23:42:47+00:00",
   "122127221133502871": "2026-12-05T17:16:05+00:00",
   "122127246717490936": "2026-12-07T22:05:51+00:00",
   "122127247587490936": "2026-12-07T22:12:22+00:00",
@@ -1291,11 +1223,6 @@
   "122127948321305013": "2026-12-05T17:16:27+00:00",
   "122127958029305013": "2026-12-05T20:18:06+00:00",
   "122127969993500430": "2026-12-02T20:23:09+00:00",
-  "122127973335431627": "2026-11-27T23:17:51+00:00",
-  "122127973803431627": "2026-11-27T23:23:02+00:00",
-  "122127974247431627": "2026-11-27T23:28:17+00:00",
-  "122127974955431627": "2026-11-27T23:37:16+00:00",
-  "122127975507431627": "2026-11-27T23:42:00+00:00",
   "122127976659500430": "2026-12-02T20:38:47+00:00",
   "122127997179502871": "2026-12-08T21:29:09+00:00",
   "122127997641502871": "2026-12-08T21:35:05+00:00",
@@ -1390,11 +1317,6 @@
   "122128840923431627": "2026-12-03T21:18:00+00:00",
   "122128851219431627": "2026-12-03T23:11:36+00:00",
   "122128867101500430": "2026-12-05T20:18:39+00:00",
-  "122129016981485578": "2026-11-27T23:21:12+00:00",
-  "122129018481485578": "2026-11-27T23:26:23+00:00",
-  "122129019309485578": "2026-11-27T23:31:31+00:00",
-  "122129020425485578": "2026-11-27T23:40:12+00:00",
-  "122129020977485578": "2026-11-27T23:42:57+00:00",
   "122129066727431627": "2026-12-05T13:06:55+00:00",
   "122129068497431627": "2026-12-05T13:19:37+00:00",
   "122129069205431627": "2026-12-05T13:26:01+00:00",
@@ -1589,11 +1511,6 @@
   "122131963503485578": "2026-12-10T23:00:46+00:00",
   "122131964277485578": "2026-12-10T23:07:04+00:00",
   "122131964775485578": "2026-12-10T23:12:24+00:00",
-  "122135257359375368": "2026-11-27T23:21:01+00:00",
-  "122135257989375368": "2026-11-27T23:25:59+00:00",
-  "122135258583375368": "2026-11-27T23:31:08+00:00",
-  "122135259093375368": "2026-11-27T23:39:53+00:00",
-  "122135259357375368": "2026-11-27T23:42:53+00:00",
   "122135479077375368": "2026-11-29T08:05:25+00:00",
   "122135481069375368": "2026-11-29T08:20:37+00:00",
   "122135481549375368": "2026-11-29T08:23:29+00:00",
@@ -1661,11 +1578,6 @@
   "122137298865375368": "2026-12-10T23:00:25+00:00",
   "122137299921375368": "2026-12-10T23:06:40+00:00",
   "122137300449375368": "2026-12-10T23:12:14+00:00",
-  "122141584646737943": "2026-11-27T23:18:36+00:00",
-  "122141585378737943": "2026-11-27T23:23:46+00:00",
-  "122141585870737943": "2026-11-27T23:28:39+00:00",
-  "122141586548737943": "2026-11-27T23:37:49+00:00",
-  "122141586992737943": "2026-11-27T23:42:11+00:00",
   "122141760920737943": "2026-11-29T08:03:19+00:00",
   "122141762534737943": "2026-11-29T08:19:27+00:00",
   "122141763074737943": "2026-11-29T08:22:10+00:00",
@@ -1796,11 +1708,6 @@
   "122153007789389043": "2026-12-10T23:01:56+00:00",
   "122153008773389043": "2026-12-10T23:08:14+00:00",
   "122153009637389043": "2026-12-10T23:12:57+00:00",
-  "122156202021389381": "2026-11-27T23:19:24+00:00",
-  "122156202477389381": "2026-11-27T23:24:27+00:00",
-  "122156203071389381": "2026-11-27T23:29:23+00:00",
-  "122156204157389381": "2026-11-27T23:38:25+00:00",
-  "122156204553389381": "2026-11-27T23:42:22+00:00",
   "122156666511389381": "2026-11-29T08:03:56+00:00",
   "122156668269389381": "2026-11-29T08:19:51+00:00",
   "122156668545389381": "2026-11-29T08:22:32+00:00",
@@ -1989,9 +1896,6 @@
   "1257144714139972_122153007819389043": "2026-12-11T14:10:51+00:00",
   "1257144714139972_122153008809389043": "2026-12-12T01:30:41+00:00",
   "1257144714139972_122153009667389043": "2026-12-12T01:38:07+00:00",
-  "1278654352005636_122124981099490936": "2026-11-27T14:10:44+00:00",
-  "1278654352005636_122124981657490936": "2026-11-27T20:09:54+00:00",
-  "1278654352005636_122124982065490936": "2026-11-27T17:10:43+00:00",
   "1278654352005636_122125227759490936": "2026-11-28T08:11:36+00:00",
   "1278654352005636_122125228473490936": "2026-11-28T11:11:43+00:00",
   "1278654352005636_122125229175490936": "2026-11-28T14:10:50+00:00",
@@ -2136,9 +2040,6 @@
   "1296226203580428_122131963533485578": "2026-12-11T14:11:38+00:00",
   "1296226203580428_122131964307485578": "2026-12-12T01:31:25+00:00",
   "1296226203580428_122131964811485578": "2026-12-12T01:38:31+00:00",
-  "1325095617363023_122120210931509673": "2026-11-27T14:11:01+00:00",
-  "1325095617363023_122120211651509673": "2026-11-27T20:10:11+00:00",
-  "1325095617363023_122120212413509673": "2026-11-27T17:11:01+00:00",
   "1325095617363023_122120510313509673": "2026-11-28T08:12:16+00:00",
   "1325095617363023_122120511249509673": "2026-11-28T11:12:30+00:00",
   "1325095617363023_122120512041509673": "2026-11-28T14:11:37+00:00",
@@ -2487,358 +2388,6 @@
   "522563040946534_122196466208740204": "2026-12-12T01:39:28+00:00"
  },
  "slots": {
-  "2026-11-27 21:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141436896737943_1181047291160681",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122141436860737943",
-       "post_id": "1035164619687310_122141436896737943",
-       "status": "done"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113325600586586_1170194025588648",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122113325570586586",
-       "post_id": "1075563472306859_122113325600586586",
-       "status": "done"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119047836628580_1924855868944745",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122119047806628580",
-       "post_id": "1082025904991944_122119047836628580",
-       "status": "done"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120872742456031_2223457284922916",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122120872712456031",
-       "post_id": "1096862213506417_122120872742456031",
-       "status": "done"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127814959431627_1692985079121974",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122127814929431627",
-       "post_id": "1183130064891004_122127814959431627",
-       "status": "done"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155847793389381_1823722862197669",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122155847763389381",
-       "post_id": "1217618344768420_122155847793389381",
-       "status": "done"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124982065490936_1976847426975088",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122124982035490936",
-       "post_id": "1278654352005636_122124982065490936",
-       "status": "done"
-      },
-      "1325095617363023": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120212413509673_1952608369046801",
-       "error": null,
-       "last_attempt": "2026-11-27T01:46:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122120212383509673",
-       "post_id": "1325095617363023_122120212413509673",
-       "status": "done"
-      }
-     },
-     "title": "Per 34 mattine ho dato arachidi a un corvo: quando mia figlia è scomparsa, lui mi ha lasciato ai piedi la sua molletta rosa",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38607,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-27T21:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/915717867_122217347846841094_8410776482717044158_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=78Lr-FL58ZAQ7kNvwEfLb34&_nc_oc=AdpaxX0fuyjwEbMPfaiEGRTj2xuAkTMiLHL_3qAqWfQF7CvqnYyupEjwWsOe1ZavC_A&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=AKgPJ38grJ3fHOX2211yhA&_nc_tpa=Q5bMBQJoItzWUFc_dz3CHg749S--zLp-hAc2_5Hy-HwNg1Sx8YOa5PydTWnPn6rBoMy2sb0W4Y8p85mpdw&oh=00_AQUIrjESmpDFffoTIA0MabyfLPgHlrQq4xN7O9GdgTKGsw&oe=6B0E7949",
-    "link": "https://www.facebook.com/share/1CP8U2Rj66/",
-    "origin": "manual",
-    "page_id": "61575232821594",
-    "text": "For 34 mornings, I fed peanuts to a crow on my back porch. It began leaving me gifts. A bottle cap. A button. An earring. My HOA president fined me $500 for \"feeding vermin.\" On the afternoon my 6-year-old disappeared, the crow landed on my porch rail and dropped something at my feet. My daughter's pink hair clip.\n\nMy name is Fiona Becker. I'm 36. I'm a graphic designer. I work from home in Bend, Oregon.\n\nMy daughter, Birdie, is six. Yes, her name is Birdie. She's obsessed with every animal she's ever seen.\n\nIn September, a crow began showing up on our back porch railing every morning. Big. Glossy black feathers. One white feather on his left wing.\n\nBirdie named him Edgar.\n\nI started leaving a handful of unsalted peanuts on the railing. He would wait until I went inside, then grab them and fly away.\n\nAround the second week, he began leaving things behind.\n\nA shiny blue bottle cap. A brass button. A tiny silver earring. A piece of green sea glass.\n\nI looked it up. Crows do this. They recognize faces. They remember kindness. Some of them leave gifts for people who feed them.\n\nBirdie kept every gift in a jar on her windowsill.\n\nOur HOA president, Mr. Dennison, didn't find it charming.\n\nHe lives three houses down. He measures people's grass.\n\n\"Crows are vermin,\" he told me over the fence. \"They carry disease. They make noise. Stop feeding it, or I'll fine you.\"\n\nHe fined me. Five hundred dollars. A letter on official HOA paper.\n\nThen he stopped me at the mailbox.\n\n\"If that bird keeps coming around,\" he said, \"I've got a pellet gun in my garage. Problem solved.\"\n\nI didn't stop feeding Edgar. I just started doing it earlier.\n\nOn a Saturday afternoon in November, Birdie was playing in our backyard. The yard backs up to a wide green space with walking trails and an irrigation canal, fenced off from the houses.\n\nI went inside to answer a work call. Six minutes.\n\nWhen I came back outside, Birdie was gone.\n\nThe back gate was open.\n\nI screamed her name.\n\nWithin an hour, half the neighborhood was outside searching. Then sheriff's deputies. Then a search-and-rescue team with dogs. Then a helicopter.\n\nStorm clouds were moving in over the mountains. It started raining.\n\nMr. Dennison stood in the street with his arms crossed, watching the searchers walk across his lawn.\n\n\"Kids wander,\" he said loudly to a deputy. \"Maybe if she spent less time feeding birds and more time watching her daughter.\"\n\nI didn't yell back at him.\n\nI didn't have room inside me for anything except Birdie.\n\nAt 6:40 p.m., it was almost dark. The rain was getting heavier. A deputy had just told me they would have to pause the ground search until morning if the storm became worse.\n\nI went back to my porch to get a dry coat.\n\nThat's when I heard wings.\n\nEdgar landed on the porch railing three feet away from me. He was soaking wet. He looked at me with one shiny black eye.\n\nHe dropped something onto the wood at my feet.\n\nA small pink plastic hair clip. Shaped like a butterfly.\n\nBirdie's.\n\nShe had been wearing it that afternoon.\n\nEdgar cawed. Loud. Once. Twice.\n\nThen he flew off the railing, over the back fence, toward the green space. He landed on a fence post about fifty yards away.\n\nHe looked back at me.\n\nAnd he cawed again.\n\nI grabbed the deputy's arm.\n\n\"He knows where she is,\" I said.\n\nThe deputy looked at me like I was losing my mind.\n\nEdgar flew to the next post. Toward the irrigation canal.\n\nWaiting.\n\n(I know you’re curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. Please leave a ‘YES’ comment below and give us a “Like” to get the full story.) 👇",
-    "wp_media_id": 38595,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261127-2100-it.jpg"
-   },
-   "source_key": "post:61575232821594_122217347906841094",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-11-28 00:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141436350737943_1825510875399251",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122141436320737943",
-       "post_id": "1035164619687310_122141436350737943",
-       "status": "done"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122113325348586586_1853955609279897",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122113325318586586",
-       "post_id": "1075563472306859_122113325348586586",
-       "status": "done"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119047578628580_1126400916853264",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122119047548628580",
-       "post_id": "1082025904991944_122119047578628580",
-       "status": "done"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120872526456031_1787703845865558",
-       "error": null,
-       "last_attempt": "2026-11-27T01:41:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122120872496456031",
-       "post_id": "1096862213506417_122120872526456031",
-       "status": "done"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127814491431627_1826874348569419",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122127814461431627",
-       "post_id": "1183130064891004_122127814491431627",
-       "status": "done"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155847169389381_897462310124435",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122155847139389381",
-       "post_id": "1217618344768420_122155847169389381",
-       "status": "done"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124981657490936_2292399417993511",
-       "error": null,
-       "last_attempt": "2026-11-27T01:41:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122124981627490936",
-       "post_id": "1278654352005636_122124981657490936",
-       "status": "done"
-      },
-      "1325095617363023": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120211651509673_1133085062848068",
-       "error": null,
-       "last_attempt": "2026-11-27T01:43:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122120211621509673",
-       "post_id": "1325095617363023_122120211651509673",
-       "status": "done"
-      }
-     },
-     "title": "Giocavo all'aeroplano con mia figlia quando ha urlato e ha indicato la cima dell'armadio: quello che ho trovato lassù mi ha gelato il sangue",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38599,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-28T00:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/924153682_122217332966841094_3218192420084512729_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cYiJ_1YY3MIQ7kNvwG3niTx&_nc_oc=AdpPh0XpAiDoQBOCIpeQTE25LlbS30pEit5ZBBqK6EVkfJ8f-O_v1PpRupG5b6kUORQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=TSn-UzLcKD2C63Lj9A4EEQ&_nc_tpa=Q5bMBQJSP5OImLMi3wgPFBaOiR3opVLnLe8tIhQcp13uWr-w9K0HL9Ym8v4R4tDSjTr7WAsfiDm8-kvh2g&oh=00_AQUV6mC6RxbC85aBk5jpjpzW_BlNHsj5UGH-5MW22Dhpgw&oe=6B0E6CB8",
-    "link": "https://www.facebook.com/share/1MdRuaEHH4/",
-    "origin": "manual",
-    "page_id": "61575232821594",
-    "text": "I Was Playing Airplane With My Daughter When She Suddenly Screamed and Pointed at the Top of Our Closet — What I Found Up There Made My Blood Run Cold\nEllie, my three-year-old daughter, has a game she cherishes above the rest.\nAirplane.\nNight after night, I lift her up above my head before bed, racing around her room as she holds out her arms pretending to fly.\nShe’s crazy about it.\nMy wife always warns me about hurting my back, but honestly, that doesn’t stop me.\nEllie is growing up fast. Soon, holding her like that will no longer be possible.\nEach of these moments is special.\nOn Tuesday, Ellie was even more exuberant than usual.\nWe typically play airplane only in her room, but on this night, she wanted to soar through every room.\n\"Please, Daddy! One more flight!\"\nMy wife’s shift ran late, so it was just us.\nI lifted her as high as I could, marching through the hallway with loud airplane sounds.\nShe nearly stopped breathing from all the giggles.\nPast the bathroom, around the kitchen, into the living room we went.\nI asked her about our destination.\n\"To the moon!\" she yelled.\nBoth of us were laughing.\nNear the tall storage cabinet, Ellie suddenly quieted.\n\"Daddy! Down!\"\nI thought she was just being silly.\n\"Turbulence, Captain?\"\n\"No! Daddy, down!\"\nThat frightened tone made me set her down right away.\nShe clung to my leg, hiding her face in my jeans.\nI was at a loss.\nEllie had never shown fear before during airplane.\n\"Sweetheart, why are you scared? Did the ceiling fan scare you?\"\nShe shook her head.\n\"No, Daddy. I’m scared of what’s on top of that closet.\"\nLooking up, I didn’t notice anything different.\nThe cabinet, which my wife brought from her mom’s house, holds blankets, games, and decorations.\nIt dominates the room, almost as tall as the ceiling.\nGiven my height, I’ve never checked on top of it.\nWhen I asked Ellie what she saw, she simply pointed.\nI asked her to stay near the couch and went for a chair in the kitchen.\nI set up the chair, climbed up, and what I witnessed on top nearly caused me to fall off......(I KNOW YOU’RE CURIOUS ABOUT THE NEXT PART, SO PLEASE BE PATIENT AND KEEP READING IN THE COMMENTS BELOW. THANK YOU FOR YOUR UNDERSTANDING OF THE INCONVENIENCE. PLEASE LEAVE A “YES” COMMENT BELOW AND PRESS “LIKE” TO GET THE FULL STORY.)👇",
-    "wp_media_id": 38597,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261128-0000-it.jpg"
-   },
-   "source_key": "post:61575232821594_122217333050841094",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-28 12:00": {
    "langs": {
     "AR": {

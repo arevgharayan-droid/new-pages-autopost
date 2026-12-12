@@ -22731,12 +22731,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122136544905478092_1517645830259082",
        "error": null,
        "last_attempt": "2026-12-11T03:10:06+04:00",
        "mode": "schedule",
        "photo_id": "122136544869478092",
        "post_id": "1359229170603183_122136544905478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il m'a abandonnée enceinte de sept mois, en plein cancer. Des mois plus tard, il m'a dit : « Demande à ta mère",
@@ -22791,7 +22793,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-0000-fr.jpg"
    },
    "source_key": "post:100067526447776_1476462824614585",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
