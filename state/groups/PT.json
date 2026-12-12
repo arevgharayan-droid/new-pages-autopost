@@ -20006,7 +20006,7 @@
     "wp_auth": "make_connector"
    }
   },
-  "2026-12-12 17:00": {
+  "2026-12-12 16:20": {
    "adhoc": true,
    "langs": {
     "AR": {
@@ -20224,8 +20224,9 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "moved_from": "2026-12-12 17:00",
    "prepared": true,
-   "slot_iso": "2026-12-12T17:00:00+04:00",
+   "slot_iso": "2026-12-12T16:20:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937038650_1477332427860958_213022823505695603_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ulwTDpWLUH8Q7kNvwG5ib7X&_nc_oc=AdomFwLBbKnIzCAuruGkDUCk5W1u9aP1TamHvOzni2Eob3xGVFZtMXGqVxycZh8wyhY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Wt6sd67vlWokSjc3cRKtcw&_nc_tpa=Q5bMBQI4rOwuWFGpRvy7-o_bmLsJ9S6sIsUM7zwj8xLypwDB800ON_562wu354RENzGVo-CJJUXdPp0jOw&oh=00_AQUNeTYDocL4dkJOuXLkh-RoW0SY1vn0IC5Vug_9UpX0Zw&oe=6B22EC05",
     "link": "https://www.facebook.com/share/19bpeRC6Bf/",
@@ -20236,7 +20237,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-pt.jpg"
    },
    "source_key": "post:100067526447776_1478666447727556",
-   "status": "in_progress",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

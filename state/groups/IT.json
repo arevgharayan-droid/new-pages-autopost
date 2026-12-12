@@ -21629,7 +21629,249 @@
    "slot_iso": "2026-12-12T15:00:00+04:00",
    "status": "cancelled"
   },
-  "2026-12-12 16:00": {
+  "2026-12-12 16:20": {
+   "adhoc": true,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1035164619687310": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:16:17+04:00",
+       "mode": "schedule",
+       "photo_id": "122143548470737943",
+       "post_id": "1035164619687310_122143548524737943",
+       "status": "scheduled"
+      },
+      "1075563472306859": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:15:56+04:00",
+       "mode": "schedule",
+       "photo_id": "122114249744586586",
+       "post_id": "1075563472306859_122114249798586586",
+       "status": "scheduled"
+      },
+      "1082025904991944": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:16:41+04:00",
+       "mode": "schedule",
+       "photo_id": "122120094644628580",
+       "post_id": "1082025904991944_122120094698628580",
+       "status": "scheduled"
+      },
+      "1085252044675686": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:18:38+04:00",
+       "mode": "schedule",
+       "photo_id": "122128640289305013",
+       "post_id": "1085252044675686_122128640343305013",
+       "status": "scheduled"
+      },
+      "1096862213506417": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:15:20+04:00",
+       "mode": "schedule",
+       "photo_id": "122121654848456031",
+       "post_id": "1096862213506417_122121654902456031",
+       "status": "scheduled"
+      },
+      "1116669934861292": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:20:04+04:00",
+       "mode": "schedule",
+       "photo_id": "122131703079310300",
+       "post_id": "1116669934861292_122131703133310300",
+       "status": "scheduled"
+      },
+      "1177245925475914": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:19:00+04:00",
+       "mode": "schedule",
+       "photo_id": "122137518243375368",
+       "post_id": "1177245925475914_122137518297375368",
+       "status": "scheduled"
+      },
+      "1183130064891004": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:15:39+04:00",
+       "mode": "schedule",
+       "photo_id": "122129952969431627",
+       "post_id": "1183130064891004_122129953029431627",
+       "status": "scheduled"
+      },
+      "1217618344768420": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:17:03+04:00",
+       "mode": "schedule",
+       "photo_id": "122161487493389381",
+       "post_id": "1217618344768420_122161487553389381",
+       "status": "scheduled"
+      },
+      "1257144714139972": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:20:27+04:00",
+       "mode": "schedule",
+       "photo_id": "122153376327389043",
+       "post_id": "1257144714139972_122153376381389043",
+       "status": "scheduled"
+      },
+      "1278654352005636": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:15:10+04:00",
+       "mode": "schedule",
+       "photo_id": "122128108923490936",
+       "post_id": "1278654352005636_122128108983490936",
+       "status": "scheduled"
+      },
+      "1296226203580428": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:19:23+04:00",
+       "mode": "schedule",
+       "photo_id": "122132314545485578",
+       "post_id": "1296226203580428_122132314611485578",
+       "status": "scheduled"
+      },
+      "1325095617363023": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:17:26+04:00",
+       "mode": "schedule",
+       "photo_id": "122124139341509673",
+       "post_id": "1325095617363023_122124139401509673",
+       "status": "scheduled"
+      },
+      "1361001437097700": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:17:49+04:00",
+       "mode": "schedule",
+       "photo_id": "122128835103502871",
+       "post_id": "1361001437097700_122128835157502871",
+       "status": "scheduled"
+      },
+      "1414792101710154": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:19:46+04:00",
+       "mode": "schedule",
+       "photo_id": "122130852687500430",
+       "post_id": "1414792101710154_122130852753500430",
+       "status": "scheduled"
+      },
+      "1429453570242845": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:18:14+04:00",
+       "mode": "schedule",
+       "photo_id": "122126808861497242",
+       "post_id": "1429453570242845_122126808915497242",
+       "status": "scheduled"
+      },
+      "522563040946534": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:20:49+04:00",
+       "mode": "schedule",
+       "photo_id": "122196682724740204",
+       "post_id": "522563040946534_122196682778740204",
+       "status": "scheduled"
+      }
+     },
+     "title": "Mia zia voleva adottare la mia sorellina orfana solo per i soldi, ma il giorno dell'udienza ho giocato la mia ultima carta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39822,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "moved_from": "2026-12-12 17:00",
+   "prepared": true,
+   "slot_iso": "2026-12-12T16:20:00+04:00",
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934825789_122159151213170576_8169052883645246473_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WynY3AdeiRQQ7kNvwESr4iH&_nc_oc=Adrx0GagmLldU3RGvMnXO48pjlgfS2nUDIOrExDygH74HEp725YCqcTkveDzushZmRM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mAyJgk-AStHER-pKJLVvgQ&_nc_tpa=Q5bMBQI7v3aue3sMTdeagpW0zo6MvFyhh6ZDzbU1DTRphvOS1lh6jJiG1zsC7Q8Ag32p-OLO98slWelFRQ&oh=00_AQXs2H0bYRC_-EO0-QFS8nRIBdWCNN319DMgdvpM5T9yYA&oe=6B22E60E",
+    "link": "https://www.facebook.com/share/1H4UTUqjhz/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "My aunt wanted to adopt my little sister after our parents died just to get her hands on the money — she had no idea I had one more card to play.\nI'm Michael, 19. Three months ago, my parents died in a massive house fire. My 7-year-old sister, Vicky, survived only because I rescued her myself. Since that night, I've been her sole guardian.\nI left my dream college and took two jobs. Life wasn't easy, but I did everything I could to make sure Vicky had everything she needed.\nThen Aunt Denise and her husband, Howard, showed up.\nThey hadn't visited in years. But now they wanted to become Vicky's guardians.\n\"You're nineteen,\" Denise cooed. \"Go enjoy your life. Let the grown-ups raise her.\"\nWhen I refused, child services began receiving complaints. Denise claimed I left Vicky alone, barely fed her, and frightened her with my temper.\nEvery lie brought another inspection.\nAnd every time Denise and Howard took Vicky for the weekend, she came home in tears.\nOne evening, she whispered, \"They get mad because I won't call them Mommy and Daddy.\"\nI was furious, but there was nothing I could do. Child services refused to listen, dismissing me as a young, unreliable kid.\nThen one afternoon, I arrived early to pick Vicky up. My bike tire had gone flat, so I crouched beneath Denise and Howard's open window to patch it before taking my sister home.\nThat was when I heard something that made my blood run cold.\n\"The sooner we get guardianship and ship that girl off to boarding school, the better,\" Denise snapped. \"I can't stand having her here. All she does is cry for my sister. I'm sick of it.\"\n\"Just hold on a little longer, dear,\" Howard replied. \"Think about all the money we'll get. Once it's ours, we'll never have to work another day.\"\nMy hands were trembling.\nI waited a few minutes, then knocked on the door as if I hadn't heard a word.\nThe next day was the final hearing, where a judge would decide who Vicky would live with.\nDenise arrived dressed to the nines, smiling as though she had already won.\n\"Let's settle this quickly,\" she said. \"My daughter, Vicky, and I have a very busy day planned.\"\nBut there was one thing Denise didn't know. - Please leave a \"YES\" comment below and give us a \"Like\" to get the full story. Full story below",
+    "wp_media_id": 39818,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-it.jpg"
+   },
+   "source_key": "post:61585117295331_122159151237170576",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
+  },
+  "2026-12-12 17:00": {
    "adhoc": true,
    "langs": {
     "AR": {
@@ -21852,8 +22094,9 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "moved_from": "2026-12-12 16:00",
    "prepared": true,
-   "slot_iso": "2026-12-12T16:00:00+04:00",
+   "slot_iso": "2026-12-12T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935727379_122159210721170576_417710584400875443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6o6ydGOhZokQ7kNvwHSwVNu&_nc_oc=Adq77qXEbu_vmNe-H2m5ZtkPXFsEgGy5s2GCx3hhLQPrmrcFlhSgRMVEByCj0ApSZ14&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6XQvi6qVZ9pCTF_LkZPShg&_nc_tpa=Q5bMBQLiethsjC5O8_Tp-vIO4Wz7X9P-4f61Q7nMAqn55KGvjlSPrKN1L6mxtZHZhUTUahOr0nQX7lN-nA&oh=00_AQW8mpLZ2yX6WIU6cSQBfqjTTg0XUgN6qtrVBcErXMmA2A&oe=6B22E4BD",
     "link": "https://www.facebook.com/share/1MJ2gcq2gT/",
@@ -21864,248 +22107,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1600-it.jpg"
    },
    "source_key": "post:61585117295331_122159210745170576",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-12-12 17:00": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:16:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122143548470737943",
-       "post_id": "1035164619687310_122143548524737943",
-       "status": "scheduled"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:15:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122114249744586586",
-       "post_id": "1075563472306859_122114249798586586",
-       "status": "scheduled"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:16:41+04:00",
-       "mode": "schedule",
-       "photo_id": "122120094644628580",
-       "post_id": "1082025904991944_122120094698628580",
-       "status": "scheduled"
-      },
-      "1085252044675686": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:18:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122128640289305013",
-       "post_id": "1085252044675686_122128640343305013",
-       "status": "scheduled"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:15:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122121654848456031",
-       "post_id": "1096862213506417_122121654902456031",
-       "status": "scheduled"
-      },
-      "1116669934861292": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:20:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122131703079310300",
-       "post_id": "1116669934861292_122131703133310300",
-       "status": "scheduled"
-      },
-      "1177245925475914": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:19:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122137518243375368",
-       "post_id": "1177245925475914_122137518297375368",
-       "status": "scheduled"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:15:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122129952969431627",
-       "post_id": "1183130064891004_122129953029431627",
-       "status": "scheduled"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:17:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122161487493389381",
-       "post_id": "1217618344768420_122161487553389381",
-       "status": "scheduled"
-      },
-      "1257144714139972": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:20:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122153376327389043",
-       "post_id": "1257144714139972_122153376381389043",
-       "status": "scheduled"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:15:10+04:00",
-       "mode": "schedule",
-       "photo_id": "122128108923490936",
-       "post_id": "1278654352005636_122128108983490936",
-       "status": "scheduled"
-      },
-      "1296226203580428": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:19:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122132314545485578",
-       "post_id": "1296226203580428_122132314611485578",
-       "status": "scheduled"
-      },
-      "1325095617363023": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:17:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122124139341509673",
-       "post_id": "1325095617363023_122124139401509673",
-       "status": "scheduled"
-      },
-      "1361001437097700": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:17:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122128835103502871",
-       "post_id": "1361001437097700_122128835157502871",
-       "status": "scheduled"
-      },
-      "1414792101710154": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:19:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122130852687500430",
-       "post_id": "1414792101710154_122130852753500430",
-       "status": "scheduled"
-      },
-      "1429453570242845": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:18:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122126808861497242",
-       "post_id": "1429453570242845_122126808915497242",
-       "status": "scheduled"
-      },
-      "522563040946534": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:20:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122196682724740204",
-       "post_id": "522563040946534_122196682778740204",
-       "status": "scheduled"
-      }
-     },
-     "title": "Mia zia voleva adottare la mia sorellina orfana solo per i soldi, ma il giorno dell'udienza ho giocato la mia ultima carta",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39822,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-12T17:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934825789_122159151213170576_8169052883645246473_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WynY3AdeiRQQ7kNvwESr4iH&_nc_oc=Adrx0GagmLldU3RGvMnXO48pjlgfS2nUDIOrExDygH74HEp725YCqcTkveDzushZmRM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mAyJgk-AStHER-pKJLVvgQ&_nc_tpa=Q5bMBQI7v3aue3sMTdeagpW0zo6MvFyhh6ZDzbU1DTRphvOS1lh6jJiG1zsC7Q8Ag32p-OLO98slWelFRQ&oh=00_AQXs2H0bYRC_-EO0-QFS8nRIBdWCNN319DMgdvpM5T9yYA&oe=6B22E60E",
-    "link": "https://www.facebook.com/share/1H4UTUqjhz/",
-    "origin": "manual",
-    "page_id": "61585117295331",
-    "text": "My aunt wanted to adopt my little sister after our parents died just to get her hands on the money — she had no idea I had one more card to play.\nI'm Michael, 19. Three months ago, my parents died in a massive house fire. My 7-year-old sister, Vicky, survived only because I rescued her myself. Since that night, I've been her sole guardian.\nI left my dream college and took two jobs. Life wasn't easy, but I did everything I could to make sure Vicky had everything she needed.\nThen Aunt Denise and her husband, Howard, showed up.\nThey hadn't visited in years. But now they wanted to become Vicky's guardians.\n\"You're nineteen,\" Denise cooed. \"Go enjoy your life. Let the grown-ups raise her.\"\nWhen I refused, child services began receiving complaints. Denise claimed I left Vicky alone, barely fed her, and frightened her with my temper.\nEvery lie brought another inspection.\nAnd every time Denise and Howard took Vicky for the weekend, she came home in tears.\nOne evening, she whispered, \"They get mad because I won't call them Mommy and Daddy.\"\nI was furious, but there was nothing I could do. Child services refused to listen, dismissing me as a young, unreliable kid.\nThen one afternoon, I arrived early to pick Vicky up. My bike tire had gone flat, so I crouched beneath Denise and Howard's open window to patch it before taking my sister home.\nThat was when I heard something that made my blood run cold.\n\"The sooner we get guardianship and ship that girl off to boarding school, the better,\" Denise snapped. \"I can't stand having her here. All she does is cry for my sister. I'm sick of it.\"\n\"Just hold on a little longer, dear,\" Howard replied. \"Think about all the money we'll get. Once it's ours, we'll never have to work another day.\"\nMy hands were trembling.\nI waited a few minutes, then knocked on the door as if I hadn't heard a word.\nThe next day was the final hearing, where a judge would decide who Vicky would live with.\nDenise arrived dressed to the nines, smiling as though she had already won.\n\"Let's settle this quickly,\" she said. \"My daughter, Vicky, and I have a very busy day planned.\"\nBut there was one thing Denise didn't know. - Please leave a \"YES\" comment below and give us a \"Like\" to get the full story. Full story below",
-    "wp_media_id": 39818,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-it.jpg"
-   },
-   "source_key": "post:61585117295331_122159151237170576",
-   "status": "in_progress",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

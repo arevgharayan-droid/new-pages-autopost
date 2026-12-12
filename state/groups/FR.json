@@ -21833,7 +21833,251 @@
    "slot_iso": "2026-12-12T15:00:00+04:00",
    "status": "cancelled"
   },
-  "2026-12-12 16:00": {
+  "2026-12-12 16:20": {
+   "adhoc": true,
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {
+      "1005151039357476": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:18:08+04:00",
+       "mode": "schedule",
+       "photo_id": "122117753390633559",
+       "post_id": "1005151039357476_122117753420633559",
+       "status": "scheduled"
+      },
+      "1056540504214867": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:16:57+04:00",
+       "mode": "schedule",
+       "photo_id": "122116251674358526",
+       "post_id": "1056540504214867_122116251704358526",
+       "status": "scheduled"
+      },
+      "1123353334205600": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:18:32+04:00",
+       "mode": "schedule",
+       "photo_id": "122153705565386335",
+       "post_id": "1123353334205600_122153705601386335",
+       "status": "scheduled"
+      },
+      "1148197895034656": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:17:20+04:00",
+       "mode": "schedule",
+       "photo_id": "122106253268574430",
+       "post_id": "1148197895034656_122106253298574430",
+       "status": "scheduled"
+      },
+      "1159900437209294": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:21:11+04:00",
+       "mode": "schedule",
+       "photo_id": "122157439611387594",
+       "post_id": "1159900437209294_122157439641387594",
+       "status": "scheduled"
+      },
+      "1173998629131613": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:15:32+04:00",
+       "mode": "schedule",
+       "photo_id": "122157200235389703",
+       "post_id": "1173998629131613_122157200265389703",
+       "status": "scheduled"
+      },
+      "1218326538024602": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:15:51+04:00",
+       "mode": "schedule",
+       "photo_id": "122129172243368419",
+       "post_id": "1218326538024602_122129172279368419",
+       "status": "scheduled"
+      },
+      "1235065833020810": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:17:44+04:00",
+       "mode": "schedule",
+       "photo_id": "122142267711395705",
+       "post_id": "1235065833020810_122142267747395705",
+       "status": "scheduled"
+      },
+      "1250958421438233": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:19:17+04:00",
+       "mode": "schedule",
+       "photo_id": "122133676959429922",
+       "post_id": "1250958421438233_122133676995429922",
+       "status": "scheduled"
+      },
+      "1299659449898366": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:16:12+04:00",
+       "mode": "schedule",
+       "photo_id": "122131899147456471",
+       "post_id": "1299659449898366_122131899177456471",
+       "status": "scheduled"
+      },
+      "1300785143126297": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:20:38+04:00",
+       "mode": "schedule",
+       "photo_id": "122125610211512508",
+       "post_id": "1300785143126297_122125610241512508",
+       "status": "scheduled"
+      },
+      "1306882635848098": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:19:58+04:00",
+       "mode": "schedule",
+       "photo_id": "122135330877496699",
+       "post_id": "1306882635848098_122135330907496699",
+       "status": "scheduled"
+      },
+      "1327992080386870": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:21:00+04:00",
+       "mode": "schedule",
+       "photo_id": "122132308749402315",
+       "post_id": "1327992080386870_122132308785402315",
+       "status": "scheduled"
+      },
+      "1330594363471272": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:19:40+04:00",
+       "mode": "schedule",
+       "photo_id": "122130587967483953",
+       "post_id": "1330594363471272_122130588009483953",
+       "status": "scheduled"
+      },
+      "1345721248628713": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:20:15+04:00",
+       "mode": "schedule",
+       "photo_id": "122129741907508316",
+       "post_id": "1345721248628713_122129741937508316",
+       "status": "scheduled"
+      },
+      "1349968994863034": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:18:54+04:00",
+       "mode": "schedule",
+       "photo_id": "122141446005427489",
+       "post_id": "1349968994863034_122141446041427489",
+       "status": "scheduled"
+      },
+      "1359229170603183": {
+       "attempts": 1,
+       "error": null,
+       "last_attempt": "2026-12-12T15:16:35+04:00",
+       "mode": "schedule",
+       "photo_id": "122137288935478092",
+       "post_id": "1359229170603183_122137288965478092",
+       "status": "scheduled"
+      }
+     },
+     "title": "Mon mari refusait d'adopter mon fils trisomique depuis dix ans, jusqu'à ce que, le jour de ses 16 ans, j'en découvre enfin la raison déchirante",
+     "warnings": [
+      "длина статьи 1032 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 39823,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "moved_from": "2026-12-12 17:00",
+   "prepared": true,
+   "slot_iso": "2026-12-12T16:20:00+04:00",
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938677980_1478442477749953_7745455347889974351_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H7eYXRFdw8UQ7kNvwHK54GF&_nc_oc=AdpvNX605RYLSFfEAHbeGaONgzeXu081hrRChMgCNulzL4c8C8TKPqOahe3dNy28iR8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3YwBslI1XKpezbFyCZQ_8w&_nc_tpa=Q5bMBQJPKLodnaJf4ct-1_o2utgwPvPIThxPSsHhkBEVqBT6Gns5vQWbdtLtDqMGHql91J5AVbR9oHYONA&oh=00_AQWVQOVGmYBEw2bqOjIzf-kpnKKwyI-8H-4wXFnY9nEkeQ&oe=6B2311A0",
+    "link": "https://www.facebook.com/share/1KXUcTpdBD/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My husband had treated my son, who has Down syndrome, as his own child but refused to legally adopt him for ten years. Then, on my son's 16th birthday, I finally discovered the heartbreaking reason behind his refusal.\n\nSam was six years old when I first met Mark. His biological father had walked out of our lives shortly after his birth, and for years, I'd worried that no man would ever be willing to accept the responsibility of raising a child with special needs.\n\nThen Mark entered our lives and showed me how wrong I'd been.\n\nI'll never forget coming home from work one evening and finding the two of them sitting together on the kitchen floor. Mark had removed the laces from his own sneakers so he could teach Sam how to tie his shoes. They'd already spent nearly an hour practicing, yet Mark was still just as patient as he'd been at the beginning.\n\nSam fell in love with him almost immediately. He had started calling Mark Dad even before our wedding.\n\nNaturally, I assumed that legally adopting Sam would be the next milestone in our relationship. But when I first suggested it, Mark gave me an answer that left me puzzled.\n\n“Why don't we just keep things the way they are? We're doing perfectly fine as a family.”\n\nInitially, I assumed he simply wasn't ready, and I was willing to give him more time. But even after we'd been married for several years, his response remained exactly the same.\n\nOne day, while Sam was out of the room, I finally gathered the courage to ask him directly:\n\n“Mark, are you ashamed of having a son with Down syndrome?”\n\nHe looked genuinely wounded by my question.\n\n“How could you possibly think that about me?”\n\n“Then explain it to me! Why does the thought of adopting him frighten you so much?”\n\n“Please, sweetheart. Can we just leave this alone?”\n\nI can't count the number of nights I spent lying beside him, wondering whether he truly considered us his family for life or whether he was deliberately leaving himself an escape route in case raising Sam ever became too difficult.\n\nAnd yet, this was the very same man who kept every Father's Day card Sam had ever given him tucked away in his bedside drawer.\n\nLast Saturday, we celebrated Sam's 16th birthday. We'd invited a small group of relatives and some of his friends, and Mark had spent most of the morning decorating our living room.\n\nAfter blowing out the candles on his cake, Sam caught us both by surprise when he reached into his pocket and pulled out a little card he'd made himself.\n\n“This is for you, Dad.”\n\nMark chuckled. “It's your birthday, buddy, not mine!”\n\n“I know. But you've been my dad for ten years now. That's something we should celebrate, too!”\n\nMark unfolded the card, and I watched the smile gradually fade from his face. He tried to respond, but his chin began to quiver.\n\nThen Sam looked up at him and asked with complete innocence:\n\n“Dad, am I finally old enough to ask you to adopt me?”\n\nMark buried his face in both hands and began to cry uncontrollably.\n\n“Buddy, there's something I should have told you and your mom a long, long time ago.”\n\nPart 2 is already in the first comment 😉 Type “AWESOME” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 39820,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1479804000947134",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
+  },
+  "2026-12-12 17:00": {
    "adhoc": true,
    "langs": {
     "AR": {
@@ -22057,8 +22301,9 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "moved_from": "2026-12-12 16:00",
    "prepared": true,
-   "slot_iso": "2026-12-12T16:00:00+04:00",
+   "slot_iso": "2026-12-12T17:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934643491_122159147913170576_1815438392923708321_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lLZgAht_Tf0Q7kNvwG8vimt&_nc_oc=AdqGt83cIUA86znhuZBOPFMOt62IdHXRByL-lOkGBqZB7RbD5y47MueEqlzC-ev0nis&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0N-Q3wK1OWL9-nwDl1v-hA&_nc_tpa=Q5bMBQLvX_gHWqcF8xqplNvDzietN7J20MywfADja55PugnAn6D0VpfILgcCpt-1F7JZ7YZfnsVF_6G6yw&oh=00_AQVc4x_P_gPAZhHtN-xEnRh1yTLb1UxO4h0pZlAYU0Tfvw&oe=6B2302AB",
     "link": "https://www.facebook.com/share/1azjiK6odK/",
@@ -22069,250 +22314,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1600-fr.jpg"
    },
    "source_key": "post:61585117295331_122159147937170576",
-   "status": "in_progress",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-12-12 17:00": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:18:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122117753390633559",
-       "post_id": "1005151039357476_122117753420633559",
-       "status": "scheduled"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:16:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122116251674358526",
-       "post_id": "1056540504214867_122116251704358526",
-       "status": "scheduled"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:18:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122153705565386335",
-       "post_id": "1123353334205600_122153705601386335",
-       "status": "scheduled"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:17:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122106253268574430",
-       "post_id": "1148197895034656_122106253298574430",
-       "status": "scheduled"
-      },
-      "1159900437209294": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:21:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122157439611387594",
-       "post_id": "1159900437209294_122157439641387594",
-       "status": "scheduled"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:15:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122157200235389703",
-       "post_id": "1173998629131613_122157200265389703",
-       "status": "scheduled"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:15:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122129172243368419",
-       "post_id": "1218326538024602_122129172279368419",
-       "status": "scheduled"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:17:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122142267711395705",
-       "post_id": "1235065833020810_122142267747395705",
-       "status": "scheduled"
-      },
-      "1250958421438233": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:19:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122133676959429922",
-       "post_id": "1250958421438233_122133676995429922",
-       "status": "scheduled"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:16:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122131899147456471",
-       "post_id": "1299659449898366_122131899177456471",
-       "status": "scheduled"
-      },
-      "1300785143126297": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:20:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122125610211512508",
-       "post_id": "1300785143126297_122125610241512508",
-       "status": "scheduled"
-      },
-      "1306882635848098": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:19:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122135330877496699",
-       "post_id": "1306882635848098_122135330907496699",
-       "status": "scheduled"
-      },
-      "1327992080386870": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:21:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122132308749402315",
-       "post_id": "1327992080386870_122132308785402315",
-       "status": "scheduled"
-      },
-      "1330594363471272": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:19:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122130587967483953",
-       "post_id": "1330594363471272_122130588009483953",
-       "status": "scheduled"
-      },
-      "1345721248628713": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:20:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122129741907508316",
-       "post_id": "1345721248628713_122129741937508316",
-       "status": "scheduled"
-      },
-      "1349968994863034": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:18:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122141446005427489",
-       "post_id": "1349968994863034_122141446041427489",
-       "status": "scheduled"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "error": null,
-       "last_attempt": "2026-12-12T15:16:35+04:00",
-       "mode": "schedule",
-       "photo_id": "122137288935478092",
-       "post_id": "1359229170603183_122137288965478092",
-       "status": "scheduled"
-      }
-     },
-     "title": "Mon mari refusait d'adopter mon fils trisomique depuis dix ans, jusqu'à ce que, le jour de ses 16 ans, j'en découvre enfin la raison déchirante",
-     "warnings": [
-      "длина статьи 1032 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 39823,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-12T17:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938677980_1478442477749953_7745455347889974351_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=H7eYXRFdw8UQ7kNvwHK54GF&_nc_oc=AdpvNX605RYLSFfEAHbeGaONgzeXu081hrRChMgCNulzL4c8C8TKPqOahe3dNy28iR8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3YwBslI1XKpezbFyCZQ_8w&_nc_tpa=Q5bMBQJPKLodnaJf4ct-1_o2utgwPvPIThxPSsHhkBEVqBT6Gns5vQWbdtLtDqMGHql91J5AVbR9oHYONA&oh=00_AQWVQOVGmYBEw2bqOjIzf-kpnKKwyI-8H-4wXFnY9nEkeQ&oe=6B2311A0",
-    "link": "https://www.facebook.com/share/1KXUcTpdBD/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "My husband had treated my son, who has Down syndrome, as his own child but refused to legally adopt him for ten years. Then, on my son's 16th birthday, I finally discovered the heartbreaking reason behind his refusal.\n\nSam was six years old when I first met Mark. His biological father had walked out of our lives shortly after his birth, and for years, I'd worried that no man would ever be willing to accept the responsibility of raising a child with special needs.\n\nThen Mark entered our lives and showed me how wrong I'd been.\n\nI'll never forget coming home from work one evening and finding the two of them sitting together on the kitchen floor. Mark had removed the laces from his own sneakers so he could teach Sam how to tie his shoes. They'd already spent nearly an hour practicing, yet Mark was still just as patient as he'd been at the beginning.\n\nSam fell in love with him almost immediately. He had started calling Mark Dad even before our wedding.\n\nNaturally, I assumed that legally adopting Sam would be the next milestone in our relationship. But when I first suggested it, Mark gave me an answer that left me puzzled.\n\n“Why don't we just keep things the way they are? We're doing perfectly fine as a family.”\n\nInitially, I assumed he simply wasn't ready, and I was willing to give him more time. But even after we'd been married for several years, his response remained exactly the same.\n\nOne day, while Sam was out of the room, I finally gathered the courage to ask him directly:\n\n“Mark, are you ashamed of having a son with Down syndrome?”\n\nHe looked genuinely wounded by my question.\n\n“How could you possibly think that about me?”\n\n“Then explain it to me! Why does the thought of adopting him frighten you so much?”\n\n“Please, sweetheart. Can we just leave this alone?”\n\nI can't count the number of nights I spent lying beside him, wondering whether he truly considered us his family for life or whether he was deliberately leaving himself an escape route in case raising Sam ever became too difficult.\n\nAnd yet, this was the very same man who kept every Father's Day card Sam had ever given him tucked away in his bedside drawer.\n\nLast Saturday, we celebrated Sam's 16th birthday. We'd invited a small group of relatives and some of his friends, and Mark had spent most of the morning decorating our living room.\n\nAfter blowing out the candles on his cake, Sam caught us both by surprise when he reached into his pocket and pulled out a little card he'd made himself.\n\n“This is for you, Dad.”\n\nMark chuckled. “It's your birthday, buddy, not mine!”\n\n“I know. But you've been my dad for ten years now. That's something we should celebrate, too!”\n\nMark unfolded the card, and I watched the smile gradually fade from his face. He tried to respond, but his chin began to quiver.\n\nThen Sam looked up at him and asked with complete innocence:\n\n“Dad, am I finally old enough to ask you to adopt me?”\n\nMark buried his face in both hands and began to cry uncontrollably.\n\n“Buddy, there's something I should have told you and your mom a long, long time ago.”\n\nPart 2 is already in the first comment 😉 Type “AWESOME” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 39820,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-fr.jpg"
-   },
-   "source_key": "post:100067526447776_1479804000947134",
-   "status": "in_progress",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
