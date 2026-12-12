@@ -2392,7 +2392,7 @@
   "1332465683280302_122129249331419554": "2026-12-12T01:32:55+00:00",
   "1332465683280302_122129250039419554": "2026-12-12T01:37:21+00:00",
   "1332465683280302_122129429673419554": "2026-12-12T11:08:46+00:00",
-  "1332465683280302_122129430453419554": "2026-12-12T11:14:55+00:00",
+  "1332465683280302_122129430453419554": "2026-12-12T12:33:22+00:00",
   "1332465683280302_122129431653419554": "2026-12-12T11:20:23+00:00",
   "1332465683280302_122129432361419554": "2026-12-12T11:25:23+00:00",
   "1332465683280302_122129432937419554": "2026-12-12T11:29:55+00:00"
@@ -21095,21 +21095,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146386297384397_1775153853573951",
        "error": null,
        "last_attempt": "2026-12-12T15:18:01+04:00",
        "mode": "schedule",
        "photo_id": "122146386267384397",
        "post_id": "1305129636009664_122146386297384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129430453419554_1520970376596493",
        "error": null,
        "last_attempt": "2026-12-12T15:14:53+04:00",
        "mode": "schedule",
        "photo_id": "122129430423419554",
        "post_id": "1332465683280302_122129430453419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Inherited $11 Billion, Then Learned My Husband Had Secretly Been Married to His Secretary for Six Years — But My Late Father's Letter Revealed Something Far More Terrifying",
@@ -21173,7 +21177,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-en.jpg"
    },
    "source_key": "post:100067526447776_1479324534328414",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
