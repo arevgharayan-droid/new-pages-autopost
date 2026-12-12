@@ -52,6 +52,7 @@
   "969cd562fc6a413cd710": "2026-12-06T23:20:47+00:00",
   "9b7c32073bf9a5f1758d": "2026-12-01T07:31:33+00:00",
   "9f3d02df9d69ec6527ac": "2026-12-05T13:18:34+00:00",
+  "a025be36c1611985fced": "2026-12-12T22:21:27+00:00",
   "a40f8ceed40839ec5cb8": "2026-12-09T22:45:23+00:00",
   "b316ca1d8b62b2008f7e": "2026-12-10T22:42:32+00:00",
   "b48831cc4fa985887765": "2026-12-05T13:05:54+00:00",
@@ -22262,7 +22263,72 @@
    }
   },
   "2026-12-13 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I miei genitori hanno dato a mio fratello accesso ai miei 185.000 dollari di risparmi, ma io li avevo già trasferiti: gli è rimasto solo 0,08 dollari",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39914,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-13T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936027805_122159410233170576_7160278101835191860_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WSb7flmH-YcQ7kNvwEEElXy&_nc_oc=AdreQilaTXFqsXh46bSw8PsIg4xMcAFhxDT7yZ_IfKls2IJQVGkjbsNEOQz1AYSwAog&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=HwgrvCvD4nxZYptWn9wsDA&_nc_tpa=Q5bMBQKY0bVJEt-sUJjKaRMgbPQZBvxiNPsrGQfFrKzdJOUC8UWyJp1SXZevvBXJrVP9P4rgQ5xS-C1Hyg&oh=00_AQX4YFdpX1q8aaEzVBnL-c5_1lIFub0nawjH-Sbkiw-6og&oe=6B23B4AD",
@@ -22274,7 +22340,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122159410371170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23457,7 +23523,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-13 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122159471649170576": {
    "fingerprint": "c1890cf5df53104e3d48",
