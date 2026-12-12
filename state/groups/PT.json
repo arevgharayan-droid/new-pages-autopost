@@ -20699,6 +20699,12 @@
        "photo_id": "122129170737306568",
        "post_id": "1087024577829555_122129170767306568",
        "status": "scheduled"
+      },
+      "580671671787911": {
+       "attempts": 1,
+       "last_attempt": "2026-12-12T15:20:54+04:00",
+       "mode": "schedule",
+       "status": "sending"
       }
      },
      "title": "Mi hija de 16 años me rogó que me escondiera en casa para descubrir qué pasaba cuando se quedaba a solas con su padrastro",
