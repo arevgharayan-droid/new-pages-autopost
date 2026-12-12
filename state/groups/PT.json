@@ -19934,7 +19934,9 @@
      "warnings": [
       "длина текста FB 823 слов (исходник 1000, цель ±10%)"
      ],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 39862,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -19987,6 +19989,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-12T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935831724_1479542160973318_7694537143022944892_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z3ZM-FLgO4QQ7kNvwGyf6_-&_nc_oc=Ado07YU_42qKNl3zh6--XgamqSxUUfz0PIg8AYgIQpXi6b8mpPYHBUYQSp46eYWwsaI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=fC29XZj263apCaBQ3c8UOw&_nc_tpa=Q5bMBQJXxcWpXStZH25a1mZ-7lu8PMbCBm2pCDqbEFMkXRlpGfxzGl_clN1kFzLe0ZqnI7qbM4TnXHXwOA&oh=00_AQVQM_TrbXQbtuwMTZ-66uMEQ4gt7-eewlHxlHGjtMYhaA&oe=6B22EB61",
@@ -19998,7 +20001,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1600-pt.jpg"
    },
    "source_key": "post:100067526447776_1480129434247924",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21651,7 +21654,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-12 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
