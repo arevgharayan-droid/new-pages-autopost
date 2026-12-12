@@ -22283,7 +22283,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-12T17:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934825789_122159151213170576_8169052883645246473_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WynY3AdeiRQQ7kNvwESr4iH&_nc_oc=Adrx0GagmLldU3RGvMnXO48pjlgfS2nUDIOrExDygH74HEp725YCqcTkveDzushZmRM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mAyJgk-AStHER-pKJLVvgQ&_nc_tpa=Q5bMBQI7v3aue3sMTdeagpW0zo6MvFyhh6ZDzbU1DTRphvOS1lh6jJiG1zsC7Q8Ag32p-OLO98slWelFRQ&oh=00_AQXs2H0bYRC_-EO0-QFS8nRIBdWCNN319DMgdvpM5T9yYA&oe=6B22E60E",
+    "link": "https://www.facebook.com/share/1H4UTUqjhz/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "My aunt wanted to adopt my little sister after our parents died just to get her hands on the money — she had no idea I had one more card to play.\nI'm Michael, 19. Three months ago, my parents died in a massive house fire. My 7-year-old sister, Vicky, survived only because I rescued her myself. Since that night, I've been her sole guardian.\nI left my dream college and took two jobs. Life wasn't easy, but I did everything I could to make sure Vicky had everything she needed.\nThen Aunt Denise and her husband, Howard, showed up.\nThey hadn't visited in years. But now they wanted to become Vicky's guardians.\n\"You're nineteen,\" Denise cooed. \"Go enjoy your life. Let the grown-ups raise her.\"\nWhen I refused, child services began receiving complaints. Denise claimed I left Vicky alone, barely fed her, and frightened her with my temper.\nEvery lie brought another inspection.\nAnd every time Denise and Howard took Vicky for the weekend, she came home in tears.\nOne evening, she whispered, \"They get mad because I won't call them Mommy and Daddy.\"\nI was furious, but there was nothing I could do. Child services refused to listen, dismissing me as a young, unreliable kid.\nThen one afternoon, I arrived early to pick Vicky up. My bike tire had gone flat, so I crouched beneath Denise and Howard's open window to patch it before taking my sister home.\nThat was when I heard something that made my blood run cold.\n\"The sooner we get guardianship and ship that girl off to boarding school, the better,\" Denise snapped. \"I can't stand having her here. All she does is cry for my sister. I'm sick of it.\"\n\"Just hold on a little longer, dear,\" Howard replied. \"Think about all the money we'll get. Once it's ours, we'll never have to work another day.\"\nMy hands were trembling.\nI waited a few minutes, then knocked on the door as if I hadn't heard a word.\nThe next day was the final hearing, where a judge would decide who Vicky would live with.\nDenise arrived dressed to the nines, smiling as though she had already won.\n\"Let's settle this quickly,\" she said. \"My daughter, Vicky, and I have a very busy day planned.\"\nBut there was one thing Denise didn't know. - Please leave a \"YES\" comment below and give us a \"Like\" to get the full story. Full story below",
+    "wp_media_id": 39818,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1700-it.jpg"
+   },
+   "source_key": "post:61585117295331_122159151237170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-12 18:00": {
    "langs": {},
@@ -23396,6 +23412,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-11 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122159151237170576": {
+   "fingerprint": "765ad1d2d1b548518ee5",
+   "link": "https://www.facebook.com/share/1H4UTUqjhz/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-12 17:00",
+   "status": "reserved"
   },
   "post:61585117295331_122159210745170576": {
    "fingerprint": "0104130be44fc68a951b",
