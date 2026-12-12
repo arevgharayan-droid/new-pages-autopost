@@ -6,7 +6,6 @@
   "0e8108f1db301884cb16": "2026-12-07T22:19:06+00:00",
   "137a0801b160b1f660d0": "2026-12-05T13:40:49+00:00",
   "179fa0836fb43f2d4743": "2026-12-02T12:51:04+00:00",
-  "205b2dbbe4012ab7ee7d": "2026-11-27T23:36:54+00:00",
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
   "2a65dbf8ec80a33c4b9c": "2026-11-29T08:17:34+00:00",
   "2eb8eaf390689e647d36": "2026-12-01T07:38:03+00:00",
@@ -24,7 +23,6 @@
   "4c3bfa7e5a2a9a0d4c5e": "2026-12-01T07:26:18+00:00",
   "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
-  "555d8a1a6498e0ae5c44": "2026-11-27T23:16:37+00:00",
   "63e63042766e6ddf2fc7": "2026-12-05T13:25:25+00:00",
   "64ce63ae4105f92fbc7e": "2026-12-07T22:25:30+00:00",
   "69471054be8114c6f50f": "2026-12-09T00:18:28+00:00",
@@ -42,7 +40,6 @@
   "8c937fb384552db26524": "2026-12-06T22:01:38+00:00",
   "8ec6e11b913e65050184": "2026-12-10T22:49:11+00:00",
   "91296eaa86efc6225b44": "2026-12-10T23:08:48+00:00",
-  "990a50bf1d6bc5958de4": "2026-11-27T23:28:34+00:00",
   "9c3b4f910c7d477f7d0b": "2026-12-06T21:55:22+00:00",
   "9f15fab7b839de2a0d52": "2026-12-10T23:02:24+00:00",
   "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
@@ -60,8 +57,6 @@
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
   "d4ed39fb611e0e3a1a67": "2026-12-05T20:14:57+00:00",
   "d62d469447ea1e59bb80": "2026-12-03T08:00:12+00:00",
-  "d815da09b0f433940a4b": "2026-11-27T23:34:19+00:00",
-  "dd697413e14e28705c93": "2026-11-27T23:22:30+00:00",
   "de9cc3bf97aca7a48361": "2026-11-29T08:10:54+00:00",
   "e0001f8d76500f516827": "2026-12-01T06:53:02+00:00",
   "e3a44d4165d0b5b08c0d": "2026-11-29T08:21:02+00:00",
@@ -75,9 +70,6 @@
   "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00"
  },
  "outputs": {
-  "1005151039357476_122116878314633559": "2026-11-27T14:09:19+00:00",
-  "1005151039357476_122116878560633559": "2026-11-27T17:08:58+00:00",
-  "1005151039357476_122116879022633559": "2026-11-27T20:08:20+00:00",
   "1005151039357476_122116943228633559": "2026-11-28T11:08:57+00:00",
   "1005151039357476_122116943630633559": "2026-11-28T14:08:12+00:00",
   "1005151039357476_122116943936633559": "2026-11-28T17:08:16+00:00",
@@ -150,9 +142,6 @@
   "1005151039357476_122117672762633559": "2026-12-11T14:07:52+00:00",
   "1005151039357476_122117673014633559": "2026-12-12T01:27:31+00:00",
   "1005151039357476_122117673392633559": "2026-12-12T01:35:29+00:00",
-  "1056540504214867_122115283946358526": "2026-11-27T14:09:33+00:00",
-  "1056540504214867_122115284264358526": "2026-11-27T17:09:12+00:00",
-  "1056540504214867_122115284714358526": "2026-11-27T20:08:38+00:00",
   "1056540504214867_122115338972358526": "2026-11-28T11:09:10+00:00",
   "1056540504214867_122115339290358526": "2026-11-28T14:08:32+00:00",
   "1056540504214867_122115339746358526": "2026-11-28T17:08:40+00:00",
@@ -225,9 +214,6 @@
   "1056540504214867_122116167248358526": "2026-12-11T14:08:08+00:00",
   "1056540504214867_122116167722358526": "2026-12-12T01:27:48+00:00",
   "1056540504214867_122116168118358526": "2026-12-12T01:35:54+00:00",
-  "1123353334205600_122150323653386335": "2026-11-27T14:09:46+00:00",
-  "1123353334205600_122150324205386335": "2026-11-27T17:09:24+00:00",
-  "1123353334205600_122150324859386335": "2026-11-27T20:08:56+00:00",
   "1123353334205600_122150594037386335": "2026-11-28T11:09:29+00:00",
   "1123353334205600_122150594811386335": "2026-11-28T14:08:49+00:00",
   "1123353334205600_122150595567386335": "2026-11-28T17:09:00+00:00",
@@ -300,9 +286,6 @@
   "1123353334205600_122153382039386335": "2026-12-11T14:08:26+00:00",
   "1123353334205600_122153383101386335": "2026-12-12T01:28:07+00:00",
   "1123353334205600_122153383935386335": "2026-12-12T01:36:12+00:00",
-  "1148197895034656_122105782580574430": "2026-11-27T14:10:03+00:00",
-  "1148197895034656_122105782820574430": "2026-11-27T17:09:40+00:00",
-  "1148197895034656_122105783156574430": "2026-11-27T20:09:13+00:00",
   "1148197895034656_122105816318574430": "2026-11-28T11:09:52+00:00",
   "1148197895034656_122105816618574430": "2026-11-28T14:09:12+00:00",
   "1148197895034656_122105816840574430": "2026-11-28T17:09:22+00:00",
@@ -433,9 +416,6 @@
   "1159900437209294_122157144465387594": "2026-12-11T14:09:09+00:00",
   "1159900437209294_122157145257387594": "2026-12-12T01:28:53+00:00",
   "1159900437209294_122157146049387594": "2026-12-12T01:36:58+00:00",
-  "1173998629131613_122152888383389703": "2026-11-27T14:10:20+00:00",
-  "1173998629131613_122152888887389703": "2026-11-27T17:09:57+00:00",
-  "1173998629131613_122152889337389703": "2026-11-27T20:09:30+00:00",
   "1173998629131613_122153271879389703": "2026-11-28T11:10:14+00:00",
   "1173998629131613_122153273415389703": "2026-11-28T14:09:35+00:00",
   "1173998629131613_122153274435389703": "2026-11-28T17:09:44+00:00",
@@ -508,9 +488,6 @@
   "1173998629131613_122156913855389703": "2026-12-11T14:09:31+00:00",
   "1173998629131613_122156914953389703": "2026-12-12T01:29:16+00:00",
   "1173998629131613_122156916057389703": "2026-12-12T01:37:15+00:00",
-  "1218326538024602_122127166419368419": "2026-11-27T14:10:38+00:00",
-  "1218326538024602_122127166839368419": "2026-11-27T17:10:14+00:00",
-  "1218326538024602_122127167223368419": "2026-11-27T20:09:47+00:00",
   "1218326538024602_122127324177368419": "2026-11-28T11:10:37+00:00",
   "1218326538024602_122127324765368419": "2026-11-28T14:09:58+00:00",
   "1218326538024602_122127325311368419": "2026-11-28T17:10:07+00:00",
@@ -583,11 +560,6 @@
   "1218326538024602_122128964943368419": "2026-12-11T14:09:55+00:00",
   "1218326538024602_122128965843368419": "2026-12-12T01:29:38+00:00",
   "1218326538024602_122128966431368419": "2026-12-12T01:37:33+00:00",
-  "122105816288574430": "2026-11-27T23:18:30+00:00",
-  "122105816588574430": "2026-11-27T23:24:32+00:00",
-  "122105816810574430": "2026-11-27T23:30:39+00:00",
-  "122105817050574430": "2026-11-27T23:34:53+00:00",
-  "122105817230574430": "2026-11-27T23:38:38+00:00",
   "122105858186574430": "2026-11-29T08:03:45+00:00",
   "122105858600574430": "2026-11-29T08:13:04+00:00",
   "122105858810574430": "2026-11-29T08:15:57+00:00",
@@ -655,11 +627,6 @@
   "122106215402574430": "2026-12-10T22:58:11+00:00",
   "122106215660574430": "2026-12-10T23:04:33+00:00",
   "122106216020574430": "2026-12-10T23:10:49+00:00",
-  "122115338942358526": "2026-11-27T23:18:08+00:00",
-  "122115339260358526": "2026-11-27T23:24:15+00:00",
-  "122115339716358526": "2026-11-27T23:30:16+00:00",
-  "122115339974358526": "2026-11-27T23:34:48+00:00",
-  "122115340352358526": "2026-11-27T23:38:19+00:00",
   "122115421058358526": "2026-11-29T08:03:25+00:00",
   "122115421604358526": "2026-11-29T08:12:52+00:00",
   "122115421922358526": "2026-11-29T08:15:51+00:00",
@@ -727,11 +694,6 @@
   "122116167218358526": "2026-12-10T22:57:48+00:00",
   "122116167686358526": "2026-12-10T23:04:10+00:00",
   "122116168088358526": "2026-12-10T23:10:32+00:00",
-  "122116943198633559": "2026-11-27T23:19:18+00:00",
-  "122116943600633559": "2026-11-27T23:25:12+00:00",
-  "122116943906633559": "2026-11-27T23:31:26+00:00",
-  "122116944248633559": "2026-11-27T23:35:04+00:00",
-  "122116944548633559": "2026-11-27T23:39:13+00:00",
   "122117021480633559": "2026-11-29T08:04:19+00:00",
   "122117022128633559": "2026-11-29T08:13:27+00:00",
   "122117022470633559": "2026-11-29T08:16:08+00:00",
@@ -799,11 +761,6 @@
   "122117672732633559": "2026-12-10T22:58:57+00:00",
   "122117672984633559": "2026-12-10T23:05:07+00:00",
   "122117673362633559": "2026-12-10T23:11:11+00:00",
-  "122121705687512508": "2026-11-27T23:21:23+00:00",
-  "122121706719512508": "2026-11-27T23:27:32+00:00",
-  "122121707937512508": "2026-11-27T23:33:13+00:00",
-  "122121708345512508": "2026-11-27T23:35:45+00:00",
-  "122121709089512508": "2026-11-27T23:40:40+00:00",
   "122122065471512508": "2026-11-29T08:06:25+00:00",
   "122122067367512508": "2026-11-29T08:14:12+00:00",
   "122122067991512508": "2026-11-29T08:16:50+00:00",
@@ -871,11 +828,6 @@
   "122125263609512508": "2026-12-10T23:00:53+00:00",
   "122125264377512508": "2026-12-10T23:07:20+00:00",
   "122125265289512508": "2026-12-10T23:12:30+00:00",
-  "122125391025508316": "2026-11-27T23:21:07+00:00",
-  "122125391775508316": "2026-11-27T23:27:14+00:00",
-  "122125392405508316": "2026-11-27T23:32:57+00:00",
-  "122125392867508316": "2026-11-27T23:35:39+00:00",
-  "122125393431508316": "2026-11-27T23:40:35+00:00",
   "122125927659508316": "2026-11-29T08:06:07+00:00",
   "122125929447508316": "2026-11-29T08:14:07+00:00",
   "122125929837508316": "2026-11-29T08:16:44+00:00",
@@ -895,19 +847,9 @@
   "122127202263508316": "2026-12-02T14:57:17+00:00",
   "122127260763508316": "2026-12-02T20:25:21+00:00",
   "122127262101508316": "2026-12-02T20:34:24+00:00",
-  "122127324147368419": "2026-11-27T23:17:00+00:00",
-  "122127324735368419": "2026-11-27T23:23:12+00:00",
-  "122127325281368419": "2026-11-27T23:29:17+00:00",
-  "122127325713368419": "2026-11-27T23:34:29+00:00",
-  "122127326043368419": "2026-11-27T23:37:27+00:00",
   "122127373197508316": "2026-12-03T08:04:51+00:00",
   "122127473529508316": "2026-12-03T11:39:28+00:00",
   "122127476451508316": "2026-12-03T11:51:49+00:00",
-  "122127491859483953": "2026-11-27T23:20:42+00:00",
-  "122127492897483953": "2026-11-27T23:26:35+00:00",
-  "122127493629483953": "2026-11-27T23:32:30+00:00",
-  "122127494157483953": "2026-11-27T23:35:28+00:00",
-  "122127494619483953": "2026-11-27T23:40:17+00:00",
   "122127512499368419": "2026-11-29T08:02:34+00:00",
   "122127513717368419": "2026-11-29T08:12:18+00:00",
   "122127514335368419": "2026-11-29T08:15:34+00:00",
@@ -1054,11 +996,6 @@
   "122129301543483953": "2026-12-05T16:26:35+00:00",
   "122129302143483953": "2026-12-05T16:30:04+00:00",
   "122129308185483953": "2026-12-05T17:17:08+00:00",
-  "122129320107456471": "2026-11-27T23:17:24+00:00",
-  "122129321229456471": "2026-11-27T23:23:35+00:00",
-  "122129322147456471": "2026-11-27T23:29:34+00:00",
-  "122129322657456471": "2026-11-27T23:34:36+00:00",
-  "122129322963456471": "2026-11-27T23:37:43+00:00",
   "122129341335483953": "2026-12-05T20:18:11+00:00",
   "122129397477508316": "2026-12-10T22:47:44+00:00",
   "122129398191508316": "2026-12-10T22:54:11+00:00",
@@ -1096,11 +1033,6 @@
   "122129957355456471": "2026-12-01T07:27:14+00:00",
   "122129958417456471": "2026-12-01T07:33:42+00:00",
   "122129959239456471": "2026-12-01T07:38:40+00:00",
-  "122129979303402315": "2026-11-27T23:21:47+00:00",
-  "122129979801402315": "2026-11-27T23:27:48+00:00",
-  "122129980323402315": "2026-11-27T23:33:31+00:00",
-  "122129980617402315": "2026-11-27T23:35:51+00:00",
-  "122129980905402315": "2026-11-27T23:40:46+00:00",
   "122130092307483953": "2026-12-09T22:31:59+00:00",
   "122130093645483953": "2026-12-09T22:37:59+00:00",
   "122130095295483953": "2026-12-09T22:44:16+00:00",
@@ -1172,11 +1104,6 @@
   "122130967407456471": "2026-12-06T21:56:28+00:00",
   "122130968163456471": "2026-12-06T22:02:29+00:00",
   "122130968715456471": "2026-12-06T22:05:05+00:00",
-  "122131067523496699": "2026-11-27T23:20:55+00:00",
-  "122131068705496699": "2026-11-27T23:26:58+00:00",
-  "122131069695496699": "2026-11-27T23:32:40+00:00",
-  "122131070091496699": "2026-11-27T23:35:34+00:00",
-  "122131070631496699": "2026-11-27T23:40:29+00:00",
   "122131158729456471": "2026-12-07T22:07:07+00:00",
   "122131159929456471": "2026-12-07T22:13:36+00:00",
   "122131160925456471": "2026-12-07T22:20:09+00:00",
@@ -1209,11 +1136,6 @@
   "122131418031496699": "2026-11-29T08:16:38+00:00",
   "122131418547496699": "2026-11-29T08:19:44+00:00",
   "122131419399496699": "2026-11-29T08:23:12+00:00",
-  "122131425639429922": "2026-11-27T23:20:25+00:00",
-  "122131426293429922": "2026-11-27T23:26:12+00:00",
-  "122131427277429922": "2026-11-27T23:32:17+00:00",
-  "122131427871429922": "2026-11-27T23:35:23+00:00",
-  "122131428339429922": "2026-11-27T23:40:06+00:00",
   "122131476357456471": "2026-12-09T22:28:31+00:00",
   "122131477017456471": "2026-12-09T22:34:38+00:00",
   "122131477665456471": "2026-12-09T22:41:17+00:00",
@@ -1316,11 +1238,6 @@
   "122132901615429922": "2026-12-06T21:59:13+00:00",
   "122132902017429922": "2026-12-06T22:03:45+00:00",
   "122132902311429922": "2026-12-06T22:05:50+00:00",
-  "122132942715478092": "2026-11-27T23:17:46+00:00",
-  "122132943945478092": "2026-11-27T23:23:59+00:00",
-  "122132944575478092": "2026-11-27T23:29:54+00:00",
-  "122132945169478092": "2026-11-27T23:34:42+00:00",
-  "122132945535478092": "2026-11-27T23:38:01+00:00",
   "122133043005429922": "2026-12-07T22:10:11+00:00",
   "122133043659429922": "2026-12-07T22:16:26+00:00",
   "122133045591429922": "2026-12-07T22:22:52+00:00",
@@ -1447,11 +1364,6 @@
   "122136542811478092": "2026-12-10T22:57:24+00:00",
   "122136543621478092": "2026-12-10T23:03:46+00:00",
   "122136544869478092": "2026-12-10T23:10:09+00:00",
-  "122137580907427489": "2026-11-27T23:20:02+00:00",
-  "122137581441427489": "2026-11-27T23:25:47+00:00",
-  "122137582209427489": "2026-11-27T23:32:05+00:00",
-  "122137582665427489": "2026-11-27T23:35:16+00:00",
-  "122137583361427489": "2026-11-27T23:39:49+00:00",
   "122137968783427489": "2026-11-29T08:04:55+00:00",
   "122137970433427489": "2026-11-29T08:13:45+00:00",
   "122137970883427489": "2026-11-29T08:16:19+00:00",
@@ -1474,11 +1386,6 @@
   "122139136455427489": "2026-12-03T08:03:17+00:00",
   "122139239607427489": "2026-12-03T11:38:00+00:00",
   "122139241173427489": "2026-12-03T11:50:58+00:00",
-  "122139352467395705": "2026-11-27T23:18:54+00:00",
-  "122139353511395705": "2026-11-27T23:24:49+00:00",
-  "122139354183395705": "2026-11-27T23:31:02+00:00",
-  "122139354645395705": "2026-11-27T23:34:59+00:00",
-  "122139355239395705": "2026-11-27T23:38:55+00:00",
   "122139373293427489": "2026-12-03T18:38:07+00:00",
   "122139386313427489": "2026-12-03T20:30:33+00:00",
   "122139394905427489": "2026-12-03T20:45:29+00:00",
@@ -1591,11 +1498,6 @@
   "122141967897395705": "2026-12-10T22:58:35+00:00",
   "122141968737395705": "2026-12-10T23:04:55+00:00",
   "122141969799395705": "2026-12-10T23:11:00+00:00",
-  "122150594001386335": "2026-11-27T23:19:40+00:00",
-  "122150594781386335": "2026-11-27T23:25:30+00:00",
-  "122150595531386335": "2026-11-27T23:31:48+00:00",
-  "122150595879386335": "2026-11-27T23:35:11+00:00",
-  "122150596425386335": "2026-11-27T23:39:31+00:00",
   "122150868981386335": "2026-11-29T08:04:38+00:00",
   "122150870193386335": "2026-11-29T08:13:39+00:00",
   "122150870979386335": "2026-11-29T08:16:13+00:00",
@@ -1658,11 +1560,6 @@
   "122153133069386335": "2026-12-09T22:43:24+00:00",
   "122153136861386335": "2026-12-09T22:49:36+00:00",
   "122153148555386335": "2026-12-09T23:27:24+00:00",
-  "122153271849389703": "2026-11-27T23:16:48+00:00",
-  "122153273385389703": "2026-11-27T23:22:50+00:00",
-  "122153274405389703": "2026-11-27T23:28:55+00:00",
-  "122153275497389703": "2026-11-27T23:34:25+00:00",
-  "122153276121389703": "2026-11-27T23:37:09+00:00",
   "122153379777386335": "2026-12-10T22:45:47+00:00",
   "122153381073386335": "2026-12-10T22:52:28+00:00",
   "122153382009386335": "2026-12-10T22:59:14+00:00",
@@ -1793,9 +1690,6 @@
   "122157144435387594": "2026-12-10T23:01:38+00:00",
   "122157145227387594": "2026-12-10T23:08:10+00:00",
   "122157146019387594": "2026-12-10T23:12:51+00:00",
-  "1235065833020810_122139150369395705": "2026-11-27T14:10:55+00:00",
-  "1235065833020810_122139150687395705": "2026-11-27T17:10:32+00:00",
-  "1235065833020810_122139151095395705": "2026-11-27T20:10:06+00:00",
   "1235065833020810_122139352497395705": "2026-11-28T11:11:02+00:00",
   "1235065833020810_122139353541395705": "2026-11-28T14:10:21+00:00",
   "1235065833020810_122139354213395705": "2026-11-28T17:10:30+00:00",
@@ -1940,9 +1834,6 @@
   "1250958421438233_122133473949429922": "2026-12-11T14:10:41+00:00",
   "1250958421438233_122133474669429922": "2026-12-12T01:30:23+00:00",
   "1250958421438233_122133475407429922": "2026-12-12T01:38:02+00:00",
-  "1299659449898366_122129018961456471": "2026-11-27T14:11:12+00:00",
-  "1299659449898366_122129019417456471": "2026-11-27T17:10:49+00:00",
-  "1299659449898366_122129019783456471": "2026-11-27T20:10:23+00:00",
   "1299659449898366_122129320137456471": "2026-11-28T11:11:49+00:00",
   "1299659449898366_122129321259456471": "2026-11-28T14:11:08+00:00",
   "1299659449898366_122129322177456471": "2026-11-28T17:11:17+00:00",
@@ -2447,9 +2338,6 @@
   "1349968994863034_122141191425427489": "2026-12-11T14:13:23+00:00",
   "1349968994863034_122141192169427489": "2026-12-12T01:33:07+00:00",
   "1349968994863034_122141193123427489": "2026-12-12T01:39:23+00:00",
-  "1359229170603183_122132682831478092": "2026-11-27T14:11:30+00:00",
-  "1359229170603183_122132683269478092": "2026-11-27T17:11:06+00:00",
-  "1359229170603183_122132683875478092": "2026-11-27T20:10:40+00:00",
   "1359229170603183_122132942751478092": "2026-11-28T11:13:46+00:00",
   "1359229170603183_122132943981478092": "2026-11-28T14:12:53+00:00",
   "1359229170603183_122132944605478092": "2026-11-28T17:13:00+00:00",
@@ -2521,453 +2409,9 @@
   "1359229170603183_122136541905478092": "2026-12-11T11:13:56+00:00",
   "1359229170603183_122136542841478092": "2026-12-11T14:13:37+00:00",
   "1359229170603183_122136543651478092": "2026-12-12T01:33:28+00:00",
-  "1359229170603183_122136544905478092": "2026-12-12T01:39:34+00:00",
-  "1419259861265391_122117972265514001": "2026-11-27T14:11:43+00:00",
-  "1419259861265391_122117973111514001": "2026-11-27T17:11:24+00:00",
-  "1419259861265391_122117973477514001": "2026-11-27T20:10:53+00:00",
-  "1493487907172332_122116745505520102": "2026-11-27T14:11:57+00:00",
-  "1493487907172332_122116746219520102": "2026-11-27T17:11:40+00:00",
-  "1493487907172332_122116746573520102": "2026-11-27T20:11:04+00:00"
+  "1359229170603183_122136544905478092": "2026-12-12T01:39:34+00:00"
  },
  "slots": {
-  "2026-11-27 21:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116878560633559_1508522297863670",
-       "error": null,
-       "last_attempt": "2026-11-27T01:43:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122116878530633559",
-       "post_id": "1005151039357476_122116878560633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115284264358526_1683424519986793",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122115284234358526",
-       "post_id": "1056540504214867_122115284264358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150324205386335_2229472637675811",
-       "error": null,
-       "last_attempt": "2026-11-27T01:43:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122150324175386335",
-       "post_id": "1123353334205600_122150324205386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105782820574430_1458394923148542",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122105782790574430",
-       "post_id": "1148197895034656_122105782820574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152888887389703_1474032631600623",
-       "error": null,
-       "last_attempt": "2026-11-27T01:41:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122152888857389703",
-       "post_id": "1173998629131613_122152888887389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127166839368419_1491018762960140",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122127166725368419",
-       "post_id": "1218326538024602_122127166839368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139150687395705_1648947040068736",
-       "error": null,
-       "last_attempt": "2026-11-27T01:43:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122139150657395705",
-       "post_id": "1235065833020810_122139150687395705",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129019417456471_1892025728606648",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122129019387456471",
-       "post_id": "1299659449898366_122129019417456471",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132683269478092_1467533268925258",
-       "error": null,
-       "last_attempt": "2026-11-27T01:42:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122132683239478092",
-       "post_id": "1359229170603183_122132683269478092",
-       "status": "done"
-      }
-     },
-     "title": "Il m'a offert dix millions de dollars pour disparaître avec nos deux enfants. J'ai signé sans lire, et quand il a découvert la vérité, il était déjà trop tard",
-     "warnings": [
-      "в тексте упоминается AI/перевод — проверьте"
-     ],
-     "wp_error": null,
-     "wp_id": 38600,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117973111514001_1686064286387452",
-       "error": null,
-       "last_attempt": "2026-11-27T01:43:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122117973081514001",
-       "post_id": "1419259861265391_122117973111514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116746219520102_1695317485549872",
-       "error": null,
-       "last_attempt": "2026-11-27T01:43:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122116746195520102",
-       "post_id": "1493487907172332_122116746219520102",
-       "status": "done"
-      }
-     },
-     "title": "Assinei sem ler e levei dez milhões de dólares com meus dois filhos, mas o verdadeiro motivo daquele dinheiro mudou tudo",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38601,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-27T21:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/928225268_1461397126121155_7175486462021082092_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FsLKMYP2K8YQ7kNvwGT92I_&_nc_oc=AdoPp24hj_Gjd9j_U74tt4VkR_ouk_wFHQhVldTGuPxEh1IN6FnnDDzmfw9OkU0rn7s&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WD-fG6QMdPi-Zgg7Ccek-g&_nc_tpa=Q5bMBQIpeQZMde9apCJV_mZ3Lf9ZDu103F8RA4iiyGZYuy8K30w9kCZ8huYVzDeGfAqP15duxx2mqphyPA&oh=00_AQXz7r8dfqiQGXSoprm8JxTgbHsy85b1hilZ7pVrJ4Xd-g&oe=6B0E8864",
-    "link": "https://www.facebook.com/share/1GrrtRDwEs/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "HE GAVE ME TEN MILLION DOLLARS TO DISAPPEAR WITH OUR TWO CHILDREN. I SIGNED WITHOUT READING, AND WHEN HE DISCOVERED THE TRUTH, IT WAS ALREADY TOO LATE.\n\nThe man I had lived with for three years offered me ten million dollars to end our relationship.\n\nI didn't even wait for his lawyer to finish speaking.\n\nI signed, collected the money, and disappeared with our two children.\n\nWhat I didn't know was that the money had never been intended as compensation for leaving him.\n\nAnd when he discovered that I had gone, he completely destroyed his office.\n\nWhen Gabriel Mercer's lawyer arrived at the mansion in Nashville, I was preparing a bottle for my daughter.\n\n“Miss Parker, Mr. Mercer has arranged for you to retain custody of both children. You will receive a one-time payment of ten million dollars and have three days to vacate the property.”\n\nI scooped three measures of formula into the bottle.\n\nChecked the water temperature.\n\nThen gently shook it.\n\nHannah was crying in her stroller while Owen, my two-year-old son, was building a tower out of colorful blocks.\n\n“Miss Parker?” the lawyer pressed.\n\n“I heard you.”\n\n“Then, regarding the agreement…”\n\n“Where do I need to sign?”\n\nThe man blinked.\n\n“I strongly recommend that you read the terms. Mr. Mercer has also included some additional provisions…”\n\n“There's no need.”\n\nI handed Hannah her bottle and looked up.\n\n“Once I receive the money, I'll leave. Tonight.”\n\nThe lawyer looked bewildered.\n\n“If you feel the amount is insufficient, we can negotiate.”\n\n“It's more than enough.”\n\n“And what about the father's visitation rights?”\n\n“He can see the children whenever we agree on a schedule.”\n\n“Mr. Mercer would also like to know whether you have any message for him.”\n\nI thought about it for a few seconds.\n\n“None.”\n\nThree years earlier, I had arrived at that mansion with two suitcases and a bank account that was practically empty.\n\nI was twenty-two, had just graduated from college, and couldn't afford the rent.\n\nGabriel Mercer was the heir to one of the most powerful business conglomerates in the country.\n\nHis grandmother wanted great-grandchildren.\n\nHe needed a woman willing to give them to him.\n\nAnd I needed money.\n\nThe first night he came to my room, he got straight to the point.\n\n“Have a child with me. I'll give you one hundred thousand dollars.”\n\nI agreed.\n\nNine months later, Owen was born.\n\nThe Mercer family celebrated the arrival of their heir with a party that made the pages of several magazines.\n\nBut nobody introduced me as his mother.\n\nTo them, I was simply Tessa Parker.\n\nThe woman who lived in the east wing.\n\nThe second time Gabriel came looking for me, his grandmother had decided that Owen needed a sister.\n\n“I want another child,” he told me.\n\nAnd I agreed again.\n\nBecause by then, I loved Owen more than my own life.\n\nAnd because, although it was difficult to admit, I had also begun to fall in love with his father.\n\nWhen Hannah was born, Gabriel didn't show up at the hospital in Nashville.\n\nI waited all night.\n\nEvery time the door opened, I lifted my head.\n\nBut he never came in.\n\nHis grandmother showed up the following morning, looked at the baby, and remarked:\n\n“A girl. Well, at least we already have the heir.”\n\nShe left ten minutes later.\n\nI signed my own discharge papers.\n\nAnd that day, I realized something.\n\nI couldn't keep waiting for love from a man who couldn't even find the time to be by my side when his children were born.\n\nOn the afternoon of the agreement, I packed our suitcases.\n\nThe nanny cried when she said goodbye.\n\n“Miss Parker, are you really leaving?”\n\n“Yes.”\n\n“Does Mr. Mercer know?”\n\n“His lawyer just paid me ten million to do it.”\n\nAt seven o'clock, while I was putting Owen into his car seat, I received a message.\n\nIt was Gabriel.\n\n“Have you signed?”\n\n“Yes.”\n\n“Have you received the money?”\n\n“Yes.”\n\nA few seconds passed.\n\n“Then leave.”\n\nI stared at those words until the screen went dark.\n\nI didn't reply.\n\nI got into the car.\n\nAs we drove through the mansion gates, Owen looked back.\n\n“Mommy, doesn't Daddy want us at home anymore?”\n\nI felt something break inside me.\n\n“No, sweetheart. We're the ones going to live in a different house.”\n\n“Why?”\n\nI gently stroked his hair.\n\n“Because Mommy is very tired.”\n\nThree days later, we were in Key West.\n\nOwen was playing by the hotel pool. Hannah was sleeping beside me.\n\nFor the first time in years, I could breathe without worrying about hearing footsteps in the hallway.\n\nThen I saw a post from Lucas, Gabriel's assistant.\n\n“Stay away from the boss's office today. He's destroyed half of it.”\n\nThe photograph showed a shattered cup and papers scattered across the floor.\n\nWithout thinking, I tapped “Like.”\n\nThree seconds later, the post disappeared.\n\nMy phone vibrated.\n\nGabriel.\n\n“Do you think this is funny?”\n\n“It was an accident.”\n\n“Do you think you can take my money, disappear, and then laugh at me on top of that?”\n\n“I'm not laughing at you.”\n\nFive minutes of silence followed.\n\nThen:\n\n“How are the children?”\n\n“Fine.”\n\n“Does Owen ask about me?”\n\n“Yes.”\n\n“What do you tell him?”\n\n“That you're working.”\n\nThere was another pause.\n\n“Tessa, don't you really have anything to say to me?”\n\nI looked at Hannah, fast asleep.\n\nI remembered that hospital room.\n\nThe cold.\n\nThe door that had never opened.\n\n“Yes. The next time a woman gives birth to your child, stay with her at the hospital. Maternity rooms are very cold.”\n\nHe read the message.\n\nHe didn't reply.\n\nI thought that would be our last conversation.\n\nBut that very night, I received a call from the lawyer.\n\nHis voice was trembling.\n\n“Miss Parker, I need you to listen carefully. I've reviewed the document you signed, and something is terribly wrong.”\n\nI sat upright.\n\n“What happened?”\n\n“Mr. Mercer has just discovered that you've left the mansion.”\n\n“He told me to leave.”\n\n“No, Tessa. That order was never part of the original instructions.”\n\nA chill ran down my spine.\n\n“What are you talking about?”\n\nThe lawyer took a deep breath.\n\n“The ten million dollars were never meant to be compensation for ending your relationship.”\n\n“Then what were they?”\n\nHis answer left me speechless.\n\n“Mr. Mercer put the money in your name so you could choose to stay with him without being financially dependent on him. But someone altered the agreement before you signed it.”\n\nThen he added:\n\n“Tessa, that person has just filed a legal petition seeking custody of both your children.”\n\nPart 2 is already in the first comment 😉 Type “GOOD” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 38598,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261127-2100-fr.jpg"
-   },
-   "source_key": "post:100067526447776_1461397209454480",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-11-28 00:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116879022633559_3638949929612557",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122116878998633559",
-       "post_id": "1005151039357476_122116879022633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115284714358526_1670051338001752",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122115284684358526",
-       "post_id": "1056540504214867_122115284714358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150324859386335_30152193227706982",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122150324823386335",
-       "post_id": "1123353334205600_122150324859386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105783156574430_2563870457441153",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122105783126574430",
-       "post_id": "1148197895034656_122105783156574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152889337389703_1760016142244904",
-       "error": null,
-       "last_attempt": "2026-11-27T01:44:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122152889307389703",
-       "post_id": "1173998629131613_122152889337389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127167223368419_1157746010577688",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122127167193368419",
-       "post_id": "1218326538024602_122127167223368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139151095395705_4707315159545467",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:30+04:00",
-       "mode": "schedule",
-       "photo_id": "122139151065395705",
-       "post_id": "1235065833020810_122139151095395705",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129019783456471_2085016248867218",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122129019753456471",
-       "post_id": "1299659449898366_122129019783456471",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132683875478092_1585268996961789",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122132683839478092",
-       "post_id": "1359229170603183_122132683875478092",
-       "status": "done"
-      }
-     },
-     "title": "La veille de mon mariage, mon fiancé m'a quittée pour sa maîtresse enceinte et a exigé que je lui laisse ma réception à 30 000 $. Je n'ai pas protesté : j'ai fait déplacer les 30 tables en une nuit",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38605,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117973477514001_1925772692133330",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122117973447514001",
-       "post_id": "1419259861265391_122117973477514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116746573520102_2381926382618959",
-       "error": null,
-       "last_attempt": "2026-11-27T01:45:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122116746543520102",
-       "post_id": "1493487907172332_122116746573520102",
-       "status": "done"
-      }
-     },
-     "title": "Na véspera do casamento, ele me trocou pela amante grávida e ainda queria usar a festa de 30 mil dólares que eu paguei. Eu não briguei, só mudei tudo de lugar",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38606,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-28T00:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/912600572_1460117719582429_3594493061748884969_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GNKV7hkM_3oQ7kNvwH-QZ8B&_nc_oc=AdpZw6WJB_mihYs_J3cSQ3RKHDnRBr9unUGOHTpfVvTeJ0u6u5TPaJDdPTS91bCt9dM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1YGFH943gytgchXd9ngNEg&_nc_tpa=Q5bMBQI50ibMh-_Vzz_TrqiNg_PR-mjlm5va0MT7TQJctOU6-hesUmuigK6NP8f5b-irfPdJAIuuHuwdtA&oh=00_AQVW7Ob5TXKWx2WptpJIXff-WVHFMnJwbQv4d1fNbTL6xg&oe=6B0E7A97",
-    "link": "https://www.facebook.com/share/1A8hBEWvKK/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "The Night Before Our Wedding, My Fiancé Left Me for His Pregnant Mistress. Then He Expected Me to Give Them My $30,000 Luxury Wedding Reception for Their Ceremony. I Didn't Fight Him. Instead, I Quietly Had All 30 Banquet Tables Moved Overnight. But When His New Bride Arrived, His Mother's Screams Exposed the Truth...\n\n\"The wedding is canceled, Hannah. I'm marrying Camille tomorrow. But don't move the thirty banquet tables. We still need the reception.\"\n\nMy fiancé made that announcement at 9:14 p.m., less than nineteen hours before the wedding ceremony we'd spent months planning.\n\nI sat staring at the wedding vows open on my laptop.\n\n\"Excuse me?\"\n\nBrett Dawson sighed impatiently, as if my failure to understand were somehow making things more difficult for him.\n\n\"Camille is pregnant. She's carrying my child. Her family wants us to get married right away, and to be honest, I think it's the responsible thing to do.\"\n\nFor several seconds, I was too stunned to even breathe.\n\nThen Brett said something else, and I finally understood that the man I'd loved for four years wasn't just cheating on me.\n\nHe was also trying to take advantage of me and claim everything I'd paid for at exactly the moment when I was most vulnerable.\n\n\"Look, you've already covered all the expenses. The tent, the flowers, the food, the chandeliers. My parents have invited more than two hundred guests, and we can't let them down. Just leave everything in place. Camille can be the bride tomorrow instead of you.\"\n\nI glanced down at the engagement ring still sitting on my finger.\n\n\"So you expect your mistress to show up at the wedding reception I paid for?\"\n\n\"Don't call her that.\"\n\n\"What should I call her, then? My replacement?\"\n\n\"You're making this situation much uglier than it needs to be.\"\n\nThen I heard a voice I recognized coming from somewhere behind him.\n\nIt was his mother.\n\n\"Ask her about the lobster. Make sure she doesn't cancel the lobster.\"\n\nA chill ran through me.\n\nApparently, Brett hadn't muted his microphone.\n\n\"Is your mother with you?\" I asked.\n\nHe said nothing.\n\n\"Brett?\"\n\n\"She's helping Camille get ready.\"\n\nI nearly laughed at the sheer absurdity of it all.\n\nJust yesterday afternoon, Brenda Dawson had hugged me and told me I was the daughter she'd always dreamed of having.\n\nNow she was assisting another woman in preparing to take my place at the altar.\n\nAnd, from the sound of it, her biggest worry was whether everyone would still get to eat lobster.\n\n\"How long have you known?\" I asked.\n\n\"Known what?\"\n\n\"That you were going to replace me.\"\n\n\"Hannah, please.\"\n\n\"Just answer the question. How long?\"\n\nHe sighed again.\n\n\"Camille told me she was pregnant two days ago.\"\n\n\"What about your parents?\"\n\nThere was another long silence.\n\nI didn't need him to say anything.\n\nThey'd known all along.\n\nThey had watched me pour nearly $30,000 into turning the empty lot beside their house into a beautiful wedding venue.\n\nThey'd seen the expensive seafood arrive with the catering crew.\n\nThey'd watched the florists arrange hundreds of ivory roses.\n\nAnd throughout all of it, they'd let me believe I was preparing for the most wonderful day of my life.\n\n\"You're a successful businesswoman,\" Brett went on. \"You can afford to take the financial hit. Camille doesn't have the kind of independence you do. She needs me.\"\n\n\"So because I'm financially secure, I'm supposed to pay for your wedding?\"\n\n\"That's not what I mean.\"\n\n\"Then what exactly do you mean?\"\n\n\"We can work out the money afterward. I'll even sign an agreement if that's what you want. But you can't take your anger out on my entire family just because things between us didn't work out.\"\n\nThings between us didn't work out.\n\nHe made it sound as though we'd merely disagreed over a furniture purchase.\n\nAs though he hadn't kissed me goodbye that afternoon before heading off to meet the woman who would soon be standing where I was supposed to stand.\n\nMy gaze drifted toward the framed photograph on my desk.\n\nIn it, my grandmother, Doris Miller, stood beside me at my college graduation, proudly resting both hands on my shoulders.\n\nShe'd raised me after my parents died in a winter highway accident when I was eleven years old.\n\nShe'd taken double shifts in a school cafeteria so I could afford to go to college.\n\nTomorrow, she'd been looking forward to watching me marry Brett.\n\nIt was also her eightieth birthday.\n\nWe'd planned a small family birthday gathering after the wedding weekend so everyone could celebrate with her.\n\nAs I looked at her photograph, another idea slowly began taking shape in my head.\n\nBut first, I needed Brett to confirm one last thing.\n\n\"Just so there's no misunderstanding, Brett, you're planning to marry Camille and use the reception I've paid for?\"\n\n\"Yes. I mean, as long as you're willing to be reasonable about it.\"\n\n\"And you're going to tell everyone that Camille was always supposed to be the bride?\"\n\n\"That would probably be the simplest explanation.\"\n\n\"The simplest explanation for whom?\"\n\n\"Hannah, don't start this.\"\n\nI found myself smiling.\n\nThere was absolutely nothing funny about what was happening.\n\nBut at last, I could see the situation for exactly what it was.\n\n\"Fine,\" I said.\n\nI could immediately hear the relief in his voice.\n\n\"Really?\"\n\n\"You've made your choice.\"\n\n\"Thank God. I knew you'd understand.\"\n\n\"I understand everything perfectly.\"\n\n\"You're an amazing woman, Han.\"\n\n\"Goodbye, Brett.\"\n\nI ended the call.\n\nThen I carefully removed the engagement ring and placed it beside my laptop.\n\nFor several minutes, I just sat there looking at it.\n\nFour years of our lives together.\n\nFour years of holidays, promises, plans we'd whispered to each other late at night, and mornings when I'd thought that simply waking up beside Brett was all the happiness I'd ever need.\n\nThe hurt slowly began to settle in my chest.\n\nThen my phone buzzed.\n\nBrenda had sent me a message.\n\nThank you for being so mature about tomorrow. Please don't cause any trouble for Brett and Camille. We hope you'll show respect for our family on such an important occasion.\n\nA second message appeared a few moments later.\n\nAlso, please let us know that the caterers are still coming.\n\nI read both messages carefully, then went back and read them again.\n\nAfter that, I opened the folder where I'd kept every contract and agreement related to the wedding.\n\nMy name and signature were on every vendor agreement.\n\nAll the bills had been paid using either my business account or my personal bank account.\n\nBrett's parents might have owned the property, but the equipment we'd rented belonged to the companies I'd contracted.\n\nI was the person who had hired those vendors, and our written agreement allowing us to use the property gave them permission to access the site until the following afternoon.\n\nThe catering company had been booked for my wedding celebration.\n\nNot Brett's.\n\nNot Camille's.\n\nMine.\n\nI located the number for my production manager, Hector Ruiz, and called him.\n\nHe picked up after four rings.\n\n\"Hannah? Is everything all right? Tomorrow's the big day.\"\n\n\"The wedding isn't happening.\"\n\n\"What?\"\n\n\"The groom has decided to marry his pregnant mistress instead.\"\n\n\"You have to be joking.\"\n\n\"I wish I were.\"\n\nHector muttered a curse under his breath.\n\nThen I made a request that left him silent for a few seconds.\n\n\"I need every crew member you can get, every truck available, and every equipment case. We're moving the entire reception tonight.\"\n\n\"Hannah, that's an enormous undertaking.\"\n\n\"I'm aware.\"\n\n\"Where are we moving everything?\"\n\nI looked over at my grandmother's photograph once more.\n\n\"Somewhere it will actually matter.\"\n\nHector paused before asking his next question.\n\n\"Does Brett know you're planning to move everything?\"\n\n\"No.\"\n\n\"Do you think he'll cause trouble?\"\n\n\"By tomorrow morning,\" I answered, \"he'll have a much bigger problem to deal with.\"\n\nJust as Hector agreed to gather the crew, another notification popped up on my screen.\n\nOne of the florists had sent me a picture.\n\nShe'd found a second seating chart tucked underneath the original one I'd prepared.\n\nPrinted across the top in elegant gold lettering were two names.\n\nBRETT & CAMILLE.\n\nThe chart had been printed six days earlier.\n\nThat meant their decision hadn't been made just two days ago.\n\nThey'd been secretly preparing to take over my wedding for nearly a week.\n\nAnd now they were about to discover what happens when people underestimate the woman who had arranged every single detail...\n\nDo you want to know what happens next? Type 'LIKE' and you'll see the the unexpected ending in the comments 👇👇",
-    "wp_media_id": 38604,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261128-0000-fr.jpg"
-   },
-   "source_key": "post:100067526447776_1460790392848495",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-28 12:00": {
    "langs": {
     "AR": {
