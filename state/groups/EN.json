@@ -21824,7 +21824,15 @@
   "2026-12-13 15:00": {
    "langs": {},
    "slot_iso": "2026-12-13T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935215652_1479572984303569_9010228110554199495_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xidYYqEfq1EQ7kNvwGnYwku&_nc_oc=AdoiGDB4B8dPMm4qrfQ2AeeXmTGxz6b1oA8o6EZ3PopeTjB4PJgGexcWMIQvuzUxDeQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=36otZ7fpumSjSDgmEV557w&_nc_tpa=Q5bMBQJubk9XSAs9fnazAq9qAkJbyHv-D9oEbf8miIpVHnHiGNvGcR21Au2HTGw8TE7u-TP-KPDGEtxBVQ&oh=00_AQXxlxdHOf4bSliRDbw_Usn-8iMgK4l7Ywdziy5WANr04g&oe=6B238611",
+    "link": "https://www.facebook.com/share/1CneYMabM4/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My son’s wife told me to leave my own Christmas ham at the door because \"extra people\" weren't welcome at dinner. So I buckled it into my passenger seat and drove home.\n\nMy son asked me to make my Christmas ham for 20 people. I did. It takes two days. When I carried it in, his wife met me at the door and said, \"Thanks, Evelyn. So, my parents don't love extra people at the table. Would you mind heading home before dinner? We'll save you a plate.\" I said, \"Of course.\" I set the ham on the counter. Then I picked it right back up.\n\nI am 71 years old. I have made the exact same ham every Christmas since 1983, with brown sugar, cloves, pineapple, and the glaze my mother taught me how to make. It is a full two-day job.\n\nMy son David called on December 15th.\n\n\"Mom, Vanessa's whole family is coming. Twenty people. Can you do the ham? Everybody's heard about it.\"\n\n\"Of course, honey.\"\n\nI bought a 14-pound ham. I started prepping it on the 23rd, and I was up at five o'clock on Christmas morning glazing it.\n\nI drove it over at one o'clock. The pan felt heavier than a bag of bricks. I carried it up the front walk wearing my good coat, with the foil crimped tight around the edges so the glaze wouldn't spill.\n\nVanessa opened the front door.\n\n\"Evelyn! Oh my gosh, it smells amazing. Come in, come in. Set it right there on the counter.\"\n\nI set it down.\n\n\"So, Evelyn.\" She lowered her voice. \"My parents don't really love extra people at the table. It gets crowded. Would you mind heading home before dinner? We'll totally save you a plate. David can drop it by tomorrow.\"\n\nI looked straight at her.\n\nTwenty people. Her parents. Her brother. Her brother's wife. Her cousins. The neighbors.\n\nExtra people.\n\nMy son was sitting right there in the living room. He could hear every word. He didn't even get up to come to the door.\n\n\"Of course,\" I said.\n\nVanessa smiled brightly. \"You're the best.\"\n\nShe turned around to head back to her guests.\n\nI looked down at the ham sitting on the counter. Fourteen pounds. Two days of work. Forty-three Christmases.\n\nI picked it right back up.\n\nIt was heavy, and I am 71, yet I lifted it anyway.\n\nI turned around and walked straight back out the front door with it.\n\nVanessa spun around the second she heard the door open.\n\n\"Evelyn? Evelyn, where are you going?\"\n\n\"Home, honey. Like you asked.\"\n\n\"With the ham?\"\n\n\"It's my ham.\"\n\n\"But... we have twenty people. We don't have a main. I told everyone about the ham.\"\n\n\"Then you'd better order something. It's one o'clock. Some places are still open.\"\n\nDavid finally walked out into the hallway.\n\n\"Mom. What's going on?\"\n\n\"Your wife asked me to leave before dinner. I'm leaving before dinner. I just didn't see why the ham should stay.\"\n\nI carried it all the way back down the walk.\n\nI set it in my passenger seat and buckled the seatbelt around it so the glaze wouldn't tip.\n\nI drove straight home, set the table for one, and cut myself a thick slice. It was the best ham I had ever made.\n\nAt 2:15, my phone rang. It was David. I let it ring.\n\nAt 2:30, Vanessa called. I let it ring.\n\nAt 2:45, a number I didn't recognize popped up on the screen. I answered that one.\n\n\"Evelyn? This is Martha. Vanessa's mother.\"\n\nI had only met her twice.\n\n\"Evelyn, I'm in the bathroom. I'm calling from the bathroom. I need to ask you something, and I need you to tell me the truth, because my daughter just told twenty people that you 'took the ham and left in a huff for no reason.'\"\n\nI laid my fork down.\n\n\"Did she say that?\"\n\n\"She did. And then my husband asked where you were sitting, and Vanessa said you 'didn't want to come.' And then my granddaughter, who was standing in the hall when you arrived, said something that made the whole table stop eating.\"\n\n\"What did she say?\"\n\nAnd Martha told me, word for word, exactly what a seven-year-old had overheard at the front door, what she had repeated out loud in front of twenty people, and what Vanessa's father had done the second he heard it...\n\n(Curious what happened next? Leave a \"YES\" in the comments and hit Like so you don't miss the rest of the story below!) 👇"
+   },
+   "source_key": "post:100067526447776_1479573324303535",
+   "status": "preparing"
   },
   "2026-12-13 18:00": {
    "langs": {},
@@ -22645,6 +22653,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-12 17:00",
    "status": "used"
+  },
+  "post:100067526447776_1479573324303535": {
+   "fingerprint": "6de78e843f570350ed24",
+   "link": "https://www.facebook.com/share/1CneYMabM4/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-13 15:00",
+   "status": "reserved"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",
