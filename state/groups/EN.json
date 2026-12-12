@@ -2351,7 +2351,7 @@
   "1332465683280302_122129247639419554": "2026-12-11T08:14:42+00:00",
   "1332465683280302_122129248155419554": "2026-12-11T11:13:27+00:00",
   "1332465683280302_122129248851419554": "2026-12-11T14:13:36+00:00",
-  "1332465683280302_122129249331419554": "2026-12-10T22:59:41+00:00",
+  "1332465683280302_122129249331419554": "2026-12-12T01:32:55+00:00",
   "1332465683280302_122129250039419554": "2026-12-10T23:05:29+00:00"
  },
  "slots": {
@@ -21373,21 +21373,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146081293384397_2094909414545895",
        "error": null,
        "last_attempt": "2026-12-11T03:03:03+04:00",
        "mode": "schedule",
        "photo_id": "122146081257384397",
        "post_id": "1305129636009664_122146081293384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129249331419554_1573679601191843",
        "error": null,
        "last_attempt": "2026-12-11T02:59:38+04:00",
        "mode": "schedule",
        "photo_id": "122129249301419554",
        "post_id": "1332465683280302_122129249331419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Husband Said There Was No Room at the Christmas Table for Us, Then I Heard a Little Boy Call Him \"Daddy",
@@ -21450,7 +21454,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-2100-en.jpg"
    },
    "source_key": "post:100067526447776_1476164284644439",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
