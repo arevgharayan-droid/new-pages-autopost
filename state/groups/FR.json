@@ -22259,7 +22259,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-12T16:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934643491_122159147913170576_1815438392923708321_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lLZgAht_Tf0Q7kNvwG8vimt&_nc_oc=AdqGt83cIUA86znhuZBOPFMOt62IdHXRByL-lOkGBqZB7RbD5y47MueEqlzC-ev0nis&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0N-Q3wK1OWL9-nwDl1v-hA&_nc_tpa=Q5bMBQLvX_gHWqcF8xqplNvDzietN7J20MywfADja55PugnAn6D0VpfILgcCpt-1F7JZ7YZfnsVF_6G6yw&oh=00_AQVc4x_P_gPAZhHtN-xEnRh1yTLb1UxO4h0pZlAYU0Tfvw&oe=6B2302AB",
+    "link": "https://www.facebook.com/share/1azjiK6odK/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "Every morning in our rundown Texas rental, my husband dragged me to the backyard, tied my hands to the porch pillar, and lashed my pregnant belly while yelling, “All you make is worthless daughters—you’re a broken wife!”\n\nHe always waited until our girls were supposed to be asleep. Then he would come back inside, wash his hands, pour coffee, and act like breakfast was the most ordinary thing in the world.\n\nI learned not to argue. Not because I believed him, but because our daughters watched everything. If I fought back, his anger followed me through the screen door.\n\nThat morning, though, something was different.\n\nWhile he tightened the ROPE around my wrists, I saw our oldest daughter standing behind the kitchen curtain. She wasn't crying. She wasn't calling for me.\n\nShe was holding my old phone.\n\nI had hidden it in a flour tin months earlier after my husband smashed my regular phone during an argument. I thought the battery had died. I couldn't understand how she had found it—or why she was pointing it toward the backyard.\n\nMy husband didn't notice her.\n\nHe was too busy telling me what would happen when this baby was born.\n\n“If it's another girl, don't expect to come back into my house.”\n\nHis house.\n\nThe rental agreement had both our names on it, but correcting him had stopped being worth the risk a long time ago.\n\nThen he raised his arm again.\n\nBefore he could bring it down, the back door flew open.\n\nOur daughter stepped onto the porch.\n\n“Dad.”\n\nHe froze.\n\nShe held the phone with both hands. Her face was pale, but her voice didn't shake.\n\n“Leave Mom alone.”\n\nFor one second, I saw confusion on his face. Then he realized what she was holding.\n\n“Give me that phone.”\n\nShe backed toward the kitchen.\n\nHe dropped what was in his hand and lunged for the steps.\n\nI shouted for her to run.\n\nShe did.\n\nHe reached the doorway just as she slammed and locked it from inside. He hit the door with his palm and ordered her to open it.\n\nShe didn't.\n\nInstead, through the glass, she lifted the phone so he could see the screen.\n\nMy husband stopped pounding.\n\nHis face changed.\n\nWhatever was on that screen frightened him more than being recorded.\n\nHe turned toward me, suddenly quiet, and demanded, “Who did she send it to?”\n\nI didn't know.\n\nThen our daughter answered him from inside the house.\n\n“You should've stopped when Mom asked you.”\n\nHe stared at her.\n\nShe swallowed once and held the phone higher.\n\n“It already sent.”\n\nType ROPE and I'll continue.\n(I know you're curious about the next part, so please be patient and read on in the comments below.)",
+    "wp_media_id": 39803,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261212-1600-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122159147937170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-12 17:00": {
    "adhoc": true,
@@ -23377,6 +23393,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-11 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122159147937170576": {
+   "fingerprint": "63e4e7ca385e9a0cd1e4",
+   "link": "https://www.facebook.com/share/1azjiK6odK/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-12 16:00",
+   "status": "reserved"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
