@@ -22472,7 +22472,65 @@
    }
   },
   "2026-12-15 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "gen_attempts": 1,
+     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
+     "pages": {}
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937451565_122155562931043653_7478975547511691681_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mg2SajMiVDMQ7kNvwFZ4J_J&_nc_oc=AdqdAFdHdgr0Bjy74I4N-GJ0Ry2r3x32Mk2EnK65WzkfzoHWZZCt0UTFk8NEIU48kGQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=EPPF3bEy73Hd1jEkFtNGkA&_nc_tpa=Q5bMBQIHMp7M-8jqxeLb61F9bSj5r4JwoLfjBIJWAbOTYyAKH9UbouEdo-Q8C-KtSDqqcj47APhP0nzHSw&oh=00_AQWcq1XRl8u-rZeCvQBh7R8lv8k-W9P_FtxINPmTfiNiQg&oe=6B250557",
