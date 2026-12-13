@@ -40,7 +40,6 @@
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
-  "21ff8403b0cb59955e07": "2026-11-29T08:08:17+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "239bb3c84e55d9deee4b": "2026-12-07T22:38:32+00:00",
   "257bc315a5493f9dd015": "2026-12-06T23:18:20+00:00",
@@ -116,7 +115,6 @@
   "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6a4657995a5f3162c51c": "2026-12-12T11:08:45+00:00",
-  "6de7bed6439a7922a58b": "2026-11-29T08:14:23+00:00",
   "6e07886cb5c69394ff91": "2026-12-03T21:17:19+00:00",
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "6e75956ca5fdda845b83": "2026-12-12T11:22:03+00:00",
@@ -140,7 +138,6 @@
   "8451c840f8a646f8be61": "2026-12-05T17:26:47+00:00",
   "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
   "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
-  "86e8d2422c030bdb8c9c": "2026-11-29T08:14:23+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
   "8850255bb22038710594": "2026-12-02T14:53:36+00:00",
@@ -154,7 +151,6 @@
   "92224945258325b13dbe": "2026-12-10T22:48:58+00:00",
   "931f663b315c4dee57a9": "2026-12-12T22:19:51+00:00",
   "943baacc1878d81c482b": "2026-12-03T20:59:01+00:00",
-  "947365145b1329782f66": "2026-11-29T08:09:04+00:00",
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
@@ -169,7 +165,6 @@
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
-  "a1461aae7eb66f5d12b0": "2026-11-29T08:09:04+00:00",
   "a1a3c834ac736fe768ad": "2026-12-03T20:48:12+00:00",
   "a2f192ffafa298622f38": "2026-12-07T22:11:13+00:00",
   "a3014202acb779f26242": "2026-12-08T21:26:02+00:00",
@@ -202,9 +197,7 @@
   "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
   "b8c5ae44b73051459811": "2026-12-02T14:53:36+00:00",
   "b92ff7a19f44c6966ca4": "2026-12-07T22:38:32+00:00",
-  "b953b99beb507d9cc561": "2026-11-29T08:09:04+00:00",
   "b9b3da2b3a87db8de9f0": "2026-12-02T20:29:42+00:00",
-  "bca76e162007b4db16a6": "2026-11-29T08:08:17+00:00",
   "bd93e03e5f8b24057844": "2026-12-01T07:33:13+00:00",
   "be57594234b8e8f03ceb": "2026-12-03T08:00:38+00:00",
   "bf13ff7c7824386af93d": "2026-12-03T18:35:15+00:00",
@@ -223,7 +216,6 @@
   "cc4432c789795d96b6fa": "2026-12-12T11:28:06+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
   "cf3977f8c69c7c7dcc08": "2026-12-12T11:08:45+00:00",
-  "cf80f73d127cbad61505": "2026-11-29T08:08:17+00:00",
   "cf8bfc942f61c506bd91": "2026-12-05T14:21:11+00:00",
   "cfd6967193922d062846": "2026-12-02T08:13:43+00:00",
   "d09fcff9b4309e14f701": "2026-12-07T22:44:40+00:00",
@@ -243,7 +235,6 @@
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
   "dc577ac4696dace36045": "2026-12-10T22:42:47+00:00",
   "dccf249800013cb3184a": "2026-12-08T21:26:02+00:00",
-  "dd7ed835a17464527b12": "2026-11-29T08:14:23+00:00",
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "ddd2bf17ac5bab572733": "2026-12-05T20:14:30+00:00",
   "e040fdfd1505f41a86c5": "2026-12-12T11:28:06+00:00",
@@ -778,9 +769,6 @@
   "1177473045460010_122133073713417362": "2026-12-12T22:21:03+00:00",
   "1177473045460010_122133074349417362": "2026-12-12T22:26:13+00:00",
   "1177473045460010_122133075105417362": "2026-12-13T11:09:41+00:00",
-  "122117427159520102": "2026-11-29T08:10:19+00:00",
-  "122117428269520102": "2026-11-29T08:12:58+00:00",
-  "122117429073520102": "2026-11-29T08:14:59+00:00",
   "122117695119520102": "2026-11-30T11:03:31+00:00",
   "122117695683520102": "2026-11-30T11:07:43+00:00",
   "122117697165520102": "2026-11-30T11:14:45+00:00",
@@ -798,9 +786,6 @@
   "122118512157520102": "2026-12-03T08:04:11+00:00",
   "122118545457520102": "2026-12-03T11:37:29+00:00",
   "122118547281520102": "2026-12-03T11:48:09+00:00",
-  "122118592419514001": "2026-11-29T08:10:08+00:00",
-  "122118592857514001": "2026-11-29T08:12:47+00:00",
-  "122118593445514001": "2026-11-29T08:14:54+00:00",
   "122118620919520102": "2026-12-03T18:38:00+00:00",
   "122118640665520102": "2026-12-03T20:45:23+00:00",
   "122118641763520102": "2026-12-03T20:51:17+00:00",
@@ -922,9 +907,6 @@
   "122121753357514001": "2026-12-12T22:22:15+00:00",
   "122121754341514001": "2026-12-12T22:27:55+00:00",
   "122121755919514001": "2026-12-12T22:40:07+00:00",
-  "122124960687501700": "2026-11-29T08:10:26+00:00",
-  "122124961041501700": "2026-11-29T08:13:10+00:00",
-  "122124961515501700": "2026-11-29T08:15:04+00:00",
   "122125260855501700": "2026-11-30T11:03:53+00:00",
   "122125261983501700": "2026-11-30T11:08:01+00:00",
   "122125265001501700": "2026-11-30T11:15:08+00:00",
@@ -940,9 +922,6 @@
   "122125928295501700": "2026-12-02T20:27:08+00:00",
   "122125930239501700": "2026-12-02T20:31:42+00:00",
   "122126039841501700": "2026-12-03T08:04:34+00:00",
-  "122126065323422051": "2026-11-29T08:09:34+00:00",
-  "122126065497422051": "2026-11-29T08:12:13+00:00",
-  "122126065719422051": "2026-11-29T08:14:36+00:00",
   "122126084943501700": "2026-12-03T11:37:53+00:00",
   "122126087211501700": "2026-12-03T11:48:32+00:00",
   "122126171367501700": "2026-12-03T18:38:19+00:00",
@@ -1039,9 +1018,6 @@
   "122127434265438484": "2026-12-03T08:03:02+00:00",
   "122127455637438484": "2026-12-03T11:36:22+00:00",
   "122127457341438484": "2026-12-03T11:47:12+00:00",
-  "122127495105502416": "2026-11-29T08:10:30+00:00",
-  "122127495765502416": "2026-11-29T08:13:21+00:00",
-  "122127496179502416": "2026-11-29T08:15:09+00:00",
   "122127496443422051": "2026-12-09T11:14:55+00:00",
   "122127504429438484": "2026-12-03T18:37:11+00:00",
   "122127514971438484": "2026-12-03T20:44:15+00:00",
@@ -1098,9 +1074,6 @@
   "122127956385422051": "2026-12-12T22:26:34+00:00",
   "122127956727438484": "2026-12-06T23:19:34+00:00",
   "122127957471422051": "2026-12-12T22:39:26+00:00",
-  "122128001397306568": "2026-11-29T08:10:37+00:00",
-  "122128001913306568": "2026-11-29T08:13:33+00:00",
-  "122128002159306568": "2026-11-29T08:15:16+00:00",
   "122128065189438484": "2026-12-07T22:07:20+00:00",
   "122128065531438484": "2026-12-07T22:12:35+00:00",
   "122128066179438484": "2026-12-07T22:18:29+00:00",
@@ -1304,9 +1277,6 @@
   "122130186813502416": "2026-12-05T17:22:51+00:00",
   "122130187443502416": "2026-12-05T17:25:12+00:00",
   "122130188301502416": "2026-12-05T17:27:57+00:00",
-  "122130206913417362": "2026-11-29T08:09:22+00:00",
-  "122130207255417362": "2026-11-29T08:12:02+00:00",
-  "122130207831417362": "2026-11-29T08:14:30+00:00",
   "122130245049502416": "2026-12-05T23:17:41+00:00",
   "122130475821417362": "2026-11-30T11:01:50+00:00",
   "122130476685417362": "2026-11-30T11:06:17+00:00",
@@ -1391,9 +1361,6 @@
   "122131598547305242": "2026-12-06T21:52:53+00:00",
   "122131599435305242": "2026-12-06T21:59:02+00:00",
   "122131603437305242": "2026-12-06T23:20:27+00:00",
-  "122131666893429628": "2026-11-29T08:09:56+00:00",
-  "122131667235429628": "2026-11-29T08:12:36+00:00",
-  "122131667619429628": "2026-11-29T08:14:48+00:00",
   "122131694703305242": "2026-12-07T22:09:37+00:00",
   "122131695153305242": "2026-12-07T22:14:51+00:00",
   "122131695651305242": "2026-12-07T22:20:39+00:00",
@@ -1567,9 +1534,6 @@
   "122135131161427595": "2026-12-03T11:34:27+00:00",
   "122135133669427595": "2026-12-03T11:45:55+00:00",
   "122135189457427595": "2026-12-03T18:35:42+00:00",
-  "122135192757427262": "2026-11-29T08:09:47+00:00",
-  "122135193069427262": "2026-11-29T08:12:24+00:00",
-  "122135193477427262": "2026-11-29T08:14:43+00:00",
   "122135202975427595": "2026-12-03T20:42:22+00:00",
   "122135203839427595": "2026-12-03T20:48:28+00:00",
   "122135204673427595": "2026-12-03T20:54:08+00:00",
@@ -2240,211 +2204,6 @@
   "580671671787911_122172456026730181": "2026-12-13T11:12:50+00:00"
  },
  "slots": {
-  "2026-11-29 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126065527422051_1124750610181738",
-       "error": null,
-       "last_attempt": "2026-11-29T12:12:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122126065497422051",
-       "post_id": "1152263657979221_122126065527422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135193099427262_1672528861024759",
-       "error": null,
-       "last_attempt": "2026-11-29T12:12:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122135193069427262",
-       "post_id": "1171031499435218_122135193099427262",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131667265429628_1050916211367660",
-       "error": null,
-       "last_attempt": "2026-11-29T12:12:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122131667235429628",
-       "post_id": "1174850269054562_122131667265429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130207285417362_1559516506197905",
-       "error": null,
-       "last_attempt": "2026-11-29T12:11:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122130207255417362",
-       "post_id": "1177473045460010_122130207285417362",
-       "status": "done"
-      }
-     },
-     "title": "Er nahm unsere kranken Kinder aus der Krankenversicherung, um mich zu brechen – zwei Stunden später stand er wutentbrannt vor meiner Tür",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38717,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128001943306568_1646065389822811",
-       "error": null,
-       "last_attempt": "2026-11-29T12:13:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122128001913306568",
-       "post_id": "1087024577829555_122128001943306568",
-       "status": "done"
-      }
-     },
-     "title": "Mi futuro exmarido quitó el seguro médico a nuestros hijos enfermos para darme una lección, pero dos horas después llegó a mi puerta gritando",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38718,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127495801502416_2209918982940371",
-       "error": null,
-       "last_attempt": "2026-11-29T12:13:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122127495765502416",
-       "post_id": "1302761819594789_122127495801502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122124961071501700_1649250033407147",
-       "error": null,
-       "last_attempt": "2026-11-29T12:13:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122124961041501700",
-       "post_id": "1415822921604354_122124961071501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118592887514001_1029868992730860",
-       "error": null,
-       "last_attempt": "2026-11-29T12:12:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122118592857514001",
-       "post_id": "1419259861265391_122118592887514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117428299520102_1018090961375425",
-       "error": null,
-       "last_attempt": "2026-11-29T12:12:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122117428269520102",
-       "post_id": "1493487907172332_122117428299520102",
-       "status": "done"
-      }
-     },
-     "title": "Ele tirou os filhos doentes do plano de saúde para me ver implorar, mas duas horas depois apareceu na minha porta aos gritos",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38725,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-29T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935907166_1730125111839514_6397558912927819627_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=masba291SXgQ7kNvwE0OwdH&_nc_oc=AdovkwUJQtr-SYeOoEp5613dWVT6LCqOkw-o0u_Yu51XAwiNZyB4lf4KJpn0ASCNKYw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hNzLK7eeWThJeyIHumAqFg&_nc_tpa=Q5bMBQLZ6EL6JSwJqQIGZHUsI3ELAweTD8u3LwiRDseab9caPDLBvuo2dwB3LWoUmx-cuF2GUzVhGbfhfA&oh=00_AQWpVPANRlf36q4NfhJlV1_EzQulShLwv9IqFTwMWh38Uw&oe=6B119C50",
-    "link": "https://www.facebook.com/share/1D4Czu81YD/",
-    "origin": "manual",
-    "page_id": "100045261260562",
-    "text": "\"My soon-to-be ex-husband took our children off his health insurance while I was home taking care of them after they were sick, saying, \"\"Maybe now you'll realize how much you need me\"\" — so I did one thing, and two hours later, he came running to my house, shouting, \"\"Do you have any idea what you've just done?!\"\"\n\nThree months ago, I filed for divorce after discovering that my husband, Zayden, had been having an affair with a coworker.\n\nDespite being the one who ruined our marriage, Zayden was furious about my decision. He'd spent years building his image as a devoted family man, and when he realized I was serious about leaving, he started questioning my ability to manage without him.\n\n\"\"Good luck raising two kids on your own. Let's see how long it takes before you're begging me to come back.\"\"\n\nOf course, I knew raising six-year-old Malcolm and three-year-old Bella on my own wouldn't be easy, but I was confident I could manage. Besides, whatever happened between us, I assumed we'd both continue to put our children's needs first.\n\nUnfortunately, I was wrong.\n\nRecently, both kids came down with pretty bad colds, so I'd taken time off work to look after them. When their fevers started rising rapidly despite my efforts to bring them down, I called our pediatrician's office.\n\nTo my surprise, the receptionist told me their insurance was no longer active.\n\nThe kids had always been covered under Zayden's employer-sponsored health insurance, but after contacting the insurance company, I learned he'd removed them from his plan during his employer's recent open enrollment period.\n\nI immediately called him.\n\n\"\"Zayden, why did you take the kids off your insurance?\"\"\n\n\"\"Didn't you want to do everything on your own?\"\"\n\n\"\"Are you serious?! They're sick and need to see a doctor!\"\"\n\n\"\"Not my problem. Maybe now you'll realize how much you need me.\"\"\n\nIf I'd had any doubts about divorcing him, they disappeared right then.\n\nWhat Zayden apparently failed to understand was that a mother would do anything for her children. And in his eagerness to make my life miserable, he'd overlooked one very important detail.\n\nSo I knew exactly what I needed to do, and just two hours later, he came rushing to my house, absolutely furious.\n\n\"\"Do you have any idea what you've just done?!\"\" he shouted. \n\n**To be continued in C0mments 👇**\"",
-    "wp_media_id": 38716,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261129-1500-pt.jpg"
-   },
-   "source_key": "post:100045261260562_1730125208506171",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-29 18:00": {
    "langs": {
     "AR": {
