@@ -53,6 +53,7 @@
   "aeb14698f1248627ec95": "2026-12-12T22:13:14+00:00",
   "b98345a8b2e40031915d": "2026-12-05T13:31:41+00:00",
   "bbc78331bbc5e0fa1d25": "2026-12-03T21:06:45+00:00",
+  "c06e182d6d84f8684521": "2026-12-13T23:41:41+00:00",
   "c2b107f9185ff7f9b868": "2026-12-03T23:11:03+00:00",
   "c351b34db98f9ce1945e": "2026-12-09T00:08:35+00:00",
   "c6086ac074b81693202e": "2026-12-12T22:29:38+00:00",
@@ -22500,7 +22501,72 @@
    }
   },
   "2026-12-14 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari de 63 ans s'est fait injecter les lèvres en cachette, mais il avait choisi l'institut de ma meilleure amie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39972,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936173458_1747069130145112_461606514883285584_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XV9hNAR5flAQ7kNvwEhwnsC&_nc_oc=AdpTwfDTaWE2xobyd3B-9NKi5tUbDCbpUK7jPhtmjRDVmAZJwxXWx626nBmc_pabS68&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=z4dJr_CCS4i5539BK34-hA&_nc_tpa=Q5bMBQK6Qk83Bv1tky5JaaMoqIqqImKlXpX4Qs_mbVi-C7p90R086PQXfN4h3JzHcf3JXCFmFvZfiEx0-A&oh=00_AQX0x-o6rqekdx1zuoUufG7ANuHmijO-f_oklcWAjkBj0Q&oe=6B25179F",
@@ -22512,7 +22578,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1747069163478442",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23074,7 +23140,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
