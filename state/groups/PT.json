@@ -53,6 +53,7 @@
   "2ccb62a69a947104772c": "2026-12-03T20:41:56+00:00",
   "2d2ad77fd7b7c4c5878f": "2026-12-02T20:29:42+00:00",
   "2e9e5d87e99dd750a54e": "2026-12-03T08:00:38+00:00",
+  "2f02d6108efb28dd8a72": "2026-12-13T23:41:50+00:00",
   "2f06b0932e384b2bf4d2": "2026-12-07T22:05:35+00:00",
   "33b7967ef04dfe896675": "2026-12-05T17:21:03+00:00",
   "346df04af541cee10d12": "2026-12-02T12:51:15+00:00",
@@ -87,6 +88,7 @@
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
   "5253ab2fcd13c7185223": "2026-12-08T21:42:50+00:00",
   "52672067113a16cbc5de": "2026-12-02T12:51:15+00:00",
+  "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
   "54d5423da87d3a479796": "2026-12-03T20:53:40+00:00",
   "55b185b32baaf2338960": "2026-11-30T11:05:48+00:00",
   "56b5b24c70b7bd45894a": "2026-12-12T22:19:51+00:00",
@@ -121,6 +123,7 @@
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
+  "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
@@ -192,6 +195,7 @@
   "b5b3737b9c892724ca07": "2026-12-01T07:26:40+00:00",
   "b6cdc85263eeaef6db6c": "2026-12-07T22:44:40+00:00",
   "b76a73884ca94eb7531d": "2026-12-05T20:14:30+00:00",
+  "b7ac281fbabfe93db2c7": "2026-12-13T23:41:50+00:00",
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
   "b88f9e13b1ac3554ee67": "2026-12-12T11:22:03+00:00",
   "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
@@ -20940,7 +20944,95 @@
    "status": "cancelled"
   },
   "2026-12-14 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er befahl mir, zu Hause das Geschirr zu spülen, während er mit seiner Geliebten zur Gala ging – doch er wusste nicht, wem der Investor gehörte, den er beeindrucken wollte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39974,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me mandó a lavar los platos mientras llevaba a su amante a una gala en Manhattan, sin saber que la multimillonaria a la que quería impresionar era su propia esposa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39976,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hij beval me thuis de afwas te doen terwijl hij met zijn maîtresse naar een gala ging, maar hij wist niet dat de miljardair die hij zocht zijn eigen vrouw was",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39973,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele mandou a esposa ficar lavando a louça enquanto levava a amante ao baile de gala, mas não sabia que ela era a bilionária que podia salvar sua empresa",
+     "warnings": [
+      "длина текста FB 664 слов (исходник 792, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 39975,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/911426236_1120158257452679_3914756960335728582_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6xNH-nscCEYQ7kNvwF7YgxK&_nc_oc=AdqlXqtuh5LsmMlvLzUmVWNBjTm9WE-TWNEeDYTnlvq3tyrxTa2GE5eiA431MuLeHeA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Ps8Y7MSq085jeE5CFeVFwA&_nc_tpa=Q5bMBQKDGkSKM0V4EAp5QDY7ylc_zMVgKWOQtsO2-Bp3tzd0Dyaarwl4Y1XzkQrjWPUvpRtrArW7MU9ODQ&oh=00_AQXccPdfX71vpTYhzBuNxj3u6FdW4ajs_GfH5pdToOzhKg&oe=6B24FE64",
@@ -20952,7 +21044,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1200-pt.jpg"
    },
    "source_key": "post:100045261260562_1746966516822040",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21439,7 +21531,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
