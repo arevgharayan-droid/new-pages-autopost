@@ -21904,12 +21904,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129500791419554_1556718539631786",
        "error": null,
        "last_attempt": "2026-12-13T02:39:46+04:00",
        "mode": "schedule",
        "photo_id": "122129500755419554",
        "post_id": "1332465683280302_122129500791419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "He Struck Me at His Company Party and Told Me to Go Home for His Mistress — Ten Minutes Later, the Chairman Announced the New Majority Owner",
@@ -21972,7 +21974,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-2100-en.jpg"
    },
    "source_key": "post:61576792898556_122134067558893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
