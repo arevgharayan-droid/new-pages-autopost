@@ -22775,12 +22775,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137548687478092_4704938069827659",
        "error": null,
        "last_attempt": "2026-12-13T02:14:08+04:00",
        "mode": "schedule",
        "photo_id": "122137548657478092",
        "post_id": "1359229170603183_122137548687478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma belle-mère a débarqué par surprise et a découvert dans quel taudis son fils nous avait laissés, mes enfants et moi",
@@ -22835,7 +22837,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1479574384303429",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
