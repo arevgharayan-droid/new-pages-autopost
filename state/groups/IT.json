@@ -22356,12 +22356,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196715298740204_2404337173674504",
        "error": null,
        "last_attempt": "2026-12-13T02:19:22+04:00",
        "mode": "schedule",
        "photo_id": "122196715244740204",
        "post_id": "522563040946534_122196715298740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mia suocera è arrivata a sorpresa e ha scoperto in che casa ci aveva lasciati suo figlio: davanti a una ricevuta da 20.000 dollari ha capito che avrebbe dovuto risponderne a un giudice",
@@ -22412,7 +22414,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1200-it.jpg"
    },
    "source_key": "post:61585117295331_122159471649170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
