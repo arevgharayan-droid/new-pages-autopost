@@ -5,6 +5,7 @@
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
+  "04efe316e5ee5985e779": "2026-12-13T23:51:51+00:00",
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
@@ -53,6 +54,7 @@
   "2a88add35c4df4cdd2b8": "2026-12-07T22:05:35+00:00",
   "2baf5ebfebd21146eabf": "2026-12-09T22:43:47+00:00",
   "2c538b8fd6a7fd7fec86": "2026-12-05T17:21:03+00:00",
+  "2c8f36e251ed75ed839b": "2026-12-13T23:51:51+00:00",
   "2ccb62a69a947104772c": "2026-12-03T20:41:56+00:00",
   "2d2ad77fd7b7c4c5878f": "2026-12-02T20:29:42+00:00",
   "2e9e5d87e99dd750a54e": "2026-12-03T08:00:38+00:00",
@@ -127,6 +129,7 @@
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
   "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
+  "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
   "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
@@ -239,6 +242,7 @@
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "da68d7d9106bd2153fde": "2026-12-12T22:13:27+00:00",
+  "db8f0e66ddb9bdd72d74": "2026-12-13T23:51:51+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
   "dc577ac4696dace36045": "2026-12-10T22:42:47+00:00",
   "dccf249800013cb3184a": "2026-12-08T21:26:02+00:00",
@@ -21499,7 +21503,93 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Silvester: Schwiegermutter spuckt in den Teller meines Sohnes und droht mit dem Kinderheim – dann klingelte es an der Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39992,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra escupió en el plato de mi hijo de 7 años en Nochevieja y le dijo que mañana iría a un orfanato, pero cuando sonó el timbre, la sonrisa de mi esposo se esfumó",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39994,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn schoonmoeder spuugde tijdens het oudejaarsdiner in het bord van mijn zevenjarige zoon en zei dat hij morgen naar een kindertehuis ging, maar toen ging de deurbel",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39991,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na ceia de Ano Novo, minha sogra cuspiu no prato do meu filho de 7 anos e disse: \"Coma tudo. Amanhã você vai para um orfanato.\" Meu marido riu — e então a campainha tocou",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39993,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937451565_122155562931043653_7478975547511691681_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mg2SajMiVDMQ7kNvwFZ4J_J&_nc_oc=AdqdAFdHdgr0Bjy74I4N-GJ0Ry2r3x32Mk2EnK65WzkfzoHWZZCt0UTFk8NEIU48kGQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yJok2nK_tQvUYBAzMGrh3A&_nc_tpa=Q5bMBQKlb-E1n9IqCSJzB69XSlnDVKxc7_6TR46Yd8h3OlmlHEv8yCO1_nfO-eRKvpIk3qFpJa4wQr_pIA&oh=00_AQWi0OByb_o43SYYI3Wl1MLpwuiWFe6zXD7AvbZrkGH7OQ&oe=6B250557",
@@ -21511,7 +21601,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-2100-pt.jpg"
    },
    "source_key": "post:61581309613138_122155563129043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22423,7 +22513,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
