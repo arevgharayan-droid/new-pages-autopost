@@ -21770,7 +21770,23 @@
   "2026-12-15 00:00": {
    "langs": {},
    "slot_iso": "2026-12-15T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939106429_122155554999043653_6523706621461523567_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NcvPaj_pWUsQ7kNvwEm0SAz&_nc_oc=AdphfayWylIRSpqussPw6J2jGZO8rOgTJmG_qXVzh_6z0gkSZmNn7PGuh2SYTKHLpbg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=A8Y2vONlsaI-Ud9J9XPzIA&_nc_tpa=Q5bMBQLCeYYERz5Np3yaF2LcH872YubN9OVRNTsy4rqW-RlYUNjwhFAgJZ0qTT0ZKPZsGcLFIaqhS6euWA&oh=00_AQVkt3oLJPK5nrjJ4TKFZES_4lSkERG12PCHxZnO3TgvIw&oe=6B251C44",
+    "link": "https://www.facebook.com/share/1CrPmSc38k/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "From His ICU Bed, My Husband Of 21 Years Smiled As He Signed Eight Properties And Three Luxury Cars Over To His 12-Year-Old Secret Son. My Mother-In-Law Told Me To Be Grateful I Could Still Afford A Small Apartment, While His Other Woman Proudly Wore My Mother's Sapphire Necklace That Had Been Missing For Ten Years. I Didn't Cry Or Argue. I Simply Congratulated Him For Signing The Exact Documents I'd Been Waiting For And Told Him I'd Opened His Hidden Floor Safe At 6 A.M. Then I Placed A Sealed Envelope In Front Of His Attorney — And The Moment He Opened It, My Husband's Triumphant Smile Vanished…\nThe Necklace He Had No Right to Give Away\n\n“After twenty-one years of marriage, surely you can appreciate how generous I've been. You'll still have enough money to live comfortably, even if it means moving into a smaller apartment.”\n\nMy husband, Malcolm Prescott, delivered those words from his hospital bed with the satisfaction of a man who believed he had just settled the most important business transaction of his life. Three days earlier, he had been admitted to a private hospital in Boston, Massachusetts, following a heart attack, yet the experience apparently hadn't inspired him to reconsider the way he treated the people who loved him.\n\nInstead, surrounded by his mother, his corporate attorney, and the woman whose existence he had concealed from me for thirteen years, Malcolm had just signed documents transferring eight valuable properties and three luxury automobiles into a trust established for his twelve-year-old son.\n\nA son I had never been told about.\n\nStanding beside the hospital bed was a striking blonde woman named Vanessa Caldwell, dressed in an elegant cream-colored silk dress that probably cost more than most American families spent on groceries in several months. Her hand rested possessively on Malcolm's shoulder, while the young boy beside her studied the expensive watch on his wrist, apparently unaware of the complicated circumstances that had brought us together.\n\nMy mother-in-law, Beverly, looked positively delighted.\n\n“You should be grateful, Audrey,” she remarked, adjusting the pearls around her neck. “Plenty of women walk away from a marriage with considerably less. Malcolm has worked hard for everything he owns, and naturally, he wants to provide for his real family.”\n\nI had endured Beverly's criticism for more than two decades, but there was something particularly revealing about hearing her speak those words in front of everyone, as though the years I had spent supporting her son could be dismissed with a simple distinction between a wife and a real family.\n\nThe attorney, Spencer Hale, cleared his throat before arranging several freshly signed documents on the rolling table beside Malcolm's bed.\n\n“The properties include five residential estates, three commercial developments, and the associated ownership interests. The vehicles have also been designated for transfer into the trust benefiting young Oliver.”\n\nBeverly leaned forward eagerly.\n\n“What about the waterfront house in Newport? Surely Oliver should have that one, too.”\n\nMalcolm smiled, clearly enjoying the spectacle.\n\n“We'll discuss that later, Mother.”\n\nVanessa turned toward me with an expression that suggested she had been waiting years for this particular moment.\n\n“I know this must be difficult for you, Audrey, but Malcolm and I have built a life together. Perhaps it's time you accepted that he made his choice a long time ago.”\n\nUnder ordinary circumstances, those words might have been the most painful thing I heard that afternoon. However, I was barely listening, because something far more important had captured my attention.\n\nAround Vanessa's neck rested a magnificent arrangement of twenty-four deep-blue sapphires surrounded by antique, cushion-cut diamonds, each stone carefully secured in an intricate platinum setting.\n\nI knew every detail of that necklace, including the tiny imperfection in the clasp and the unusually pale sapphire near the center, because I had spent countless childhood evenings watching my mother wear it to family celebrations.\n\nIt was the necklace she had worn when she married my father, the necklace she had placed around my neck on my own wedding day, and the necklace Malcolm had reported missing from our bedroom safe ten years earlier\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 39997,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-0000-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122155555353043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -22664,6 +22680,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-10 12:00",
    "status": "used"
+  },
+  "post:61581309613138_122155555353043653": {
+   "fingerprint": "9ff3683c30549aebc882",
+   "link": "https://www.facebook.com/share/1CrPmSc38k/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-15 00:00",
+   "status": "reserved"
   },
   "post:61581309613138_122155563129043653": {
    "fingerprint": "0d199b9979330ede6c76",
