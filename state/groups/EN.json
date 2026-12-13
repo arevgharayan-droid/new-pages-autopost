@@ -44,6 +44,7 @@
   "716ecef38bc3e0cc3b2c": "2026-12-05T13:05:38+00:00",
   "72cd87e2203d5e5be577": "2026-12-10T22:42:30+00:00",
   "753e885c341e84e77941": "2026-12-12T22:21:12+00:00",
+  "78cae33c45e1b2295dfb": "2026-12-13T23:51:31+00:00",
   "7c072dee19a92016f9d8": "2026-12-07T22:23:30+00:00",
   "803cd1165769832e2310": "2026-12-02T20:18:33+00:00",
   "8372f5431675aae8d57d": "2026-11-30T10:58:52+00:00",
@@ -22030,7 +22031,72 @@
    }
   },
   "2026-12-14 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Husband Hid Two Weapons in My Carry-On the Night Before My Biggest Business Trip, but I Was Awake and Heard Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39990,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/962264554_122159799159170576_6173577333638036322_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=odmrcpY36dsQ7kNvwHedlHf&_nc_oc=AdqnA8NV6Aq_YqPn2VRgUgQ_kUvSaR1fYZmNRJLB60ftDmjoSai-GjKkFYD2VjXwMc8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jiU0YQsNf-lqxdGBRFV0Kw&_nc_tpa=Q5bMBQJTtTCPLFqXdPxbsyF6usTqB-5QMGVOVV31UOtqq9i2nsRIxxEDoaVXGrZZDRNtFNH0Uon0gGYoRA&oh=00_AQVjXhSNUm9LrSK8kfgWNeOcbMcB6PXdJe2NbcN_PxzMRw&oe=6B24F9E9",
@@ -22042,7 +22108,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1800-en.jpg"
    },
    "source_key": "post:61585117295331_122159799183170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23227,7 +23293,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-14 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
