@@ -22032,7 +22032,23 @@
   "2026-12-14 18:00": {
    "langs": {},
    "slot_iso": "2026-12-14T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/962264554_122159799159170576_6173577333638036322_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=odmrcpY36dsQ7kNvwHedlHf&_nc_oc=AdqnA8NV6Aq_YqPn2VRgUgQ_kUvSaR1fYZmNRJLB60ftDmjoSai-GjKkFYD2VjXwMc8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jiU0YQsNf-lqxdGBRFV0Kw&_nc_tpa=Q5bMBQJTtTCPLFqXdPxbsyF6usTqB-5QMGVOVV31UOtqq9i2nsRIxxEDoaVXGrZZDRNtFNH0Uon0gGYoRA&oh=00_AQVjXhSNUm9LrSK8kfgWNeOcbMcB6PXdJe2NbcN_PxzMRw&oe=6B24F9E9",
+    "link": "https://www.facebook.com/share/1CrKKXJVqT/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "I told my husband I had an early morning flight and went to sleep. Around midnight, I heard my bedroom door quietly open. He searched through my suitcase, secretly slipped something into an inner pocket, and whispered into his phone, “It's in her carry-on. Alert airport security at six.” I kept my eyes closed, pretending to be asleep. But the next morning...\n\nAt precisely 11:45 PM, I lay motionless beneath my blankets, pretending to be asleep ahead of my early morning departure for Denver. I was still wide awake when the master bedroom door slowly opened and a familiar silhouette slipped inside.\n\nMy husband, Nolan, whom I had been married to for twelve years, carefully crossed the wool rug and approached my packed carry-on suitcase. Kneeling beside it, he unzipped the interior mesh pocket, evidently satisfied that I was sleeping through everything.\n\nWithout making a sound, I listened as he placed two prohibited weapons inside my luggage and closed the compartment. Although every instinct urged me to sit up and demand an explanation, I resisted the temptation to expose myself.\n\nA few minutes later, the light from his smartphone illuminated part of the darkened bedroom. The message on his screen confirmed that his actions were neither accidental nor innocent.\n\n“It's done. Airport security will stop her at exactly 6:00 AM. She won't make it to the contract negotiations.”\n\nNolan was convinced he had discovered an ingenious way to dismantle my professional life. His plan was to have me detained by airport security after prohibited items were discovered in my carry-on, ensuring that I missed one of the most significant business meetings of my career.\n\nI had devoted six grueling months to preparing a multimillion-dollar supply chain agreement. My husband intended to destroy that opportunity before I even boarded my flight, leaving me publicly disgraced, professionally compromised, and potentially stripped of everything I had spent years earning.\n\nWhat Nolan had conveniently forgotten, however, was that transportation security fell directly within my area of expertise. As a Global Logistics Director overseeing 400,000 square feet of secure warehouse facilities, I was thoroughly familiar with transportation regulations and TSA screening protocols.\n\nRather than reacting emotionally or revealing that I had uncovered his betrayal, I maintained the illusion that I was fast asleep. I stayed beneath the blankets, controlling my breathing and quietly waiting for my husband to drift into a deep sleep.\n\nHe believed his plan was already in motion, but he had no idea what would happen once he closed his eyes...\n───────────────\nWant to read the NEXT PART and discover how the story ends?\nComment “NICE” below, and I’ll share the rest with you!",
+    "wp_media_id": 39988,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1800-en.jpg"
+   },
+   "source_key": "post:61585117295331_122159799183170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-14 21:00": {
    "langs": {},
@@ -23204,6 +23220,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-13 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122159799183170576": {
+   "fingerprint": "b86e3cf19ed694ed4630",
+   "link": "https://www.facebook.com/share/1CrKKXJVqT/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-14 18:00",
+   "status": "reserved"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
