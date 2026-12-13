@@ -2413,7 +2413,7 @@
   "1332465683280302_122129432937419554": "2026-12-12T20:11:49+00:00",
   "1332465683280302_122129498445419554": "2026-12-13T08:13:16+00:00",
   "1332465683280302_122129499273419554": "2026-12-13T11:13:30+00:00",
-  "1332465683280302_122129499699419554": "2026-12-12T22:27:38+00:00",
+  "1332465683280302_122129499699419554": "2026-12-13T14:13:17+00:00",
   "1332465683280302_122129500791419554": "2026-12-12T22:39:50+00:00"
  },
  "slots": {
@@ -21861,21 +21861,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146494843384397_1156488970766157",
        "error": null,
        "last_attempt": "2026-12-13T02:29:24+04:00",
        "mode": "schedule",
        "photo_id": "122146494807384397",
        "post_id": "1305129636009664_122146494843384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129499699419554_2261341508594697",
        "error": null,
        "last_attempt": "2026-12-13T02:27:36+04:00",
        "mode": "schedule",
        "photo_id": "122129499669419554",
        "post_id": "1332465683280302_122129499699419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Husband Gave Me a $14 Mug for Christmas, Then His Girlfriend Walked Up to My Jewelry Counter to Return the Bracelet I Had Wrapped",
@@ -21938,7 +21942,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1800-en.jpg"
    },
    "source_key": "post:100067526447776_1479565477637653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
