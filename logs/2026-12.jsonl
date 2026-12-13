@@ -9866,3 +9866,12 @@
 {"slot": "2026-12-14 12:00", "lang": "IT", "page": "1257144714139972", "action": "fb_schedule", "photo_id": "122153755041389043", "post_id": "1257144714139972_122153755071389043", "t": "2026-12-13T23:47:40+00:00", "group": "IT"}
 {"slot": "2026-12-14 15:00", "lang": "EN", "page": "1332465683280302", "action": "fb_schedule", "photo_id": "122129621271419554", "post_id": "1332465683280302_122129621301419554", "t": "2026-12-13T23:47:45+00:00", "group": "EN"}
 {"slot": "2026-12-14 12:00", "lang": "IT", "page": "522563040946534", "action": "fb_schedule", "photo_id": "122196802556740204", "post_id": "522563040946534_122196802586740204", "t": "2026-12-13T23:47:51+00:00", "group": "IT"}
+{"slot": "2026-12-14 15:00", "lang": "NL", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-13T23:47:54+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "DE", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-13T23:47:54+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "PT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-13T23:47:54+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "ES", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-13T23:47:54+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "NL", "action": "wp_post", "id": 39981, "status": "future", "t": "2026-12-13T23:47:55+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "DE", "action": "wp_post", "id": 39982, "status": "future", "t": "2026-12-13T23:47:56+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "EN", "page": "1205426852659213", "action": "fb_schedule", "photo_id": "122129361165413913", "post_id": "1205426852659213_122129361195413913", "t": "2026-12-13T23:47:57+00:00", "group": "EN"}
+{"slot": "2026-12-14 15:00", "lang": "PT", "action": "wp_post", "id": 39983, "status": "future", "t": "2026-12-13T23:47:57+00:00", "group": "PT"}
+{"slot": "2026-12-14 15:00", "lang": "ES", "action": "wp_post", "id": 39984, "status": "future", "t": "2026-12-13T23:47:58+00:00", "group": "PT"}

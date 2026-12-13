@@ -22,6 +22,7 @@
   "0f944365d549a2ae1a2e": "2026-12-01T07:19:32+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
   "10af349cd3914c0905f5": "2026-12-05T13:17:42+00:00",
+  "11a9cc0dc835659a6c2d": "2026-12-13T23:47:54+00:00",
   "1234e3a4063b7d8e83e0": "2026-12-12T22:25:23+00:00",
   "13cee3ad84bb2c320b8b": "2026-12-06T23:18:20+00:00",
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
@@ -40,11 +41,13 @@
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
+  "22241bc91655c5bdfc1e": "2026-12-13T23:47:54+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
   "239bb3c84e55d9deee4b": "2026-12-07T22:38:32+00:00",
   "257bc315a5493f9dd015": "2026-12-06T23:18:20+00:00",
   "275a32713743897280e1": "2026-12-07T22:22:21+00:00",
   "28061a44a6279c7179e9": "2026-12-01T07:26:40+00:00",
+  "28b51f69b74a6c49e6f3": "2026-12-13T23:47:54+00:00",
   "292b9bf42187190a08ba": "2026-12-05T13:23:18+00:00",
   "29a18c6648665c0a434c": "2026-12-08T21:31:53+00:00",
   "2a88add35c4df4cdd2b8": "2026-12-07T22:05:35+00:00",
@@ -242,6 +245,7 @@
   "ddbebf1519dd4dd0819c": "2026-12-02T12:51:15+00:00",
   "ddd2bf17ac5bab572733": "2026-12-05T20:14:30+00:00",
   "e040fdfd1505f41a86c5": "2026-12-12T11:28:06+00:00",
+  "e06558d0622289358a98": "2026-12-13T23:47:54+00:00",
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e432e29acd64a7f61dc0": "2026-12-09T22:26:52+00:00",
   "e5317556bc79336c5d1a": "2026-12-12T22:20:47+00:00",
@@ -21211,7 +21215,93 @@
    }
   },
   "2026-12-14 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eine Woche nach der Scheidung stand mein Ex mit zwölf Verwandten vor meiner Wohnung – doch als die Tür aufging, erstarrten alle dreizehn",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39982,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una semana después del divorcio, mi exmarido llegó a mi condominio con doce familiares y sus maletas, pero cuando se abrió la puerta, los trece se quedaron helados",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39984,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een week na de scheiding stonden mijn ex en twaalf familieleden met koffers voor mijn deur, maar toen de bel ging, verstijfden ze allemaal",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39981,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Uma semana após o divórcio, meu ex apareceu no meu apartamento de 1,2 milhão de dólares com 12 parentes e as malas. Quando abri a porta, os 13 congelaram",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39983,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935831283_1479539444306923_313521427833756440_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SOob-XMIEJkQ7kNvwE-jxcY&_nc_oc=AdovSvrfbWuuRhBSPY2w5b4vNwO0Y0Asi0h0BdUYNFCLUryAUeeQ-A3ahG5yjSu_yuk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0BvOFbU9TfmY57ANij5Wqg&_nc_tpa=Q5bMBQLMrifUZ-Y1i_mdE7PQYgC_tAWpVSq9Xhob_3OE-pcJVKYlRpUwscIYlioN43OERGFgLxSpkOqDuQ&oh=00_AQUB4h_BdZ12G7gbEmdorx0Tej4exCulX_lVxwCgJvMXRQ&oe=6B2515EA",
@@ -21223,7 +21313,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1500-pt.jpg"
    },
    "source_key": "post:100067526447776_1481551394105728",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22017,7 +22107,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-14 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
