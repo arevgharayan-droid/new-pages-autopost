@@ -21786,7 +21786,10 @@
      "generated": true,
      "pages": {},
      "title": "I Came Home Early From Deployment on Christmas Eve to Find My Bruised Wife Locked in the Dark With Our Feverish Baby While My Mother Hosted a Party",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39980,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -21829,6 +21832,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-14T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932200733_1481149557479245_4488590726955848267_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=i5lxyn6mmSQQ7kNvwGAQvIx&_nc_oc=AdpPAdfUKXmgdL0ZLQGzTwgnKZfDjllQXuW9-1W_RXLcNnkzBRG9bM-CWP0Ld7QIXbs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Hul9hBZrWsm2UFlM2JmcQw&_nc_tpa=Q5bMBQKxuwWXpwvetmcS_YJm01Ph06epd5fNaKTEVRJwGLjsCz29VKDwcn4LEhsTtLdPYOVve7kIL11P5Q&oh=00_AQUjvCWKpl9vJmm1OYoXpkBJnCQ3WA6-_r2dFMfnKOvn-g&oe=6B251056",
@@ -21840,7 +21844,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1500-en.jpg"
    },
    "source_key": "post:100067526447776_1481149954145872",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22718,7 +22722,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-14 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",
