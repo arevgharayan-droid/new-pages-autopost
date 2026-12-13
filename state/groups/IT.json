@@ -22156,7 +22156,23 @@
   "2026-12-14 12:00": {
    "langs": {},
    "slot_iso": "2026-12-14T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933003891_1747329280119097_3261087317977541202_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7_TBCUcB17YQ7kNvwGQ1MmG&_nc_oc=AdpGytPkcGZbbGw8IXjJ-uPyI-nc0_BpPvgZ7Yzp4i0aXt3qo-U0V9wfWGQPz2sadEA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=y4ty15jtILBC_4HYJ6BHfg&_nc_tpa=Q5bMBQJc1AJwcZg8hOngSe4i30uQwj4e0P9ewwKAals8RsQ51OnXq1jzRToywcTkDSP5_Qzszp-NPhDZjg&oh=00_AQUNQLVlnrPUpoOwKCzPA915-ObgYEWipzy9witWGPu_sA&oe=6B24F9AA",
+    "link": "https://www.facebook.com/share/1ZNx5vaStT/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I walked into my eight-month-pregnant daughter’s funeral, surrounded by the overwhelming fragrance of lilies. Her husband stood beside her coffin—smiling—with his arm around a woman I'd never met. “Have you no shame?” I hissed. He leaned toward me and whispered, “After today, I’m free.” Then the lawyer cleared his throat. “Per her will… there is one condition.” My son-in-law sneered—until the document was opened. His face turned pale. “No… no, that’s impossible.” In that moment, I realized my daughter had foreseen everything.\n\nI walked into St. Mark’s Funeral Home, clenching my fists until my wedding ring dug painfully into my skin. Emily Carter should have been choosing crib colors and nursery decorations, not lying inside a polished mahogany casket, her eight-month belly still rounded beneath the satin lining. I desperately wished the phone call from two nights earlier had been a nightmare: “Mrs. Carter, there’s been an accident.”\n\nMy son-in-law, Jason Reed, stood in the front row as though he owned the place. He wore a faint smile, standing beside a blonde woman dressed in a fitted black dress. She pretended to wipe away nonexistent tears before exchanging a subtle smile with him. He gently squeezed her hand.\n\nSomething inside me broke. I approached him, catching the sharp fragrance of his cologne—far too fresh and refined for such an occasion. “Jason,” I said softly, my voice shaking, “what is she doing here?”\n\nHe answered without hesitation. “This is Ava,” he replied casually, as if introducing someone at a neighborhood barbecue. “She’s… supporting me.”\n\n“Supporting you?” My voice grew louder, attracting attention. “My daughter is in that coffin.”\n\nHis jaw briefly clenched before he bent toward my ear. “Watch your tone, Linda. After today, I’m free.”\n\nFree. That word hit me like a slap. Looking at Ava’s manicured fingers intertwined with his, I wanted to pull her away. But Emily’s coffin stood between us, silently reminding me: not here, not now.\n\nThe attorney arrived late—a man in a gray suit named Mr. Dawson, carrying a folder that seemed unbearably heavy. Emily’s closest friend, Sarah, leaned closer and whispered, “Emily made me promise I’d be here for this.” She avoided my gaze.\n\nAfter the service ended, Mr. Dawson requested that everyone stay seated. Jason straightened his posture, his arrogant smile returning. “Let’s get this over with,” he said loudly.\n\nMr. Dawson unfolded the documents. “Emily Carter’s last will and testament,” he announced. “There is a condition for any inheritance.”\n\nJason scoffed. “A condition? She didn’t have anything without me.”\n\nMr. Dawson raised a single sheet of paper. I watched Jason’s confident smile disappear as he read the first line over the attorney’s shoulder…\n\nTo be continued in C0mments 👇",
+    "wp_media_id": 39968,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1200-it.jpg"
+   },
+   "source_key": "post:100045261260562_1747329533452405",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-14 15:00": {
    "langs": {},
@@ -22711,6 +22727,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-08 04:00",
    "status": "used"
+  },
+  "post:100045261260562_1747329533452405": {
+   "fingerprint": "bd2310d2fda07401ae4a",
+   "link": "https://www.facebook.com/share/1ZNx5vaStT/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-14 12:00",
+   "status": "reserved"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
