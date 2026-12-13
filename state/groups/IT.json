@@ -2511,7 +2511,7 @@
   "522563040946534_122196715706740204": "2026-12-13T11:13:36+00:00",
   "522563040946534_122196716048740204": "2026-12-13T14:13:36+00:00",
   "522563040946534_122196716654740204": "2026-12-13T17:13:40+00:00",
-  "522563040946534_122196717122740204": "2026-12-12T22:38:42+00:00"
+  "522563040946534_122196717122740204": "2026-12-13T20:10:43+00:00"
  },
  "slots": {
   "2026-11-30 00:00": {
@@ -22358,21 +22358,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122126937813497242_954620174402190",
        "error": null,
        "last_attempt": "2026-12-13T02:38:02+04:00",
        "mode": "schedule",
        "photo_id": "122126937759497242",
        "post_id": "1429453570242845_122126937813497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196717122740204_2017406496332227",
        "error": null,
        "last_attempt": "2026-12-13T02:38:40+04:00",
        "mode": "schedule",
        "photo_id": "122196717068740204",
        "post_id": "522563040946534_122196717122740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "A 66 anni, mio marito ha annunciato di aver venduto l'azienda per 1,2 milioni e di volermi lasciare. Il mattino dopo, l'avvocato dell'acquirente ha telefonato a casa nostra e ha chiesto di me",
@@ -22423,7 +22427,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-0000-it.jpg"
    },
    "source_key": "post:100064502274900_1636242255202501",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
