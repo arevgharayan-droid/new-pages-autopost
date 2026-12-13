@@ -22360,12 +22360,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196715706740204_1181192374360247",
        "error": null,
        "last_attempt": "2026-12-13T02:27:23+04:00",
        "mode": "schedule",
        "photo_id": "122196715646740204",
        "post_id": "522563040946534_122196715706740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I miei genitori hanno dato a mio fratello accesso ai miei 185.000 dollari di risparmi, ma io li avevo già trasferiti: gli è rimasto solo 0,08 dollari",
@@ -22416,7 +22418,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261213-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122159410371170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
