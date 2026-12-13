@@ -52,6 +52,7 @@
   "9f3d02df9d69ec6527ac": "2026-12-05T13:18:34+00:00",
   "a025be36c1611985fced": "2026-12-12T22:21:27+00:00",
   "a40f8ceed40839ec5cb8": "2026-12-09T22:45:23+00:00",
+  "a61eb11fb2af3501cb2e": "2026-12-13T23:41:57+00:00",
   "b316ca1d8b62b2008f7e": "2026-12-10T22:42:32+00:00",
   "b48831cc4fa985887765": "2026-12-05T13:05:54+00:00",
   "b60c8057c99f71769aa5": "2026-12-06T21:57:05+00:00",
@@ -22154,7 +22155,72 @@
    }
   },
   "2026-12-14 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Al funerale di mia figlia incinta, il genero sorrideva accanto a un'altra donna: poi l'avvocato ha aperto il testamento",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 39977,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933003891_1747329280119097_3261087317977541202_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=7_TBCUcB17YQ7kNvwGQ1MmG&_nc_oc=AdpGytPkcGZbbGw8IXjJ-uPyI-nc0_BpPvgZ7Yzp4i0aXt3qo-U0V9wfWGQPz2sadEA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=y4ty15jtILBC_4HYJ6BHfg&_nc_tpa=Q5bMBQJc1AJwcZg8hOngSe4i30uQwj4e0P9ewwKAals8RsQ51OnXq1jzRToywcTkDSP5_Qzszp-NPhDZjg&oh=00_AQUNQLVlnrPUpoOwKCzPA915-ObgYEWipzy9witWGPu_sA&oe=6B24F9AA",
@@ -22166,7 +22232,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1747329533452405",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22734,7 +22800,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
