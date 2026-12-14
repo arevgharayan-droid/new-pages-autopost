@@ -22592,7 +22592,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937671625_122137947158734825_8500158259858358978_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=v0V6f_enBlsQ7kNvwGcGjex&_nc_oc=Adre7hXinuLASV06zDiVjAqRc2UXPSp9QOY1y3VfFelY2rmfKF80lzpEW7Ph8TQ3L00&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VcRuKBEonKoCpYbFwyjIVQ&_nc_tpa=Q5bMBQLoW--9Cr6XokFyOSF7cw4DBWxA5gNZVePR7efmYvrVt5oyvJVoS3KUoavkEX0SO2dU2RfEHvz_Vw&oh=00_AQX-52wAWWkOP9XKrS4G6cMEfOEzF2B7GqH81avk1ExOdg&oe=6B265F7D",
+    "link": "https://www.facebook.com/share/1CfkijX9VS/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"\"\"At 10:47 on a stormy October night, my five-year-old daughter begged Long Island's most feared mafia boss to lend her his vicious 90-pound guard dog. When he demanded an explanation, she whispered, \"\"\"\"\"\"\"\"Because a strange man comes to my window whenever Mommy works late.\"\"\"\"\"\"\"\" But the most terrifying discovery came when his dog exposed a secret passage hidden inside the mansion.\n\nI returned from work drenched in rain, exhausted after another late shift. But when I entered Sophie's bedroom, I froze.\n\nBruno, Dante Moretti's enormous black Cane Corso, lay beside my sleeping daughter, his scarred muzzle resting against her stomach.\n\n\"\"\"\"\"\"\"\"Sophie!\"\"\"\"\"\"\"\" I whispered. \"\"\"\"\"\"\"\"Why is Mr. Moretti's dog here?\"\"\"\"\"\"\"\"\n\nShe rubbed her eyes. \"\"\"\"\"\"\"\"I borrowed him, Mama.\"\"\"\"\"\"\"\"\n\n\"\"\"\"\"\"\"\"You WHAT?\"\"\"\"\"\"\"\"\n\n\"\"\"\"\"\"\"\"Mr. Moretti said I could.\"\"\"\"\"\"\"\"\n\nFor three years, I'd survived working for the Moretti family by staying invisible. I cleaned their mansion, ignored their dangerous visitors, and kept Sophie away from their world.\n\nMy husband, Miguel, had been murdered outside a Brooklyn bakery when Sophie was two. Police called it mistaken identity.\n\nThree days after his funeral, Dante's mother, Teresa, offered me a job, health insurance, and a cottage on their estate.\n\nI'd never understood why.\n\nI sat beside Sophie. \"\"\"\"\"\"\"\"Sweetheart, why did you need Bruno?\"\"\"\"\"\"\"\"\n\n\"\"\"\"\"\"\"\"Because the man scares me.\"\"\"\"\"\"\"\"\n\nMy stomach tightened. \"\"\"\"\"\"\"\"What man?\"\"\"\"\"\"\"\"\n\n\"\"\"\"\"\"\"\"The one who knocks on my window.\"\"\"\"\"\"\"\"\n\nShe tapped her headboard three times.\n\n\"\"\"\"\"\"\"\"Every night you're working, Mama. Six nights.\"\"\"\"\"\"\"\"\n\nSix nights.\n\nI'd left my daughter alone while preparing for the Morettis' annual dinner, trusting their security to protect her.\n\n\"\"\"\"\"\"\"\"Why didn't you tell me?\"\"\"\"\"\"\"\"\n\n\"\"\"\"\"\"\"\"I did, Mama. I said nighttime was scary.\"\"\"\"\"\"\"\"\n\nGuilt burned through me. She had told me twice.\n\nSuddenly, Bruno lifted his massive head.\n\nHis amber eyes locked onto the window.\n\nTap. Tap. Tap.\n\nA shadow moved behind the glass.\n\nBruno exploded into a furious bark, smashed through the cottage door, and charged toward the mansion.\n\n\"\"\"\"\"\"\"\"Sophie, DON'T MOVE!\"\"\"\"\"\"\"\"\n\nBut she raced after him, clutching her star-shaped pillow.\n\nI chased them through the servants' corridor until Bruno stopped before an antique walnut wall, growling viciously.\n\n\"\"\"\"\"\"\"\"GET AWAY FROM THERE!\"\"\"\"\"\"\"\"\n\nDante Moretti stood behind us, barefoot, gripping a pistol.\n\nFor the first time, I saw fear in the mafia boss's eyes.\n\n\"\"\"\"\"\"\"\"Take your daughter,\"\"\"\"\"\"\"\" he commanded.\n\nBruno clawed at the carved wood. A brass ornament shifted, and Dante pressed it.\n\nCLICK.\n\nThe wall opened, revealing a narrow brick tunnel filled with freezing air.\n\nI grabbed Dante's arm. \"\"\"\"\"\"\"\"Please! Don't go inside!\"\"\"\"\"\"\"\"\n\nHe stared at me. \"\"\"\"\"\"\"\"You think I'm afraid of whoever's hiding in there?\"\"\"\"\"\"\"\"\n\nBefore I could answer, Sophie tugged my sweater.\n\n\"\"\"\"\"\"\"\"Mama,\"\"\"\"\"\"\"\" she whispered, pointing into the darkness. \"\"\"\"\"\"\"\"That's where the man goes after he knocks.\"\"\"\"\"\"\"\"\n\nDante went completely rigid.\n\nThen, from deep inside the tunnel, we heard three slow knocks.\n\nThe story is too long to post in the caption, so just say \"\"\"\"\"\"\"\"Yes\"\"\"\"\"\"\"\". The full story will be in the comments below.👇👇\"",
+    "wp_media_id": 40074,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-it.jpg"
+   },
+   "source_key": "post:61572044756992_122137947224734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-15 21:00": {
    "langs": {},
@@ -23543,6 +23559,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-24 21:00",
    "status": "used"
+  },
+  "post:61572044756992_122137947224734825": {
+   "fingerprint": "4fa9238edc943460db4d",
+   "link": "https://www.facebook.com/share/1CfkijX9VS/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 19:30",
+   "status": "reserved"
   },
   "post:61572044756992_122138185268734825": {
    "fingerprint": "8e7585d0e64c39ca3156",
