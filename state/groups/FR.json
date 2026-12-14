@@ -11,9 +11,7 @@
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
   "24f9cb62e4db273e8328": "2026-12-14T00:02:08+00:00",
   "2eb8eaf390689e647d36": "2026-12-01T07:38:03+00:00",
-  "33df1aad5769d4b7174c": "2026-11-30T10:59:18+00:00",
   "376e03d3a2ba0ac0d4e1": "2026-12-03T21:01:59+00:00",
-  "40be56e15ebccd2f2e18": "2026-11-30T10:58:14+00:00",
   "4162e99606788667662f": "2026-11-30T13:04:52+00:00",
   "441605e6477d8af9ca96": "2026-12-09T00:13:09+00:00",
   "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
@@ -74,7 +72,6 @@
   "f3a0b44ef8ea9e45349a": "2026-12-09T22:40:07+00:00",
   "f3cbfb01b33430e7d993": "2026-12-07T22:38:31+00:00",
   "f4d614fb0162f9dde0ff": "2026-12-07T22:49:59+00:00",
-  "f77321eae7a19eb0f065": "2026-11-30T11:05:10+00:00",
   "fcd330f1e89429c7057e": "2026-12-09T22:46:08+00:00",
   "fe9f86d84234524f39aa": "2026-12-02T08:13:33+00:00",
   "fea80a269fd467eeb3ea": "2026-12-12T11:15:16+00:00"
@@ -615,8 +612,6 @@
   "1218326538024602_122129372175368419": "2026-12-13T23:54:42+00:00",
   "1218326538024602_122129372649368419": "2026-12-13T23:58:42+00:00",
   "1218326538024602_122129373093368419": "2026-12-14T00:02:20+00:00",
-  "122105888612574430": "2026-11-30T11:00:52+00:00",
-  "122105889002574430": "2026-11-30T11:06:55+00:00",
   "122105889512574430": "2026-11-30T11:16:33+00:00",
   "122105892302574430": "2026-11-30T13:05:26+00:00",
   "122105914382574430": "2026-12-01T06:55:12+00:00",
@@ -692,8 +687,6 @@
   "122106304544574430": "2026-12-13T23:55:51+00:00",
   "122106304874574430": "2026-12-13T23:59:52+00:00",
   "122106305168574430": "2026-12-14T00:02:44+00:00",
-  "122115505334358526": "2026-11-30T11:00:36+00:00",
-  "122115505778358526": "2026-11-30T11:06:38+00:00",
   "122115506234358526": "2026-11-30T11:16:09+00:00",
   "122115519434358526": "2026-11-30T13:05:22+00:00",
   "122115559856358526": "2026-12-01T06:54:47+00:00",
@@ -769,8 +762,6 @@
   "122116355336358526": "2026-12-13T23:55:34+00:00",
   "122116355654358526": "2026-12-13T23:59:35+00:00",
   "122116355978358526": "2026-12-14T00:02:38+00:00",
-  "122117086592633559": "2026-11-30T11:01:27+00:00",
-  "122117086952633559": "2026-11-30T11:07:30+00:00",
   "122117087594633559": "2026-11-30T11:17:18+00:00",
   "122117101106633559": "2026-11-30T13:05:39+00:00",
   "122117141918633559": "2026-12-01T06:55:59+00:00",
@@ -846,7 +837,6 @@
   "122117845994633559": "2026-12-13T23:56:03+00:00",
   "122117846336633559": "2026-12-14T00:00:15+00:00",
   "122117846594633559": "2026-12-14T00:02:56+00:00",
-  "122122343691512508": "2026-11-30T11:03:47+00:00",
   "122122344651512508": "2026-11-30T11:09:23+00:00",
   "122122346805512508": "2026-11-30T11:20:00+00:00",
   "122122371579512508": "2026-11-30T13:06:20+00:00",
@@ -923,7 +913,6 @@
   "122126331897512508": "2026-12-13T23:56:56+00:00",
   "122126332515512508": "2026-12-14T00:01:12+00:00",
   "122126332965512508": "2026-12-14T00:03:37+00:00",
-  "122126606007508316": "2026-11-30T11:03:24+00:00",
   "122126608353508316": "2026-11-30T11:09:11+00:00",
   "122126612541508316": "2026-11-30T11:19:36+00:00",
   "122126632785508316": "2026-11-30T13:06:14+00:00",
@@ -948,8 +937,6 @@
   "122127615621508316": "2026-12-03T21:05:07+00:00",
   "122127616479508316": "2026-12-03T21:08:06+00:00",
   "122127631995508316": "2026-12-03T23:13:46+00:00",
-  "122127649449368419": "2026-11-30T10:59:43+00:00",
-  "122127650133368419": "2026-11-30T11:05:46+00:00",
   "122127651555368419": "2026-11-30T11:15:02+00:00",
   "122127661107368419": "2026-11-30T13:05:04+00:00",
   "122127758901368419": "2026-12-01T06:53:37+00:00",
@@ -974,7 +961,6 @@
   "122128063533508316": "2026-12-05T16:27:00+00:00",
   "122128064589508316": "2026-12-05T16:30:25+00:00",
   "122128067751368419": "2026-12-03T18:35:47+00:00",
-  "122128073487483953": "2026-11-30T11:02:39+00:00",
   "122128073925508316": "2026-12-05T17:17:32+00:00",
   "122128075233368419": "2026-12-03T20:28:13+00:00",
   "122128075461483953": "2026-11-30T11:08:41+00:00",
@@ -1114,8 +1100,6 @@
   "122129742909508316": "2026-12-12T11:27:05+00:00",
   "122129743839508316": "2026-12-12T11:32:14+00:00",
   "122129746773508316": "2026-12-12T11:53:37+00:00",
-  "122129791203456471": "2026-11-30T11:00:02+00:00",
-  "122129792385456471": "2026-11-30T11:06:04+00:00",
   "122129794173456471": "2026-11-30T11:15:24+00:00",
   "122129818275456471": "2026-11-30T13:05:10+00:00",
   "122129882847508316": "2026-12-12T22:18:03+00:00",
@@ -1159,7 +1143,6 @@
   "122130389763456471": "2026-12-03T18:36:05+00:00",
   "122130403653456471": "2026-12-03T20:28:31+00:00",
   "122130405873456471": "2026-12-03T20:42:50+00:00",
-  "122130405891402315": "2026-11-30T11:04:10+00:00",
   "122130406707402315": "2026-11-30T11:09:34+00:00",
   "122130407589456471": "2026-12-03T20:49:38+00:00",
   "122130408405456471": "2026-12-03T20:56:32+00:00",
@@ -1264,7 +1247,6 @@
   "122131658409456471": "2026-12-10T23:03:24+00:00",
   "122131659033456471": "2026-12-10T23:09:46+00:00",
   "122131699275402315": "2026-12-08T21:32:03+00:00",
-  "122131701351496699": "2026-11-30T11:03:04+00:00",
   "122131702611496699": "2026-11-30T11:09:01+00:00",
   "122131705467496699": "2026-11-30T11:19:13+00:00",
   "122131722735402315": "2026-12-09T00:12:27+00:00",
@@ -1272,7 +1254,6 @@
   "122131723473402315": "2026-12-09T00:17:05+00:00",
   "122131723773496699": "2026-11-30T13:06:10+00:00",
   "122131723887402315": "2026-12-09T00:19:58+00:00",
-  "122131826805429922": "2026-11-30T11:02:23+00:00",
   "122131827651429922": "2026-11-30T11:08:23+00:00",
   "122131828941429922": "2026-11-30T11:18:26+00:00",
   "122131840371429922": "2026-11-30T13:05:56+00:00",
@@ -1415,8 +1396,6 @@
   "122133677607429922": "2026-12-12T11:25:57+00:00",
   "122133678147429922": "2026-12-12T11:31:34+00:00",
   "122133680007429922": "2026-12-12T11:53:21+00:00",
-  "122133686427478092": "2026-11-30T11:00:19+00:00",
-  "122133688833478092": "2026-11-30T11:06:22+00:00",
   "122133690423478092": "2026-11-30T11:15:47+00:00",
   "122133710757478092": "2026-11-30T13:05:16+00:00",
   "122133741159429922": "2026-12-12T22:16:52+00:00",
@@ -1539,7 +1518,6 @@
   "122137961733478092": "2026-12-13T23:55:15+00:00",
   "122137962153478092": "2026-12-13T23:59:17+00:00",
   "122137962627478092": "2026-12-14T00:02:31+00:00",
-  "122138345913427489": "2026-11-30T11:02:06+00:00",
   "122138346885427489": "2026-11-30T11:08:06+00:00",
   "122138348499427489": "2026-11-30T11:18:04+00:00",
   "122138384325427489": "2026-11-30T13:05:51+00:00",
@@ -1564,8 +1542,6 @@
   "122139397485427489": "2026-12-03T21:04:22+00:00",
   "122139398013427489": "2026-12-03T21:07:44+00:00",
   "122139408591427489": "2026-12-03T23:13:00+00:00",
-  "122139852291395705": "2026-11-30T11:01:10+00:00",
-  "122139853557395705": "2026-11-30T11:07:13+00:00",
   "122139855369395705": "2026-11-30T11:16:56+00:00",
   "122139855993427489": "2026-12-05T13:09:43+00:00",
   "122139859557427489": "2026-12-05T13:22:49+00:00",
@@ -1693,7 +1669,6 @@
   "122142518517395705": "2026-12-13T23:55:56+00:00",
   "122142519165395705": "2026-12-14T00:00:03+00:00",
   "122142519597395705": "2026-12-14T00:02:49+00:00",
-  "122151106743386335": "2026-11-30T11:01:43+00:00",
   "122151108309386335": "2026-11-30T11:07:48+00:00",
   "122151109773386335": "2026-11-30T11:17:42+00:00",
   "122151126537386335": "2026-11-30T13:05:47+00:00",
@@ -1770,8 +1745,6 @@
   "122154066759386335": "2026-12-13T23:56:08+00:00",
   "122154067659386335": "2026-12-14T00:00:27+00:00",
   "122154068469386335": "2026-12-14T00:03:01+00:00",
-  "122154120597389703": "2026-11-30T10:59:26+00:00",
-  "122154123639389703": "2026-11-30T11:05:29+00:00",
   "122154133521389703": "2026-11-30T11:14:40+00:00",
   "122154166881389703": "2026-11-30T13:04:59+00:00",
   "122154398325389703": "2026-12-01T06:53:20+00:00",
@@ -2692,270 +2665,6 @@
   "1359229170603183_122137962657478092": "2026-12-14T00:02:31+00:00"
  },
  "slots": {
-  "2026-11-30 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117087618633559_2246391552980712",
-       "error": null,
-       "last_attempt": "2026-11-30T15:17:15+04:00",
-       "mode": "immediate",
-       "photo_id": "122117087594633559",
-       "post_id": "1005151039357476_122117087618633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115506258358526_2232987191433355",
-       "error": null,
-       "last_attempt": "2026-11-30T15:16:06+04:00",
-       "mode": "immediate",
-       "photo_id": "122115506234358526",
-       "post_id": "1056540504214867_122115506258358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151109797386335_1863555001502950",
-       "error": null,
-       "last_attempt": "2026-11-30T15:17:39+04:00",
-       "mode": "immediate",
-       "photo_id": "122151109773386335",
-       "post_id": "1123353334205600_122151109797386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122105889536574430_1148021884594161",
-       "error": null,
-       "last_attempt": "2026-11-30T15:16:30+04:00",
-       "mode": "immediate",
-       "photo_id": "122105889512574430",
-       "post_id": "1148197895034656_122105889536574430",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122154133545389703_1586147836905300",
-       "error": null,
-       "last_attempt": "2026-11-30T15:14:36+04:00",
-       "mode": "immediate",
-       "photo_id": "122154133521389703",
-       "post_id": "1173998629131613_122154133545389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127651579368419_1468525405347541",
-       "error": null,
-       "last_attempt": "2026-11-30T15:14:59+04:00",
-       "mode": "immediate",
-       "photo_id": "122127651555368419",
-       "post_id": "1218326538024602_122127651579368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139855393395705_2446927942748119",
-       "error": null,
-       "last_attempt": "2026-11-30T15:16:53+04:00",
-       "mode": "immediate",
-       "photo_id": "122139855369395705",
-       "post_id": "1235065833020810_122139855393395705",
-       "status": "done"
-      },
-      "1250958421438233": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131828965429922_1420466736529754",
-       "error": null,
-       "last_attempt": "2026-11-30T15:18:24+04:00",
-       "mode": "immediate",
-       "photo_id": "122131828941429922",
-       "post_id": "1250958421438233_122131828965429922",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129794197456471_2906123723106186",
-       "error": null,
-       "last_attempt": "2026-11-30T15:15:22+04:00",
-       "mode": "immediate",
-       "photo_id": "122129794173456471",
-       "post_id": "1299659449898366_122129794197456471",
-       "status": "done"
-      },
-      "1300785143126297": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122122346835512508_1505945095052706",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:56+04:00",
-       "mode": "immediate",
-       "photo_id": "122122346805512508",
-       "post_id": "1300785143126297_122122346835512508",
-       "status": "done"
-      },
-      "1306882635848098": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131705491496699_1450677083924154",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:09+04:00",
-       "mode": "immediate",
-       "photo_id": "122131705467496699",
-       "post_id": "1306882635848098_122131705491496699",
-       "status": "done"
-      },
-      "1327992080386870": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130409125402315_1928417238085804",
-       "error": null,
-       "last_attempt": "2026-11-30T15:20:20+04:00",
-       "mode": "immediate",
-       "photo_id": "122130409101402315",
-       "post_id": "1327992080386870_122130409125402315",
-       "status": "done"
-      },
-      "1330594363471272": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128077651483953_1153284960786920",
-       "error": null,
-       "last_attempt": "2026-11-30T15:18:47+04:00",
-       "mode": "immediate",
-       "photo_id": "122128077627483953",
-       "post_id": "1330594363471272_122128077651483953",
-       "status": "done"
-      },
-      "1345721248628713": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126612571508316_1412439437367615",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:33+04:00",
-       "mode": "immediate",
-       "photo_id": "122126612541508316",
-       "post_id": "1345721248628713_122126612571508316",
-       "status": "done"
-      },
-      "1349968994863034": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138348523427489_1157687966750299",
-       "error": null,
-       "last_attempt": "2026-11-30T15:18:02+04:00",
-       "mode": "immediate",
-       "photo_id": "122138348499427489",
-       "post_id": "1349968994863034_122138348523427489",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133690447478092_1625685638754066",
-       "error": null,
-       "last_attempt": "2026-11-30T15:15:44+04:00",
-       "mode": "immediate",
-       "photo_id": "122133690423478092",
-       "post_id": "1359229170603183_122133690447478092",
-       "status": "done"
-      }
-     },
-     "title": "Rentré cinq jours plus tôt de ma rééducation après mon AVC, j'ai trouvé la chambre de mon fils trisomique vide, et ce que ma femme avait fait de lui m'a glacé le sang",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38781,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-30T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/927595909_122157355305170576_2189691059208346667_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fm0LxKmTdcgQ7kNvwGdASI8&_nc_oc=AdpMsLVz6g8hEXaQdmVeFkXP_l5rtLPmQtVQB3LW6yp4b2pWNmPhjfMlzIar5aJDp54&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=jmJQ_3sk-HQo_X72l7jgSQ&_nc_tpa=Q5bMBQJLYtR52x6SE096XhzJOct3hmSzdZ6Hqg8A6qKDTQjRDMymPaxjuTS5C3OFvxQACEQAbcj9XBwdXw&oh=00_AQXk1gVw14jizClupz3mS1patdCnoJRCY1hqQ7u9a-nGvA&oe=6B13175D",
-    "link": "https://www.facebook.com/share/18eaYifQM1/",
-    "origin": "manual",
-    "page_id": "61585117295331",
-    "text": "I came home 5 days early from stroke rehab, and my 19-year-old son with Down syndrome was gone. My wife shrugged. \"He's an adult now, Roland. I found him a group home.\" The group home was a farmhouse where 9 disabled adults slept on the floor. The owner laughed. \"Your wife signed. He's mine now.\"\n\nPART 1\n\nMy name is Walter. I’m sixty-two years old. I was a high school wrestling coach in Springfield, Missouri, for thirty years.\n\nMy son, Tucker, is nineteen. He has Down syndrome. He’s the happiest person I’ve ever known. He loves country music, his job bagging groceries at the supermarket, and our old dog, Duke.\n\nTucker’s mother died when he was five. I raised him alone for ten years.\n\nFour years ago, I married Brenda. She was a widow from church. She seemed patient with Tucker. She said she loved him like her own.\n\nIn September, I had a stroke.\n\nI was in the hospital for two weeks. Then the doctors sent me to a rehab center in Kansas City for six weeks of therapy. I had to learn how to walk again. How to hold a fork. How to say Tucker’s name without slurring.\n\nBrenda promised to take care of him.\n\nI called home every night. Tucker always got on the phone. Then, after the third week, Brenda started saying he was asleep. Or in the shower. Or “out with friends.”\n\nTucker doesn’t really go out with friends.\n\nIn the fifth week, my therapist said I was doing better than expected. They could send me home five days early.\n\nI didn’t tell Brenda. I wanted to surprise Tucker.\n\nMy brother drove me home. I walked up our front steps with a cane. Slowly. One step at a time.\n\nI opened the front door.\n\n“Tucker! Buddy, I’m home!”\n\nNo answer.\n\nI walked to his bedroom.\n\nIt was empty. His bed was stripped. His posters were gone. His country music CDs were gone. His closet was empty.\n\nBrenda walked in behind me.\n\n“Walter! You’re early!”\n\n“Where is Tucker?”\n\nShe sighed and folded her arms.\n\n“He’s an adult now, Walter. He’s nineteen. I found him a group home. A nice place out in the country. He has friends there.”\n\n“You moved my son out without asking me?”\n\n“You were in the hospital. Somebody had to make a decision. I can’t take care of a grown man with special needs. And you can barely walk. Be realistic.”\n\n“Where is this place?”\n\nShe hesitated.\n\n“It’s called Sunny Acres. Out on Route 13.”\n\nI didn’t yell. My hands were shaking, but I said, “Okay.”\n\nBecause I knew something Brenda didn’t know.\n\nWhen Tucker turned eighteen, I went to court and became his legal guardian. Only me. Not Brenda. She had no legal right to move him anywhere. She never bothered to ask.\n\nMy brother drove me out to Route 13.\n\nSunny Acres wasn’t a group home.\n\nIt was a run-down farmhouse with a sagging porch and broken windows. There was no sign. No license on the wall. Just a muddy yard and a barn.\n\nIt was raining.\n\nIn the yard, three young men were digging a ditch with shovels. In the rain. No coats.\n\nOne of them was my son.\n\nHe was soaked. He was thin. He was wearing the same shirt he’d had on when I left six weeks earlier.\n\n“TUCKER!”\n\nHe looked up. He dropped his shovel.\n\n“DAD!”\n\nHe ran across the mud and threw his arms around me so hard I almost fell off my cane.\n\n“Dad, I was good. I was so good. Mr. Pruitt says if I’m good and I finish digging, I get dinner.”\n\nA man came out of the farmhouse. Big. Bald. Holding a coffee mug.\n\n“Can I help you?”\n\n“I’m Tucker’s father. I’m taking him home.”\n\nThe man laughed.\n\n“No, you’re not. Your wife signed the papers. He lives here now. He works for me.”\n\n“He’s not your employee.”\n\n“Room and board, mister. He digs, he eats. That’s the deal. Your wife gets his disability check, I get a cut, everybody’s happy.” He smiled. “She’s got three of my boys on her paperwork, actually. Good business partner, your wife.”\n\nMy blood went cold.\n\nThen Pruitt looked at my cane and shook his head.\n\n“Go home, old man. You can barely stand up.”\n\nPart 2 is already in the first comment 😉 Type “RAIN” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 38778,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1500-fr.jpg"
-   },
-   "source_key": "post:61585117295331_122157355461170576",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-30 18:00": {
    "langs": {
     "AR": {
