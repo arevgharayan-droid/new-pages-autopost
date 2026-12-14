@@ -78,6 +78,7 @@
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
   "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
+  "44dac9c415392667a61a": "2026-12-14T22:54:58+00:00",
   "45b996297d1c0e655919": "2026-12-12T11:15:37+00:00",
   "461f5357afed9d65418d": "2026-12-05T14:21:11+00:00",
   "46226162e4cad9ce009a": "2026-12-06T23:18:20+00:00",
@@ -173,11 +174,13 @@
   "9bff868bb137a8cc5612": "2026-12-12T22:25:23+00:00",
   "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
+  "9cbe8c463e8451995685": "2026-12-14T22:54:58+00:00",
   "9cecfb0aa28d849f22eb": "2026-12-01T06:53:22+00:00",
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
   "a07fbfa21ce1193e2938": "2026-12-14T22:36:25+00:00",
   "a0c2aec550d31ef7011a": "2026-12-14T22:49:10+00:00",
+  "a182b8690e8a9c1df730": "2026-12-14T22:54:58+00:00",
   "a1a3c834ac736fe768ad": "2026-12-03T20:48:12+00:00",
   "a2f192ffafa298622f38": "2026-12-07T22:11:13+00:00",
   "a3014202acb779f26242": "2026-12-08T21:26:02+00:00",
@@ -223,6 +226,7 @@
   "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
   "c3c1ad8c9592b84d6087": "2026-12-09T22:38:20+00:00",
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
+  "c8058a7f82e94df3cd17": "2026-12-14T22:54:58+00:00",
   "c8dcbe8b0a220f4dfa19": "2026-12-10T22:59:54+00:00",
   "c94db100b670fc37a8c1": "2026-12-01T07:25:35+00:00",
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
@@ -22461,9 +22465,111 @@
    }
   },
   "2026-12-16 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "19 Abende rief ein 7-jähriges Mädchen um 8:15 Uhr den Notruf an, um Rechtschreibung zu üben – dann gestand sie, dass man sie einsperrte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40096,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una niña de 7 años llamó al 911 durante 19 noches para practicar ortografía, hasta que una voz de hombre me amenazó",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40098,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "19 avonden belde een meisje van 7 om 8:15 uur het alarmnummer om te oefenen met spellen, tot een man de telefoon afpakte en mij bedreigde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40095,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante 19 noites, uma menina de 7 anos ligou para o 911 às 20h15 só para treinar o ditado, até confessar que era trancada no quarto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40097,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932700416_122155698093043653_6076464366390018729_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Bz5wO0A1GGkQ7kNvwHI-Jwf&_nc_oc=Adqyv6L-UQ8l8RXMEkCuW22ApJAxszKZKJdJLpnqs5vtim7NZp8qcYbIvZWZ1TteQbI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6oFYSvhfPgbPc5FEqxkLdg&_nc_tpa=Q5bMBQJckNu1C--pFLn7BVBrNWsqVQMvOsSuhnanuBTIg6TXHAYNQ82l_mtAUhWMi93AEcBfQY4JsFrBBQ&oh=00_AQUzHFIOgaw2B3GkW6Gd6PrO6pQLsepe4sulhaTjQw6-wA&oe=6B265015",
+    "link": "https://www.facebook.com/share/1DiBF1UCJF/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "For 19 Nights, A 7-Year-Old Girl Called 911 At Exactly 8:15 P.M. To Practice Her Spelling Words With Me. Then She Confessed That Her Mother's Boyfriend Locked Her Inside Her Bedroom Whenever He Went Out. On The 19th Night, He Grabbed Her Phone, Threatened Me, And Later Got Me Suspended Without Pay. He Thought No One Would Ever Find Her — But On My Kitchen Table Were 19 Yellow Notes Containing The One Thing He Had Never Thought To Hide.\nThe Little Girl Who Called at 8:15\n\nFor nineteen consecutive evenings, a seven-year-old girl called the emergency communications center at exactly 8:15, asking me to help her practice the spelling words her second-grade teacher had assigned. She was polite, remarkably cheerful for a child who spent so much time alone, and always apologized for bothering me before we began our little lessons.\n\nAt first, I thought she was simply lonely, but when she mentioned that her mother's boyfriend had fastened a metal latch on the outside of her bedroom door, those conversations became something far more important than spelling practice.\n\nOn the nineteenth evening, a man interrupted our conversation and took the telephone from her.\n\n“She doesn't need your help. Stop answering when she calls, or you're going to regret getting involved.”\n\nThe connection ended before I could respond, and although I didn't know the child's address, her last name, or even what she looked like, I had nineteen evenings' worth of something that would eventually lead me straight to her.\n\nI had been listening not only to her voice, but also to the world on the other side of the telephone.\n\nA Lesson I Never Forgot\n\nMy name is Margaret Bennett, and I was forty-four years old when the little girl came into my life. I worked the evening shift at a regional emergency communications center outside Fort Wayne, Indiana, where I had spent nearly two decades answering calls from people experiencing some of the most difficult moments of their lives.\n\nBefore entering civilian service, I had served eight years in the United States Army Signal Corps, working with field communications equipment and learning how to distinguish important information from the distracting sounds that frequently accompanied a transmission.\n\nWhen I began my career as a dispatcher, my training supervisor, a retired military communications specialist named Walter Pierce, gave me a piece of advice that stayed with me long after he retired.\n\n“Anybody can hear what someone is saying, Maggie,” he told me one afternoon, adjusting the volume on my headset. “A good dispatcher also hears what's happening around them. Sometimes the most important part of a call is something the caller never mentions.”\n\nOver the years, I developed the habit of keeping a small stack of yellow notes beside my keyboard, recording unusual background sounds that might become useful later. A television program, a barking dog, a household appliance, or the distant announcement of a railway station could sometimes provide information that frightened callers were unable to communicate themselves.\n\nOutside work, my life was considerably quieter. I had once been married to a gentle man who restored antique furniture, but years of conflicting schedules and different expectations about our future had gradually separated us. We parted on reasonably good terms, and although he eventually remarried and started a family, I never had children of my own.\n\nThere were evenings when I returned to my little house, warmed up something for dinner, and wondered how differently my life might have unfolded if I had made other choices.\n\nStill, I loved my work, and I believed there was something worthwhile about being the reassuring voice a stranger could depend upon when everything else seemed uncertain.\n\nI had no idea that one ordinary October evening would give that belief an entirely new meaning.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40094,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0000-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122155698147043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -23436,6 +23542,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-14 21:00",
+   "status": "used"
+  },
+  "post:61581309613138_122155698147043653": {
+   "fingerprint": "c201a1eab5160a527555",
+   "link": "https://www.facebook.com/share/1DiBF1UCJF/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-16 00:00",
    "status": "used"
   },
   "post:61585117295331_122156953599170576": {
