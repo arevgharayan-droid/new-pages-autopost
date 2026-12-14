@@ -22376,7 +22376,9 @@
      "pages": {},
      "title": "Una bambina di quattro anni mi ha chiamato durante una riunione da 80 milioni di dollari: «Papà, ti prego, non riattaccare». Non sapevo di avere una figlia",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 40106,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -22407,6 +22409,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/954290387_122138283350734825_8941768771465113151_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uJup2gK0hMsQ7kNvwGRPEeo&_nc_oc=AdrAv9PtTXQFZ0vCU3fpc38EGWFkJMIFUoNMwgTP09pV764cCymo9VfRSbpgw980Hyk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=QiHvYQW_Zcc5OenVejnxuA&_nc_tpa=Q5bMBQKwUzYrALtQ_izAzemmETw6PIecqwIiggw1Ru10f_V8N0evuW6iCiPXBZ9zcp0XfMHtks8K23wRFQ&oh=00_AQWPRPPZNUhcI0btlNvLOxnvXesF6tOwEq41WYt-OXbxew&oe=6B264C48",
@@ -22418,7 +22421,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1400-it.jpg"
    },
    "source_key": "post:61572044756992_122138283434734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24376,7 +24379,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 14:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",

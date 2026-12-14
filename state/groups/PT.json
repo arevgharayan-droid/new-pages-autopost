@@ -22142,7 +22142,9 @@
      "pages": {},
      "title": "Le ofrecí un millón de dólares a la hija de una conserje si lograba hacerme caminar, y lo que hizo la niña dejó mudo a todo el patio",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 40105,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -22195,6 +22197,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939138587_122138055086734825_4582151704071961657_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ip72tewFt_oQ7kNvwGzuU1k&_nc_oc=AdrzsV-y9vKS6b32plzyh2LFX7x09XorA48eMFqpZcItidd_Kx4vtS0iQyLWU0vZcT4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bdlj6asjz6IkqITQA7ADZQ&_nc_tpa=Q5bMBQKZEx5P4OBShXpW2jvyVNwZYEnfw0NfilaxrI6rvsbirqcbVNs-36432q_bLCydz88JbvR3AI2v2A&oh=00_AQVIYImtDtVnZgP6eh4Rp63m9jMDnvWoi7vPSqJECDvT3Q&oe=6B263733",
@@ -22206,7 +22209,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1630-pt.jpg"
    },
    "source_key": "post:61572044756992_122138055182734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23610,7 +23613,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138191892734825": {
    "fingerprint": "c149b30b38413b939107",
