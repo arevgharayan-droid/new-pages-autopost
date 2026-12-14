@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 5
+### FR (17 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -105,13 +105,19 @@
 - ⏭ уже взята (used, 2026-12-13 18:00): https://www.facebook.com/share/1CFM7bw1qD/
 - ⏭ уже взята (used, 2026-12-13 21:00): https://www.facebook.com/share/1GJyk8CmUp/
 - ⏭ уже взята (used, 2026-12-14 00:00): https://www.facebook.com/share/1HJYB4tJmK/
-- ✅ чужая страница · 3220 знаков, фото есть · «"My 63-year-old husband secretly had lip filler and assumed I wouldn't notice. He might have gotten …»
-- ✅ чужая страница · 4092 знаков, фото есть · «My son’s wife told me to leave my own Christmas ham at the door because "extra people" weren't welco…»
-- ✅ чужая страница · 3891 знаков, фото есть · «My husband sᴛ@ʙʙᴇᴅ me twice just to protect the woman he still loved. “Touch her again, and I'll ᴋɪʟ…»
-- ✅ чужая страница · 5368 знаков, фото есть · «Twenty-Two Hours After Giving Birth Alone, I Had Just $47.86 To Pay My $1,480 Hospital Bill. My Bill…»
-- ✅ чужая страница · 3032 знаков, фото есть · «“Please, Sir, Don’t Hang Up. Mommy Won’t Open Her Eyes!” At 32, I Was A Millionaire Who Called To Fi…»
+- ⏭ уже взята (used, 2026-12-14 12:00): https://www.facebook.com/share/14wvEF3fRbv/
+- ⏭ уже взята (used, 2026-12-14 15:00): https://www.facebook.com/share/1AH9SHBGSC/
+- ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1CaR3WxbhH/
+- ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/1LwRHV2Puh/
+- ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/1CpELLLXqQ/
+- ✅ чужая страница · 2593 знаков, фото есть · «"“Your face looks like an unfinished statue, mister.” I slowly lowered the glass of whiskey in my ha…»
+- ✅ чужая страница · 3342 знаков, фото есть · «"“Please, mister. I only need two dollars.” A freezing six-year-old girl blocked my path on a Chicag…»
+- ✅ чужая страница · 3551 знаков, фото есть · «"The only thing my maid's three-year-old daughter wanted from God was a healthy mother and a little …»
+- ✅ чужая страница · 2743 знаков, фото есть · «"The maid’s little girl was hiding behind my trash cans, sobbing because someone had framed her moth…»
+- ✅ чужая страница · 2555 знаков, фото есть · «"Seven years after I buried my wife, a little girl stopped me on a cobblestone street, held up Clair…»
+- ✅ чужая страница · 2339 знаков, фото есть · «“Handle It Yourself! Stop Being So Dramatic!” My Husband Snapped When I Went Into Labor With Our Twi…»
 
-### IT (17 стр.) — ждут публикации: 5
+### IT (17 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -215,13 +221,18 @@
 - ⏭ уже взята (used, 2026-12-13 18:00): https://www.facebook.com/share/1EDbaDBpiD/
 - ⏭ уже взята (used, 2026-12-13 21:00): https://www.facebook.com/share/1EApcLvK2A/
 - ⏭ уже взята (used, 2026-12-14 00:00): https://www.facebook.com/share/1CLvgXeYUF/
-- ✅ чужая страница · 2785 знаков, фото есть · «I walked into my eight-month-pregnant daughter’s funeral, surrounded by the overwhelming fragrance o…»
-- ✅ чужая страница · 6083 знаков, фото есть · «My mother-in-law arrived unexpectedly to surprise her grandchildren, only to discover her own son ha…»
-- ✅ чужая страница · 3970 знаков, фото есть · «My older sister used a stolen spare key to dump her two young kids on my sofa at 4:40 AM so she coul…»
-- ✅ чужая страница · 5032 знаков, фото есть · «At 6:42 P.M. On Thursday, My Husband's Other Woman Accidentally Texted Me, “Hide My Earrings Before …»
-- ✅ чужая страница · 2412 знаков, фото есть · «During New Year's Eve Dinner, My Mother-In-Law Spat Into My 7-Year-Old Son's Plate And Said, “Eat Up…»
+- ⏭ уже взята (used, 2026-12-14 12:00): https://www.facebook.com/share/1ZNx5vaStT/
+- ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1abDcHdziq/
+- ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/154cvv4PncV/
+- ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/155TTHEFeex/
+- ✅ чужая страница · 6225 знаков, фото есть · «"On Christmas Eve, my husband asked me to come home early because his mother had planned a “special …»
+- ✅ чужая страница · 4467 знаков, фото есть · «"Four years after my divorce, a little girl called me during an $80 million business meeting and whi…»
+- ✅ чужая страница · 3005 знаков, фото есть · «"The most feared mafia boss in New York pretended to sleep because he suspected his new maid was hid…»
+- ✅ чужая страница · 3278 знаков, фото есть · «"""At 10:47 on a stormy October night, my five-year-old daughter begged Long Island's most feared ma…»
+- ✅ чужая страница · 3209 знаков, фото есть · «"I was eight years old when I dropped to my knees in the middle of a crowded store and begged for ba…»
+- ✅ чужая страница · 3648 знаков, фото есть · «After an argument with my mother-in-law, my husband rushed to her defense, crossed a line I could ne…»
 
-### EN (16 стр.) — ждут публикации: 5
+### EN (16 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -325,13 +336,19 @@
 - ⏭ уже взята (used, 2026-12-13 15:00): https://www.facebook.com/share/1CneYMabM4/
 - ⏭ уже взята (used, 2026-12-13 18:00): https://www.facebook.com/share/1ACLBcBG8X/
 - ⏭ уже взята (used, 2026-12-13 21:00): https://www.facebook.com/share/1GVBX8tHVk/
-- ✅ чужая страница · 3565 знаков, фото есть · «‘I Just Want to Check My Balance,’ Said the 90-Year-Old Woman — The Millionaire Mocked Her… Until He…»
-- ✅ чужая страница · 2736 знаков, фото есть · «I came home early from an 8-month Army deployment to surprise my wife and baby on Christmas Eve, onl…»
-- ✅ чужая страница · 2770 знаков, фото есть · «I told my husband I had an early morning flight and went to sleep. Around midnight, I heard my bedro…»
-- ✅ чужая страница · 2700 знаков, фото есть · «My Mother-in-Law Laughed When I Walked Into Divorce Court Alone, And My Husband Smirked As He Sat Be…»
-- ✅ чужая страница · 4735 знаков, фото есть · «“Please Take My Daddy Away!” A Crying 5-Year-Old Girl Begged Me At 6:35 A.M., After Walking A Mile T…»
+- ⏭ уже взята (used, 2026-12-14 12:00): https://www.facebook.com/share/1Q8AMYY1PJ/
+- ⏭ уже взята (used, 2026-12-14 15:00): https://www.facebook.com/share/1JcWCmd8nu/
+- ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1CrKKXJVqT/
+- ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/19tbpBkf4U/
+- ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/1KjjvStND8/
+- ✅ чужая страница · 3604 знаков, фото есть · «"Everyone Avoided the Mafia Boss’s Autistic Son—Until I Asked Him to Dance! My hands were shaking as…»
+- ✅ чужая страница · 3829 знаков, фото есть · «"My eight-year-old son walked 14 miles barefoot to my office, carrying his eight-month-old sister wr…»
+- ✅ чужая страница · 3629 знаков, фото есть · «"DO YOU KNOW WHAT I DO TO PEOPLE WHO STEAL FROM ME?” My voice thundered across the garden as a baref…»
+- ✅ чужая страница · 5236 знаков, фото есть · «"Nine years after our divorce, my ex-husband—an Army colonel—arrived at my mother's funeral with his…»
+- ✅ чужая страница · 3349 знаков, фото есть · «"My maid's five-year-old daughter burst into my office and demanded that I punish my ninety-pound gu…»
+- ✅ чужая страница · 2246 знаков, фото есть · «“Your Brother’s Future Father-in-Law Is a Decorated Army Colonel. Keep Your Mouth Shut and Don’t Emb…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -413,9 +430,15 @@
 - ⏭ уже взята (used, 2026-12-13 15:00): https://www.facebook.com/share/1MX1opetQ5/
 - ⏭ уже взята (used, 2026-12-13 18:00): https://www.facebook.com/share/1HaHMotDsc/
 - ⏭ уже взята (used, 2026-12-13 21:00): https://www.facebook.com/share/1ADfEynqZD/
-- ✅ чужая страница · 4978 знаков, фото есть · «My Husband Ordered Me to Remain Home Doing the Dishes While He Escorted His Mistress to a Lavish Man…»
-- ✅ чужая страница · 6212 знаков, фото есть · «Seven days after our divorce, my ex husband showed up at my 1.2 million dollar condominium with twel…»
-- ✅ чужая страница · 4752 знаков, фото есть · «My mother-in-law “taught” my baby a lesson at midnight, but the ER doctor’s words shattered her lies…»
-- ✅ чужая страница · 2412 знаков, фото есть · «During New Year's Eve Dinner, My Mother-In-Law Spat Into My 7-Year-Old Son's Plate And Said, “Eat Up…»
-- ✅ чужая страница · 4560 знаков, фото есть · «From His ICU Bed, My Husband Of 21 Years Smiled As He Signed Eight Properties And Three Luxury Cars …»
+- ⏭ уже взята (used, 2026-12-14 12:00): https://www.facebook.com/share/1EEPzCPBaA/
+- ⏭ уже взята (used, 2026-12-14 15:00): https://www.facebook.com/share/19tJAmHU8X/
+- ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1FtjqwDDgv/
+- ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/155TTHEFeex/
+- ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/1CrPmSc38k/
+- ✅ чужая страница · 4082 знаков, фото есть · «"The fifth nanny fled New York’s most feared mafia boss’s mansion barefoot, her blouse torn and tear…»
+- ✅ чужая страница · 5325 знаков, фото есть · «"At 2:17 p.m., my eight-year-old son walked 14 miles to my office barefoot, carrying his eight-month…»
+- ✅ чужая страница · 3394 знаков, фото есть · «"“Make me walk again, little girl, and I'll give your family a million dollars.” My wealthy friends …»
+- ✅ чужая страница · 3598 знаков, фото есть · «"Seven years after my ex-husband kicked me out of our home while I was pregnant, I received news tha…»
+- ✅ чужая страница · 2824 знаков, фото есть · «"The night before my wedding, I discovered that my fiancée had threatened to throw my five-year-old …»
+- ✅ чужая страница · 4110 знаков, фото есть · «For 19 Nights, A 7-Year-Old Girl Called 911 At Exactly 8:15 P.M. To Practice Her Spelling Words With…»
 
