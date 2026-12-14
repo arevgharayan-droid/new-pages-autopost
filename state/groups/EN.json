@@ -22075,12 +22075,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129622693419554_2043644469646712",
        "error": null,
        "last_attempt": "2026-12-14T03:57:11+04:00",
        "mode": "schedule",
        "photo_id": "122129622657419554",
        "post_id": "1332465683280302_122129622693419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Please Take My Daddy Away!\" A 5-Year-Old Walked a Mile to the Police Station in Her Pajamas, Clutching a Doll's Diaper With a Strange Red Stain",
@@ -22143,7 +22145,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-0000-en.jpg"
    },
    "source_key": "post:61581309613138_122155559031043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
