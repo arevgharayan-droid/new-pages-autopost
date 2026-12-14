@@ -22311,7 +22311,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T16:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/945718475_122138185166734825_5661486011571989427_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MmqRKpC6rogQ7kNvwErNLwX&_nc_oc=AdrSSptSO1iHFSWeTOOhI1CXtHbkHmQLKnlHPK6H2FnVedRmO8DB9cLUB4Wx5hCm4Lg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hOZwkb9dX_Bl5wRIyY7oTg&_nc_tpa=Q5bMBQKdMEVrbYf3K65CHolkTwAbqHklcDM-zW3uBBvgtOg0rdI2DwR2oUvCSjNyJh49QxErJE_zzHj6mA&oh=00_AQX9nYqHEa9_XTTCp8SByy5IVetbjNR17tp-pZ_eLaBbOw&oe=6B265D55",
+    "link": "https://www.facebook.com/share/1Hqxs6S75g/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"The most feared mafia boss in New York pretended to sleep because he suspected his new maid was hiding something from him. But instead of catching her stealing or betraying him, I felt her little daughter cover me with a blanket and whisper six words that shattered the one belief keeping me alive.\n\nMy name is Daniel Hale, and for most of my life, people lowered their voices when they spoke about me.\n\nThe newspapers called me a businessman. The police called me untouchable. The men who worked under me called me Boss.\n\nThey weren't wrong.\n\nI owned clubs, warehouses, construction companies, and enough legal businesses to hide where my real power began. My estate was protected by cameras, guards, and men who claimed they would die for me.\n\nI never believed them.\n\nI learned early that loyalty was something people sold.\n\nWhen I was six, I lost my mother. At her funeral, my father didn't comfort me. He placed a hand on my shoulder and said, \"\"\"\"\"\"\"\"Never let anyone see what can hurt you.\"\"\"\"\"\"\"\"\n\nI obeyed.\n\nI stopped crying. I stopped needing people. I built walls so high that nobody could reach me.\n\nThen Vincent Russo destroyed the last piece of trust I had left.\n\nHe was my closest lieutenant for eleven years. I paid for his mother's surgery. I welcomed him into my family. I trusted him with my life.\n\nBut he had been secretly working for my enemies.\n\nBecause of him, three of my men were dead.\n\nAfter Vincent, I decided one thing was certain. Everyone wanted something.\n\nThen Maria Torres came into my home.\n\nShe was quiet, respectful, and impossible to read. She never asked about my money, my business, or the locked rooms beneath my estate.\n\nShe simply worked.\n\nSometimes she brought her four-year-old daughter, Sofia, when she had no one else to watch her.\n\nI hated having a child near my world.\n\nSo one night, I tested Maria.\n\nI sat in the living room and pretended to fall asleep. My phone, wallet, and an envelope filled with cash were sitting where anyone could take them.\n\nI waited.\n\nFootsteps approached.\n\nSmall footsteps.\n\nI kept my eyes closed as Sofia came closer.\n\nShe didn't touch the money.\n\nShe pulled a blanket over me.\n\n\"\"\"\"\"\"\"\"Don't be cold, Mr. Daniel,\"\"\"\"\"\"\"\" she whispered. \"\"\"\"\"\"\"\"My daddy was cold before he died.\"\"\"\"\"\"\"\"\n\nI felt something break inside me.\n\nThen she said, \"\"\"\"\"\"\"\"Mommy says nobody should be alone.\"\"\"\"\"\"\"\"\n\nI opened my eyes.\n\nTears were already falling before I could stop them.\n\nSofia froze.\n\nBehind her, Maria stood in the doorway.\n\nBut she didn't call me Mr. Hale.\n\nShe whispered my name.\n\n\"\"\"\"\"\"\"\"Daniel.\"\"\"\"\"\"\"\"\n\nThe fear in her eyes wasn't because she had been caught.\n\nIt was because I was finally close to discovering the truth about Sofia's father.\n\nA truth she had spent years trying to hide from me.\n\nThe next part and the full story will be posted soon. Please type \"\"\"\"\"\"\"\"YES\"\"\"\"\"\"\"\" and hit \"\"\"\"\"\"\"\"LIKE\"\"\"\"\"\"\"\" so we can share the complete story. Your comments help these stories reach more readers. Thank you for your support. \""
+   },
+   "source_key": "post:61572044756992_122138185268734825",
+   "status": "preparing"
   },
   "2026-12-15 18:00": {
    "langs": {},
@@ -23273,6 +23281,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-24 21:00",
    "status": "used"
+  },
+  "post:61572044756992_122138185268734825": {
+   "fingerprint": "8e7585d0e64c39ca3156",
+   "link": "https://www.facebook.com/share/1Hqxs6S75g/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 16:30",
+   "status": "reserved"
   },
   "post:61572044756992_122138283434734825": {
    "fingerprint": "fae389c1292e498e7ddc",

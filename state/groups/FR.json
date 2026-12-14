@@ -59,6 +59,7 @@
   "c6086ac074b81693202e": "2026-12-12T22:29:38+00:00",
   "c740168df3b54bf04494": "2026-12-09T22:27:21+00:00",
   "c8a8dc0880c6f133a6e6": "2026-12-07T22:30:32+00:00",
+  "cbd98c3b6c419ac9a0c5": "2026-12-14T22:36:21+00:00",
   "cc94494cce4467d64cb2": "2026-12-10T22:56:06+00:00",
   "ce8f8f8b4fdf603bbdca": "2026-12-06T21:49:20+00:00",
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
@@ -22883,7 +22884,74 @@
   },
   "2026-12-15 14:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Une fillette de 6 ans a arrêté un parrain de la mafia de Chicago pour lui demander deux dollars, et ce qu'il a découvert chez elle l'a bouleversé",
+     "warnings": [
+      "длина текста FB 684 слов (исходник 582, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40059,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/943717980_122138199704734825_3957795079580481573_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IA7U76iKz2MQ7kNvwHkmODp&_nc_oc=Ado17Pi1t6igo7uXGSnZKmjB961AcP2DXnYpGzBE0x5ev5LBkfUk8R_xHAXTAPuBifA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=EbQ8AUH-EIkMLBEV-vg19A&_nc_tpa=Q5bMBQI3P9qZ6QofKrxFaxQtDHQjSuBl5BtgavwNreADnWsjZNQlBOWLJCkyOe1uoGeUlhfmQ7JGc2_peA&oh=00_AQXiqaJxykCeaJYl2LwGoiRVIOusQdgCwJ6cBzJ716QJmQ&oe=6B26541F",
@@ -22895,7 +22963,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1400-fr.jpg"
    },
    "source_key": "post:61572044756992_122138199782734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24003,7 +24071,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 14:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138431724734825": {
    "fingerprint": "e6ae58376bf115892243",
