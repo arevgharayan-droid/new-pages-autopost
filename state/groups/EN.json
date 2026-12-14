@@ -14,6 +14,7 @@
   "1ab125a24e1c7506a67d": "2026-12-07T22:05:23+00:00",
   "1d3aed6acdcf54fe0187": "2026-12-05T16:17:56+00:00",
   "23e1010a0db8c28d62df": "2026-12-01T07:28:28+00:00",
+  "28d96dae2312efa03569": "2026-12-14T23:03:21+00:00",
   "29a0bd468d535ea1665b": "2026-12-05T20:14:24+00:00",
   "29ba90f9c34199f2945f": "2026-12-08T21:48:14+00:00",
   "2e787e3779cda6a8c1dd": "2026-12-01T07:42:12+00:00",
@@ -22289,7 +22290,70 @@
   },
   "2026-12-15 14:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My 8-Year-Old Walked 14 Miles Barefoot Carrying His Baby Sister to My Office, Whispering That Dad and Grandma Had Locked Them in the Basement",
+     "warnings": [
+      "длина статьи 1026 слов"
+     ]
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T14:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/947186591_122138230274734825_7271061955043552826_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OODHl2qSiWsQ7kNvwHA0qo5&_nc_oc=AdqGF5NtWFAthZvyBocw_T9k0HZnNrtM0BbkbmgZBqDcWPLiSBqfY5vXVybF5b_7sxY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mHGsTa2qmS3fLeOrBISb1A&_nc_tpa=Q5bMBQLWGGqkGUWMc6QA84xz5WjQxJOsWnGDxlvUKGGFKL8BI80te4oKRvpH6urd-c02jRactQwa6csxRw&oh=00_AQWHVRnMf6MLchMNlkV-PntuyXZgabDOPmtZ-kAzgbSNzQ&oe=6B262F17",
