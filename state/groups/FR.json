@@ -23070,12 +23070,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122137962183478092_2072730179957893",
        "error": null,
        "last_attempt": "2026-12-14T03:59:16+04:00",
        "mode": "schedule",
        "photo_id": "122137962153478092",
        "post_id": "1359229170603183_122137962183478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Vingt-deux heures après mon accouchement, il me restait 47,86 $ pour une facture de 1 480 $ : quand mon grand-père milliardaire a vu mes mains gercées, sa question a tout fait basculer",
@@ -23130,7 +23131,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122155232013043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
