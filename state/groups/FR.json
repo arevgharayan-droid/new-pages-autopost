@@ -23118,12 +23118,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122137961787478092_1482648774076726",
        "error": null,
        "last_attempt": "2026-12-14T03:55:13+04:00",
        "mode": "schedule",
        "photo_id": "122137961733478092",
        "post_id": "1359229170603183_122137961787478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari m'a poignardée deux fois pour protéger son premier amour, mais quand le médecin lui a montré l'échographie de nos jumeaux, il s'est effondré",
@@ -23178,7 +23179,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1800-fr.jpg"
    },
    "source_key": "post:61585117295331_122159656257170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
