@@ -25,6 +25,7 @@
   "533d788ecd5981961abc": "2026-12-10T22:56:19+00:00",
   "58a24018281ae5237113": "2026-12-09T22:32:53+00:00",
   "58ff1d59c917ad9c999b": "2026-12-05T13:31:05+00:00",
+  "623b10e31c7bd9384efb": "2026-12-14T22:55:50+00:00",
   "6402036facc10623c55b": "2026-12-01T07:25:36+00:00",
   "644f80e4c9513556bcb5": "2026-12-12T22:13:18+00:00",
   "6bfceea20d30ab8e970a": "2026-12-03T20:48:39+00:00",
@@ -23146,7 +23147,72 @@
    }
   },
   "2026-12-16 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito mi ha urlato \"Fuori da questa casa!\", ma non sapeva che la villa era mia e che pagavo io l'assegno da 10.000 dollari a sua madre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40101,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934732185_1591961132954898_7094123873862850080_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5NFQvELwwRsQ7kNvwFU_zO0&_nc_oc=AdqhLW7LQj8MixN4UPnVaVIxN2m77M5dUJzNApVTcAoX2wvJDed3UMuPBCKqedBvCDc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zS7r2N6pBdFGl2nmoo7_Zw&_nc_tpa=Q5bMBQLpJDrxoOWCICYDyzNFbIMbc6jlX6d8tl4QRnrRM5cSvVcBlP7khpH1eAWqAR1JzIlK8P8U0_vLWw&oh=00_AQXNGAXNI5QoU2-mzGG4oxKykXqwVqW8HIODQCPWJon23g&oe=6B266102",
@@ -23158,7 +23224,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0000-it.jpg"
    },
    "source_key": "post:100064230806326_1592111152939896",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23818,7 +23884,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-16 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",

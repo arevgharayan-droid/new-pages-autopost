@@ -23751,7 +23751,23 @@
   "2026-12-16 00:00": {
    "langs": {},
    "slot_iso": "2026-12-16T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939720437_122156006271043653_3964868325216489980_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=u0X2DEIlrp4Q7kNvwGAiTmU&_nc_oc=Adr11my870BG0nK8WdD9tWvlcthPF0chnrl-jFCsPCspGDweHqMQRBj1bWJbsUMn9sA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=LSQGQ0pL20WIIytI9v_uGw&_nc_tpa=Q5bMBQI-h0ghAWaZGyM0qwNqwizrGwAYzA-CuFO_wOZyRtuuqS3I2Z3Wv5y7lKp-swmM3z8w0_ZvkycR-w&oh=00_AQUWBf67QmE-lf5270xdnVYlMP0L7_W-ofFvuy55NcCGQg&oe=6B265FC7",
+    "link": "https://www.facebook.com/share/1FfbySHLsC/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“Handle It Yourself! Stop Being So Dramatic!” My Husband Snapped When I Went Into Labor With Our Twins at 38 Weeks, Then Hung Up to Celebrate His Mother’s 60th Birthday. I Stopped Begging and Quietly Made One Phone Call. Three Days Later, He Finally Walked Into My Hospital Room and Went Completely Pale When He Saw Who Was Holding Our Newborn Twin Sons—It Was a Man He Had Seen in Financial Newspapers for Years, but Whose Connection to His Own Wife He Had Never Suspected…\n\nThe Phone Call That Revealed Where I Truly Stood\nI was thirty-eight weeks pregnant with twin boys when I realized just how little I mattered to the man I had married.\n\nNear the maternity entrance of a hospital in Charlotte, North Carolina, I struggled to stay on my feet as another contraction came. My hands were shaking as I held my phone, silently wishing my husband would pick up.\n\nWhen Preston finally answered, I could hear music playing, people laughing, and the happy voices of guests enjoying a celebration.\n\n“Preston, please come to the hospital. My water broke, and the contractions are coming more frequently.”\n\nRather than asking if I was okay, he let out a frustrated sigh.\n\n“Natalie, you'll have to manage this on your own. Please stop making such a big deal out of everything.”\n\nFor a few seconds, I couldn't believe what I had just heard. Perhaps he hadn't understood how close I was to giving birth.\n\n“Preston, it's happening now. Our little boys are about to be born.”\n\nHis response was even more disappointing.\n\n“It's my mother's sixtieth birthday today, Natalie. You know how much this dinner means to her. You're at the hospital, and the doctors will take care of you. Everything will be fine.”\n\nHe disconnected the call before I had a chance to answer.\n\nI stood there, staring at the screen, trying to come to terms with what had just happened.\n\nThe man who had once promised to stay beside me and hold my hand when our children entered the world had decided that his mother's birthday celebration was more important than being there for the birth of his own sons.\n\n---------------------\n\nTo our dear readers, thank you from the bottom of our hearts for staying with us this far! ❤️ Your time and support mean so much to us. There’s still more to uncover, so if you’re curious to see how it all ends, leave a little “T0” in the c0mments! 💕👇",
+    "wp_media_id": 40100,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0000-fr.jpg"
+   },
+   "source_key": "post:61581309613138_122156006367043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -24992,6 +25008,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-15 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122156006367043653": {
+   "fingerprint": "ef95681869c205fad9d7",
+   "link": "https://www.facebook.com/share/1FfbySHLsC/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-16 00:00",
+   "status": "reserved"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
