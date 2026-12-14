@@ -3,6 +3,7 @@
  "output_fps": {
   "01087528e1f77e26ec8e": "2026-12-10T22:54:25+00:00",
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
+  "01a483f31f763fb74224": "2026-12-14T23:08:19+00:00",
   "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
   "01e829116ee546493c2d": "2026-12-01T07:33:13+00:00",
   "04efe316e5ee5985e779": "2026-12-13T23:51:51+00:00",
@@ -34,8 +35,10 @@
   "185b9c4158d9f0c9fa60": "2026-12-01T07:25:35+00:00",
   "1a6e0a8454990382fcbf": "2026-12-09T22:32:46+00:00",
   "1be4de439a9fba4650c9": "2026-12-10T22:42:47+00:00",
+  "1c298a2e65caf19c3402": "2026-12-14T23:08:19+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
+  "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
@@ -276,6 +279,7 @@
   "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
   "ea4fc0d176bb210ef1c2": "2026-12-03T20:41:56+00:00",
   "ea852d972c9a15dabbec": "2026-12-12T22:20:47+00:00",
+  "ebd4cd0c5a974c930271": "2026-12-14T23:08:19+00:00",
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ed2f8972d8e58d0fad66": "2026-12-05T17:21:03+00:00",
   "ed7f7d5e0d070dc711e8": "2026-12-03T11:33:57+00:00",
@@ -22382,14 +22386,92 @@
   },
   "2026-12-15 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sieben Jahre nach meiner Verstoßung hörte ich am Grab meines Exmanns plötzlich seine Stimme hinter mir",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Siete años después de echarme embarazada de su mansión, mi exmarido murió en un accidente aéreo; en su tumba oí su voz a mi espalda",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zeven jaar nadat hij me zwanger de deur uit zette, hoorde ik op zijn begrafenis een stem achter me: die van de man die we net hadden begraven",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40112,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sete anos depois de ser expulsa grávida da mansão do marido, ela levou o filho ao cemitério para se despedir do pai, e ouviu uma voz atrás de si",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938275880_122137861538734825_1211541167361741798_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=70eGmoatQ_QQ7kNvwHJYSHq&_nc_oc=Adqj2ZjwyB2T7lJZnoLdbKOyYGO5ASb0zh2eXMBJS5FOa3citTZCg0z2gEBSThe68RM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kwukJJ2tD_U8nt7nzhRF9A&_nc_tpa=Q5bMBQL7OOqWMQRSJzn3gdlbYU7uj7Qz2dCVQf17UQKOzMXGTqrihsvUCM360NL4OxdtwulRj8YswZ1KRw&oh=00_AQVTsd_sGZrF_nShWtNCKHaCJItpnplbEqyqfi4FPIfwjg&oe=6B265D3B",
     "link": "https://www.facebook.com/share/1ADMSTm5mS/",
     "origin": "manual",
     "page_id": "61572044756992",
-    "text": "\"Seven years after my ex-husband kicked me out of our home while I was pregnant, I received news that he had died in a plane crash. I took my son to the cemetery and told him, “Say goodbye to your father.” Just then, I heard a voice behind me—the voice of the very man we had just buried.\n\nPart 1\n\nThe night I left the Whitmore mansion, I was three months pregnant and wearing the same black dress I had worn to dinner. The housekeeper watched me pack from the hallway, too embarrassed to look at me. In seven years, she was the only person in that house who ever apologized to me.\n\nMy name is Rachel Monroe. I married Grant Whitmore when I was twenty-four, a scholarship kid from a Dayton duplex who had worked her way through community college and then a state school, marrying into one of the wealthiest families in Columbus, Ohio. His mother, Eleanor, never let me forget it. She corrected my grammar at dinner, criticized my shoes, and introduced me to her friends as \"\"Grant's little project.\"\"\n\nI put up with it because I loved him, and because I believed love would eventually outweigh her contempt.\n\nIt didn't.\n\nThe night everything collapsed, Grant and his mother were waiting for me in the study. Grant's cousin Sabrina Hale, who had practically lived in our house since her own divorce, sat on the sofa, dabbing her eyes. On the desk lay a stack of glossy photographs.\n\nIn them, I was lying on a hotel bed, my hair a mess, my dress unbuttoned. Beside me was a man I had never seen in my life.\n\n\"\"Explain this,\"\" Grant said. His voice was dead calm, which was worse than shouting.\n\n\"\"I've never seen this man. Grant, I don't even remember that room.\"\"\n\n\"\"The photographs are dated last Thursday,\"\" Eleanor said. \"\"You told us you were visiting a friend.\"\"\n\nI had been. I remembered one glass of wine with a coworker, then a blank. I woke up the next morning in my own car, parked outside my office, with a pounding headache and no memory of how I'd gotten there.\n\n\"\"I think someone drugged me,\"\" I said.\n\nSabrina made a soft, pitying sound. \"\"Rachel, please. Don't make this worse.\"\"\n\nI put my hand over my stomach. \"\"I'm pregnant, Grant.\"\"\n\nEleanor didn't flinch. \"\"Then we'll order a paternity test after the baby is born, if you insist on keeping it.\"\"\n\nGrant wouldn't meet my eyes. That was the moment I understood he had already decided.\n\nTwo days later, a lawyer arrived with divorce papers and a prenuptial agreement I had barely read. Eleanor sat across from me in her pearls and slid a check across the table.\n\n\"\"Twelve million dollars,\"\" she said. \"\"In exchange for your signature, your silence, and your departure. Disappear quietly, and this family will never speak of you again.\"\"\n\nI looked at the number. It was more money than anyone in my family had ever touched.\n\nI signed the divorce papers because I couldn't afford to fight them. But when the attorney wired the funds into a new account under my name, I did something no one expected. I never moved a cent. I wrote the account number on an index card, sealed it in an envelope, and put it in a drawer.\n\nI wasn't being noble. I was afraid. Taking that money felt like admitting I had been paid for something I never did.\n\nI rented a one-bedroom apartment above a laundromat in Dayton and found work as a line assembler at an electronics plant. Seven months later, I gave birth to my son, Theo, alone, in a county hospital, with a nurse holding my hand because no one else was there to do it.\n\n(I know you're all very curious about the next part, so if you want to read more, please leave a \"\"LIFE\"\" comment below!) 👇👇\""
+    "text": "\"Seven years after my ex-husband kicked me out of our home while I was pregnant, I received news that he had died in a plane crash. I took my son to the cemetery and told him, “Say goodbye to your father.” Just then, I heard a voice behind me—the voice of the very man we had just buried.\n\nPart 1\n\nThe night I left the Whitmore mansion, I was three months pregnant and wearing the same black dress I had worn to dinner. The housekeeper watched me pack from the hallway, too embarrassed to look at me. In seven years, she was the only person in that house who ever apologized to me.\n\nMy name is Rachel Monroe. I married Grant Whitmore when I was twenty-four, a scholarship kid from a Dayton duplex who had worked her way through community college and then a state school, marrying into one of the wealthiest families in Columbus, Ohio. His mother, Eleanor, never let me forget it. She corrected my grammar at dinner, criticized my shoes, and introduced me to her friends as \"\"Grant's little project.\"\"\n\nI put up with it because I loved him, and because I believed love would eventually outweigh her contempt.\n\nIt didn't.\n\nThe night everything collapsed, Grant and his mother were waiting for me in the study. Grant's cousin Sabrina Hale, who had practically lived in our house since her own divorce, sat on the sofa, dabbing her eyes. On the desk lay a stack of glossy photographs.\n\nIn them, I was lying on a hotel bed, my hair a mess, my dress unbuttoned. Beside me was a man I had never seen in my life.\n\n\"\"Explain this,\"\" Grant said. His voice was dead calm, which was worse than shouting.\n\n\"\"I've never seen this man. Grant, I don't even remember that room.\"\"\n\n\"\"The photographs are dated last Thursday,\"\" Eleanor said. \"\"You told us you were visiting a friend.\"\"\n\nI had been. I remembered one glass of wine with a coworker, then a blank. I woke up the next morning in my own car, parked outside my office, with a pounding headache and no memory of how I'd gotten there.\n\n\"\"I think someone drugged me,\"\" I said.\n\nSabrina made a soft, pitying sound. \"\"Rachel, please. Don't make this worse.\"\"\n\nI put my hand over my stomach. \"\"I'm pregnant, Grant.\"\"\n\nEleanor didn't flinch. \"\"Then we'll order a paternity test after the baby is born, if you insist on keeping it.\"\"\n\nGrant wouldn't meet my eyes. That was the moment I understood he had already decided.\n\nTwo days later, a lawyer arrived with divorce papers and a prenuptial agreement I had barely read. Eleanor sat across from me in her pearls and slid a check across the table.\n\n\"\"Twelve million dollars,\"\" she said. \"\"In exchange for your signature, your silence, and your departure. Disappear quietly, and this family will never speak of you again.\"\"\n\nI looked at the number. It was more money than anyone in my family had ever touched.\n\nI signed the divorce papers because I couldn't afford to fight them. But when the attorney wired the funds into a new account under my name, I did something no one expected. I never moved a cent. I wrote the account number on an index card, sealed it in an envelope, and put it in a drawer.\n\nI wasn't being noble. I was afraid. Taking that money felt like admitting I had been paid for something I never did.\n\nI rented a one-bedroom apartment above a laundromat in Dayton and found work as a line assembler at an electronics plant. Seven months later, I gave birth to my son, Theo, alone, in a county hospital, with a nurse holding my hand because no one else was there to do it.\n\n(I know you're all very curious about the next part, so if you want to read more, please leave a \"\"LIFE\"\" comment below!) 👇👇\"",
+    "wp_media_id": 40111,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-pt.jpg"
    },
    "source_key": "post:61572044756992_122137861694734825",
    "status": "preparing",
