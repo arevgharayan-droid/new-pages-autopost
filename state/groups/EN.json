@@ -21897,25 +21897,55 @@
     "wp_auth": "make_connector"
    }
   },
+  "2026-12-15 11:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-15T11:00:00+04:00",
+   "status": "new"
+  },
   "2026-12-15 12:00": {
    "langs": {},
    "slot_iso": "2026-12-15T12:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-15 14:00": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-15T14:00:00+04:00",
+   "status": "new"
   },
   "2026-12-15 15:00": {
    "langs": {},
    "slot_iso": "2026-12-15T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-15 16:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-15T16:30:00+04:00",
+   "status": "new"
   },
   "2026-12-15 18:00": {
    "langs": {},
    "slot_iso": "2026-12-15T18:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-15 19:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-15T19:30:00+04:00",
+   "status": "new"
   },
   "2026-12-15 21:00": {
    "langs": {},
    "slot_iso": "2026-12-15T21:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-15 21:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-15T21:30:00+04:00",
+   "status": "new"
   },
   "2026-12-16 00:00": {
    "langs": {},
