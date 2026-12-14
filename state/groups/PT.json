@@ -22416,7 +22416,10 @@
      "generated": true,
      "pages": {},
      "title": "Siete años después de echarme embarazada de su mansión, mi exmarido murió en un accidente aéreo; en su tumba oí su voz a mi espalda",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40115,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -22447,7 +22450,10 @@
      "generated": true,
      "pages": {},
      "title": "Sete anos depois de ser expulsa grávida da mansão do marido, ela levou o filho ao cemitério para se despedir do pai, e ouviu uma voz atrás de si",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40114,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -22466,6 +22472,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938275880_122137861538734825_1211541167361741798_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=70eGmoatQ_QQ7kNvwHJYSHq&_nc_oc=Adqj2ZjwyB2T7lJZnoLdbKOyYGO5ASb0zh2eXMBJS5FOa3citTZCg0z2gEBSThe68RM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kwukJJ2tD_U8nt7nzhRF9A&_nc_tpa=Q5bMBQL7OOqWMQRSJzn3gdlbYU7uj7Qz2dCVQf17UQKOzMXGTqrihsvUCM360NL4OxdtwulRj8YswZ1KRw&oh=00_AQVTsd_sGZrF_nShWtNCKHaCJItpnplbEqyqfi4FPIfwjg&oe=6B265D3B",
@@ -22477,7 +22484,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-pt.jpg"
    },
    "source_key": "post:61572044756992_122137861694734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23848,7 +23855,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138055182734825": {
    "fingerprint": "44025fa7f098234c3be1",
