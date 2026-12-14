@@ -22420,12 +22420,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196804818740204_1992065651770674",
        "error": null,
        "last_attempt": "2026-12-14T04:13:04+04:00",
        "mode": "schedule",
        "photo_id": "122196804788740204",
        "post_id": "522563040946534_122196804818740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "A Capodanno mia suocera ha sputato nel piatto di mio figlio di 7 anni: «Mangia, domani vai in orfanotrofio». Mio marito rideva, ma poi qualcuno ha suonato alla porta",
@@ -22476,7 +22478,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-0000-it.jpg"
    },
    "source_key": "post:61581309613138_122155563129043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
