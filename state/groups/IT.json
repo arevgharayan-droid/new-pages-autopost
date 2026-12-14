@@ -62,6 +62,7 @@
   "be3971affde38a3414e1": "2026-12-05T16:18:13+00:00",
   "bfbee7d9633257177ea1": "2026-12-05T16:27:33+00:00",
   "c7fdc6c9357cd5323a03": "2026-12-07T22:12:02+00:00",
+  "c88e07c791d295e133fd": "2026-12-14T22:36:18+00:00",
   "cd7ef6ff5e0148271fa0": "2026-12-09T00:08:43+00:00",
   "d7d159339eb17b060dbd": "2026-12-05T20:15:02+00:00",
   "d8cc964e7da0ee45f2e4": "2026-12-12T11:34:41+00:00",
@@ -22219,7 +22220,69 @@
   },
   "2026-12-15 14:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Una bambina di quattro anni mi ha chiamato durante una riunione da 80 milioni di dollari: «Papà, ti prego, non riattaccare». Non sapevo di avere una figlia",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T14:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/954290387_122138283350734825_8941768771465113151_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uJup2gK0hMsQ7kNvwGRPEeo&_nc_oc=AdrAv9PtTXQFZ0vCU3fpc38EGWFkJMIFUoNMwgTP09pV764cCymo9VfRSbpgw980Hyk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=QiHvYQW_Zcc5OenVejnxuA&_nc_tpa=Q5bMBQKwUzYrALtQ_izAzemmETw6PIecqwIiggw1Ru10f_V8N0evuW6iCiPXBZ9zcp0XfMHtks8K23wRFQ&oh=00_AQWPRPPZNUhcI0btlNvLOxnvXesF6tOwEq41WYt-OXbxew&oe=6B264C48",
