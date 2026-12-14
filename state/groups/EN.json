@@ -48,7 +48,6 @@
   "7a53b53441f9c17a3ea0": "2026-12-13T23:56:58+00:00",
   "7c072dee19a92016f9d8": "2026-12-07T22:23:30+00:00",
   "803cd1165769832e2310": "2026-12-02T20:18:33+00:00",
-  "8372f5431675aae8d57d": "2026-11-30T10:58:52+00:00",
   "86c95bf1cf51563becaa": "2026-12-05T14:22:03+00:00",
   "9106fd7b2ca0b8403892": "2026-12-12T22:39:37+00:00",
   "9320487368e5241ee8c5": "2026-12-07T22:17:47+00:00",
@@ -56,7 +55,6 @@
   "9ca6793ddd6497b23983": "2026-12-06T21:59:32+00:00",
   "9ef4c7202121ea9abf8e": "2026-12-13T23:56:26+00:00",
   "a4c087d54da411971552": "2026-12-02T12:50:57+00:00",
-  "b03e7ebd81e03bfa0316": "2026-11-30T11:02:27+00:00",
   "b12c9ec64725562fcceb": "2026-12-05T17:21:36+00:00",
   "b320d5b926c26f2654f8": "2026-12-06T21:42:49+00:00",
   "b402f956ca352049b2a4": "2026-12-05T13:23:21+00:00",
@@ -71,7 +69,6 @@
   "e44db1de4a0aa5034fa8": "2026-12-12T11:14:40+00:00",
   "ee8ce4712db097379da1": "2026-12-02T08:13:31+00:00",
   "f2c1d57785d405de629b": "2026-12-01T06:52:53+00:00",
-  "f6b73a9cb365e06371fc": "2026-11-30T10:58:06+00:00",
   "f6f10d1960b8e332df76": "2026-12-12T11:19:59+00:00",
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
   "fb057b86a07304b6277c": "2026-12-12T11:08:37+00:00",
@@ -1073,12 +1070,8 @@
   "1214063815112570_122142777843363243": "2026-12-13T23:54:53+00:00",
   "1214063815112570_122142778185363243": "2026-12-14T00:00:09+00:00",
   "1214063815112570_122142778815363243": "2026-12-14T00:06:05+00:00",
-  "122127454851413913": "2026-11-30T10:59:05+00:00",
-  "122127455235413913": "2026-11-30T11:03:14+00:00",
   "122127456435413913": "2026-11-30T11:14:51+00:00",
   "122127471813413913": "2026-11-30T13:07:58+00:00",
-  "122127535617302166": "2026-11-30T11:01:55+00:00",
-  "122127536031302166": "2026-11-30T11:05:59+00:00",
   "122127537099302166": "2026-11-30T11:19:19+00:00",
   "122127549471302166": "2026-11-30T13:09:10+00:00",
   "122127576207413913": "2026-12-01T06:53:11+00:00",
@@ -1101,8 +1094,6 @@
   "122127801345413913": "2026-12-02T20:29:30+00:00",
   "122127803643302166": "2026-12-02T20:22:29+00:00",
   "122127804681302166": "2026-12-02T20:31:25+00:00",
-  "122127819003419554": "2026-11-30T10:58:59+00:00",
-  "122127819537419554": "2026-11-30T11:02:51+00:00",
   "122127822081419554": "2026-11-30T11:14:29+00:00",
   "122127834909419554": "2026-11-30T13:07:53+00:00",
   "122127853809302166": "2026-12-03T08:04:46+00:00",
@@ -1304,8 +1295,6 @@
   "122129621679419554": "2026-12-13T23:51:45+00:00",
   "122129622657419554": "2026-12-13T23:57:13+00:00",
   "122129623437419554": "2026-12-14T00:04:11+00:00",
-  "122131834875370067": "2026-11-30T10:59:50+00:00",
-  "122131835619370067": "2026-11-30T11:04:49+00:00",
   "122131836597370067": "2026-11-30T11:16:44+00:00",
   "122131847337370067": "2026-11-30T13:08:27+00:00",
   "122131928253370067": "2026-12-01T06:54:54+00:00",
@@ -1386,8 +1375,6 @@
   "122135223915433990": "2026-12-01T07:27:26+00:00",
   "122135224581433990": "2026-12-01T07:33:03+00:00",
   "122135225259433990": "2026-12-01T07:44:01+00:00",
-  "122135352303339015": "2026-11-30T11:00:42+00:00",
-  "122135352771339015": "2026-11-30T11:05:04+00:00",
   "122135354043339015": "2026-11-30T11:17:49+00:00",
   "122135368593339015": "2026-11-30T13:08:44+00:00",
   "122135397213433990": "2026-12-02T08:17:43+00:00",
@@ -1425,8 +1412,6 @@
   "122135881683339015": "2026-12-03T20:55:19+00:00",
   "122135882673339015": "2026-12-03T21:01:27+00:00",
   "122135884713339015": "2026-12-03T21:18:56+00:00",
-  "122135938911364036": "2026-11-30T10:59:32+00:00",
-  "122135939541364036": "2026-11-30T11:04:38+00:00",
   "122135940765364036": "2026-11-30T11:16:21+00:00",
   "122135953665364036": "2026-11-30T13:08:21+00:00",
   "122136029685433990": "2026-12-05T13:10:37+00:00",
@@ -1594,8 +1579,6 @@
   "122137706337364036": "2026-12-10T22:55:40+00:00",
   "122137706889364036": "2026-12-10T23:01:22+00:00",
   "122137707729364036": "2026-12-10T23:07:10+00:00",
-  "122137833351372596": "2026-11-30T10:59:15+00:00",
-  "122137834185372596": "2026-11-30T11:03:57+00:00",
   "122137835391372596": "2026-11-30T11:15:36+00:00",
   "122137848927372596": "2026-11-30T13:08:09+00:00",
   "122137943865372596": "2026-12-01T06:53:43+00:00",
@@ -1685,8 +1668,6 @@
   "122139609477372596": "2026-12-13T23:52:31+00:00",
   "122139609993372596": "2026-12-13T23:57:51+00:00",
   "122139610701372596": "2026-12-14T00:04:26+00:00",
-  "122140394739374395": "2026-11-30T10:59:10+00:00",
-  "122140395159374395": "2026-11-30T11:03:36+00:00",
   "122140396281374395": "2026-11-30T11:15:12+00:00",
   "122140407099374395": "2026-11-30T13:08:04+00:00",
   "122140504143374395": "2026-12-01T06:53:27+00:00",
@@ -1694,8 +1675,6 @@
   "122140506669374395": "2026-12-01T07:25:12+00:00",
   "122140507215374395": "2026-12-01T07:29:37+00:00",
   "122140508379374395": "2026-12-01T07:42:45+00:00",
-  "122140532535363243": "2026-11-30T11:01:33+00:00",
-  "122140532943363243": "2026-11-30T11:05:40+00:00",
   "122140534815363243": "2026-11-30T11:18:54+00:00",
   "122140552401363243": "2026-11-30T13:09:03+00:00",
   "122140677963363243": "2026-12-01T06:57:14+00:00",
@@ -1839,8 +1818,6 @@
   "122143024377374395": "2026-12-13T23:52:14+00:00",
   "122143024809374395": "2026-12-13T23:57:40+00:00",
   "122143025607374395": "2026-12-14T00:04:21+00:00",
-  "122143956423384397": "2026-11-30T11:01:16+00:00",
-  "122143957017384397": "2026-11-30T11:05:23+00:00",
   "122143959723384397": "2026-11-30T11:18:32+00:00",
   "122143980381384397": "2026-11-30T13:08:57+00:00",
   "122144138631384397": "2026-12-01T06:56:51+00:00",
@@ -1916,8 +1893,6 @@
   "122146698099384397": "2026-12-13T23:54:36+00:00",
   "122146698615384397": "2026-12-13T23:59:58+00:00",
   "122146700127384397": "2026-12-14T00:05:46+00:00",
-  "122146910799383294": "2026-11-30T11:00:59+00:00",
-  "122146911699383294": "2026-11-30T11:05:11+00:00",
   "122146913319383294": "2026-11-30T11:18:10+00:00",
   "122146928589383294": "2026-11-30T13:08:51+00:00",
   "122147106249383294": "2026-12-01T06:56:29+00:00",
@@ -1950,8 +1925,6 @@
   "122147941671383294": "2026-12-05T16:24:11+00:00",
   "122147948193383294": "2026-12-05T17:20:43+00:00",
   "122147948787383294": "2026-12-05T17:23:39+00:00",
-  "122147969073359314": "2026-11-30T10:59:22+00:00",
-  "122147969769359314": "2026-11-30T11:04:22+00:00",
   "122147971287359314": "2026-11-30T11:16:00+00:00",
   "122147973003383294": "2026-12-05T20:16:24+00:00",
   "122147987661359314": "2026-11-30T13:08:16+00:00",
@@ -2070,8 +2043,6 @@
   "122150760051359314": "2026-12-13T23:52:50+00:00",
   "122150760585359314": "2026-12-13T23:58:04+00:00",
   "122150761203359314": "2026-12-14T00:04:33+00:00",
-  "122153855361355481": "2026-11-30T11:00:06+00:00",
-  "122153856789355481": "2026-11-30T11:04:54+00:00",
   "122153859945355481": "2026-11-30T11:17:01+00:00",
   "122153877903355481": "2026-11-30T13:08:33+00:00",
   "122154037251355481": "2026-12-01T06:55:18+00:00",
@@ -2147,8 +2118,6 @@
   "122157002397355481": "2026-12-13T23:53:43+00:00",
   "122157003063355481": "2026-12-13T23:58:48+00:00",
   "122157003795355481": "2026-12-14T00:04:56+00:00",
-  "122161623069348009": "2026-11-30T11:00:24+00:00",
-  "122161624389348009": "2026-11-30T11:04:59+00:00",
   "122161626213348009": "2026-11-30T11:17:24+00:00",
   "122161671693348009": "2026-11-30T13:08:39+00:00",
   "122161940697348009": "2026-12-01T06:55:40+00:00",
@@ -2530,248 +2499,6 @@
   "1332465683280302_122129623467419554": "2026-12-14T00:04:11+00:00"
  },
  "slots": {
-  "2026-11-30 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1062496713623518": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135354073339015_1690844525763506",
-       "error": null,
-       "last_attempt": "2026-11-30T15:17:45+04:00",
-       "mode": "immediate",
-       "photo_id": "122135354043339015",
-       "post_id": "1062496713623518_122135354073339015",
-       "status": "done"
-      },
-      "1103608806180416": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140396305374395_4700454403565892",
-       "error": null,
-       "last_attempt": "2026-11-30T15:15:10+04:00",
-       "mode": "immediate",
-       "photo_id": "122140396281374395",
-       "post_id": "1103608806180416_122140396305374395",
-       "status": "done"
-      },
-      "1115677061637169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135940795364036_29479688308314050",
-       "error": null,
-       "last_attempt": "2026-11-30T15:16:18+04:00",
-       "mode": "immediate",
-       "photo_id": "122135940765364036",
-       "post_id": "1115677061637169_122135940795364036",
-       "status": "done"
-      },
-      "1126049690596224": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122161626237348009_2059841911328327",
-       "error": null,
-       "last_attempt": "2026-11-30T15:17:21+04:00",
-       "mode": "immediate",
-       "photo_id": "122161626213348009",
-       "post_id": "1126049690596224_122161626237348009",
-       "status": "done"
-      },
-      "1136304276242298": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122146913343383294_1173520191837672",
-       "error": null,
-       "last_attempt": "2026-11-30T15:18:07+04:00",
-       "mode": "immediate",
-       "photo_id": "122146913319383294",
-       "post_id": "1136304276242298_122146913343383294",
-       "status": "done"
-      },
-      "1146073351919490": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127537123302166_4486690674882301",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:16+04:00",
-       "mode": "immediate",
-       "photo_id": "122127537099302166",
-       "post_id": "1146073351919490_122127537123302166",
-       "status": "done"
-      },
-      "1204255429433483": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122153859969355481_2106778096612737",
-       "error": null,
-       "last_attempt": "2026-11-30T15:16:58+04:00",
-       "mode": "immediate",
-       "photo_id": "122153859945355481",
-       "post_id": "1204255429433483_122153859969355481",
-       "status": "done"
-      },
-      "1205426852659213": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127456459413913_2211187742941021",
-       "error": null,
-       "last_attempt": "2026-11-30T15:14:48+04:00",
-       "mode": "immediate",
-       "photo_id": "122127456435413913",
-       "post_id": "1205426852659213_122127456459413913",
-       "status": "done"
-      },
-      "1209704262226975": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131836621370067_1796950828081820",
-       "error": null,
-       "last_attempt": "2026-11-30T15:16:41+04:00",
-       "mode": "immediate",
-       "photo_id": "122131836597370067",
-       "post_id": "1209704262226975_122131836621370067",
-       "status": "done"
-      },
-      "1213920861800041": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122147971311359314_2634857393649129",
-       "error": null,
-       "last_attempt": "2026-11-30T15:15:54+04:00",
-       "mode": "immediate",
-       "photo_id": "122147971287359314",
-       "post_id": "1213920861800041_122147971311359314",
-       "status": "done"
-      },
-      "1214063815112570": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140534839363243_1138332582514370",
-       "error": null,
-       "last_attempt": "2026-11-30T15:18:52+04:00",
-       "mode": "immediate",
-       "photo_id": "122140534815363243",
-       "post_id": "1214063815112570_122140534839363243",
-       "status": "done"
-      },
-      "1230681516788381": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137835421372596_1727004355422390",
-       "error": null,
-       "last_attempt": "2026-11-30T15:15:33+04:00",
-       "mode": "immediate",
-       "photo_id": "122137835391372596",
-       "post_id": "1230681516788381_122137835421372596",
-       "status": "done"
-      },
-      "1305129636009664": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122143959753384397_1133293445980234",
-       "error": null,
-       "last_attempt": "2026-11-30T15:18:30+04:00",
-       "mode": "immediate",
-       "photo_id": "122143959723384397",
-       "post_id": "1305129636009664_122143959753384397",
-       "status": "done"
-      },
-      "1332465683280302": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127822111419554_2194011881224248",
-       "error": null,
-       "last_attempt": "2026-11-30T15:14:26+04:00",
-       "mode": "immediate",
-       "photo_id": "122127822081419554",
-       "post_id": "1332465683280302_122127822111419554",
-       "status": "done"
-      }
-     },
-     "title": "Did You Sleep Well?\" I Asked My Mafia Boss Husband's Mistress Wearing My Wedding Robe, Then I Left My Ring Behind and Learned Her Secret",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38779,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-30T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937969566_1575233641294314_8095125341195811261_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=EOx5CEaPvVgQ7kNvwFd8nUK&_nc_oc=Adr8A1Et33qtrznhlTUrI4rQLQ2Dgu_MV7sfznDeVdUmDLHXBqHixPwbyxyUBos55I8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bMSKXjhNUefipc8Dwbdwaw&_nc_tpa=Q5bMBQKf-Lj0kCcUTg-ZwNMnoJ7487MxgM2TJg49PTf88GFIZFt_nGga3220sB2_5HNIs9xJ2OobSQgMHQ&oh=00_AQV0frfQ0maQuOAKqJb24murCy9fU7kVK49REK2ctBqhcQ&oe=6B133181",
-    "link": "https://www.facebook.com/share/1DZgtjAhve/",
-    "origin": "manual",
-    "page_id": "100064230806326",
-    "text": "“Did You Sleep Well?” I Asked My Mafia Boss Husband's Mistress After Finding Her Wearing My Wedding Robe in Our Bedroom. He Ordered Me to Stay, but I Took Off My Wedding Ring and Walked Away. Then I Learned Something That Made His Betrayal Far More Dangerous Than I'd Imagined...\n\n“Did you sleep well?” I asked the woman dressed in my bridal robe.\n\nShe instantly froze.\n\nMy husband, the most feared mafia leader in Pittsburgh, turned toward me with the look of a man who'd suddenly realized that his wealth, authority, and armed guards couldn't shield him from the consequences of his actions.\n\nIt was 6:47 on Sunday morning.\n\nAnd I'd just walked into our bedroom to find everything I'd believed about my eleven-year marriage destroyed.\n\nThe woman at my antique vanity was strikingly beautiful.\n\nLong blonde hair framed her shoulders, and my ivory silk wedding robe hung loosely around her figure.\n\nShe was applying the perfume Matteo had brought me from Paris to celebrate our tenth anniversary.\n\nStanding behind her was Matteo Bellanti.\n\nMy husband.\n\nAt forty-four, he stood six feet two inches tall, with dark hair beginning to show silver around his temples.\n\nHis influence extended across gambling establishments, exclusive clubs, and numerous businesses throughout western Pennsylvania.\n\nMen far larger than him lowered their gazes whenever he entered a room.\n\nYet at that moment, he couldn't even meet my eyes.\n\n“Calla,” he said quietly.\n\nI ignored him.\n\nInstead, I directed a polite smile toward the woman wearing my robe.\n\n“I'm serious. Did you sleep well? That mattress cost more than my first car. I'd hate to think you didn't enjoy it.”\n\nHer face lost all its color.\n\n“Mrs. Bellanti, I—”\n\n“Oh, please. You can call me Calla. Apparently, we're sharing more than a last name's worth of privileges.”\n\n“That's enough,” Matteo interrupted.\n\nI faced him.\n\n“Enough?”\n\nHe exhaled impatiently.\n\n“We need to talk.”\n\nA bitter laugh escaped me.\n\n“You know what's interesting, Matteo? Yesterday, you told me you had to fly to Philadelphia for an emergency business meeting. I guess your flight landed directly in our bedroom.”\n\nThe woman dropped her eyes.\n\nHer name was Sabrina Voss.\n\nI knew because Matteo had introduced her three months earlier as a consultant responsible for improving his hospitality businesses.\n\nI'd invited her into our home for dinner.\n\nWhen she mentioned that her mother was ill, I'd sent flowers.\n\nI'd even defended her when our longtime housekeeper expressed concerns about her behavior.\n\nAnd now she was sitting in my bedroom, wearing the very robe I'd worn on my wedding morning.\n\nEvelyn Harker had stitched that robe herself, carefully sewing my initials inside the collar.\n\nI still remembered her fastening its pearl buttons eleven years earlier and telling me, “A woman should never have to beg for a place in her own marriage.”\n\nBack then, I hadn't understood the meaning behind her words.\n\nNow I understood perfectly.\n\n“Take it off,” I told Sabrina.\n\nShe blinked.\n\n“What?”\n\n“The robe. Take it off.”\n\nMatteo moved toward us.\n\n“Calla, don't make this worse.”\n\nSuddenly, my emotions settled into an unsettling calm.\n\n“Worse?”\n\nI glanced between my husband and the woman he'd brought into our bedroom.\n\n“You brought another woman into our bed, let her wear my wedding robe, and now you're telling me not to make this worse?”\n\nSabrina hurried to her feet, gripping the silk tightly around her body.\n\n“I didn't know you were coming home this early.”\n\nI gave her another smile.\n\n“That's funny. I live here.”\n\nMatteo rubbed his forehead wearily.\n\n“This isn't how I wanted you to find out.”\n\n“Of course not. You probably wanted me to discover it after you'd finished deciding how much of my dignity I was allowed to keep.”\n\nHis face hardened.\n\n“You're upset.”\n\n“No, Matteo. I'm finished.”\n\nI walked toward the vanity.\n\nSabrina immediately stepped aside.\n\nBeside my perfume stood a silver-framed photograph taken on our wedding day.\n\nMatteo was smiling in it.\n\nNot the controlled, calculating expression he normally wore when conducting business.\n\nA genuine smile.\n\nThe kind that had once convinced me that no place in the world was safer than being beside him.\n\nI picked up the photograph.\n\nThen I removed my wedding ring.\n\nMatteo's entire body stiffened.\n\n“Don't.”\n\nHis voice carried the same commanding authority he used when dealing with dangerous men who'd disappointed him.\n\nFor eleven years, that single tone had been enough to stop people in their tracks.\n\nBut it couldn't stop me anymore.\n\nI placed my ring directly in front of Sabrina.\n\nThe diamond struck the marble surface with a small, sharp click.\n\n“There,” I said. “Now you can have the matching jewelry too.”\n\n“Calla.”\n\nI looked directly at him.\n\n“You don't get to say my name like you still have the right to calm me down.”\n\nHis jaw tightened.\n\n“You're not leaving this house.”\n\nI stared at him.\n\n“Excuse me?”\n\n“Not like this. We discuss it privately. We figure out what happens next.”\n\n“You should have thought about that before you invited someone else into our marriage.”\n\nHe stepped toward the bedroom doorway.\n\nFor one frightening moment, I wondered whether he might actually prevent me from leaving.\n\nArmed guards patrolled the estate grounds.\n\nSecurity cameras monitored every entrance, while electronic gates controlled access to the driveway.\n\nFor years, I'd believed those precautions existed to protect me from Matteo's enemies.\n\nNow I wondered whether they could also be used to keep me inside.\n\n“Move,” I said.\n\n“Calla, listen—”\n\n“No. You listen.”\n\nI raised my voice.\n\n“I gave you eleven years. I stood beside you when people whispered about what you did for a living. I defended you when my friends warned me that loving a man like you would destroy me. And every night you came home, no matter how late, I made sure you knew you belonged somewhere.”\n\nSomething changed in his expression.\n\n“And this is what you did with that love.”\n\nFor once, Matteo couldn't find anything to say.\n\nI stepped around him.\n\nBut before I reached the door, Sabrina spoke quietly.\n\n“He told me you two were practically separated.”\n\nI slowly turned back.\n\n“Did he?”\n\nShe nodded, immediately appearing to regret speaking.\n\n“He said you stayed together for appearances.”\n\nI looked toward Matteo.\n\nHe remained silent.\n\nThat told me everything I needed to know.\n\n“Well,” I said, “at least now the appearances can match reality.”\n\nI left the room.\n\nMatteo shouted after me, calling my name.\n\nI continued walking.\n\nBut when I reached the staircase, I found Evelyn Harker waiting.\n\nShe was seventy, with gentle eyes and soft silver hair.\n\nFor twenty-six years, she'd managed the Bellanti household.\n\nBefore Matteo's mother hired her, she'd worked as a seamstress.\n\nEvelyn studied my face.\n\nThen she noticed my bare left hand.\n\n“Oh, sweetheart.”\n\nMy composure nearly collapsed.\n\nShe embraced me without asking a single question.\n\nI clung to her more tightly than I'd intended.\n\n“I'm leaving,” I whispered.\n\n“I know.”\n\n“Please don't tell him where I go.”\n\nEvelyn paused.\n\nThen she leaned close, lowering her voice so nobody else could overhear.\n\n“There's something you need to know about that woman.”\n\nI pulled away slightly.\n\n“What?”\n\nShe glanced toward the upstairs corridor.\n\n“Sabrina has been going through the household accounts. She's been changing things that don't belong to her.”\n\n“Let Matteo deal with his own problems.”\n\n“Calla, I don't think you understand.”\n\nHer hands were shaking.\n\n“She isn't just sleeping with your husband.”\n\nA bedroom door suddenly slammed upstairs.\n\nEvelyn lowered her voice even further.\n\n“I think she's stealing from him. And I'm afraid she's working with someone who's planning to destroy everything he's built.”\n\n**THE FULL STORY IS BELOW 👇**",
-    "wp_media_id": 38776,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1500-en.jpg"
-   },
-   "source_key": "post:100064230806326_1576092357875109",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-30 18:00": {
    "langs": {
     "AR": {
