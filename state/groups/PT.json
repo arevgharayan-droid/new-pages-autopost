@@ -128,7 +128,6 @@
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
-  "7cb966393fd8514967a9": "2026-11-30T11:28:08+00:00",
   "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
   "7eade46e896b35174f83": "2026-12-05T13:29:19+00:00",
   "7f099357d11434c85abd": "2026-12-01T07:19:32+00:00",
@@ -286,7 +285,6 @@
  "outputs": {
   "1024244057448787_122130985383305242": "2026-11-30T17:09:39+00:00",
   "1024244057448787_122130986031305242": "2026-11-30T20:09:49+00:00",
-  "1024244057448787_122130987207305242": "2026-11-30T11:15:54+00:00",
   "1024244057448787_122130988035305242": "2026-11-30T14:11:05+00:00",
   "1024244057448787_122131064415305242": "2026-12-01T08:10:35+00:00",
   "1024244057448787_122131066047305242": "2026-12-01T11:10:32+00:00",
@@ -360,7 +358,6 @@
   "1024244057448787_122132484963305242": "2026-12-14T14:10:25+00:00",
   "1087024577829555_122128108485306568": "2026-11-30T17:11:30+00:00",
   "1087024577829555_122128109121306568": "2026-11-30T20:11:47+00:00",
-  "1087024577829555_122128109781306568": "2026-11-30T11:16:14+00:00",
   "1087024577829555_122128110387306568": "2026-11-30T14:13:01+00:00",
   "1087024577829555_122128184037306568": "2026-12-01T08:12:27+00:00",
   "1087024577829555_122128185171306568": "2026-12-01T11:12:26+00:00",
@@ -435,7 +432,6 @@
   "1152263657979221_122126239581422051": "2026-11-30T17:08:08+00:00",
   "1152263657979221_122126240103422051": "2026-11-30T20:08:29+00:00",
   "1152263657979221_122126241843422051": "2026-11-30T14:09:52+00:00",
-  "1152263657979221_122126242809422051": "2026-11-30T11:28:22+00:00",
   "1152263657979221_122126341401422051": "2026-12-01T08:08:19+00:00",
   "1152263657979221_122126342685422051": "2026-12-01T11:08:17+00:00",
   "1152263657979221_122126343381422051": "2026-12-01T17:09:02+00:00",
@@ -509,7 +505,6 @@
   "1171031499435218_122135357409427262": "2026-11-30T17:08:32+00:00",
   "1171031499435218_122135358075427262": "2026-11-30T20:08:43+00:00",
   "1171031499435218_122135359671427262": "2026-11-30T14:10:00+00:00",
-  "1171031499435218_122135361189427262": "2026-11-30T11:28:27+00:00",
   "1171031499435218_122135487603427262": "2026-12-01T08:08:39+00:00",
   "1171031499435218_122135490249427262": "2026-12-01T11:08:37+00:00",
   "1171031499435218_122135491227427262": "2026-12-01T17:09:23+00:00",
@@ -653,7 +648,6 @@
   "1174850269054562_122131865451429628": "2026-11-30T17:08:50+00:00",
   "1174850269054562_122131866153429628": "2026-11-30T20:09:01+00:00",
   "1174850269054562_122131868001429628": "2026-11-30T14:10:20+00:00",
-  "1174850269054562_122131869747429628": "2026-11-30T11:28:33+00:00",
   "1174850269054562_122132012499429628": "2026-12-01T08:09:25+00:00",
   "1174850269054562_122132014161429628": "2026-12-01T11:09:21+00:00",
   "1174850269054562_122132014569429628": "2026-12-01T17:10:05+00:00",
@@ -727,7 +721,6 @@
   "1177473045460010_122130475851417362": "2026-11-30T17:09:15+00:00",
   "1177473045460010_122130476721417362": "2026-11-30T20:09:23+00:00",
   "1177473045460010_122130480297417362": "2026-11-30T14:10:42+00:00",
-  "1177473045460010_122130481497417362": "2026-11-30T11:28:16+00:00",
   "1177473045460010_122130648009417362": "2026-12-01T08:09:48+00:00",
   "1177473045460010_122130660915417362": "2026-12-01T11:09:44+00:00",
   "1177473045460010_122130661515417362": "2026-12-01T17:10:28+00:00",
@@ -798,9 +791,6 @@
   "1177473045460010_122133274119417362": "2026-12-13T23:52:26+00:00",
   "1177473045460010_122133274503417362": "2026-12-13T23:56:51+00:00",
   "1177473045460010_122133275253417362": "2026-12-14T14:09:38+00:00",
-  "122117695683520102": "2026-11-30T11:07:43+00:00",
-  "122117697165520102": "2026-11-30T11:14:45+00:00",
-  "122117698185520102": "2026-11-30T11:21:03+00:00",
   "122117931237520102": "2026-12-01T06:56:59+00:00",
   "122117934117520102": "2026-12-01T07:22:56+00:00",
   "122117935269520102": "2026-12-01T07:29:56+00:00",
@@ -820,8 +810,6 @@
   "122118642753520102": "2026-12-03T20:56:26+00:00",
   "122118643407520102": "2026-12-03T21:01:55+00:00",
   "122118646281520102": "2026-12-03T21:19:54+00:00",
-  "122118873657514001": "2026-11-30T11:14:22+00:00",
-  "122118875073514001": "2026-11-30T11:20:40+00:00",
   "122119064247514001": "2026-12-01T06:56:34+00:00",
   "122119067961514001": "2026-12-01T07:22:32+00:00",
   "122119068975514001": "2026-12-01T07:29:32+00:00",
@@ -943,9 +931,6 @@
   "122122014207514001": "2026-12-13T23:53:59+00:00",
   "122122014813514001": "2026-12-13T23:58:09+00:00",
   "122122016583514001": "2026-12-14T00:07:25+00:00",
-  "122125261983501700": "2026-11-30T11:08:01+00:00",
-  "122125265001501700": "2026-11-30T11:15:08+00:00",
-  "122125267191501700": "2026-11-30T11:21:27+00:00",
   "122125496523501700": "2026-12-01T06:57:21+00:00",
   "122125499571501700": "2026-12-01T07:23:20+00:00",
   "122125501293501700": "2026-12-01T07:30:19+00:00",
@@ -965,8 +950,6 @@
   "122126194287501700": "2026-12-03T20:56:50+00:00",
   "122126196051501700": "2026-12-03T21:02:08+00:00",
   "122126200137501700": "2026-12-03T21:20:13+00:00",
-  "122126241813422051": "2026-11-30T11:19:29+00:00",
-  "122126242785422051": "2026-11-30T11:28:22+00:00",
   "122126341365422051": "2026-12-01T06:54:36+00:00",
   "122126342655422051": "2026-12-01T07:20:43+00:00",
   "122126343351422051": "2026-12-01T07:27:54+00:00",
@@ -1090,9 +1073,6 @@
   "122127886995422051": "2026-12-12T11:23:17+00:00",
   "122127887877422051": "2026-12-12T11:28:46+00:00",
   "122127891219422051": "2026-12-12T12:01:44+00:00",
-  "122127903087502416": "2026-11-30T11:08:16+00:00",
-  "122127905199502416": "2026-11-30T11:15:31+00:00",
-  "122127907227502416": "2026-11-30T11:21:49+00:00",
   "122127925383501700": "2026-12-10T22:46:46+00:00",
   "122127926181501700": "2026-12-10T22:52:18+00:00",
   "122127927099501700": "2026-12-10T22:57:36+00:00",
@@ -1118,9 +1098,6 @@
   "122128093329422051": "2026-12-13T23:52:43+00:00",
   "122128093815422051": "2026-12-13T23:57:01+00:00",
   "122128094781422051": "2026-12-14T00:06:10+00:00",
-  "122128109091306568": "2026-11-30T11:08:53+00:00",
-  "122128109757306568": "2026-11-30T11:16:14+00:00",
-  "122128110357306568": "2026-11-30T11:22:34+00:00",
   "122128184007306568": "2026-12-01T06:58:31+00:00",
   "122128185141306568": "2026-12-01T07:24:17+00:00",
   "122128185675306568": "2026-12-01T07:31:21+00:00",
@@ -1334,8 +1311,6 @@
   "122130187443502416": "2026-12-05T17:25:12+00:00",
   "122130188301502416": "2026-12-05T17:27:57+00:00",
   "122130245049502416": "2026-12-05T23:17:41+00:00",
-  "122130480267417362": "2026-11-30T11:19:07+00:00",
-  "122130481473417362": "2026-11-30T11:28:16+00:00",
   "122130647787417362": "2026-12-01T06:54:14+00:00",
   "122130660879417362": "2026-12-01T07:20:20+00:00",
   "122130661485417362": "2026-12-01T07:27:33+00:00",
@@ -1350,9 +1325,6 @@
   "122130925719417362": "2026-12-02T14:54:19+00:00",
   "122130959955417362": "2026-12-02T20:19:42+00:00",
   "122130961023417362": "2026-12-02T20:30:09+00:00",
-  "122130986001305242": "2026-11-30T11:08:36+00:00",
-  "122130987183305242": "2026-11-30T11:15:54+00:00",
-  "122130988005305242": "2026-11-30T11:22:12+00:00",
   "122131017267417362": "2026-12-03T08:01:30+00:00",
   "122131037223417362": "2026-12-03T11:34:50+00:00",
   "122131038153417362": "2026-12-03T11:46:14+00:00",
@@ -1430,8 +1402,6 @@
   "122131807167305242": "2026-12-08T21:40:55+00:00",
   "122131807695305242": "2026-12-08T21:45:56+00:00",
   "122131858191305242": "2026-12-09T11:15:47+00:00",
-  "122131867971429628": "2026-11-30T11:20:16+00:00",
-  "122131869723429628": "2026-11-30T11:28:33+00:00",
   "122131876143417362": "2026-12-07T22:05:56+00:00",
   "122131876545417362": "2026-12-07T22:11:48+00:00",
   "122131877319417362": "2026-12-07T22:17:15+00:00",
@@ -1610,8 +1580,6 @@
   "122135204673427595": "2026-12-03T20:54:08+00:00",
   "122135205687427595": "2026-12-03T20:59:28+00:00",
   "122135207661427595": "2026-12-03T21:17:37+00:00",
-  "122135359641427262": "2026-11-30T11:19:53+00:00",
-  "122135361165427262": "2026-11-30T11:28:27+00:00",
   "122135487573427262": "2026-12-01T06:55:00+00:00",
   "122135490219427262": "2026-12-01T07:21:04+00:00",
   "122135490819427595": "2026-12-05T13:06:24+00:00",
@@ -1945,7 +1913,6 @@
   "1244444885420265_122136978459427595": "2026-12-14T14:07:56+00:00",
   "1302761819594789_122127902157502416": "2026-11-30T17:10:01+00:00",
   "1302761819594789_122127903117502416": "2026-11-30T20:10:16+00:00",
-  "1302761819594789_122127905223502416": "2026-11-30T11:15:31+00:00",
   "1302761819594789_122127907269502416": "2026-11-30T14:11:30+00:00",
   "1302761819594789_122128299045502416": "2026-12-01T08:10:58+00:00",
   "1302761819594789_122128344555502416": "2026-12-01T11:10:54+00:00",
@@ -2019,7 +1986,6 @@
   "1302761819594789_122133849201502416": "2026-12-14T14:10:46+00:00",
   "1415822921604354_122125260897501700": "2026-11-30T17:10:22+00:00",
   "1415822921604354_122125262013501700": "2026-11-30T20:10:36+00:00",
-  "1415822921604354_122125265031501700": "2026-11-30T11:15:08+00:00",
   "1415822921604354_122125267221501700": "2026-11-30T14:11:51+00:00",
   "1415822921604354_122125496565501700": "2026-12-01T08:11:19+00:00",
   "1415822921604354_122125499607501700": "2026-12-01T11:11:17+00:00",
@@ -2093,7 +2059,6 @@
   "1415822921604354_122128752753501700": "2026-12-14T14:11:06+00:00",
   "1419259861265391_122118870855514001": "2026-11-30T17:10:45+00:00",
   "1419259861265391_122118872097514001": "2026-11-30T20:10:59+00:00",
-  "1419259861265391_122118873681514001": "2026-11-30T11:14:22+00:00",
   "1419259861265391_122118875109514001": "2026-11-30T14:12:14+00:00",
   "1419259861265391_122119064277514001": "2026-12-01T08:11:42+00:00",
   "1419259861265391_122119067991514001": "2026-12-01T11:11:39+00:00",
@@ -2167,7 +2132,6 @@
   "1419259861265391_122122016637514001": "2026-12-14T14:11:29+00:00",
   "1493487907172332_122117695149520102": "2026-11-30T17:11:07+00:00",
   "1493487907172332_122117695719520102": "2026-11-30T20:11:23+00:00",
-  "1493487907172332_122117697189520102": "2026-11-30T11:14:45+00:00",
   "1493487907172332_122117698215520102": "2026-11-30T14:12:38+00:00",
   "1493487907172332_122117931267520102": "2026-12-01T08:12:04+00:00",
   "1493487907172332_122117934153520102": "2026-12-01T11:12:01+00:00",
@@ -2311,222 +2275,6 @@
   "580671671787911_122172539762730181": "2026-12-14T14:12:43+00:00"
  },
  "slots": {
-  "2026-11-30 18:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126241843422051_1688028946029552",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:28+04:00",
-       "mode": "schedule",
-       "photo_id": "122126241813422051",
-       "post_id": "1152263657979221_122126241843422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135359671427262_1045170981938141",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122135359641427262",
-       "post_id": "1171031499435218_122135359671427262",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131868001429628_2902797273435510",
-       "error": null,
-       "last_attempt": "2026-11-30T15:20:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122131867971429628",
-       "post_id": "1174850269054562_122131868001429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130480297417362_1141186438621514",
-       "error": null,
-       "last_attempt": "2026-11-30T15:19:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122130480267417362",
-       "post_id": "1177473045460010_122130480297417362",
-       "status": "done"
-      }
-     },
-     "title": "Während ich in Tokio war, verkauften meine Eltern meine Corvette für Heathers Traumkreuzfahrt – doch sie übersahen ein entscheidendes Detail",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38809,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128110387306568_2219769845286866",
-       "error": null,
-       "last_attempt": "2026-11-30T15:22:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122128110357306568",
-       "post_id": "1087024577829555_122128110387306568",
-       "status": "done"
-      }
-     },
-     "title": "Mis padres vendieron mi Corvette de 85.000 dólares mientras yo estaba en Tokio para pagarle un crucero a mi hermana, pero no sabían el error que acababan de cometer",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38792,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130988035305242_1860195548362130",
-       "error": null,
-       "last_attempt": "2026-11-30T15:22:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122130988005305242",
-       "post_id": "1024244057448787_122130988035305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127907269502416_1874376813898438",
-       "error": null,
-       "last_attempt": "2026-11-30T15:21:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122127907227502416",
-       "post_id": "1302761819594789_122127907269502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125267221501700_1709044330800201",
-       "error": null,
-       "last_attempt": "2026-11-30T15:21:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122125267191501700",
-       "post_id": "1415822921604354_122125267221501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122118875109514001_1862648711537836",
-       "error": null,
-       "last_attempt": "2026-11-30T15:20:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122118875073514001",
-       "post_id": "1419259861265391_122118875109514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117698215520102_2388038038664795",
-       "error": null,
-       "last_attempt": "2026-11-30T15:21:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122117698185520102",
-       "post_id": "1493487907172332_122117698215520102",
-       "status": "done"
-      }
-     },
-     "title": "Enquanto eu estava em Tóquio a trabalho, meus pais venderam meu Corvette por 50 mil dólares para pagar o cruzeiro dos sonhos da minha irmã, mas esqueceram de verificar um detalhe que mudaria tudo",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 38791,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-11-30T18:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935880683_1575686407915704_1317093811394835298_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=InXtSXEWSe8Q7kNvwGPLOZy&_nc_oc=AdpF0Ugp7NkClRZ0n7SjvpDxMq12S5W8dOeD_gncXmEqGqnjtjO3wLMUjDciJbQGY3I&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=M0H1G9Ht9cZN-a9xnBfo_A&_nc_tpa=Q5bMBQLhiazsz-AkUdVJq7cGJbtVGQKvmIrD_oH1guonh3Cnry9w09Ze7tH_KlUxOA3D-rfDFlSS76xqZw&oh=00_AQW5E1IfC80ZD-_G89JxkNnjoqDX8HH7GS2vvejhZ5nkNA&oe=6B131D68",
-    "link": "https://www.facebook.com/share/19cfQ57wev/",
-    "origin": "manual",
-    "page_id": "100064230806326",
-    "text": "While I Was in Tokyo on a Business Trip, My Parents Sold What They Believed Was My $85,000 Corvette to Pay for My Younger Sister’s Dream Mediterranean Cruise. When I Returned Home, Mom Couldn't Wait to Show Me Heather's Luxury Vacation Pictures. Little Did They Know That Their Decision Would Cost Them Far More Than They Had Imagined—and Accepting $50,000 for the Car Was Only the Beginning of Their Problems…\n\nMy name is Vanessa, and the day my parents decided to exploit my generosity was the day they finally learned how badly they had underestimated me.\n\nI had just returned from three weeks in Japan, where my team had successfully negotiated a $12 million contract.\n\nMy boss was considering me for a promotion, and I was eager to celebrate the achievement with my family.\n\nHowever, as my taxi approached my parents' house, I immediately noticed something was wrong.\n\nMy father's sedan and my mother's SUV were inside the garage.\n\nBut my red Corvette had disappeared.\n\n“Mom, what happened to my car?”\n\nRather than answering, she excitedly guided me into the living room.\n\nDad lowered his newspaper and avoided my gaze while Mom connected her phone to the television.\n\nWithin seconds, photographs of Heather filled the screen.\n\nMy younger sister was relaxing aboard a magnificent cruise ship, wearing designer sunglasses, enjoying colorful drinks, and posing against the stunning Mediterranean coastline.\n\n“Because of your car, our daughter is finally experiencing the vacation she deserves!”\n\nOur daughter.\n\nHad she completely forgotten that I was her daughter, too?\n\nAfter several uncomfortable moments, Dad admitted that they had sold the Corvette during my business trip.\n\nApparently, Heather had been devastated when her friends organized a luxurious cruise she couldn't afford.\n\nMy parents decided she shouldn't have to miss out.\n\nTheir solution was to sell something that belonged to me.\n\n“How much did you sell it for?”\n\nDad hesitated.\n\n“Fifty thousand dollars.”\n\nI stared at him, struggling to process his answer.\n\nThey hadn't even obtained a proper valuation because Heather needed to confirm her vacation reservation immediately.\n\nMy love for the 1969 Corvette Stingray began when I was seven years old, watching my grandfather lovingly restore one in his garage.\n\nAfter he passed away, I spent five years working seventy-hour weeks, giving up vacations, and carefully saving every extra dollar until I could finally own one.\n\nThat Corvette represented more than financial success.\n\nIt reminded me of someone I deeply missed.\n\nMy parents knew that.\n\nNevertheless, they had sold it without consulting me.\n\n“It's just a car, Vanessa. You can get another one,” Mom remarked.\n\nShe explained that Heather had been going through a difficult period and deserved an opportunity to enjoy herself.\n\nWhen I asked why my happiness never received the same consideration, she repeated a phrase I had heard throughout my childhood.\n\n“You've always been the strong one.”\n\nApparently, independence meant everyone else was entitled to benefit from my sacrifices.\n\nI turned toward Dad.\n\nBefore departing for Japan, I had explicitly instructed him to keep the Corvette safe and never allow anyone to drive it.\n\nHe had promised to protect it as though it were his most valuable possession.\n\nNow, he couldn't even meet my eyes.\n\n“Did you tell the buyer that I had given you permission to sell it?”\n\nAfter an uncomfortable silence, Dad admitted that the purchaser believed he was authorized to act on my behalf.\n\nMom then acknowledged that they hadn't contacted me because they knew I would refuse.\n\nAt that moment, I understood everything.\n\nThey hadn't made an innocent mistake.\n\nThey had deliberately waited until I was overseas, knowing I couldn't stop them.\n\nMy absence had been their opportunity.\n\nSuddenly, my phone vibrated.\n\nMy boyfriend, James, had sent me a message confirming that he was waiting outside.\n\nAs I read his text, a memory immediately returned.\n\nIt concerned an important arrangement we had made just before my departure for Tokyo.\n\nBetween the long flight, exhaustion, and disappointment, I had temporarily forgotten one crucial detail.\n\nI looked toward the empty garage.\n\nThen at Dad's uncomfortable expression.\n\nThen at Mom, who was still proudly displaying Heather's holiday photographs.\n\nWithout warning, I began laughing.\n\nMom frowned.\n\n“What's so amusing about your sister finally being happy?”\n\nI picked up my handbag and calmly replied.\n\n“You didn't verify anything before selling that Corvette, did you?”\n\nDad looked increasingly confused.\n\n“Verify what?”\n\nI smiled and headed toward the front door, where James was waiting.\n\nMy parents believed they had successfully financed Heather's dream vacation using my hard-earned money.\n\nBut they had overlooked one extremely important detail about the vehicle they had sold.\n\nAnd before Heather returned from the Mediterranean, they would discover why that fifty-thousand-dollar transaction was about to become the most expensive mistake of their lives…\n\nTHE FULL STORY CONTINUES IN THE FIRST COMMENT 👇❤️",
-    "wp_media_id": 38790,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/11/interes-20261130-1800-pt.jpg"
-   },
-   "source_key": "post:100064230806326_1576007514550260",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-11-30 21:00": {
    "langs": {
     "AR": {
