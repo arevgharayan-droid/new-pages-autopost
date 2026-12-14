@@ -22863,12 +22863,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122137960041478092_1918611422904140",
        "error": null,
        "last_attempt": "2026-12-14T03:42:43+04:00",
        "mode": "schedule",
        "photo_id": "122137960011478092",
        "post_id": "1359229170603183_122137960041478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari de 63 ans s'est fait injecter les lèvres en cachette, mais il avait choisi l'institut de ma meilleure amie",
@@ -22923,7 +22925,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1747069163478442",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
