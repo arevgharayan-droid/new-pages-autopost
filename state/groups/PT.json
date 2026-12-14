@@ -127,6 +127,7 @@
   "6e07886cb5c69394ff91": "2026-12-03T21:17:19+00:00",
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "6e75956ca5fdda845b83": "2026-12-12T11:22:03+00:00",
+  "6fffc93283440c824fd1": "2026-12-14T00:05:14+00:00",
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
@@ -163,12 +164,14 @@
   "931f663b315c4dee57a9": "2026-12-12T22:19:51+00:00",
   "943baacc1878d81c482b": "2026-12-03T20:59:01+00:00",
   "947c7a7076a7c1da250f": "2026-11-30T11:05:48+00:00",
+  "94ad09482e5aeb4bbdf2": "2026-12-14T00:05:14+00:00",
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
   "9a3bb9862b7dc755e8db": "2026-12-12T22:20:47+00:00",
   "9aa4a715b2ee4e10ef70": "2026-12-02T12:51:15+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
+  "9b5319e9a0c1b24c6132": "2026-12-14T00:05:14+00:00",
   "9bfd3bbb1bdbc33ec42c": "2026-12-12T22:19:51+00:00",
   "9bff868bb137a8cc5612": "2026-12-12T22:25:23+00:00",
   "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
@@ -198,6 +201,7 @@
   "b04c2a93d0a3a893b0e9": "2026-12-03T20:48:12+00:00",
   "b17e64127c766de14337": "2026-12-03T11:33:57+00:00",
   "b1b50ce046837ebc05c4": "2026-12-05T17:21:03+00:00",
+  "b2d038f2c53825ff1466": "2026-12-14T00:05:14+00:00",
   "b4142ba7e5d01b509ef0": "2026-12-03T08:18:42+00:00",
   "b5afbb7025ec4e429abf": "2026-12-08T21:37:49+00:00",
   "b5b3737b9c892724ca07": "2026-12-01T07:26:40+00:00",
@@ -21544,7 +21548,93 @@
    }
   },
   "2026-12-14 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Schwiegermutter wollte meinem Baby nachts eine „Lektion“ erteilen – doch die Worte des Arztes in der Notaufnahme zerstörten ihre Lügen sofort",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40014,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A medianoche, mi suegra quiso \"darle una lección\" a mi bebé, pero las palabras del médico de urgencias destrozaron todas sus mentiras",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40016,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn schoonmoeder wilde mijn baby om middernacht \"een lesje leren\", maar de woorden van de spoedarts maakten al haar leugens in één klap kapot",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40013,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha sogra \"ensinou uma lição\" ao meu bebê de madrugada, mas o que o médico do pronto-socorro disse destruiu todas as mentiras dela",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40015,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/962316652_122159618991170576_862000837007207939_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5UaMld1SLYoQ7kNvwG_XFxT&_nc_oc=AdpCjfMWHnlY8FHuRYwmafWnhMf1L-8uDKDSkgVWLoVuCwdKeybu8IKu4-Dc9Ym7coA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=O5-qI85PkAEcdsJhCfEdLA&_nc_tpa=Q5bMBQIz2r3lmcZ9_xWXLZEwRB9S8aH4yZy4uI7d9EFmLziLgP6-b6Oz7z5ikyxmxdHtjwgbOCYTNy4Erw&oh=00_AQU82xJB2f1bquKgbkso7E7Ys7yI97sNnIg3eFAmutRFTg&oe=6B251DF1",
@@ -21556,7 +21646,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1800-pt.jpg"
    },
    "source_key": "post:61585117295331_122159619015170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23015,7 +23105,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-14 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
