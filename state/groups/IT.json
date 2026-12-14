@@ -2589,7 +2589,7 @@
   "522563040946534_122196716654740204": "2026-12-13T17:13:40+00:00",
   "522563040946534_122196717122740204": "2026-12-13T20:10:43+00:00",
   "522563040946534_122196802586740204": "2026-12-14T08:13:32+00:00",
-  "522563040946534_122196804194740204": "2026-12-14T00:08:28+00:00",
+  "522563040946534_122196804194740204": "2026-12-14T14:13:46+00:00",
   "522563040946534_122196804518740204": "2026-12-14T00:10:48+00:00",
   "522563040946534_122196804818740204": "2026-12-14T00:13:06+00:00"
  },
@@ -22458,21 +22458,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122127255405497242_2199445760611395",
        "error": null,
        "last_attempt": "2026-12-14T04:07:06+04:00",
        "mode": "schedule",
        "photo_id": "122127255375497242",
        "post_id": "1429453570242845_122127255405497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196804194740204_2238205160384016",
        "error": null,
        "last_attempt": "2026-12-14T04:08:26+04:00",
        "mode": "schedule",
        "photo_id": "122196804164740204",
        "post_id": "522563040946534_122196804194740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mia sorella ha lasciato i suoi due figli sul mio divano alle 4:40 del mattino per volare in prima classe a Cancún, ma non sapeva che avevo un volo per ritirare una borsa da 120.000 dollari",
@@ -22523,7 +22527,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1800-it.jpg"
    },
    "source_key": "post:100067526447776_1479576444303223",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
