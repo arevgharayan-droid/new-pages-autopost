@@ -3,6 +3,7 @@
  "output_fps": {
   "075c2e0bbc13a748d913": "2026-12-05T13:40:36+00:00",
   "10f42f1929f64a045b46": "2026-12-10T23:09:13+00:00",
+  "11a3e62ddb785666a990": "2026-12-14T00:11:27+00:00",
   "1872b1e280467b735cdf": "2026-12-03T11:33:58+00:00",
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
   "20557b68dfe1715eaf2b": "2026-12-01T07:19:11+00:00",
@@ -22994,9 +22995,16 @@
      "skipped": "нет подключённых страниц"
     },
     "IT": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "IT: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A Capodanno mia suocera ha sputato nel piatto di mio figlio di 7 anni: «Mangia, domani vai in orfanotrofio». Mio marito rideva, ma poi qualcuno ha suonato alla porta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40019,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -23027,6 +23035,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937451565_122155562931043653_7478975547511691681_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mg2SajMiVDMQ7kNvwFZ4J_J&_nc_oc=AdqdAFdHdgr0Bjy74I4N-GJ0Ry2r3x32Mk2EnK65WzkfzoHWZZCt0UTFk8NEIU48kGQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=EPPF3bEy73Hd1jEkFtNGkA&_nc_tpa=Q5bMBQIHMp7M-8jqxeLb61F9bSj5r4JwoLfjBIJWAbOTYyAKH9UbouEdo-Q8C-KtSDqqcj47APhP0nzHSw&oh=00_AQWcq1XRl8u-rZeCvQBh7R8lv8k-W9P_FtxINPmTfiNiQg&oe=6B250557",
@@ -23038,7 +23047,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-0000-it.jpg"
    },
    "source_key": "post:61581309613138_122155563129043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24058,7 +24067,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-15 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155652229043653": {
    "fingerprint": "5f7dfd6dfbdd61b830c8",
