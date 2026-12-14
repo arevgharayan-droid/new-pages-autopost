@@ -22470,7 +22470,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/944215057_122138000564734825_6997439274736277154_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M5ea1mTTS5EQ7kNvwHefl51&_nc_oc=Adp17gum2Kt-Mr7lFUYlel5gVFzgXy6R5iOZW2xWjxour42uIZo1gmvPoaNWQd9BCLI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ScFEZSKxqwcdo5KN77hNnw&_nc_tpa=Q5bMBQLLARTx8tSdvVyba5dahDd7vGn1Lby_bJqCJ4GpQqgVpifnVe3EgVnNxtm1EB9ojdrPsaTTL0vEwA&oh=00_AQW36AwjXkMmw9TLjg3iK1Bxt5j99SQ1e1_t0uPX_dF_DQ&oe=6B26489C",
+    "link": "https://www.facebook.com/share/18no6Ac2rq/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"Nine years after our divorce, my ex-husband—an Army colonel—arrived at my mother's funeral with his new girlfriend, completely unaware that I had been pregnant with his children when we separated. As my eight-year-old identical twin daughters walked into the chapel carrying a wooden box their grandmother had left behind, the coffee slipped from his hand and all the color drained from his face.\n\nBefore he could ask about the girls, a retired general stepped forward and called him by name. But discovering he had twin daughters wasn't what finally broke him—it was the secret my mother had hidden inside that wooden box for nearly thirty years.\n\nPART 1: The Invitation My Mother Never Told Me About\n\nNine years after my marriage ended, I stood before the mirror in my mother's bedroom on a chilly November morning in Lexington, Kentucky, carefully putting on the pearl earrings she had given me when I turned twenty-one.\n\nAs I looked at my reflection, I wondered how I was supposed to face a world without the woman who had always been my greatest source of comfort, strength, and encouragement.\n\nDownstairs, my eight-year-old identical twin girls, Fiona and Greta, were preparing for their grandmother's funeral. Every few minutes, one of them would call upstairs, asking whether her tie was straight or whether Grandma would have liked the small white flowers they had picked out especially for her.\n\nMy mother, Eleanor Whitfield, had devoted thirty-two years of her life to caring for others as an Army nurse before retiring to a comfortable little brick house surrounded by flowering hydrangeas and mature maple trees.\n\nShe never forgot a birthday, always made sure there were clean blankets for unexpected visitors, and firmly believed that a home-cooked meal and a patient listener could make even the most difficult days a little easier.\n\nWhen my marriage fell apart, she opened her door to me without demanding explanations or making me feel ashamed of how things had turned out. Seven months later, when Fiona and Greta came into the world, she stayed beside me, holding my hand and reassuring me that life could still offer wonderful surprises, even when it hadn't followed the path I originally imagined.\n\nFor nearly nine years, my girls and I had been the greatest joys of her retirement, and her unconditional love had given our small family a sense of security that I had once feared we might never find.\n\nI was looking through some old photographs on her dresser when Gerald Pruitt, her trusted attorney and longtime friend, appeared at the bedroom door with a leather folder tucked beneath his arm.\n\n\"\"Meredith, there's something I need to tell you before the service tomorrow.\"\"\n\nSomething about his unusually serious expression immediately made me uneasy.\n\n\"\"Has there been a problem with the funeral arrangements?\"\" I asked.\n\nGerald shook his head, entered the bedroom, and gently closed the door behind him.\n\n\"\"Colonel Russell Hargrove is coming to the service.\"\"\n\nFor a moment, I couldn't find the words to respond. Hearing that familiar name in my mother's bedroom felt so unexpected that I wondered whether I had heard him correctly.\n\nRussell was my former husband, the man whose familiar features I recognized every time I looked into my daughters' faces, yet I hadn't seen him in person since the day we officially went our separate ways.\n\n\"\"How did he find out about my mother?\"\" I finally asked.\n\nGerald sat down in the armchair near the window before answering.\n\n\"\"I reached out to him last week. Your mother made it very clear that she wanted him to be there.\"\"\n\nI struggled to understand why my mother would have made such an arrangement, particularly when she knew how much of my past I had worked so hard to put behind me.\n\n\"\"Gerald, Russell has no idea that Fiona and Greta exist. You've known that from the beginning.\"\"\n\n\"\"I understand, Meredith. Your mother and I discussed it many times over the years.\"\"\n\n\"\"Then why would she invite him without telling me? Surely she knew what this could mean for the girls and me.\"\"\n\nGerald glanced at the framed photograph of my mother resting on the dresser. He remained silent for several moments, as though carefully considering how much he was permitted to say.\n\nWhen he finally spoke, his voice was filled with quiet sadness.\n\n\"\"Your mother believed that both you and Russell had spent too many years living without knowing the whole truth. She wanted to make sure you finally had the opportunity to understand what really happened.\"\"\n\nI immediately asked him to explain, but Gerald told me that my mother had entrusted him with certain responsibilities and had given him precise instructions about when he could share what she had left behind.\n\nFor the first time since losing her, I found myself wondering how much I truly knew about the woman who had raised me.\n\nWhatever my mother had arranged, she had clearly spent considerable time preparing for it, and by tomorrow afternoon, there would be no turning back.\n\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'COME' comment below and give us a \"\"Like \"\" to get full story ) 👇\"",
+    "wp_media_id": 40077,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-en.jpg"
+   },
+   "source_key": "post:61572044756992_122138000648734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-15 21:00": {
    "langs": {},
@@ -23488,6 +23504,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-25 00:00",
    "status": "used"
+  },
+  "post:61572044756992_122138000648734825": {
+   "fingerprint": "e93c736e9ee5c3006801",
+   "link": "https://www.facebook.com/share/18no6Ac2rq/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 19:30",
+   "status": "reserved"
   },
   "post:61572044756992_122138110178734825": {
    "fingerprint": "fb131c76b43446725136",
