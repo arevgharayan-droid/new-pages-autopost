@@ -22860,7 +22860,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/920715300_122138464826734825_6580341279525644285_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zSzit1oaUiUQ7kNvwEYGnXY&_nc_oc=Adp1SfhW6dEJXugkE6hzXE4YWcSZgvPTv2pok4SD1i_vxmNJnz7f9Q_kcGZyMzH4_Gg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0x1arczEeTulq6H7y50NaQ&_nc_tpa=Q5bMBQIQ68wjz_M1kpBmcAjsLbeCgyboHD5zqP8MPtZ-149-JT8_NT3RhcYP_LblYUkth2XshJglYC73kQ&oh=00_AQV3bsx9mz7utv7yPCkVA0hDlIfQqO14TcHo6SC0lyOh9A&oe=6B2625C4",
+    "link": "https://www.facebook.com/share/1X76EmekHj/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"“Your face looks like an unfinished statue, mister.”\nI slowly lowered the glass of whiskey in my hand and stared at the little blonde girl standing before me.\nNobody spoke to me like that.\nNot my business associates.\nNot my enemies.\nCertainly not an eight-year-old child who had somehow wandered into my private winter garden.\n“Do you know who you're talking to?” I demanded.\nShe tilted her head and smiled.\n“Yes. A very grumpy man who needs music.”\nMy security guards immediately reached for their radios.\nI raised one tattooed hand.\n“Leave her.”\nSomething about her fearless expression intrigued me.\nI had no idea that within minutes, this little girl would accomplish what ninety-nine doctors had declared impossible.\nOr that she would expose the man responsible for destroying my entire life.\nMy name is Caleb Marino.\nAt twenty-seven, I was one of New York's most feared Mafia bosses, known throughout the waterfront as the Harbor King.\nI was six-foot-four, with broad muscular shoulders, thick black hair, piercing gray eyes, and powerful arms covered in intricate black tattoos.\nMen twice my age trembled when I spoke.\nI controlled an empire worth hundreds of millions of dollars.\nYet I couldn't take a single step.\nFor eight years, a wheelchair had been my prison.\nWhen I was nineteen, I married Audrey, the beautiful woman who had captured my heart despite my family's objections.\nShe didn't care about my wealth or reputation.\nShe loved the man beneath the darkness.\nWith her, I could laugh. I could dream. I could imagine a future that didn't involve violence or fear.\nWe had been married only a few months when an explosion destroyed everything.\nI woke up in a hospital bed.\nMy legs wouldn't move.\nAudrey was dead.\nI remember screaming her name until the doctors sedated me.\nOver the following years, ninety-nine specialists examined my injuries.\nI traveled across continents, spent millions on treatments, and endured countless painful examinations.\nEvery doctor delivered essentially the same verdict.\nI would never walk again.\nEventually, I stopped searching for miracles.\nI returned to my mansion, surrounded myself with armed guards, and buried whatever remained of my heart beneath anger and silence.\nThe winter garden became my only sanctuary.\nIt had been Audrey's favorite place.\nWhite roses surrounded marble fountains, and sunlight poured through enormous glass windows.\nHer framed photograph stood beside the fountain.\nSometimes I sat there for hours, staring at her beautiful smile and remembering the life we'd lost.\nNobody entered without my permission.\nUntil Lily.\n\""
+   },
+   "source_key": "post:61572044756992_122138431724734825",
+   "status": "preparing"
   },
   "2026-12-15 12:00": {
    "langs": {},
@@ -23966,6 +23974,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-25 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122138431724734825": {
+   "fingerprint": "e6ae58376bf115892243",
+   "link": "https://www.facebook.com/share/1X76EmekHj/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 11:00",
+   "status": "reserved"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",

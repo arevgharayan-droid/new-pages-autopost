@@ -21901,7 +21901,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935831821_122138315762734825_5586229595143605308_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cZD2ljyUNiUQ7kNvwHjtQgx&_nc_oc=Adq6W0N92MrfACNMQ0s7aeCC0starTu_IaGf5L77OsyXGPI-awXMmA2HEa3fVUZgCS0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3BVRnw6psLjcan8DbYWEXQ&_nc_tpa=Q5bMBQIEjcxZvv7ty0ZJw30wjqva2WwEu0iKhCAcUWVrKVHKO9TPgC7v1aH8nZfTX7_3J1KF02IdB2TXKw&oh=00_AQW42xmKzFafCY11xJkZTGANt8DRPtbDWcHXxnW7Yq6OAw&oe=6B264D05",
+    "link": "https://www.facebook.com/share/1EH1TwGvGC/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"Everyone Avoided the Mafia Boss’s Autistic Son—Until I Asked Him to Dance!\n\nMy hands were shaking as I carried champagne through a ballroom filled with some of New York’s most dangerous men when an eight-year-old boy suddenly screamed. Three hundred wealthy guests stared at him with disgust, but when I recognized the same desperate cry my little brother used to make, I risked everything by interfering with the most feared mafia boss in the city.\n\nThe champagne I was serving cost more per bottle than my monthly rent, yet I was walking across polished marble in shoes I had glued back together twice. The Obsidian Charity Gala was where legitimate businessmen and dangerous criminals gathered beneath glittering chandeliers, pretending they belonged to the same respectable world.\n\nBefore the doors opened, Greg, my banquet captain, had given me three strict instructions.\n\n“Don’t make eye contact. Don’t speak unless spoken to. And whatever you do, don’t spill anything.”\n\nAt twenty-seven, with a tiny apartment in Queens and $22,000 in student debt, I couldn't afford to lose this job. Remaining invisible was something I had mastered years ago.\n\nAt 9:40 that evening, I noticed a little boy sitting alone on a velvet bench near the dance floor. His bow tie was crooked, his collar was undone, and he was rocking frantically with both hands pressed against his ears.\n\nMy heart tightened.\n\nMy younger brother, Danny, used to do exactly that whenever the world became too overwhelming. He had been autistic, and although three years had passed since he died at fourteen, I could still remember crouching beside him in grocery stores, gently tapping the floor until he felt safe again.\n\nThat little boy wasn't misbehaving. He was desperately trying to cope.\n\nA woman in a sparkling silver dress brushed against his shoulder, making him flinch and whimper. Instead of apologizing, she recoiled in disgust.\n\n“Someone needs to control that child. He's ruining the atmosphere.”\n\nHer husband quickly pulled her away, whispering loud enough for me to hear.\n\n“That's Leo Moretti. They say there's something wrong with him. Imagine a man like Dante having such a defective heir.”\n\nAnger burned inside my chest as I tightened my grip on the silver tray.\n\nEveryone in New York knew Dante Moretti, the ruthless mafia boss whose name alone could silence an entire room. He stood near the grand staircase, surrounded by three men who, I would later discover, belonged to the rival Rossi family.\n\nThey were blocking his view of his son.\n\nLeo's breathing became increasingly shallow, his little shoulders trembling beneath his expensive tuxedo. Before I could reach him, a piercing scream tore through the ballroom.\n\nThe jazz musicians stopped playing, and hundreds of guests turned toward him. Not one person stepped forward to help.\n\nGreg stormed toward the bench, his face twisted with irritation.\n\n“Hey, kid! Shut it! You're scaring the guests!”\n\nWhen Greg reached for his arm, Leo scrambled backward, accidentally knocking over a massive floral arrangement. The vase shattered across the marble, scattering roses, water, and broken glass everywhere.\n\nLeo curled into a trembling ball, sobbing uncontrollably into his knees. Greg raised his hand again, preparing to grab him.\n\nSomething inside me snapped.\n\nI lowered my champagne tray, stepped between them, and remembered the gentle rhythm Danny and I used to dance to whenever the world became too loud. Across the ballroom, Dante Moretti finally turned toward us, his expression darkening.\n\n“Don't you dare touch him!” I shouted.\n\nRead more in the comment 👇\""
+   },
+   "source_key": "post:61572044756992_122138315828734825",
+   "status": "preparing"
   },
   "2026-12-15 12:00": {
    "langs": {},
@@ -22952,6 +22960,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-25 00:00",
    "status": "used"
+  },
+  "post:61572044756992_122138315828734825": {
+   "fingerprint": "8eda8da31d2487037e5f",
+   "link": "https://www.facebook.com/share/1EH1TwGvGC/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 11:00",
+   "status": "reserved"
   },
   "post:61575232821594_122215619948841094": {
    "fingerprint": "4131bf92a366f1045dc4",

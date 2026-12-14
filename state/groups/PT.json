@@ -21505,7 +21505,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/956979327_122138291702734825_1552383369012325261_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ap-aWgr7hT8Q7kNvwEkbDGX&_nc_oc=AdpruSUKZr9AHU6d-siejPw4-iGxKh3O6N4QKpJoIWaVE-MWK9T0j3omyPrePTfxxmg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=2EJDeRxz6LAUAH6ZfuHOvg&_nc_tpa=Q5bMBQK9h9-fDxmThhWViQj-zurGu4kjrgXbrbjVcT-LzjTKk5oxv2xwwNu6n0bycsMWVX3ugroQ84FInA&oh=00_AQWr6_aAk4DW82x0z3m1TXVUF0gj6ILdGqvZKSYchk9_8g&oe=6B2654A0",
+    "link": "https://www.facebook.com/share/1CVFEXoDT5/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"The fifth nanny fled New York’s most feared mafia boss’s mansion barefoot, her blouse torn and tears streaming down her face, while three angel-faced six-year-old boys laughed from the marble staircase. When their ruthless, tattoo-covered father offered a fortune to anyone willing to replace her, my desperation to feed my starving daughter nearly blinded me to the danger.\n\nOnly later would I learn exactly what had happened inside the Blackwood mansion at 6:17 that Monday morning. The terrified nanny had run outside clutching a single high heel against her chest, refusing to look back.\n\nBehind her, three identical boys with soft brown curls, sparkling blue eyes, and deceptively innocent faces celebrated their latest victory. Chocolate syrup covered the expensive Italian marble, while six exotic parrots screeched from a magnificent crystal chandelier.\n\n“I MADE SNOW!” the smallest triplet squealed, hugging a fire extinguisher almost as big as himself.\n\nWhite powder covered the luxurious furniture, and their father, Alexander Blackwood, stood silently in his office doorway.\n\nAt twenty-seven, Alexander was already one of New York’s most feared mafia bosses. Tall, muscular, and covered in intricate black tattoos, he controlled a billion-dollar criminal empire with a reputation that made even hardened criminals tremble.\n\nYet his three little boys had accomplished something his most dangerous enemies never could.\n\nThey had brought him to his knees.\n\n“Sir,” his elderly housekeeper, Margaret, whispered, carefully stepping around the chocolate syrup. “The agency has sent four more candidates.”\n\n“Then find me someone who can survive those three little monsters!” Alexander roared, clenching his tattooed fists. “I don’t care what it costs!”\n\nHe slammed his office door so violently that the chandelier shook.\n\nMeanwhile, twenty-six miles away, I stood inside a grocery store, counting eleven dollars with trembling fingers. It was everything I had left to feed my five-year-old daughter, Lily.\n\nMy shopping cart contained rice, eggs, bananas, and her favorite strawberry cereal. Remembering how her little face lit up whenever I filled her pink breakfast bowl, I fought back tears and returned the cereal to the shelf.\n\nThree months earlier, I had been working two jobs until the restaurant employing me suddenly closed. Now, my evening cleaning job paid just eleven dollars an hour.\n\nOur landlord was threatening eviction, and three overdue electricity notices sat unopened on my kitchen counter. Somehow, I had managed to hide everything from Lily.\n\n“Mommy, are we going to be okay?” she would whisper every night, curling her tiny fingers around mine.\n\n“Of course, sweetheart. Mommy’s got you,” I promised, kissing her forehead.\n\nShe believed me, and that made breaking those promises unbearable.\n\nTwo hours later, I sat inside the public library, desperately searching for employment when an unusual advertisement caught my attention.\n\nLIVE-IN NANNY NEEDED IMMEDIATELY. THREE SIX-YEAR-OLD BOYS. EXCEPTIONAL SALARY. NO EXPERIENCE REQUIRED.\n\nMy stomach tightened when I recognized the employer’s name.\n\nALEXANDER BLACKWOOD.\n\nEveryone knew about the dangerously handsome mafia billionaire whose enemies sometimes disappeared without a trace. But the final sentence disturbed me even more.\n\nFIFTH NANNY RESIGNED. IMMEDIATE REPLACEMENT REQUIRED. SALARY NEGOTIABLE.\n\nWhat could three six-year-old children possibly have done to drive away five grown women? And why was a man with unlimited money so desperate?\n\nGlancing at Lily’s photograph on my phone, I slowly moved my trembling finger toward the application button.\n\nSuddenly, another message flashed across the screen.\n\nWARNING: APPLICANTS MUST BE PREPARED TO LIVE INSIDE THE BLACKWOOD ESTATE.\n\nMy blood ran cold as I stared at the warning, wondering whether I was about to make the biggest mistake of my life.\n\nBut then I remembered Lily’s empty breakfast bowl.\n\nWith tears burning my eyes, my finger hovered over the button that could either save our lives or destroy them forever.\n\nRead more in the comment 👇\""
+   },
+   "source_key": "post:61572044756992_122138291774734825",
+   "status": "preparing"
   },
   "2026-12-15 12:00": {
    "langs": {},
@@ -22424,6 +22432,14 @@
    "page_id": "61571823878133",
    "slot": "2026-11-28 12:00",
    "status": "used"
+  },
+  "post:61572044756992_122138291774734825": {
+   "fingerprint": "245687e496d179e90261",
+   "link": "https://www.facebook.com/share/1CVFEXoDT5/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 11:00",
+   "status": "reserved"
   },
   "post:61576792898556_122132885702893096": {
    "fingerprint": "aea429beafadefe97978",
