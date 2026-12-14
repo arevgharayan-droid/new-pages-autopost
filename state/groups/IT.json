@@ -23148,7 +23148,23 @@
   "2026-12-16 00:00": {
    "langs": {},
    "slot_iso": "2026-12-16T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934732185_1591961132954898_7094123873862850080_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5NFQvELwwRsQ7kNvwFU_zO0&_nc_oc=AdqhLW7LQj8MixN4UPnVaVIxN2m77M5dUJzNApVTcAoX2wvJDed3UMuPBCKqedBvCDc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zS7r2N6pBdFGl2nmoo7_Zw&_nc_tpa=Q5bMBQLpJDrxoOWCICYDyzNFbIMbc6jlX6d8tl4QRnrRM5cSvVcBlP7khpH1eAWqAR1JzIlK8P8U0_vLWw&oh=00_AQXNGAXNI5QoU2-mzGG4oxKykXqwVqW8HIODQCPWJon23g&oe=6B266102",
+    "link": "https://www.facebook.com/share/1DzNi91JXQ/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "After an argument with my mother-in-law, my husband rushed to her defense, crossed a line I could never forgive, and shouted, “Get out of this house!” His mother smiled triumphantly, convinced she had finally put me in my place. What neither of them knew was that I was secretly funding her $10,000 monthly allowance—and the luxurious mansion they were throwing me out of belonged entirely to me...\n\nFor three long seconds, the mansion's marble entrance hall fell completely silent. Then my mother-in-law smiled.\n\n“Get out!” my husband, Daniel, demanded. “You have no right to speak to my mother like that in her own home.”\n\nHer own home?\n\nI glanced at the sparkling crystal chandelier, the magnificent staircase, the imported Italian flooring I had personally chosen, and the family portrait hanging above the fireplace.\n\nThere stood Daniel and his mother, Evelyn, with me positioned slightly behind them, as though I were merely a decorative addition to their perfect family.\n\nEvelyn dabbed her perfectly dry eyes with a silk handkerchief.\n\n“I simply reminded her to appreciate everything she has. Some women marry into luxury and suddenly forget where they came from.”\n\n“Is that what you think of me?” I asked quietly.\n\nDaniel stepped forward.\n\n“Don't make this worse.”\n\nBut after three years of uncomfortable Sunday dinners, pretending to smile at charity events, and listening to Evelyn repeatedly remind me how fortunate I was that her son had married me, I had finally reached my limit.\n\nThat afternoon, in front of six relatives, Evelyn had made deeply personal remarks about my inability to have children and suggested that I contributed nothing to the family, living entirely off Daniel's generosity.\n\nEveryone lowered their eyes toward their teacups.\n\nMy husband said absolutely nothing.\n\nSo I laughed.\n\nIt wasn't loud or dramatic. It was simply the exhausted response of a woman who had spent far too long pretending everything was fine.\n\nEvelyn immediately rose from her chair, acting deeply offended.\n\n“She has disrespected me in my own home!”\n\nDaniel rushed toward me, reacting in a way I never imagined my own husband would.\n\nNow, standing in the entrance hall, I looked at the man I had once trusted with my entire future.\n\n“Take whatever inexpensive clothes you brought with you,” Evelyn continued coldly. “Leave the jewelry, the car keys, and everything my son bought for you.”\n\nI stared at her, almost astonished by her confidence.\n\nThe $10,000 monthly allowance that covered her exclusive spa appointments, designer handbags, private drivers, and extravagant lifestyle had never come from Daniel.\n\nAlthough the payments passed through his business account, every single dollar originated from my own finances.\n\nAnd the magnificent mansion she so proudly called hers?\n\nDaniel didn't own it either.\n\nThe property had been purchased through a private holding company.\n\nMy holding company.\n\nFor three years, I had allowed them to enjoy a comfortable lifestyle without revealing the full extent of my financial position.\n\nAnd somehow, my generosity had convinced them that I was the one depending on them.\n\n“Why are you still standing there?” Daniel demanded impatiently.\n\nI calmly reached for my handbag on the console table.\n\nMy hands were perfectly steady.\n\n“Because,” I replied, looking around the magnificent entrance hall one last time, “I want to remember this moment exactly as it happened.”\n\nEvelyn gave a dismissive smile.\n\n“What for? Are you planning to write about it in your little diary?”\n\nI turned toward Daniel, studying the expression on his face.\n\n“No,” I answered softly.\n\n“For court.” Full story in 1st comment 👇",
+    "wp_media_id": 40099,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0000-it.jpg"
+   },
+   "source_key": "post:100064230806326_1592111152939896",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -23795,6 +23811,14 @@
    "page_id": "100064230806326",
    "slot": "2026-12-12 21:00",
    "status": "used"
+  },
+  "post:100064230806326_1592111152939896": {
+   "fingerprint": "a500392875bf0af948a4",
+   "link": "https://www.facebook.com/share/1DzNi91JXQ/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2026-12-16 00:00",
+   "status": "reserved"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
