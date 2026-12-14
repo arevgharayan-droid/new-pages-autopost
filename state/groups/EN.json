@@ -73,6 +73,7 @@
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
   "fb057b86a07304b6277c": "2026-12-12T11:08:37+00:00",
   "fb0a7db4f79674499008": "2026-12-09T22:51:41+00:00",
+  "fb131c76b43446725136": "2026-12-14T22:41:38+00:00",
   "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00",
   "ff6116e22330c7190d8c": "2026-12-06T21:53:46+00:00"
  },
@@ -22196,7 +22197,74 @@
   },
   "2026-12-15 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A Feared Mob Boss Roared at a Barefoot Girl Caught Stealing His Late Wife's White Rose, Until He Saw What Hung Around Her Neck",
+     "warnings": [
+      "длина статьи 1028 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40068,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/954687407_122138110106734825_8306713199718930607_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kTETv1hH78AQ7kNvwFK-K1w&_nc_oc=Adq0klM6C_b0CCV8CnclCMmi0nOQPmwiyxN0gFWuBDHuDcx-jzpo61FvllAWnQ4oUg4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=TTyufUGzBZI5YzCpLZMw6A&_nc_tpa=Q5bMBQI81UwkYiuhTr45TWp_h-y5lzskJci_1GMj2VWqOKc-CjQexGX4HLZFaaV4okUkFJLMwCEyFdoWAw&oh=00_AQXBtAwTmbVw58pF4wc2oO4Tt9oP9yfNest21Sx3svtYow&oe=6B26467E",
@@ -22208,7 +22276,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1630-en.jpg"
    },
    "source_key": "post:61572044756992_122138110178734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23250,7 +23318,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138230346734825": {
    "fingerprint": "e0b610217b5bece942ed",
