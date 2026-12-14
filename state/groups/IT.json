@@ -22873,7 +22873,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T21:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932397064_122137800110734825_1631903059104681086_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XoJCwe1MixkQ7kNvwGgeGV2&_nc_oc=AdorGfGs5nb57A0cRDywigKIxlzhQB3QKCZxRqdQ7kEkRfaLmQQUpzToD0FpPnNjL8Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=blDy-vkTtfdflUBxGpYK2A&_nc_tpa=Q5bMBQIP3DXUrFL-j8AOcu_YvWsIqjHIQPC-Jhv9vMQCdmd3A3bxROPhq4b1lyaTv4kFMWOgG489An9u0g&oh=00_AQURR4dMFBfriNklypRyKm2Q2sgwQnVZXml9RtJNvnowhA&oe=6B263FC5",
+    "link": "https://www.facebook.com/share/1HjJqMzuUe/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"I was eight years old when I dropped to my knees in the middle of a crowded store and begged for baby formula while strangers laughed and filmed me. “Please, sir... my baby brothers haven’t eaten all day.” Then a man everyone in Chicago seemed afraid to look at quietly paid for everything and followed me home, where what he found inside our house left even a feared mafia boss completely stunned.\n\nMy name was Ivy Sterling.\n\nThat afternoon, I stood barefoot at the checkout counter, soaked from the rain and clutching two cans of formula against my chest.\n\nMud covered my legs.\n\nMy hands were freezing.\n\nI poured every wet coin I had onto the counter.\n\nIt wasn’t enough.\n\n“Please,” I whispered. “My baby brothers are hungry. I’ll pay you back when I’m older. I promise.”\n\nThe cashier called the manager.\n\nHe barely looked at me.\n\n“This isn’t a charity. If you can’t pay, you can’t take it.”\n\n“My mom hasn’t gotten up in two days,” I pleaded. “The babies keep crying. I don’t know what to do.”\n\nPeople started staring.\n\nSome raised their phones.\n\n“She’s probably lying.”\n\n“Call security.”\n\nThen someone laughed.\n\nI hugged the formula tighter as tears filled my eyes.\n\nFinally, I sank to my knees.\n\n“I’ll do anything. Please... just let me feed them.”\n\nNobody moved.\n\nThen a calm voice came from behind the crowd.\n\n“Leave her alone.”\n\nThe laughter stopped.\n\nA tall man in a dark tailored coat stepped forward.\n\nSomething strange happened.\n\nThe manager’s expression changed.\n\nTwo men near the register immediately moved aside.\n\nSomeone behind me whispered a name.\n\n“Arthur Pendelton.”\n\nI didn’t understand why everyone suddenly looked nervous.\n\nI was eight.\n\nI didn’t know Arthur was one of Chicago’s most feared mafia bosses.\n\nTo me, he was simply the first person who had helped.\n\nArthur looked at the formula.\n\n“How much?”\n\nMinutes later, he had paid for everything I needed.\n\nHe crouched beside me and handed me the bags.\n\n“Go home, kid.”\n\n“Thank you.”\n\nThen I ran.\n\nI never noticed him following me through the rain.\n\nThe expensive storefronts disappeared behind me.\n\nStreetlights became fewer.\n\nSidewalks turned cracked and uneven.\n\nFinally, I slipped into a narrow alley and pushed open the door of our crumbling house.\n\nArthur followed a few minutes later.\n\nThe moment he stepped inside, he stopped.\n\nMy twin baby brothers were lying on a torn couch, wrapped in thin cloth.\n\nTheir cries were weak now.\n\nAlmost exhausted.\n\n“I got your milk,” I whispered, rushing toward them.\n\nBut Arthur was staring somewhere else.\n\nAcross the room was a narrow bed.\n\nMy mother lay completely still.\n\n“Mom?”\n\nI walked toward her.\n\n“Mom, wake up. I got the formula.”\n\nNothing.\n\nBehind me, Arthur slowly removed his coat.\n\nFor the first time since he had entered the store, the powerful man everyone seemed afraid of looked shaken.\n\nHe stared at my mother.\n\nThen at my starving baby brothers.\n\nThen around the freezing room.\n\nAnd whatever he saw there made one of Chicago’s most feared men go completely silent.\n\nNEXT PART and the FULL ENDING are coming. Type ‘YES’ and press ‘LIKE’ so we can post full story. Your [LIKE] helps these honest stories reach the people who need them most. Thank you for the support. \"\"\"\"\"\"\"",
+    "wp_media_id": 40085,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-2130-it.jpg"
+   },
+   "source_key": "post:61572044756992_122137800422734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 00:00": {
    "langs": {},
@@ -23813,6 +23829,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-24 21:00",
    "status": "used"
+  },
+  "post:61572044756992_122137800422734825": {
+   "fingerprint": "2b8044ad970b4c338474",
+   "link": "https://www.facebook.com/share/1HjJqMzuUe/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 21:30",
+   "status": "reserved"
   },
   "post:61572044756992_122137947224734825": {
    "fingerprint": "4fa9238edc943460db4d",

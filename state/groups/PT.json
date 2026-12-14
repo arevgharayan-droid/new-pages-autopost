@@ -177,6 +177,7 @@
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
   "a07fbfa21ce1193e2938": "2026-12-14T22:36:25+00:00",
+  "a0c2aec550d31ef7011a": "2026-12-14T22:49:10+00:00",
   "a1a3c834ac736fe768ad": "2026-12-03T20:48:12+00:00",
   "a2f192ffafa298622f38": "2026-12-07T22:11:13+00:00",
   "a3014202acb779f26242": "2026-12-08T21:26:02+00:00",
@@ -192,6 +193,7 @@
   "ac39b959385fa5fe4b7c": "2026-12-09T11:14:34+00:00",
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "ac6b4a4594ca29eebc67": "2026-12-06T21:54:45+00:00",
+  "acc9e006d9c7e64bf06e": "2026-12-14T22:49:10+00:00",
   "ad543c2dfc846335c34d": "2026-12-10T22:48:58+00:00",
   "af0690127d8d7eae0b81": "2026-12-02T20:18:38+00:00",
   "af110ddaa4f3fb2571ab": "2026-12-06T21:49:05+00:00",
@@ -208,6 +210,7 @@
   "b76a73884ca94eb7531d": "2026-12-05T20:14:30+00:00",
   "b7ac281fbabfe93db2c7": "2026-12-13T23:41:50+00:00",
   "b7c489670dbed62746a1": "2026-12-01T07:26:40+00:00",
+  "b80c2f09bb9c4964a5f4": "2026-12-14T22:49:10+00:00",
   "b88f9e13b1ac3554ee67": "2026-12-12T11:22:03+00:00",
   "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
   "b8c5ae44b73051459811": "2026-12-02T14:53:36+00:00",
@@ -287,6 +290,7 @@
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
+  "f96ff640b762b40db54e": "2026-12-14T22:49:10+00:00",
   "f9c78301c1e413b5d055": "2026-12-12T11:15:37+00:00",
   "fbc4d9e67b8aeafe5cce": "2026-12-09T22:44:40+00:00",
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
@@ -22192,7 +22196,93 @@
   },
   "2026-12-15 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Abend vor der Hochzeit fand ich in Rachels Rucksack ein Foto von meiner Verlobten und meiner toten Frau – dann rief eine Fremde an: „Ich ziehe seit drei Jahren Ihren Sohn groß",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40087,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La noche antes de mi boda, mi hija de 5 años corrió a mis brazos llorando, y una llamada me reveló que tenía un hijo del que nadie me había hablado",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40089,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "De avond voor onze bruiloft ontdekte ik dat mijn verloofde mijn dochtertje het huis wilde uitzetten en een geheim over mijn overleden vrouw verborg",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40086,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na véspera do casamento, minha filha me pediu para não deixar minha noiva mandá-la embora — e a mochila da minha falecida esposa revelou um segredo aterrorizante",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40088,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937445532_122137478714734825_4819612082270566098_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_5USqQD_WYMQ7kNvwGnGa1N&_nc_oc=AdoGlWPI19Eqf5aYgq_yOk5jzjrCuo9s5oTiwNkWPPG88kPkiYhY-Q54wYxX52A4LZE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3NPNywvvI_t3MD2lhd7Dbw&_nc_tpa=Q5bMBQK83dAIHdWOpPyX8J5fBaFJt7Ael1gUy_iuqJpKxhBhy7p7rkJTj1jJymQD5LHcKiirjuMmFbfGrQ&oh=00_AQWUd2cPfJX48JCwx2bqzGayhP9kJbi6qIqlNQYfZaLLcw&oe=6B264FF4",
@@ -22204,7 +22294,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-2130-pt.jpg"
    },
    "source_key": "post:61572044756992_122137478792734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23092,7 +23182,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122137861694734825": {
    "fingerprint": "a8a742b9a7e8e26551de",
