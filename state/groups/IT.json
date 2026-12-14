@@ -61,6 +61,7 @@
   "ba16d80a2c1516ce104e": "2026-12-12T22:33:36+00:00",
   "bb58834ec872fd691d21": "2026-12-14T00:04:36+00:00",
   "be3971affde38a3414e1": "2026-12-05T16:18:13+00:00",
+  "beaa2bafeb13e3d0c433": "2026-12-14T22:49:21+00:00",
   "bfbee7d9633257177ea1": "2026-12-05T16:27:33+00:00",
   "c7fdc6c9357cd5323a03": "2026-12-07T22:12:02+00:00",
   "c88e07c791d295e133fd": "2026-12-14T22:36:18+00:00",
@@ -22871,7 +22872,72 @@
   },
   "2026-12-15 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi sono inginocchiata in un negozio affollato a implorare del latte per i miei fratellini, mentre gli sconosciuti ridevano. Poi un boss temuto da tutta Chicago mi ha seguita a casa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40090,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932397064_122137800110734825_1631903059104681086_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XoJCwe1MixkQ7kNvwGgeGV2&_nc_oc=AdorGfGs5nb57A0cRDywigKIxlzhQB3QKCZxRqdQ7kEkRfaLmQQUpzToD0FpPnNjL8Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=blDy-vkTtfdflUBxGpYK2A&_nc_tpa=Q5bMBQIP3DXUrFL-j8AOcu_YvWsIqjHIQPC-Jhv9vMQCdmd3A3bxROPhq4b1lyaTv4kFMWOgG489An9u0g&oh=00_AQURR4dMFBfriNklypRyKm2Q2sgwQnVZXml9RtJNvnowhA&oe=6B263FC5",
@@ -22883,7 +22949,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-2130-it.jpg"
    },
    "source_key": "post:61572044756992_122137800422734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23836,7 +23902,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122137947224734825": {
    "fingerprint": "4fa9238edc943460db4d",
