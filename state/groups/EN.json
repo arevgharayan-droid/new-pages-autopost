@@ -2524,7 +2524,7 @@
   "1332465683280302_122129499699419554": "2026-12-13T14:13:17+00:00",
   "1332465683280302_122129500791419554": "2026-12-13T17:13:09+00:00",
   "1332465683280302_122129620761419554": "2026-12-14T08:13:20+00:00",
-  "1332465683280302_122129621301419554": "2026-12-13T23:47:45+00:00",
+  "1332465683280302_122129621301419554": "2026-12-14T11:11:46+00:00",
   "1332465683280302_122129621739419554": "2026-12-13T23:51:45+00:00",
   "1332465683280302_122129622693419554": "2026-12-13T23:57:13+00:00",
   "1332465683280302_122129623467419554": "2026-12-14T00:04:11+00:00"
@@ -22086,21 +22086,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146697517384397_1892711631739183",
        "error": null,
        "last_attempt": "2026-12-14T03:49:45+04:00",
        "mode": "schedule",
        "photo_id": "122146697481384397",
        "post_id": "1305129636009664_122146697517384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129621301419554_1016086131566438",
        "error": null,
        "last_attempt": "2026-12-14T03:47:43+04:00",
        "mode": "schedule",
        "photo_id": "122129621271419554",
        "post_id": "1332465683280302_122129621301419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Came Home Early From Deployment on Christmas Eve to Find My Bruised Wife Locked in the Dark With Our Feverish Baby While My Mother Hosted a Party",
@@ -22163,7 +22167,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1500-en.jpg"
    },
    "source_key": "post:100067526447776_1481149954145872",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
