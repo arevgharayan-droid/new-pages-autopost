@@ -63,6 +63,7 @@
   "cbd98c3b6c419ac9a0c5": "2026-12-14T22:36:21+00:00",
   "cc94494cce4467d64cb2": "2026-12-10T22:56:06+00:00",
   "ce8f8f8b4fdf603bbdca": "2026-12-06T21:49:20+00:00",
+  "d1b0d7d3af51d1fcc972": "2026-12-14T22:49:30+00:00",
   "d316bafcf035c0c3e7fd": "2026-12-03T20:48:35+00:00",
   "d4ed39fb611e0e3a1a67": "2026-12-05T20:14:57+00:00",
   "d62d469447ea1e59bb80": "2026-12-03T08:00:12+00:00",
@@ -23474,7 +23475,72 @@
   },
   "2026-12-15 21:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sept ans après avoir enterré sa femme, une fillette l'arrête dans la rue, brandit sa photo et lui dit : « C'est ma maman",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40091,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/929643643_122137833992734825_4576209459875125071_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wS1k5X8fPPcQ7kNvwFW9Odt&_nc_oc=AdqPvNjoCldbDlAfrQzfVx2ui7lCCyTx9l7JyPr83PBSLKs2eVWC7Y4EllQ3Y2U3KCw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1yxV7ZJl2UdifRJtfTPe1A&_nc_tpa=Q5bMBQINuwUZ-xsDVBKbZBVrjiGhSiG-T07bENyHg5PcK0PICaLoDwDfqhb3QOV7SnIAguc7yuD1r-RmeA&oh=00_AQXah-d-vYAAaNm849Ryrd4MPx9K0jocMnUHSaADoWi4CQ&oe=6B264575",
@@ -23486,7 +23552,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-2130-fr.jpg"
    },
    "source_key": "post:61572044756992_122137834058734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24561,7 +24627,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122137898432734825": {
    "fingerprint": "722bb3102ecfb3398e07",
