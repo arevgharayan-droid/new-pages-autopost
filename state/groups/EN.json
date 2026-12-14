@@ -65,6 +65,7 @@
   "c13b6c104345938bab55": "2026-12-03T18:34:52+00:00",
   "d815167676ca5cfb4f98": "2026-12-03T11:33:49+00:00",
   "d8acd20fb588d0dd2220": "2026-12-07T22:05:53+00:00",
+  "dfb133a8a9a9fdeb2283": "2026-12-14T22:47:38+00:00",
   "dfe2a92d40f4a40d1adc": "2026-12-08T21:40:08+00:00",
   "e44db1de4a0aa5034fa8": "2026-12-12T11:14:40+00:00",
   "ee8ce4712db097379da1": "2026-12-02T08:13:31+00:00",
@@ -22468,7 +22469,72 @@
   },
   "2026-12-15 19:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Came to My Mother's Funeral With His New Girlfriend, Never Knowing He Had Twin Daughters, Until They Carried In Her Wooden Box",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40079,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T19:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/944215057_122138000564734825_6997439274736277154_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=M5ea1mTTS5EQ7kNvwHefl51&_nc_oc=Adp17gum2Kt-Mr7lFUYlel5gVFzgXy6R5iOZW2xWjxour42uIZo1gmvPoaNWQd9BCLI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ScFEZSKxqwcdo5KN77hNnw&_nc_tpa=Q5bMBQLLARTx8tSdvVyba5dahDd7vGn1Lby_bJqCJ4GpQqgVpifnVe3EgVnNxtm1EB9ojdrPsaTTL0vEwA&oh=00_AQW36AwjXkMmw9TLjg3iK1Bxt5j99SQ1e1_t0uPX_dF_DQ&oe=6B26489C",
@@ -22480,7 +22546,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-en.jpg"
    },
    "source_key": "post:61572044756992_122138000648734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23511,7 +23577,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 19:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138110178734825": {
    "fingerprint": "fb131c76b43446725136",
