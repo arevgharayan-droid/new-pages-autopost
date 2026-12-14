@@ -22334,7 +22334,9 @@
      "pages": {},
      "title": "My Mother-in-Law Laughed When I Walked Into Divorce Court Alone, Until I Stood Before the Judge in My U.S. Army Uniform",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 40009,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -22377,6 +22379,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934757685_122155884111043653_7139090905877997183_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=m2NsWt1lI8kQ7kNvwHaefL5&_nc_oc=AdoHqVxXeLoogvXdHCYHSehgR8HythdRRmoFEY8WsWthIFyMudmQlQ3Pd1R0NI-KvWg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6_fJHvPWddSCZRghOgQpEQ&_nc_tpa=Q5bMBQIrcbuwfT7JvDytGYgrf0FJxgdZXoIpQ9TTyKzZllaovep2yPo4XRhM7EVVEyg2v_KiYgwlXBG6Lg&oh=00_AQU9WdHeDSJ24vHsBGeZje-SLzYfya76S7HaykbhFqcBJQ&oe=6B24E9D2",
@@ -22388,7 +22391,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-2100-en.jpg"
    },
    "source_key": "post:61581309613138_122155884207043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23738,7 +23741,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157800631170576": {
    "fingerprint": "4547f0744c45d4f2bd7d",
