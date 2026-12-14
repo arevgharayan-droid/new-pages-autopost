@@ -22173,7 +22173,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T14:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/947186591_122138230274734825_7271061955043552826_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OODHl2qSiWsQ7kNvwHA0qo5&_nc_oc=AdqGF5NtWFAthZvyBocw_T9k0HZnNrtM0BbkbmgZBqDcWPLiSBqfY5vXVybF5b_7sxY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mHGsTa2qmS3fLeOrBISb1A&_nc_tpa=Q5bMBQLWGGqkGUWMc6QA84xz5WjQxJOsWnGDxlvUKGGFKL8BI80te4oKRvpH6urd-c02jRactQwa6csxRw&oh=00_AQWHVRnMf6MLchMNlkV-PntuyXZgabDOPmtZ-kAzgbSNzQ&oe=6B262F17",
+    "link": "https://www.facebook.com/share/1GSe8HH72P/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"My eight-year-old son walked 14 miles barefoot to my office, carrying his eight-month-old sister wrapped in a bedsheet. When I rushed down nine flights of stairs and found him trembling, he whispered, “Mom, Dad and Grandma locked us in the basement. They think we're still trapped inside.”\n\nNothing in my eight years as a captain in the United States Army Corps of Engineers had prepared me for those words. As a senior transportation engineer in western Pennsylvania, I inspected bridges for a living, yet somehow, I had failed to notice the cracks forming beneath my own family's foundation.\n\nMy name is Dana Whitaker, and until that afternoon, I believed my children were safe with the people I loved.\n\nMy son, Oliver, whom we affectionately called Ollie, was a thoughtful little boy with sandy-blond hair, bright blue eyes, and a fascination with bridges. While other children watched cartoons on Saturday mornings, he accompanied me on inspection drives, eagerly reading the identification numbers attached to bridge railings.\n\nOne afternoon, as we drove alongside the Allegheny River, he asked me what someone should do if they got lost.\n\n“Stay calm, look for familiar landmarks, and find somewhere safe to ask for help,” I explained.\n\n“Even if they're really scared?” he asked, looking up at me.\n\n“Especially then, sweetheart. Being brave doesn't mean you're not afraid. It means doing the right thing even when you're terrified.”\n\nNever in my worst nightmares did I imagine those words might one day help him save his little sister.\n\nOllie adored eight-month-old Rosalie, whose chubby cheeks and infectious giggles filled our home with happiness. He fetched her diapers, entertained her while I cooked, and proudly announced that she would grow up to be his best friend.\n\nMy husband, Graham, worked as a commercial development consultant for a prominent construction company. We had once been deeply in love, but somewhere between demanding careers and exhausting schedules, our marriage had grown painfully distant.\n\nHis mother, Constance, had moved in following a medical procedure the previous year, turning a temporary arrangement into something permanent. I had even renovated our basement into a comfortable apartment with a private bedroom, bathroom, separate entrance, and a large emergency escape window.\n\nConstance frequently volunteered to watch Rosalie while I worked. Although her controlling behavior irritated me, I convinced myself that she was simply an overly involved grandmother.\n\nThere were warning signs I foolishly dismissed: Graham's increasingly expensive clothes, whispered conversations, and the sudden silence whenever I entered a room. I trusted them because they were family, never imagining that my trust would put my children in danger.\n\nThen came the afternoon that shattered everything.\n\nAs I knelt before Ollie outside my office, I noticed his filthy, battered feet and the exhaustion in his frightened blue eyes. He had carried his baby sister for 14 miles, using the very lessons I had taught him.\n\n“Please don't let them take her, Mom,” he begged, tightening his little arms around Rosalie.\n\nWith trembling hands, I carefully unfolded the bedsheet and noticed a hospital identification bracelet bearing another family's last name. A transfer was scheduled for six that evening.\n\nAt the hospital, I discovered an adoption agreement bearing a signature I had never written.\n\nI returned home without warning Graham, leaving my children somewhere safe. At exactly six that evening, I heard his footsteps approaching the basement, followed by the unmistakable sound of a key turning.\n\nThe door swung open, and my husband froze when he found me sitting beside our daughter's empty crib.\n\nI slowly raised the adoption agreement.\n\n“Looking for someone, Graham?”\n\nRead more in the comment 👇\""
+   },
+   "source_key": "post:61572044756992_122138230346734825",
+   "status": "preparing"
   },
   "2026-12-15 15:00": {
    "langs": {},
@@ -23213,6 +23221,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-25 00:00",
    "status": "used"
+  },
+  "post:61572044756992_122138230346734825": {
+   "fingerprint": "e0b610217b5bece942ed",
+   "link": "https://www.facebook.com/share/1GSe8HH72P/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 14:00",
+   "status": "reserved"
   },
   "post:61572044756992_122138315828734825": {
    "fingerprint": "8eda8da31d2487037e5f",
