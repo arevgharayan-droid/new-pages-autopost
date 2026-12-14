@@ -23451,7 +23451,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T19:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938464239_122137898360734825_1979091908043796168_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dJMa20kPkFcQ7kNvwH2K-1a&_nc_oc=AdplUlCu1Z-eXzBau9IxylpT5-FzYeWEGwI7a-z3f2UO5xfksAi2iSPHL_gjxMLIZ_Q&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=uDgriYyDJO9yEuoAnxpkPQ&_nc_tpa=Q5bMBQKYERD8n6XsWmTkKwKu7rxOsB6p-iX9jEbcxL5JsaRr6xFJL9ibWSJ59TgBgNyAVwISWxpik5YO9Q&oh=00_AQWzkEBeVq0AhL7L-tNmMEqEMqpJqCaqtROCz8zJk1G1nQ&oe=6B264768",
+    "link": "https://www.facebook.com/share/1A3ozD951x/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"The maid’s little girl was hiding behind my trash cans, sobbing because someone had framed her mother for stealing from me and promised she’d be thrown out before sunset. But the moment my vicious Doberman sat beside that terrified child like her personal guardian, I realized someone inside my house had made a very dangerous mistake.\n\nI’d left a meeting I already hated.\n\nFour men were waiting in the east wing with contracts, family names, and plans for a marriage I’d never wanted. I needed air before I agreed to something I couldn’t undo.\n\nThen I heard her.\n\n“Mommy, please don’t let them take you away.”\n\nI stopped cold.\n\nNobody made Lorenzo Duca stop.\n\nNot anymore.\n\nI followed the sound across the garden until I found a tiny girl wedged between the stone wall and the trash bins. She couldn’t have been older than four. Her arms were locked around a battered stuffed rabbit with one missing eye.\n\nWhen she saw me, her crying vanished.\n\nFear didn’t.\n\nThen Pino appeared.\n\nMy 125-pound Doberman had put grown men in hospitals. Even my guards gave him space.\n\nI expected the child to scream.\n\nInstead, Pino walked straight to her, lowered his head, and pressed it gently against her leg.\n\nI’d never seen him do that with anyone.\n\nI knelt in the wet leaves.\n\n“Who hurt you?”\n\nHer lips trembled.\n\nBetween broken breaths, she told me about a housekeeper named Renata. A gold clock decorated with stones had disappeared. Renata had hidden it inside her mother’s locker, then accused her mother of breaking into my private rooms.\n\nWorse, she’d told the woman that I would have her removed before nightfall.\n\nThe child believed she was about to lose her mother.\n\nI listened without interrupting.\n\nI’d built my life around suspicion. People lied to me for money, protection, fear, sometimes simply because they could.\n\nBut children rarely invent terror that precisely.\n\nSo I held out my hand.\n\nShe stared at it.\n\nThen her tiny fingers slipped into mine.\n\nI lifted her into my arms, and something unexpected happened. She rested her head against my shoulder as though she trusted me.\n\nPino immediately walked beside us.\n\nWe crossed the garden together, heading toward the house where Renata was waiting and probably believed her little performance had worked.\n\nShe had no idea I was coming.\n\nNo idea the child in my arms had told me everything.\n\nAnd certainly no idea what Pino’s reaction had already made me suspect.\n\nAt the marble steps, the little girl suddenly lifted her face.\n\nFor the first time, she wasn’t crying.\n\nShe sniffed my collar and whispered,\n\n“You smell like coffee.”\n\nI almost smiled.\n\nThen I looked toward the doors.\n\n“Come on, sweetheart,” I murmured.\n\nIt was time to find out who was lying.\n\n**Say “Reveal” for Part 2.**\""
+   },
+   "source_key": "post:61572044756992_122137898432734825",
+   "status": "preparing"
   },
   "2026-12-15 21:00": {
    "langs": {},
@@ -24524,6 +24532,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-25 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122137898432734825": {
+   "fingerprint": "722bb3102ecfb3398e07",
+   "link": "https://www.facebook.com/share/1A3ozD951x/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 19:30",
+   "status": "reserved"
   },
   "post:61572044756992_122138178854734825": {
    "fingerprint": "08dd74e1fe8b36339bcd",
