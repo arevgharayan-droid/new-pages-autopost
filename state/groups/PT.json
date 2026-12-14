@@ -115,7 +115,9 @@
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
   "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
+  "648ecaf002040b6fba70": "2026-12-14T22:48:06+00:00",
   "65b9d64665e93465f85a": "2026-12-06T21:54:45+00:00",
+  "665536fb8b35eb770597": "2026-12-14T22:48:06+00:00",
   "66f16e21261020ed8d63": "2026-12-08T21:36:54+00:00",
   "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
@@ -128,6 +130,7 @@
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
+  "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
   "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
@@ -235,6 +238,7 @@
   "d269cb00e97fbc0deba6": "2026-12-08T21:36:54+00:00",
   "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
   "d37d79a6170057760cd5": "2026-12-07T22:16:27+00:00",
+  "d3d1df243f5e6b46b4a1": "2026-12-14T22:48:06+00:00",
   "d4d8c91da62db499fda4": "2026-12-06T23:18:20+00:00",
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "d564567e379f9544c0c8": "2026-12-07T22:38:32+00:00",
@@ -22053,7 +22057,90 @@
   },
   "2026-12-15 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Millionär bietet der zehnjährigen Tochter einer Putzfrau eine Million Dollar, wenn sie ihn wieder gehen lässt – doch was das Mädchen dann tat, ließ den ganzen Innenhof verstummen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40081,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le ofrecí un millón de dólares a la hija de una conserje si lograba hacerme caminar, y lo que hizo la niña dejó mudo a todo el patio",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een rijke man hield een cheque van een miljoen dollar voor een schoonmaaksterdochter en riep: \"Zorg dat ik weer kan lopen.\" Wat ze toen deed, liet iedereen verstommen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40080,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ofereci um milhão de dólares à filha de dez anos de uma faxineira para que me fizesse andar de novo — o que ela fez deixou todo o pátio em silêncio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40082,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-15T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939138587_122138055086734825_4582151704071961657_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ip72tewFt_oQ7kNvwGzuU1k&_nc_oc=AdrzsV-y9vKS6b32plzyh2LFX7x09XorA48eMFqpZcItidd_Kx4vtS0iQyLWU0vZcT4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bdlj6asjz6IkqITQA7ADZQ&_nc_tpa=Q5bMBQKZEx5P4OBShXpW2jvyVNwZYEnfw0NfilaxrI6rvsbirqcbVNs-36432q_bLCydz88JbvR3AI2v2A&oh=00_AQVIYImtDtVnZgP6eh4Rp63m9jMDnvWoi7vPSqJECDvT3Q&oe=6B263733",
