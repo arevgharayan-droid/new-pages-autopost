@@ -67,6 +67,7 @@
   "d7d159339eb17b060dbd": "2026-12-05T20:15:02+00:00",
   "d8cc964e7da0ee45f2e4": "2026-12-12T11:34:41+00:00",
   "daec294a028ddfa8efb8": "2026-12-08T21:26:00+00:00",
+  "dda56189d068487e5d82": "2026-12-14T00:09:09+00:00",
   "e4650c02272d8e27bb3f": "2026-12-08T21:42:27+00:00",
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
   "e94d975e1b6d4ff8445c": "2026-12-03T21:17:16+00:00",
@@ -22693,7 +22694,72 @@
    }
   },
   "2026-12-14 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Giovedì sera l'amante di mio marito mi ha scritto per sbaglio: «Nascondi i miei orecchini». Poche ore dopo ho scoperto che aveva ipotecato casa nostra a mia insaputa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40018,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-14T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933279147_122155652139043653_3119595786042740365_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=r2ozya_9DGgQ7kNvwGaYRG0&_nc_oc=AdoZd6Mqpx3dPHb457QCxccxyaOObRIZVZHrYyVHoUTlQkArC5o8Y__bplUiIMJUMjQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=APzFKA_3_9TW3-bW8WG7ZQ&_nc_tpa=Q5bMBQK4Fr44zvx7-wbNBB8XmyfkYtm1HWSJcHFMYnBFvHM1vmOaerM2hc6MLcqJuNI9Pc6cvFJZqG6KPA&oh=00_AQUPOsEe8-dCeN257zDMV-D5lSCYykLaUxASbxo8vYBWmA&oe=6B24F071",
@@ -22705,7 +22771,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-2100-it.jpg"
    },
    "source_key": "post:61581309613138_122155652229043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23812,7 +23878,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-14 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
