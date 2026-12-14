@@ -22486,12 +22486,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196802586740204_1179859591649309",
        "error": null,
        "last_attempt": "2026-12-14T03:47:49+04:00",
        "mode": "schedule",
        "photo_id": "122196802556740204",
        "post_id": "522563040946534_122196802586740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Al funerale di mia figlia incinta, il genero sorrideva accanto a un'altra donna: poi l'avvocato ha aperto il testamento",
@@ -22542,7 +22544,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1747329533452405",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
