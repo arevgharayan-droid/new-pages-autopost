@@ -63,6 +63,7 @@
   "bfbee7d9633257177ea1": "2026-12-05T16:27:33+00:00",
   "c7fdc6c9357cd5323a03": "2026-12-07T22:12:02+00:00",
   "c88e07c791d295e133fd": "2026-12-14T22:36:18+00:00",
+  "cb3db158908bc03c944a": "2026-12-14T22:36:46+00:00",
   "cd7ef6ff5e0148271fa0": "2026-12-09T00:08:43+00:00",
   "d7d159339eb17b060dbd": "2026-12-05T20:15:02+00:00",
   "d8cc964e7da0ee45f2e4": "2026-12-12T11:34:41+00:00",
@@ -22309,7 +22310,72 @@
   },
   "2026-12-15 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il boss più temuto di New York finse di dormire per mettere alla prova la nuova domestica, ma la figlia di lei gli sussurrò sei parole che lo fecero crollare",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40065,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/945718475_122138185166734825_5661486011571989427_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MmqRKpC6rogQ7kNvwErNLwX&_nc_oc=AdrSSptSO1iHFSWeTOOhI1CXtHbkHmQLKnlHPK6H2FnVedRmO8DB9cLUB4Wx5hCm4Lg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hOZwkb9dX_Bl5wRIyY7oTg&_nc_tpa=Q5bMBQKdMEVrbYf3K65CHolkTwAbqHklcDM-zW3uBBvgtOg0rdI2DwR2oUvCSjNyJh49QxErJE_zzHj6mA&oh=00_AQX9nYqHEa9_XTTCp8SByy5IVetbjNR17tp-pZ_eLaBbOw&oe=6B265D55",
@@ -22321,7 +22387,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1630-it.jpg"
    },
    "source_key": "post:61572044756992_122138185268734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23296,7 +23362,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138283434734825": {
    "fingerprint": "fae389c1292e498e7ddc",
