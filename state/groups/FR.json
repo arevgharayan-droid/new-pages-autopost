@@ -23168,7 +23168,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-15T16:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/957314834_122138178782734825_8057336895576635661_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vJUvFqsxaLYQ7kNvwFkutF1&_nc_oc=AdramyoGvztIEg4IAYmxzXc0VXIkCCa1bkOS3X6HYO0q3VgvNGkhrIJbR9K-0g7vkro&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5Cmz022YsCibnBNbgLYPag&_nc_tpa=Q5bMBQLOeJi1irRfXUr40pIsg9EVf5r2IjZ-94MiteARjmrfBe9oafdo6ARzSKkwMNkJV8fijzNtwFDW5Q&oh=00_AQWK1IbfPiZU87F2jmjGa2slRf9KnOHbkJX7dOAsc4aNrw&oe=6B265890",
+    "link": "https://www.facebook.com/share/1D139kHGeL/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"The only thing my maid's three-year-old daughter wanted from God was a healthy mother and a little house surrounded by yellow flowers. She never knew I was sitting behind her, listening to every word. By the following morning, her innocent prayer had led me to a personnel file—and a suspicious conversation that made me question the people running my own household.\n\n“Dear God, please help my mommy.”\n\nThe tiny voice interrupted the silence inside my private chapel.\n\nI lifted my head and noticed a little girl kneeling six rows ahead of me. Her battered teddy bear rested beside her while she squeezed her hands together.\n\n“Mommy works really hard. Her tummy hurts, but she gives me the biggest piece of food.”\n\nShe paused.\n\n“Please make her better. And can we have a house with yellow flowers? Mommy really likes them.”\n\nSomething inside me cracked.\n\nMy name is Damian Bell. At thirty-eight, I controlled shipping operations, casinos, and financial networks stretching across the East Coast.\n\nMen twice my age feared disappointing me. Yet a three-year-old child had just reminded me how powerless I could be.\n\nMy father had died exactly one year earlier, leaving behind nine hundred employees, international properties, and a criminal empire worth millions.\n\nI'd come to the chapel because of him.\n\nBut the little girl's prayer brought back memories of my mother.\n\nAt twelve, I'd begged God to bring her back as I stood beside her coffin. When nothing happened, I'd abandoned my faith and convinced myself that depending on anyone was a mistake.\n\n“Please, God,” the child whispered. “Amen.”\n\nShe crossed herself awkwardly, collected her teddy bear, and hurried away.\n\nI watched the empty doorway long after she disappeared.\n\n“Mr. Bell?” my driver, Mark, called softly. “Your car is waiting.”\n\n“Not yet.”\n\nThe following morning, I found the child's teddy bear abandoned on the marble staircase.\n\nIts missing eye had been replaced with black thread, and someone had carefully sewn its damaged arm back together. A tiny red heart decorated one paw.\n\nI handed it to Mark.\n\n“Find the little girl who owns this. Tell her a security guard found it.”\n\n“Should I tell her you returned it?”\n\n“No.”\n\nAfter he left, I opened the household staff registry.\n\nIt took several minutes to locate the housekeeping employee assigned to Block C.\n\nElena Parker. Three years of service.\n\nI immediately requested her personnel file from Mrs. Whitmore.\n\nWhen it arrived twenty minutes later, I studied the photograph attached to the first page.\n\nElena was twenty-eight, with exhausted brown eyes and a carefully practiced smile. She had an impeccable employment record, without a single complaint or disciplinary warning.\n\nThen I discovered she was a widow raising a three-year-old daughter.\n\nI thought about the little girl's worn teddy bear, her mother's stomach pain, and the yellow flowers she'd asked God to give them.\n\nWhy hadn't anyone told me?\n\nSuddenly, my intercom buzzed.\n\n“Mr. Bell, regarding Elena Parker,” Mrs. Whitmore began, “would you like me to arrange a reassignment?”\n\nI frowned.\n\n“Why would that be necessary?”\n\n“I simply thought it might be more convenient, sir.”\n\n“Leave her where she is.”\n\n“Certainly.”\n\nAfter the conversation ended, I stared at the personnel file.\n\nI'd barely begun looking into Elena's circumstances, yet someone was already offering to move her out of my reach.\n\nFor the first time, I wondered whether her suffering was really an accident—or whether someone inside my mansion was responsible.\n\n....FULL STORY IN THE COMMENT 👇👇👇\"",
+    "wp_media_id": 40071,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1630-fr.jpg"
+   },
+   "source_key": "post:61572044756992_122138178854734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-15 18:00": {
    "langs": {},
@@ -24252,6 +24268,14 @@
    "page_id": "61572040865912",
    "slot": "2026-11-25 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122138178854734825": {
+   "fingerprint": "08dd74e1fe8b36339bcd",
+   "link": "https://www.facebook.com/share/1D139kHGeL/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-15 16:30",
+   "status": "reserved"
   },
   "post:61572044756992_122138199782734825": {
    "fingerprint": "6965daad1dfbf6561c5b",
