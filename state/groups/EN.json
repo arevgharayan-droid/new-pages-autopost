@@ -22311,7 +22311,10 @@
      "title": "My 8-Year-Old Walked 14 Miles Barefoot Carrying His Baby Sister to My Office, Whispering That Dad and Grandma Had Locked Them in the Basement",
      "warnings": [
       "длина статьи 1026 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40110,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -22354,6 +22357,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-15T14:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/947186591_122138230274734825_7271061955043552826_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OODHl2qSiWsQ7kNvwHA0qo5&_nc_oc=AdqGF5NtWFAthZvyBocw_T9k0HZnNrtM0BbkbmgZBqDcWPLiSBqfY5vXVybF5b_7sxY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mHGsTa2qmS3fLeOrBISb1A&_nc_tpa=Q5bMBQLWGGqkGUWMc6QA84xz5WjQxJOsWnGDxlvUKGGFKL8BI80te4oKRvpH6urd-c02jRactQwa6csxRw&oh=00_AQWHVRnMf6MLchMNlkV-PntuyXZgabDOPmtZ-kAzgbSNzQ&oe=6B262F17",
@@ -22365,7 +22369,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1400-en.jpg"
    },
    "source_key": "post:61572044756992_122138230346734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24350,7 +24354,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 14:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122138315828734825": {
    "fingerprint": "8eda8da31d2487037e5f",
