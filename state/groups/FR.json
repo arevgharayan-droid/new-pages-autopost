@@ -15,6 +15,7 @@
   "2eb8eaf390689e647d36": "2026-12-01T07:38:03+00:00",
   "376e03d3a2ba0ac0d4e1": "2026-12-03T21:01:59+00:00",
   "441605e6477d8af9ca96": "2026-12-09T00:13:09+00:00",
+  "452a57935b2f85e900b5": "2026-12-14T23:11:45+00:00",
   "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
   "46b9660f38ca458a54b1": "2026-12-03T18:35:14+00:00",
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
@@ -23017,7 +23018,74 @@
   },
   "2026-12-15 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Votre visage ressemble à une statue inachevée » : la fillette qui a osé parler au Roi du Port, un parrain de la mafia paralysé depuis huit ans",
+     "warnings": [
+      "длина статьи 1005 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40117,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-15T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/920715300_122138464826734825_6580341279525644285_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zSzit1oaUiUQ7kNvwEYGnXY&_nc_oc=Adp1SfhW6dEJXugkE6hzXE4YWcSZgvPTv2pok4SD1i_vxmNJnz7f9Q_kcGZyMzH4_Gg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0x1arczEeTulq6H7y50NaQ&_nc_tpa=Q5bMBQIQ68wjz_M1kpBmcAjsLbeCgyboHD5zqP8MPtZ-149-JT8_NT3RhcYP_LblYUkth2XshJglYC73kQ&oh=00_AQV3bsx9mz7utv7yPCkVA0hDlIfQqO14TcHo6SC0lyOh9A&oe=6B2625C4",
@@ -23029,7 +23097,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1100-fr.jpg"
    },
    "source_key": "post:61572044756992_122138431724734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25361,7 +25429,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-15 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
