@@ -12,6 +12,7 @@
   "179fa0836fb43f2d4743": "2026-12-02T12:51:04+00:00",
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
   "24f9cb62e4db273e8328": "2026-12-14T00:02:08+00:00",
+  "2570798837c1b7879d19": "2026-12-15T22:16:22+00:00",
   "376e03d3a2ba0ac0d4e1": "2026-12-03T21:01:59+00:00",
   "441605e6477d8af9ca96": "2026-12-09T00:13:09+00:00",
   "452a57935b2f85e900b5": "2026-12-14T23:11:45+00:00",
@@ -23506,7 +23507,13 @@
     "text": "Twenty-one years ago, my wife left our triplet daughters to begin a new life with another man. On their 21st birthday, three unexpected velvet boxes arrived at our house, with an unexpected message to read before opening them.\n\nPART 1\n\nMy wife left our family when our triplet daughters were only six months old.\n\nThere were no custody disagreements or scheduled visits, just a handwritten note secured to our refrigerator with a souvenir magnet:\n\n\"I'm sorry. Curtis makes me happy. You'll find a way, as always.\"\n\nFinding a way meant caring for three infants, tending to three cribs, and helping them when they got sick together.\n\nSomehow, we found our rhythm.\n\nBefore sunrise, I watched YouTube tutorials to learn to braid their hair.\n\nEvery year, I made costumes for all their school performances.\n\nWhenever their school organized mother-daughter breakfasts, I was the only dad there. My daughters always wanted me there.\n\nRosalie, Josie, and Sloane grew into self-assured, cheerful, and compassionate young women. None of them could recall their mother's voice.\n\nFor twenty-one years, we heard nothing from her.\n\nNo phone calls, birthday wishes, or occasional messages.\n\nThen last Saturday brought an unexpected surprise.\n\nWe were celebrating the girls' 21st birthday in our backyard. Twinkling lights filled the garden, three separate birthday cakes decorated the table because each preferred her own, and around forty guests had joined us.\n\nAt exactly 6 PM, a delivery van stopped outside.\n\n\"Delivery for Rosalie, Josie, and Sloane?\"\n\nThe courier carried three identical velvet boxes. They were navy blue, neatly tied with ribbons, and surprisingly heavy for their size.\n\nThen I noticed an envelope placed on top, bearing handwriting I hadn't seen in twenty-one years:\n\n\"READ FIRST. Before you open anything.\"\n\nI recognized the familiar handwriting immediately, before I could process it.\n\nMy daughters paused their conversation, and all forty guests became quiet as well.\n\nRosalie picked up the envelope and looked at me.\n\n\"Dad... is this...\"\n\n\"Yes,\" I replied gently. \"It's from your mother.\"\n\nJosie folded her arms.\n\n\"I'd rather not read it. Can we put it aside?\"\n\nBut Sloane, always the quietest of my daughters, carefully took the envelope and slipped her finger underneath the seal.\n\nThen she suddenly paused.\n\n\"Dad,\" she said softly, studying the front of the envelope. \"It's not addressed to us.\"\n\nShe raised it so I could see.\n\nDirectly below the words \"READ FIRST,\" in the familiar handwriting I still remembered all those years later, was a brief message:\n\n\"For their father.\"\n\nPart 2 is already in the first comment 😉 Type “READ” and press LIKE if you want to continue reading till the end of this story 👇"
    },
    "source_key": "post:61585117295331_122159864397170576",
-   "status": "preparing"
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 12:00": {
    "langs": {},
@@ -23515,9 +23522,90 @@
   },
   "2026-12-16 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Enceinte de six mois, elle rend sa bague à son fiancé devant 300 invités, sans imaginer ce que cachait cette soirée",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40181,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T13:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935832198_1482864277307773_6389702947519424244_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mdBhbAKzeVIQ7kNvwHZoexD&_nc_oc=AdpQG3_QBwZ45GDpnxvp6OKkH0Cr938IO1CEkrW87z80kYQ2SYW60kuX3lArOtO-DDo&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=DqetBTMBMJLeflw6Pb6iCA&_nc_tpa=Q5bMBQIjpWVVtY8LY9zbiX2uwjjADZwbvl5s4B2T_e54ZDTeAHo1h9Bt9jH6lbXa0kTXwZCcA3ByPrq01A&oh=00_AQV0hmIbTqxooWC691f_Q83uMyX12fvbKw3yp_YyBHk1gw&oe=6B278593",
+    "link": "https://www.facebook.com/share/1FihBL7m9E/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I was six months pregnant when my fiancé announced in front of 300 guests that he had chosen his ex instead. I returned his ring without begging him to stay, but neither of us had any idea who was watching that scene or how it would change our lives.\n\n“I don't have to marry you just because you're carrying my child, Abigail. Camille is the woman I truly love.”\n\nGraham spoke those words in front of three hundred guests, holding a glass of champagne with a calmness I would never forget. Beside him, Camille Mercer smiled as she gently stroked his arm. For a few seconds, I thought I must have misheard him. I placed a hand over my belly, feeling my little girl move inside me. I was six months pregnant, and I had just discovered, in front of Minneapolis's entire business elite, that my fiancé had turned what was supposed to be our special night into a public humiliation.\n\nMy name is Abigail Callahan. I was thirty-two years old, worked as an emergency room nurse, and coordinated several charitable programs for the Aldridge Foundation. That evening, in the elegant ballroom of the Fairmont Hotel, I had been expecting to announce our wedding date. I had spent weeks organizing the gala, carefully chosen my sapphire-blue dress, and even prepared a speech to thank Graham for the family we were building together. But while I had been dreaming about our future, he had been planning an entirely different kind of spectacle.\n\n“I hope you're mature enough to understand,” Graham added as he stepped down from the stage. “Of course, I'll take financial responsibility for the little girl.”\n\nCamille stepped closer, wearing a gold dress and diamond earrings I immediately recognized. I had seen them on an invoice that Graham had assured me was for a gift for his mother.\n\n“We don't want to hurt you, sweetheart,” she said, pretending to feel sorry for me. “These things just happen. True love can't be faked.”\n\nSeveral people raised their phones. Graham's mother looked away. One of my colleagues from the foundation began to cry quietly. I felt as though the ground was disappearing beneath my feet, but I refused to give them the spectacle they were expecting. I slowly removed my engagement ring and took Graham's hand.\n\n“You're right. True love can't be faked. That's why I'm not going to keep pretending you're the man I deserve to marry.”\n\nI placed the ring in his palm. Graham's mouth fell open in surprise. Camille stopped smiling.\n\n“And don't mistake your responsibilities as a father for some favor you're doing me. Our daughter deserves much more than that.”\n\nI set my glass of water on a nearby table and walked toward the exit. I heard whispers, questions, and hurried footsteps behind me. When I reached the lobby, a sudden wave of dizziness forced me to lean against a marble pillar. The lights began to blur. Before my knees could give way, a pair of strong arms caught me.\n\n“Abigail, look at me. Breathe slowly. I'm here.”\n\nI recognized that voice before I even raised my head. Lucas Moreland. The man I had loved five years earlier. The same man who had disappeared from my life without saying goodbye. Now he ran Moreland Enterprises and was known in Minneapolis for his connections to a powerful criminal organization. He wore an immaculate black suit, but his eyes still held the same expression I had spent so many nights trying to forget.\n\n“What are you doing here?” I whispered.\n\n“I came here on business. Then I heard what happened.”\n\nGraham appeared with Camille and two security guards.\n\n“Let her go, Moreland. This is a family matter.”\n\nLucas helped me regain my balance before answering.\n\n“Five minutes ago, you publicly announced that she was no longer your family. Let her decide for herself.”\n\nI agreed to let him take me to the hospital. After the doctors confirmed that my daughter was fine, he offered me a place to rest at his estate, where his housekeeper, Helen Gallagher, prepared a room for me. I had barely sat down when Vincent Romano, his legal adviser, arrived carrying a gray folder. His expression was far too serious for this to be an ordinary visit.\n\n“Abigail, I need to ask you something,” he said. “Did you authorize a transfer of forty-two thousand dollars last Tuesday?”\n\n“No. I was at my prenatal appointment.”\n\nVincent exchanged a troubled glance with Lucas. He opened the folder and placed several Aldridge Foundation bank documents in front of me. My name, my electronic signature, and an authorization I had never made were all there.\n\n“That isn't the only transfer,” he continued. “Nearly eight hundred thousand dollars is missing.”\n\nMy phone vibrated. It was a message from Graham.\n\n“Tomorrow, everyone will know what you did. If you want to protect your reputation and avoid trouble, you'd better come back.”\n\nI looked up at Lucas, unable to hold back my tears.\n\n“What are they trying to do to me?”\n\nVincent closed the door before answering.\n\n“Abigail, we believe Graham and Camille have been planning something far worse than ending your engagement for months.”\n\nI thought returning that ring would be enough to reclaim my dignity. But the folder concealed a much deeper betrayal, and the man who had disappeared from my life five years earlier knew a secret that could change everything.\n\nPart 2 is already in the first comment 😉 Type “RING” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40180,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1330-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1483524947241706",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 15:00": {
    "langs": {},
@@ -24551,6 +24639,14 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-13 18:00",
+   "status": "used"
+  },
+  "post:100067526447776_1483524947241706": {
+   "fingerprint": "38153e624fdc005d9c94",
+   "link": "https://www.facebook.com/share/1FihBL7m9E/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-16 13:30",
    "status": "used"
   },
   "post:100078010841607_1139251742018510": {
