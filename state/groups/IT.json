@@ -22463,12 +22463,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196957260740204_1880947459647568",
        "error": null,
        "last_attempt": "2026-12-16T00:55:01+04:00",
        "mode": "schedule",
        "photo_id": "122196957230740204",
        "post_id": "522563040946534_122196957260740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mia nipote di 12 anni è tornata da scuola con la testa rasata: quando sono corsa a chiedere spiegazioni, ho scoperto la verità",
@@ -22521,7 +22523,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0200-it.jpg"
    },
    "source_key": "post:61567567164291_122109381734585572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
