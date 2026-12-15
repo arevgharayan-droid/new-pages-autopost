@@ -5,6 +5,7 @@
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01a483f31f763fb74224": "2026-12-14T23:08:19+00:00",
   "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
+  "03fd14bcd16c050ea261": "2026-12-15T20:52:14+00:00",
   "04efe316e5ee5985e779": "2026-12-13T23:51:51+00:00",
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
@@ -51,6 +52,7 @@
   "29a18c6648665c0a434c": "2026-12-08T21:31:53+00:00",
   "2a88add35c4df4cdd2b8": "2026-12-07T22:05:35+00:00",
   "2baf5ebfebd21146eabf": "2026-12-09T22:43:47+00:00",
+  "2c44468cf62e35b172f7": "2026-12-15T20:52:14+00:00",
   "2c538b8fd6a7fd7fec86": "2026-12-05T17:21:03+00:00",
   "2c8f36e251ed75ed839b": "2026-12-13T23:51:51+00:00",
   "2ccb62a69a947104772c": "2026-12-03T20:41:56+00:00",
@@ -251,6 +253,7 @@
   "e13e3c670193552fa18d": "2026-12-02T20:29:42+00:00",
   "e432e29acd64a7f61dc0": "2026-12-09T22:26:52+00:00",
   "e5317556bc79336c5d1a": "2026-12-12T22:20:47+00:00",
+  "e68af0f23cd67f1bf61c": "2026-12-15T20:52:14+00:00",
   "e7180cd409cc2e7a6d4b": "2026-12-05T13:23:18+00:00",
   "e735ea5e2ff4206a422d": "2026-12-12T11:28:06+00:00",
   "e8ec643a2b61b3b074d4": "2026-12-06T21:43:12+00:00",
@@ -284,7 +287,8 @@
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
   "fc497ee92162d14d3db4": "2026-12-10T23:05:41+00:00",
   "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00",
-  "fe70de237853d0031287": "2026-12-07T22:38:32+00:00"
+  "fe70de237853d0031287": "2026-12-07T22:38:32+00:00",
+  "ff7d90ddbce768696dc7": "2026-12-15T20:52:14+00:00"
  },
  "outputs": {
   "1024244057448787_122131066893305242": "2026-12-01T20:11:06+00:00",
@@ -21827,7 +21831,93 @@
   },
   "2026-12-16 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Enkelin (12) kam mit kahlgeschorenem Kopf aus der Schule – was der Direktor mir auf dem Schulhof erzählte, brach mir das Herz",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40163,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi nieta de 12 años volvió del colegio con la cabeza rapada, y lo que descubrí en la escuela me hizo llorar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40165,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn kleindochter van 12 kwam met een kaalgeschoren hoofd thuis van school – wat de directeur me vertelde, brak mijn hart",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40162,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha neta de 12 anos voltou da escola com a cabeça raspada, e a verdade que descobri no pátio me fez chorar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40164,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T02:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937546176_122109381680585572_7104758450733546223_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LvQZyTOyvEsQ7kNvwEilTTF&_nc_oc=AdqWFK4VquaP4FmTYQIGvNb0LPRGXSM0WNYBZjjBWAHLkjucaCdkIo7S13EhxZUqMhM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wlzy7FKC-rfDedhkhbGjjw&_nc_tpa=Q5bMBQKSm7oWgb2eX1JiK-KHktgAypO_RZnYlASBfv2nKcsvCBaq8w3kOTu1tcV102tZvi8VajlhVBT_ZQ&oh=00_AQWGaThBxC4SLxd_7zMfO4BCBoxG0yQvRcrvT0Fyl8o29g&oe=6B2768CD",
@@ -21839,7 +21929,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0200-pt.jpg"
    },
    "source_key": "post:61567567164291_122109381734585572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -22735,7 +22825,7 @@
    "origin": "manual",
    "page_id": "61567567164291",
    "slot": "2026-12-16 02:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
