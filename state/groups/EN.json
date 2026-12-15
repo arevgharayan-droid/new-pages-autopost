@@ -23088,7 +23088,13 @@
     "text": "On the Morning of My Son’s Wedding, I Woke Up With My Head Shaved and a Note From His Bride: “Now You Finally Look Like the Ridiculous Old Woman You Are. Do Us All a Favor and Stay Home.” I Wiped Away My Tears, Put On a Wig, and Attended the Wedding Anyway. When My Daughter-in-Law Saw Me Stand Up to Give My Toast, She Smirked. Little Did She Know That One Decision I’d Made That Morning Would Change Her Life Forever.\n\n“Now you finally look like the ridiculous old woman you are. Do us all a favor and stay home today.”\n\nThat was the note my future daughter-in-law left beside my bed after shaving my head while I slept. What Rachel apparently hadn't considered was that the $120 million wedding gift I'd arranged for her and my son still required my final authorization.\n\nBut it wasn't Rachel's cruelty that broke my heart that morning. It was what my own son said when I called him for help.\n\n“Mom, whatever happened, don't you dare turn our wedding into another one of your little dramas.”\n\nI was sixty-eight years old. I'd buried my husband, built a successful business alongside him, and spent forty years making sure our only child never went without anything he needed. Now, on what should have been one of the happiest days of my life, I stood barefoot in my bathroom, staring at a woman I barely recognized.\n\nMy beautiful silver hair was gone.\n\nI'd worn it shoulder-length for nearly twenty years. Walter used to tell me that he loved the silver more than the brown hair I'd had when we first met. After he passed away, I couldn't bring myself to change it.\n\nNow someone had made that decision for me.\n\nI returned to my bedroom, picked up Rachel's handwritten note, and called Brandon again. When he finally answered, I could hear people laughing in the background.\n\n“Brandon, please listen to me. Someone came into my bedroom last night. My hair is gone. Rachel left me a note.”\n\n“Mom, I'm getting dressed. We've got a photographer coming in twenty minutes.”\n\n“Did you hear what I just said?”\n\n“Rachel told me you were upset about something. Can we please deal with this tomorrow?”\n\nMy voice broke.\n\n“I'm your mother, sweetheart. I'm frightened.”\n\nHe sighed.\n\n“And I'm getting married today. For once, can something not be about you?”\n\nThank you for staying with me this far. ❤️ It truly means a lot that you took the time to read this story. There’s still more waiting ahead, and I hope you’ll stay until the very end. If you’re still here, leave a little “PIN” below. Sending love to everyone who made it this far. 💕"
    },
    "source_key": "post:100054362119467_1679554003866654",
-   "status": "preparing"
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 20:30": {
    "adhoc": true,
@@ -23105,7 +23111,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-16T22:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937396830_1492585109642493_6464130342781162267_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rBDYTVqxnkgQ7kNvwGdtUYF&_nc_oc=AdpUNzjNx_AXe6jnJ4DLr0owgyKSgtYPVtN6RHtojYXi1fiv0xbwz3ikDrCaOBpyVGU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=iqtbOqjIAEgaZ3-JLd1GLQ&_nc_tpa=Q5bMBQJCASCrCykwpBmoK2orV-Ry11v8FLFvh_TEG1cPFPE-FJ4PyXhDJNyW8bjN0_OvrvIX0SiQ2zCf9Q&oh=00_AQXrQ2Ma87CVZQEanUbU-0ep8ihqHiYJARX_NRFgMd2FSQ&oe=6B278DEB",
+    "link": "https://www.facebook.com/share/1Bu61MC7ZT/",
+    "origin": "manual",
+    "page_id": "100066730531753",
+    "text": "😲 \" Papa ! Regarde ! C'est maman ! \" a crié ma fille en apercevant une sans-abri. J'ai voulu lui expliquer que sa mère était décédée, mais lorsque j'ai vu le visage de cette femme, je suis resté sans voix.\n\nDepuis trois ans, je vivais seul avec ma fille Poppy, convaincu que ma femme était décédée dans un accident de voiture. J’avais assisté à ses funérailles. Le cercueil était fermé et ma mère, Victoria, s’était occupée de toutes les formalités.\n\nCe jour-là, je rentrais avec ma fille quand elle a lâché ma main et a couru vers une femme assise sous l'auvent d'un magasin.\n\n— Maman ! C’est vraiment toi !\n\nJ'ai couru pour la rattraper et lui expliquer que ce ne pouvait pas être sa mère, mais la femme l’a serrée dans ses bras en pleurant. Puis elle a levé les yeux vers moi.\n\nC’était vraiment ma femme, Adriana. Je n'arrivais pas à comprendre comment cela pouvait être possible.\n\nJe l’ai installée dans ma voiture et j’ai essayé de comprendre ce qui lui était arrivé. Ce qu'elle m'a raconté m'a laissé sans voix.\n\nLe texte complet est dans l'article du premier commentaire 👇👇👇."
+   },
+   "source_key": "post:100066730531753_1492611322973205",
+   "status": "preparing"
   },
   "2026-12-17 00:00": {
    "langs": {},
@@ -23838,6 +23852,14 @@
    "page_id": "100064502274900",
    "slot": "2026-11-24 21:00",
    "status": "used"
+  },
+  "post:100066730531753_1492611322973205": {
+   "fingerprint": "c1ab653387513cbbbe20",
+   "link": "https://www.facebook.com/share/1Bu61MC7ZT/",
+   "origin": "manual",
+   "page_id": "100066730531753",
+   "slot": "2026-12-16 22:30",
+   "status": "reserved"
   },
   "post:100067526447776_1454362120157989": {
    "fingerprint": "16445f85c7463b6755a6",
