@@ -22327,7 +22327,9 @@
      "pages": {},
      "title": "21 Jahre nach ihrem Verschwinden schickte sie drei Samtschachteln zum Geburtstag der Drillinge – doch der Brief davor galt nur ihrem Vater",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 40251,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -22395,6 +22397,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-16T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937671685_122159864379170576_3978902862033664708_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PIeeumcw87oQ7kNvwG0LCpU&_nc_oc=AdrOkkeCY1-XRfkF9bmKk8vG72VqLGHH3ed7xx0mHnMnDurF2d9jB7L9U6kYNO9aKyQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=kSxKxeK8e1WIxHmVhegYsQ&_nc_tpa=Q5bMBQKPpimhqEtzJ52TH_NtzO8wyN_J3astp8q_oroyMDEDDDUbXcmPXuiRiksyVCQIQ6SsSwlLNYfaHA&oh=00_AQW-GrdIvukbkEAxQL-bFpRunB1XCHmjUDVjnaX7kL0NOQ&oe=6B277B7E",
@@ -22406,7 +22409,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1100-pt.jpg"
    },
    "source_key": "post:61585117295331_122159864397170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25028,7 +25031,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-16 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
