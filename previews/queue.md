@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 6
+### FR (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -110,14 +110,15 @@
 - ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1CaR3WxbhH/
 - ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/1LwRHV2Puh/
 - ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/1CpELLLXqQ/
-- ✅ чужая страница · 2593 знаков, фото есть · «"“Your face looks like an unfinished statue, mister.” I slowly lowered the glass of whiskey in my ha…»
-- ✅ чужая страница · 3342 знаков, фото есть · «"“Please, mister. I only need two dollars.” A freezing six-year-old girl blocked my path on a Chicag…»
-- ✅ чужая страница · 3551 знаков, фото есть · «"The only thing my maid's three-year-old daughter wanted from God was a healthy mother and a little …»
-- ✅ чужая страница · 2743 знаков, фото есть · «"The maid’s little girl was hiding behind my trash cans, sobbing because someone had framed her moth…»
-- ✅ чужая страница · 2555 знаков, фото есть · «"Seven years after I buried my wife, a little girl stopped me on a cobblestone street, held up Clair…»
-- ✅ чужая страница · 2339 знаков, фото есть · «“Handle It Yourself! Stop Being So Dramatic!” My Husband Snapped When I Went Into Labor With Our Twi…»
+- ⏭ уже взята (used, 2026-12-15 11:00): https://www.facebook.com/share/1X76EmekHj/
+- ⏭ уже взята (used, 2026-12-15 14:00): https://www.facebook.com/share/19bMTF1FQN/
+- ⏭ уже взята (used, 2026-12-15 16:30): https://www.facebook.com/share/1D139kHGeL/
+- ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/1A3ozD951x/
+- ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/1FBruh8BLM/
+- ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1FfbySHLsC/
+- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
 
-### IT (17 стр.) — ждут публикации: 6
+### IT (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -225,14 +226,14 @@
 - ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1abDcHdziq/
 - ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/154cvv4PncV/
 - ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/155TTHEFeex/
-- ✅ чужая страница · 6225 знаков, фото есть · «"On Christmas Eve, my husband asked me to come home early because his mother had planned a “special …»
-- ✅ чужая страница · 4467 знаков, фото есть · «"Four years after my divorce, a little girl called me during an $80 million business meeting and whi…»
-- ✅ чужая страница · 3005 знаков, фото есть · «"The most feared mafia boss in New York pretended to sleep because he suspected his new maid was hid…»
-- ✅ чужая страница · 3278 знаков, фото есть · «"""At 10:47 on a stormy October night, my five-year-old daughter begged Long Island's most feared ma…»
-- ✅ чужая страница · 3209 знаков, фото есть · «"I was eight years old when I dropped to my knees in the middle of a crowded store and begged for ba…»
-- ✅ чужая страница · 3648 знаков, фото есть · «After an argument with my mother-in-law, my husband rushed to her defense, crossed a line I could ne…»
+- ⏭ уже взята (used, 2026-12-15 14:00): https://www.facebook.com/share/1DVd88S2Ec/
+- ⏭ уже взята (used, 2026-12-15 16:30): https://www.facebook.com/share/1Hqxs6S75g/
+- ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/1CfkijX9VS/
+- ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/1HjJqMzuUe/
+- ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1DzNi91JXQ/
+- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
 
-### EN (16 стр.) — ждут публикации: 6
+### EN (16 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -341,14 +342,15 @@
 - ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1CrKKXJVqT/
 - ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/19tbpBkf4U/
 - ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/1KjjvStND8/
-- ✅ чужая страница · 3604 знаков, фото есть · «"Everyone Avoided the Mafia Boss’s Autistic Son—Until I Asked Him to Dance! My hands were shaking as…»
-- ✅ чужая страница · 3829 знаков, фото есть · «"My eight-year-old son walked 14 miles barefoot to my office, carrying his eight-month-old sister wr…»
-- ✅ чужая страница · 3629 знаков, фото есть · «"DO YOU KNOW WHAT I DO TO PEOPLE WHO STEAL FROM ME?” My voice thundered across the garden as a baref…»
-- ✅ чужая страница · 5236 знаков, фото есть · «"Nine years after our divorce, my ex-husband—an Army colonel—arrived at my mother's funeral with his…»
-- ✅ чужая страница · 3349 знаков, фото есть · «"My maid's five-year-old daughter burst into my office and demanded that I punish my ninety-pound gu…»
-- ✅ чужая страница · 2246 знаков, фото есть · «“Your Brother’s Future Father-in-Law Is a Decorated Army Colonel. Keep Your Mouth Shut and Don’t Emb…»
+- ⏭ уже взята (used, 2026-12-15 11:00): https://www.facebook.com/share/1EH1TwGvGC/
+- ⏭ уже взята (used, 2026-12-15 14:00): https://www.facebook.com/share/1GSe8HH72P/
+- ⏭ уже взята (used, 2026-12-15 16:30): https://www.facebook.com/share/1MY4JGJYFD/
+- ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/18no6Ac2rq/
+- ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/1TRscvbwNU/
+- ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1EbHcBVg1W/
+- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 6
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -435,10 +437,11 @@
 - ⏭ уже взята (used, 2026-12-14 18:00): https://www.facebook.com/share/1FtjqwDDgv/
 - ⏭ уже взята (used, 2026-12-14 21:00): https://www.facebook.com/share/155TTHEFeex/
 - ⏭ уже взята (used, 2026-12-15 00:00): https://www.facebook.com/share/1CrPmSc38k/
-- ✅ чужая страница · 4082 знаков, фото есть · «"The fifth nanny fled New York’s most feared mafia boss’s mansion barefoot, her blouse torn and tear…»
-- ✅ чужая страница · 5325 знаков, фото есть · «"At 2:17 p.m., my eight-year-old son walked 14 miles to my office barefoot, carrying his eight-month…»
-- ✅ чужая страница · 3394 знаков, фото есть · «"“Make me walk again, little girl, and I'll give your family a million dollars.” My wealthy friends …»
-- ✅ чужая страница · 3598 знаков, фото есть · «"Seven years after my ex-husband kicked me out of our home while I was pregnant, I received news tha…»
-- ✅ чужая страница · 2824 знаков, фото есть · «"The night before my wedding, I discovered that my fiancée had threatened to throw my five-year-old …»
-- ✅ чужая страница · 4110 знаков, фото есть · «For 19 Nights, A 7-Year-Old Girl Called 911 At Exactly 8:15 P.M. To Practice Her Spelling Words With…»
+- ⏭ уже взята (used, 2026-12-15 11:00): https://www.facebook.com/share/1CVFEXoDT5/
+- ⏭ уже взята (used, 2026-12-15 14:00): https://www.facebook.com/share/1EPqryvfQa/
+- ⏭ уже взята (used, 2026-12-15 16:30): https://www.facebook.com/share/1AMgk2uEun/
+- ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/1ADMSTm5mS/
+- ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/19Nww4hmyd/
+- ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1DiBF1UCJF/
+- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
 
