@@ -24085,7 +24085,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-16T18:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/933542550_1680410200447701_3585939491462531571_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KWCLjJfFqgcQ7kNvwFg32rr&_nc_oc=Adptid_UqvhQPit1Wv_uaHYQpNNKffnL0cFDgr2AyybyVfkQlqtHDxPMVY0nEtRYkeE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3srdfDyVxWg7bnNWQlxxMA&_nc_tpa=Q5bMBQIctumCkFq4S7tYYL0y73xInRTmUi245cqzVT1vgOs24muSE2ZrvPE_t2z3Xiw5SthIcSgmLNw63g&oh=00_AQUdF77NIqpzmmHt82CVP-YBpbNS3oUYTVd1fXGCl_pI9w&oe=6B27A075",
+    "link": "https://www.facebook.com/share/1AEwtrGuFh/",
+    "origin": "manual",
+    "page_id": "100054362119467",
+    "text": "During Christmas Eve dinner, my drunken brother-in-law cornered my eight-year-old daughter, leaving her in tears. Instead of stepping in, my mother-in-law shouted, “It's about time somebody taught that child some manners!” She'd always dismissed me as a harmless little librarian. I quietly took off my glasses and set them on the table. Seconds later, nobody was laughing anymore. They had no idea what I'd learned during twenty years in Army special operations.\n\n“Teach that little girl some manners! It's about time somebody did!” my mother-in-law shouted as her drunken son cornered my eight-year-old daughter against the dining room wall.\n\nI took off my reading glasses and placed them beside my dinner plate. Within seconds, my daughter was safely behind me, my brother-in-law was on the floor, and my mother-in-law was staring at me in disbelief. For eleven years, she'd dismissed me as a timid librarian. She had never bothered to ask what I'd done during my twenty years in the United States Army.\n\nBut what my teenage nephew revealed immediately afterward made me realize that our Christmas Eve disaster had begun long before we arrived for dinner.\n\nMy name is Rosemary Bennett. I was forty-seven years old and worked at a public library outside Columbus, Ohio. My husband, Daniel, was a civil engineer, and our daughter, Lucy, was the kind of little girl who collected pretty rocks, rescued worms from sidewalks after rainstorms, and believed homemade Christmas presents were the most wonderful gifts in the world.\n\nMy mother-in-law, Marilyn, had considerably different opinions about what made something valuable.\n\nTwo weeks before Christmas, Daniel's younger brother, Mitchell, had come to our house carrying a leather folder and wearing the confident smile he always wore when he needed somebody else's money.\n\n“I've finally found something that's going to work,” he announced, spreading several documents across our kitchen table. “An upscale restaurant. Great location, tremendous potential. I just need a little help getting the financing approved.”\n\nMitchell was thirty-nine and had already gone through four unsuccessful businesses. According to him, every failure had been somebody else's fault.\n\nDaniel examined the paperwork.\n\n“You're asking us to guarantee a sixty-thousand-dollar loan?”\n\n“It's just a signature, Danny. I'm not asking you to write me a check.”\n\nI pulled the documents toward me.\n\n“Have you signed a lease for the restaurant?”\n\n“We're working on that.”\n\n“Do you have a business plan? Projected expenses? Anything showing how you intend to repay this?”\n\nMitchell leaned back and laughed.\n\n“Rosemary, you work at a library. Let's not pretend you're some kind of financial expert.”\n\n“I don't need to be a financial expert to understand what happens when somebody guarantees a loan that doesn't get repaid.”\n\n“It's my brother's money, too.”\n\n“And it's our daughter's future. We're not signing.”\n\nThank you for staying with this story all the way to this point. ❤️ I really appreciate every person who takes the time to read. If you’re still curious about what happens next and want to continue with the full story, leave a little “GREAT” below. I’d love to know who’s still here. 💕",
+    "wp_media_id": 40205,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1830-fr.jpg"
+   },
+   "source_key": "post:100054362119467_1680410560447665",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 20:30": {
    "adhoc": true,
@@ -24714,6 +24730,14 @@
    "page_id": "100053521322779",
    "slot": "2026-12-09 21:00",
    "status": "used"
+  },
+  "post:100054362119467_1680410560447665": {
+   "fingerprint": "32e08b8eb68e714d3288",
+   "link": "https://www.facebook.com/share/1AEwtrGuFh/",
+   "origin": "manual",
+   "page_id": "100054362119467",
+   "slot": "2026-12-16 18:30",
+   "status": "reserved"
   },
   "post:100059505912199_1491721992821317": {
    "fingerprint": "4e2af23c6e08f0eb3061",

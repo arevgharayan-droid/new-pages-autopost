@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
+  "04ee80629b0d2a32446f": "2026-12-15T22:29:28+00:00",
   "075c2e0bbc13a748d913": "2026-12-05T13:40:36+00:00",
   "10f42f1929f64a045b46": "2026-12-10T23:09:13+00:00",
   "11a3e62ddb785666a990": "2026-12-14T00:11:27+00:00",
@@ -23097,7 +23098,74 @@
   },
   "2026-12-16 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi ha bloccato tutte le carte mentre compravo il latte per nostra figlia, ma lui non sapeva chi avevo nominato al telefono",
+     "warnings": [
+      "длина текста FB 711 слов (исходник 950, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40206,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/955798628_122156048517043653_4663555990491946370_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TF_L6tTwA1UQ7kNvwFqpIRj&_nc_oc=Adp6tAKUmMhzriJospIJf2XtYuYp5k0tLlo5-9IUSdvKOtoabz8ksOHAi2IYu6xKKuA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=OSEQtzgF1dSsdrV8DIa78Q&_nc_tpa=Q5bMBQJa3u_swsOjh6bKr7YAKEOy0d3uo_51VzgAZYtiBAXpUiXI5wC6hilTBPbto3i3FzqMhfVRFdW1AQ&oh=00_AQVAleDgWT2vRVcr0lJaZheyAx9YfZ-mtRLPaxVDgC8DtA&oe=6B2794A6",
@@ -23109,7 +23177,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1630-it.jpg"
    },
    "source_key": "post:61581309613138_122156048745043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24296,7 +24364,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-16 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
