@@ -46,6 +46,7 @@
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
   "22241bc91655c5bdfc1e": "2026-12-13T23:47:54+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
+  "22fb7b9a5eae29b81374": "2026-12-15T22:46:07+00:00",
   "239bb3c84e55d9deee4b": "2026-12-07T22:38:32+00:00",
   "257bc315a5493f9dd015": "2026-12-06T23:18:20+00:00",
   "2641abb278ad6ddd9576": "2026-12-14T22:42:21+00:00",
@@ -133,6 +134,7 @@
   "6e17dd1fe8df55fd6893": "2026-12-14T22:36:25+00:00",
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "6e75956ca5fdda845b83": "2026-12-12T11:22:03+00:00",
+  "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
   "6fffc93283440c824fd1": "2026-12-14T00:05:14+00:00",
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
@@ -231,6 +233,7 @@
   "c4347caf0dc10624142b": "2026-12-15T22:28:58+00:00",
   "c48d26893631f9b1c645": "2026-12-15T22:16:40+00:00",
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
+  "c7dc3d0d9a359f2437f1": "2026-12-15T22:46:07+00:00",
   "c8058a7f82e94df3cd17": "2026-12-14T22:54:58+00:00",
   "c8dcbe8b0a220f4dfa19": "2026-12-10T22:59:54+00:00",
   "c9bba1322d3657146d70": "2026-12-15T22:37:18+00:00",
@@ -259,6 +262,7 @@
   "d564567e379f9544c0c8": "2026-12-07T22:38:32+00:00",
   "d56a3e4578202a345a1a": "2026-12-13T23:56:27+00:00",
   "d576d71ceca854745cd1": "2026-12-15T22:37:18+00:00",
+  "d6d78470b948df0df0ea": "2026-12-15T22:46:07+00:00",
   "d707b51d04bd9876d6e5": "2026-12-09T22:32:46+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
@@ -22278,7 +22282,90 @@
   },
   "2026-12-16 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "21 Jahre nach ihrem Verschwinden schickte sie drei Samtschachteln zum Geburtstag der Drillinge – doch der Brief davor galt nur ihrem Vater",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposa nos abandonó con tres bebés, y 21 años después llegaron tres cajas de terciopelo con una carta que no era para mis hijas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40241,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na 21 jaar zonder een woord kreeg onze drieling op haar verjaardag drie fluwelen doosjes van hun moeder, maar het envelopje was voor mij",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40239,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vinte e um anos depois de ela partir, três caixas de veludo chegaram no aniversário das nossas filhas trigêmeas, com um bilhete que não era para elas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40240,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-16T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937671685_122159864379170576_3978902862033664708_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PIeeumcw87oQ7kNvwG0LCpU&_nc_oc=AdrOkkeCY1-XRfkF9bmKk8vG72VqLGHH3ed7xx0mHnMnDurF2d9jB7L9U6kYNO9aKyQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=kSxKxeK8e1WIxHmVhegYsQ&_nc_tpa=Q5bMBQKPpimhqEtzJ52TH_NtzO8wyN_J3astp8q_oroyMDEDDDUbXcmPXuiRiksyVCQIQ6SsSwlLNYfaHA&oh=00_AQW-GrdIvukbkEAxQL-bFpRunB1XCHmjUDVjnaX7kL0NOQ&oe=6B277B7E",
