@@ -23401,12 +23401,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138282247478092_4694846217461425",
        "error": null,
        "last_attempt": "2026-12-15T02:57:42+04:00",
        "mode": "schedule",
        "photo_id": "122138282217478092",
        "post_id": "1359229170603183_122138282247478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il m'a raccroché au nez en plein travail pour fêter les 60 ans de sa mère, mais trois jours plus tard, il a blêmi en voyant qui tenait nos jumeaux",
@@ -23463,7 +23465,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0000-fr.jpg"
    },
    "source_key": "post:61581309613138_122156006367043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
