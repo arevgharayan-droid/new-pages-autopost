@@ -52,6 +52,7 @@
   "944c3b7d59ce1d50932a": "2026-12-05T16:23:04+00:00",
   "9675c1a0e40a4e7a41b2": "2026-12-05T13:25:01+00:00",
   "969cd562fc6a413cd710": "2026-12-06T23:20:47+00:00",
+  "97d026f0e8ca53e13a96": "2026-12-15T22:46:15+00:00",
   "9f3d02df9d69ec6527ac": "2026-12-05T13:18:34+00:00",
   "a025be36c1611985fced": "2026-12-12T22:21:27+00:00",
   "a40f8ceed40839ec5cb8": "2026-12-09T22:45:23+00:00",
@@ -23451,7 +23452,72 @@
   },
   "2026-12-16 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mia figlia di 15 anni ha smesso di dirmi quando stava male: «Papà pensa sempre che inventi tutto». Quando il medico l'ha visitata, il suo volto è cambiato",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40242,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939769175_122239300892328214_1067550079147919859_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Tu6m_F7aYocQ7kNvwHtTpq4&_nc_oc=AdqOVmIJcwrivnxpzbiTPe7xRJLYSYLBz8zOL0UPW30xMm6sl5_GUrKleCL_cOMd86w&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=n8ZbGiRx5jdB71nzzPLBFg&_nc_tpa=Q5bMBQKn1EwH8apXo6zkbZJiJ_RcVns_rbVEk0q7LiX-MjiJMXjx0Q_hndcrYL_UuOMjXeIKzFYiWfaaGQ&oh=00_AQVJLAEL4RZ8l7HA3awT4xYiEGEEuV88vOjEkHEBaTU24w&oe=6B277DCE",
@@ -23463,7 +23529,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1830-it.jpg"
    },
    "source_key": "post:61559846438723_122239300970328214",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25029,7 +25095,7 @@
    "origin": "manual",
    "page_id": "61559846438723",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61567567164291_122109381734585572": {
    "fingerprint": "a5ef30deda2ae30f5a4c",
