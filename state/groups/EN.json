@@ -22810,7 +22810,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-16T16:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/961465953_122156055603043653_2978626983231393597_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=qzfEuMtyHQUQ7kNvwE1iPTu&_nc_oc=AdorHVa1oiERAQIiHjn4MuO1ZUSH9cG7qZowTopEi21EBIOQzvbnEXQFZRYVsyvwj_k&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=rla38oJIdQZzVFuJZJZInA&_nc_tpa=Q5bMBQISpf_hDo2E2DQ0Ld_x_sruLOcguhEcHpz-SnQh9CCaAE0bh8dxSgPUzlFek0_osqvOeDF-l5V8pw&oh=00_AQWI6rsuZG1L1-7Qi_uyvmkytHB6q1NUZ5Hsaq6tt5nRHQ&oe=6B279FA1",
+    "link": "https://www.facebook.com/share/197nb26riu/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "Minutes Before I Began an Eight-Hour Pediatric Heart Surgery, a Detective Called: “Your 8-Year-Old Daughter Is in the ER With Both Wrists Seriously Injured. Her Stepmother Did It Because She Played the Piano—and She's Begging Us Not to Tell Her Daddy.” As an Army Surgeon, I Kept My Hands Steady, Saved Someone Else's Baby, and Flew Home to Mine. At Her Hospital Bed, My Ex-Husband Tried to Take Away My Custody Rights While His Wealthy Wife Smirked, Convinced There Was No Evidence Left. But She Had Overlooked One Small Detail—and I Knew Exactly Where to Look.\nThe Call Before Surgery\n\nThe morning I learned that my eight-year-old daughter had been seriously injured, I was standing in the surgical wing of a United States military medical center in San Antonio, Texas, preparing to perform one of the most complicated pediatric heart operations of my career. Beyond the scrub room window, a six-month-old baby named Lucy Bennett lay beneath a collection of medical instruments and monitoring equipment, while her young parents waited anxiously in a consultation room, hoping that the little girl they had brought into the world would eventually be healthy enough to take home.\n\nFor nearly twelve years, I had served as a pediatric cardiothoracic surgeon in the United States Army Medical Corps, and although my profession had required considerable personal sacrifice, I had always taken comfort in knowing that the hours I spent away from my own daughter meant that other mothers might have more years with theirs.\n\nMy name is Major Caroline Prescott, and until that particular November morning, I believed I had learned how to remain composed under almost any circumstances.\n\nI was finishing my surgical preparations when Sergeant Andrew Collins appeared beside the doorway, holding a telephone and wearing an expression that immediately made me uneasy.\n\n“Major Prescott, I'm sorry to interrupt, but there's a detective from Columbus, Ohio, who says he needs to speak with you immediately.”\n\nWithout interrupting my preparations, I glanced toward the operating room, where my colleagues were already waiting.\n\n“Can you ask him to leave his contact information? We're about to begin, and this procedure could take most of the day.”\n\nAndrew hesitated before answering, and something in his voice changed when he finally spoke.\n\n“Ma'am, he says it's about your daughter. It's about Molly.”\n\nEvery thought concerning the operation seemed to disappear from my mind as I turned toward him, allowing him to hold the telephone near my ear without disturbing my surgical preparations.\n\nThe man introduced himself as Detective Thomas Reed, an investigator assigned to cases involving vulnerable children, and although he spoke with the careful professionalism of someone accustomed to delivering difficult news, nothing could have prepared me for what followed.\n\n“Major Prescott, your daughter was admitted to the emergency department at a children's hospital here in Columbus earlier this morning. She has serious injuries to both wrists, and the physicians believe she'll require surgical treatment.”\n\nFor several seconds, I could hear nothing except the pounding of my own heart.\n\n“Both wrists? What happened to her?”\n\n“Your former husband's wife, Audrey Kensington, told hospital staff that Molly fell down the staircase at their residence. However, the medical findings don't appear consistent with that explanation, and your daughter has provided a different account.”\n\nI closed my eyes, trying desperately to understand what he was telling me.\n\nMolly had always been a gentle, affectionate child who loved books, miniature garden projects, and the old piano that had belonged to my grandmother. Whenever I was away on military assignments, she would practice a little melody that I had taught her, recording herself on her father's tablet so that she could send the music to me.\n\n“Detective, please tell me what my daughter said.”\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Pin” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40188,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1630-en.jpg"
+   },
+   "source_key": "post:61581309613138_122156055687043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 18:00": {
    "langs": {},
@@ -24067,6 +24083,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-14 21:00",
    "status": "used"
+  },
+  "post:61581309613138_122156055687043653": {
+   "fingerprint": "40e04d845651c4dc7105",
+   "link": "https://www.facebook.com/share/197nb26riu/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-16 16:30",
+   "status": "reserved"
   },
   "post:61581309613138_122156057109043653": {
    "fingerprint": "743f233cb8a66eef67cf",
