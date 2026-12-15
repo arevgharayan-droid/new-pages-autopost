@@ -48,6 +48,7 @@
   "91296eaa86efc6225b44": "2026-12-10T23:08:48+00:00",
   "9821f30e4f33fa0e2217": "2026-12-12T11:21:53+00:00",
   "9c3b4f910c7d477f7d0b": "2026-12-06T21:55:22+00:00",
+  "9d1a916842625d54afaf": "2026-12-15T22:29:42+00:00",
   "9f15fab7b839de2a0d52": "2026-12-10T23:02:24+00:00",
   "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
   "a4d6da9b527f2e1e9812": "2026-12-03T11:47:15+00:00",
@@ -24083,7 +24084,74 @@
   },
   "2026-12-16 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon beau-frère ivre a acculé ma fille de 8 ans au Réveillon, et ma belle-mère a crié qu'il était temps qu'on lui apprenne les bonnes manières : j'ai posé mes lunettes sur la table",
+     "warnings": [
+      "длина статьи 995 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40207,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/933542550_1680410200447701_3585939491462531571_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KWCLjJfFqgcQ7kNvwFg32rr&_nc_oc=Adptid_UqvhQPit1Wv_uaHYQpNNKffnL0cFDgr2AyybyVfkQlqtHDxPMVY0nEtRYkeE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3srdfDyVxWg7bnNWQlxxMA&_nc_tpa=Q5bMBQIctumCkFq4S7tYYL0y73xInRTmUi245cqzVT1vgOs24muSE2ZrvPE_t2z3Xiw5SthIcSgmLNw63g&oh=00_AQUdF77NIqpzmmHt82CVP-YBpbNS3oUYTVd1fXGCl_pI9w&oe=6B27A075",
@@ -24095,7 +24163,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1830-fr.jpg"
    },
    "source_key": "post:100054362119467_1680410560447665",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24737,7 +24805,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1491721992821317": {
    "fingerprint": "4e2af23c6e08f0eb3061",
