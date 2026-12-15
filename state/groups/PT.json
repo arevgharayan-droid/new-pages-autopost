@@ -10,6 +10,7 @@
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "066418fe5d353c349cd3": "2026-12-02T20:18:38+00:00",
+  "068e99fbc496de9b33f5": "2026-12-15T22:28:58+00:00",
   "06a03a081b2889ecb951": "2026-12-10T23:05:41+00:00",
   "070f5b6338dd19b4a1e6": "2026-12-09T22:43:47+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
@@ -132,6 +133,7 @@
   "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
   "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
+  "78ebaec6b106d91909f3": "2026-12-15T22:28:58+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
   "7cef6aa6542488d35f07": "2026-12-02T14:53:36+00:00",
@@ -217,6 +219,7 @@
   "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
   "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
   "c3c1ad8c9592b84d6087": "2026-12-09T22:38:20+00:00",
+  "c4347caf0dc10624142b": "2026-12-15T22:28:58+00:00",
   "c48d26893631f9b1c645": "2026-12-15T22:16:40+00:00",
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
   "c8058a7f82e94df3cd17": "2026-12-14T22:54:58+00:00",
@@ -235,6 +238,7 @@
   "d09fcff9b4309e14f701": "2026-12-07T22:44:40+00:00",
   "d0a6652378182d8ad0ec": "2026-12-03T11:45:37+00:00",
   "d169458a14e0b6ff8c63": "2026-12-03T11:33:57+00:00",
+  "d180ef2e3d863df98325": "2026-12-15T22:28:58+00:00",
   "d269cb00e97fbc0deba6": "2026-12-08T21:36:54+00:00",
   "d33b79b645911753243f": "2026-12-03T18:35:15+00:00",
   "d37d79a6170057760cd5": "2026-12-07T22:16:27+00:00",
@@ -22692,7 +22696,97 @@
   },
   "2026-12-16 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er kündigte die Krankenversicherung unserer kranken Kinder und lachte mich aus – zwei Stunden nach meinem Anruf stand er flehend vor meiner Tür",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40201,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pedí el divorcio tras descubrir su infidelidad, y él canceló el seguro médico de nuestros hijos: dos horas después de una llamada, estaba suplicando en mi puerta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40204,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man zegde de ziekteverzekering van onze kinderen op en lachte me uit toen ze koorts hadden. Twee uur na mijn telefoontje stond hij smekend voor mijn deur",
+     "warnings": [
+      "длина текста FB 530 слов (исходник 650, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40200,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele cancelou o plano de saúde dos filhos e riu da minha aflição, mas uma única ligação o trouxe até a minha porta em duas horas",
+     "warnings": [
+      "длина текста FB 514 слов (исходник 650, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40202,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939768567_1668220608333327_5625910702090492552_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ztQbA3FafGIQ7kNvwHWkxvP&_nc_oc=AdqAjlWB2LW7WZsvz61NLdq2tJrfQA-fVbFT3Akno0LxkmYNtY_8IWGkO68LBe8lLR8&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RXZXBJlHxKq4Jbnptuc97g&_nc_tpa=Q5bMBQJsog4So6Gd1s-O8CS4ct1k7a0Jja-RM2YV0joBhQyyjTqCyA1_Trvp0wGGxhlg44wiDIjHsm4KxA&oh=00_AQXgnhVqCLFWjF9rkp65j8fF6znn-VS9zH0UzuAdSea_vA&oe=6B278E8A",
@@ -22704,7 +22798,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1830-pt.jpg"
    },
    "source_key": "post:100054362119467_1676148350873886",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23263,7 +23357,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
