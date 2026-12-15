@@ -23394,7 +23394,10 @@
      "title": "Adopté al hijo de mi mejor amiga cuando ella murió. Doce años después, mi esposa me despertó a medianoche con lo que él me ocultaba",
      "warnings": [
       "длина текста FB 450 слов (исходник 585, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40227,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -23452,6 +23455,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-17T01:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/896835144_1463891999178471_6338865220952650388_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xH2Np8kVBIIQ7kNvwG7N5El&_nc_oc=AdqRiBazyIgyoMVvPebARLfheyyClkyMYbUB9i-blPI6Cr07M9JoTScTAjWN8sUYVss&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_DAoZM4Un4bTw-N0tcFFSQ&_nc_tpa=Q5bMBQKuBxk2iNZQDAZj61UWLcBeCnwZmGlLxDUkupwJnhZtjeYaGUuAu7-pAwlvUgs0f9jCXW_t4P6fYA&oh=00_AQWpuh54xk_nRemEnwZ6xT0AbGSqVYdRyYg1-YYHLp8l1Q&oe=6B27A64D",
@@ -23463,7 +23467,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-0100-pt.jpg"
    },
    "source_key": "post:100066730531753_1465274115706926",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24154,7 +24158,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-17 01:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1482941907273480": {
    "fingerprint": "b75920f26aa9ba0b3377",
