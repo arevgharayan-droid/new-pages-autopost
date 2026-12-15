@@ -30,6 +30,7 @@
   "69471054be8114c6f50f": "2026-12-09T00:18:28+00:00",
   "6985c000e4fab6cc95f7": "2026-12-05T16:23:40+00:00",
   "69f4afa508502e9eb37f": "2026-12-03T11:34:06+00:00",
+  "6caec2c8a8d80e739ebf": "2026-12-15T20:56:22+00:00",
   "70febd60d5f0dcb2c14c": "2026-12-02T20:18:34+00:00",
   "792facf8948ccf9051e3": "2026-12-08T21:26:11+00:00",
   "7cb2dc40efe945133672": "2026-12-05T13:18:54+00:00",
@@ -23183,7 +23184,74 @@
   },
   "2026-12-16 02:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma petite-fille de 12 ans est rentrée avec le crâne rasé, et ce que le directeur m'a révélé à l'école m'a brisé le cœur",
+     "warnings": [
+      "длина статьи 1032 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40169,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T02:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937546176_122109381680585572_7104758450733546223_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LvQZyTOyvEsQ7kNvwEilTTF&_nc_oc=AdqWFK4VquaP4FmTYQIGvNb0LPRGXSM0WNYBZjjBWAHLkjucaCdkIo7S13EhxZUqMhM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=LS_Y6UHt2dvu2Sqz49gbaQ&_nc_tpa=Q5bMBQKp7wuUTYsOpxUMO33fyOnSQ5C8W5o-XdmPykiFYJjzSyjwM8e28ULd57lNMbtFTIJaUrkRmSyNsw&oh=00_AQXsHdqIBBjskA35wdqXxiqq023F2cWPqUF2Ri0_skpSRA&oe=6B2768CD",
@@ -23195,7 +23263,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0200-fr.jpg"
    },
    "source_key": "post:61567567164291_122109381734585572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24278,7 +24346,7 @@
    "origin": "manual",
    "page_id": "61567567164291",
    "slot": "2026-12-16 02:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
