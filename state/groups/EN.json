@@ -23347,7 +23347,10 @@
      "title": "She Shaved My Head the Night Before My Son's Wedding, but I Still Stood Up to Give the Toast",
      "warnings": [
       "длина статьи 988 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40245,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -23390,6 +23393,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-16T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/940669836_1679553550533366_9011914731723960371_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RuJ1WYIfaMwQ7kNvwFHob7w&_nc_oc=AdogimWBfDxlNQRGNjoq4CVDeox5ObRdpAeDu-1-F-sJzfEJtnHfyWjuvLSczG4lxHg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=TJjNeVclNVk_WNbmVWAkPQ&_nc_tpa=Q5bMBQJaneq0qg4aDh0d2j1ZRSZaD_D7qWTnyMaoD7HRcRWbA2gyRGDrWXyfu0TCknscF1EqYpRqJGdZVA&oh=00_AQUGO6Oq7mVOJZ3YubT67QwgD8Jr3Wd7M5fuTDryOlw9fA&oe=6B279658",
@@ -23401,7 +23405,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1830-en.jpg"
    },
    "source_key": "post:100054362119467_1679554003866654",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24056,7 +24060,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-16 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
