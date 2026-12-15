@@ -23422,12 +23422,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138651445478092_1476788791316449",
        "error": null,
        "last_attempt": "2026-12-16T00:57:03+04:00",
        "mode": "schedule",
        "photo_id": "122138651409478092",
        "post_id": "1359229170603183_122138651445478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma petite-fille de 12 ans est rentrée avec le crâne rasé, et ce que le directeur m'a révélé à l'école m'a brisé le cœur",
@@ -23484,7 +23486,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-0200-fr.jpg"
    },
    "source_key": "post:61567567164291_122109381734585572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
