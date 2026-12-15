@@ -22,10 +22,12 @@
   "0b680bfbaf7c445bfc1a": "2026-12-10T23:05:41+00:00",
   "0b6bb5067f41327c5175": "2026-12-07T22:16:27+00:00",
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
+  "0f17494b4d17f87e9c57": "2026-12-15T22:38:11+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
   "10af349cd3914c0905f5": "2026-12-05T13:17:42+00:00",
   "11a9cc0dc835659a6c2d": "2026-12-13T23:47:54+00:00",
   "1234e3a4063b7d8e83e0": "2026-12-12T22:25:23+00:00",
+  "1314ef597b8fa3afba14": "2026-12-15T22:38:11+00:00",
   "13cee3ad84bb2c320b8b": "2026-12-06T23:18:20+00:00",
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "15202c22205fa14f8571": "2026-12-08T21:31:53+00:00",
@@ -98,6 +100,7 @@
   "561add33e2e899af9673": "2026-12-14T22:42:21+00:00",
   "56b5b24c70b7bd45894a": "2026-12-12T22:19:51+00:00",
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
+  "5802a9ed510bff2511f2": "2026-12-15T22:38:11+00:00",
   "596834b5ecd35965bdab": "2026-12-12T11:22:03+00:00",
   "5a0e2da1e1dca8f3a30f": "2026-12-09T22:38:20+00:00",
   "5a4aa4c248d2d3d31ade": "2026-12-06T21:54:45+00:00",
@@ -113,6 +116,7 @@
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
   "61ad8bd3e74a35571fba": "2026-12-15T22:37:18+00:00",
+  "61caf0f2c2077b1dc0da": "2026-12-15T22:38:11+00:00",
   "61f207eb4ee3d6822651": "2026-12-15T22:32:59+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
   "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
@@ -23356,7 +23360,98 @@
   },
   "2026-12-17 01:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich adoptierte den Sohn meiner verstorbenen besten Freundin – zwölf Jahre später weckte mich meine Frau mitten in der Nacht und zeigte mir, was er all die Jahre vor mir verbarg",
+     "warnings": [
+      "длина текста FB 473 слов (исходник 585, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40224,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Adopté al hijo de mi mejor amiga cuando ella murió. Doce años después, mi esposa me despertó a medianoche con lo que él me ocultaba",
+     "warnings": [
+      "длина текста FB 450 слов (исходник 585, цель ±10%)"
+     ]
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik adopteerde de zoon van mijn overleden beste vriendin, maar twaalf jaar later schudde mijn vrouw me midden in de nacht wakker met wat hij voor me verborgen hield",
+     "warnings": [
+      "длина текста FB 484 слов (исходник 585, цель ±10%)",
+      "длина статьи 959 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40223,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Adotei o filho da minha melhor amiga depois que ela morreu, e 12 anos depois minha esposa me mostrou o que ele escondia de mim",
+     "warnings": [
+      "длина текста FB 475 слов (исходник 585, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40225,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-17T01:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/896835144_1463891999178471_6338865220952650388_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xH2Np8kVBIIQ7kNvwG7N5El&_nc_oc=AdqRiBazyIgyoMVvPebARLfheyyClkyMYbUB9i-blPI6Cr07M9JoTScTAjWN8sUYVss&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_DAoZM4Un4bTw-N0tcFFSQ&_nc_tpa=Q5bMBQKuBxk2iNZQDAZj61UWLcBeCnwZmGlLxDUkupwJnhZtjeYaGUuAu7-pAwlvUgs0f9jCXW_t4P6fYA&oh=00_AQWpuh54xk_nRemEnwZ6xT0AbGSqVYdRyYg1-YYHLp8l1Q&oe=6B27A64D",
