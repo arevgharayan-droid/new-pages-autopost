@@ -72,6 +72,7 @@
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
   "e94d975e1b6d4ff8445c": "2026-12-03T21:17:16+00:00",
   "ec5362d559d32cfb3521": "2026-12-02T14:54:23+00:00",
+  "ecde0b4a07e98302eb7f": "2026-12-15T22:16:36+00:00",
   "fc492cca445de9207501": "2026-12-06T21:43:28+00:00"
  },
  "outputs": {
@@ -22533,7 +22534,72 @@
   },
   "2026-12-16 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hanno negato 7.000 dollari per la riparazione della Mercedes, ma alle 5:03 del mattino la mia ex moglie mi ha chiamato urlando",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40183,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/961467687_122160106539170576_1864392131265500024_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bq3TrlmdY9UQ7kNvwGmjYDy&_nc_oc=AdqeS_OXeFzGQ2BiIFPl1I3YTFwBIjWyQUQKRIh1pTwITVHJos6tgAD7C86SpVWsPUQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=PWpy1sVO_FuPqvc9FP61Ww&_nc_tpa=Q5bMBQICb1a39AKDS4WbFocfD86o0OFQfNkxsdnAArh4G8EqjO8CRsDW1qpgLgRXkOKJ6BGhW-3YKTPPhw&oh=00_AQVVrJgvXZ9QlH1oLiEnK5Fzp3iramw9thRx85cHzNaY2Q&oe=6B277EFB",
@@ -22545,7 +22611,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1100-it.jpg"
    },
    "source_key": "post:61585117295331_122160106575170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23970,7 +24036,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-16 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
