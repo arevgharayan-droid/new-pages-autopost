@@ -28,6 +28,7 @@
   "58a24018281ae5237113": "2026-12-09T22:32:53+00:00",
   "58ff1d59c917ad9c999b": "2026-12-05T13:31:05+00:00",
   "623b10e31c7bd9384efb": "2026-12-14T22:55:50+00:00",
+  "624f88950ad9daf69cc2": "2026-12-15T22:34:57+00:00",
   "644f80e4c9513556bcb5": "2026-12-12T22:13:18+00:00",
   "6bfceea20d30ab8e970a": "2026-12-03T20:48:39+00:00",
   "6f64fcde53055f61df0a": "2026-12-07T22:24:48+00:00",
@@ -23490,7 +23491,74 @@
   },
   "2026-12-16 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dieci anni dopo nessuno mi ha riconosciuta alla rimpatriata del liceo, e quando una delle mie bulle ha pronunciato il mio nome ho capito di avere in mano qualcosa di prezioso",
+     "warnings": [
+      "длина текста FB 512 слов (исходник 642, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40217,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/928790543_1493010239599980_1677811335835410343_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=I3fMv0MAgzAQ7kNvwGdr4Im&_nc_oc=Adr6bZsLD1tu75fAGT6QhVRW-RsdX13Lx9QfjNieqgY0KHa8LvYZEebwi9SMzdYjpto&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sCQy5YuxfU_HjbtrcNOH8Q&_nc_tpa=Q5bMBQIymW3ALKzJdInMWIXnkr38xDjgcPWIrMOuP5p0DAG_-xlornYRx2l3YxCExVZrwiygIejDuxpbIw&oh=00_AQX8LQWUc6_DOZvBUiyzerFiK66SFIZLBHnYujxxcmJOQA&oe=6B279EF1",
@@ -23502,7 +23570,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-2230-it.jpg"
    },
    "source_key": "post:100066730531753_1497658715801799",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24261,7 +24329,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-16 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1454911643436370": {
    "fingerprint": "4c40b8977eca5341c0e6",
