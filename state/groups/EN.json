@@ -75,6 +75,7 @@
   "fb131c76b43446725136": "2026-12-14T22:41:38+00:00",
   "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00",
   "fde2c3d233000b1a7142": "2026-12-14T22:52:04+00:00",
+  "fed5896cf43dac8a2dea": "2026-12-15T22:16:24+00:00",
   "ff6116e22330c7190d8c": "2026-12-06T21:53:46+00:00"
  },
  "outputs": {
@@ -22538,7 +22539,72 @@
   },
   "2026-12-16 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "On Christmas Eve My Husband Said There Was No Room at the Table for Me and Our Daughter, So I Left My Ring Behind and Flew Away",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40182,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/960968294_122156057001043653_1914012547320322183_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Z9eHeprtkyMQ7kNvwELBTzP&_nc_oc=AdrN--7D07CSJZO2_C0qBLIvPg5A6w9JEk6YVOZrBvA2PoC4vAgmRkt8nDPU5KKmatk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=1V48wxQz2KTyAk6PNUzR4A&_nc_tpa=Q5bMBQLisoaqJuZsh92OcUu2BA_88GP2__MiUWur26GzMlxhm6gaItBI-iWtFGtVZDxlzni63nJlQ966gg&oh=00_AQVO6JQwSLOtYW3O8xeyWS2A55BpbSkf_tyhlHM1L2T8Ow&oe=6B2784E9",
@@ -22550,7 +22616,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1330-en.jpg"
    },
    "source_key": "post:61581309613138_122156057109043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23831,7 +23897,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-16 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122156074629043653": {
    "fingerprint": "109bfd691709c6ea4388",
