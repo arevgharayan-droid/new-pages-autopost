@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 1
+### FR (17 стр.) — ждут публикации: 7
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -116,9 +116,16 @@
 - ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/1A3ozD951x/
 - ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/1FBruh8BLM/
 - ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1FfbySHLsC/
-- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
+- ⏭ уже взята (used, 2026-12-16 02:00): https://www.facebook.com/share/p/1KBb6mtxdW/
+- ✅ чужая страница · 2723 знаков, фото есть · «Twenty-one years ago, my wife left our triplet daughters to begin a new life with another man. On th…»
+- ✅ чужая страница · 5383 знаков, фото есть · «I was six months pregnant when my fiancé announced in front of 300 guests that he had chosen his ex …»
+- ✅ чужая страница · 4102 знаков, фото есть · «Seven Months Pregnant, I Collapsed During Family Dinner. My Husband Pulled Out His Phone To Call 911…»
+- ✅ чужая страница · 3216 знаков, фото есть · «During Christmas Eve dinner, my drunken brother-in-law cornered my eight-year-old daughter, leaving …»
+- ✅ чужая страница · 3029 знаков, фото есть · «For 25 Years, I Hung a Sign on My Fence Every Christmas Eve: “Nobody Eats Alone Tonight. Door's Open…»
+- ✅ чужая страница · 4301 знаков, фото есть · «Je suis devenu père à seulement dix-sept ans et j'ai élevé ma fille sans aucune aide. Dix-huit ans p…»
+- ✅ чужая страница · 2391 знаков, фото есть · «À 64 ans, j’ai cessé de rendre visite à mes enfants sans invitation, jusqu’au jour où leur réaction …»
 
-### IT (17 стр.) — ждут публикации: 1
+### IT (17 стр.) — ждут публикации: 7
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -231,9 +238,16 @@
 - ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/1CfkijX9VS/
 - ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/1HjJqMzuUe/
 - ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1DzNi91JXQ/
-- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
+- ⏭ уже взята (used, 2026-12-16 02:00): https://www.facebook.com/share/p/1KBb6mtxdW/
+- ✅ чужая страница · 4789 знаков, фото есть · «My ex-wife and her new husband refused to pay the $7,000-plus bill after I spent nearly a week fixin…»
+- ✅ чужая страница · 6143 знаков, фото есть · «During my overnight emergency room shift, two patients arrived with severe intimate injuries: my hus…»
+- ✅ чужая страница · 5693 знаков, фото есть · «My husband froze every card I had while I was at the Target checkout buying formula and diapers for …»
+- ✅ чужая страница · 7140 знаков, фото есть · «My fifteen-year-old daughter finally broke down and told me, “I don't tell Dad when I'm in pain anym…»
+- ✅ чужая страница · 3627 знаков, фото есть · «When I Filed for Divorce After Discovering My Husband's Affair, He Canceled Our Children's Health In…»
+- ✅ чужая страница · 3621 знаков, фото есть · «J’ai été harcelée pendant toute ma scolarité. Dix ans plus tard, lors de notre réunion d’anciens élè…»
+- ✅ чужая страница · 8291 знаков, фото есть · «Le jour de mes 18 ans, mon père m'a demandé un loyer de 250 $ par mois. Je l'ai détesté pour ça... j…»
 
-### EN (16 стр.) — ждут публикации: 1
+### EN (16 стр.) — ждут публикации: 7
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -348,9 +362,16 @@
 - ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/18no6Ac2rq/
 - ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/1TRscvbwNU/
 - ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1EbHcBVg1W/
-- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
+- ⏭ уже взята (used, 2026-12-16 02:00): https://www.facebook.com/share/p/1KBb6mtxdW/
+- ✅ чужая страница · 3781 знаков, фото есть · «My own sister kicked me hard enough to steal the air from my lungs while my father stood there and w…»
+- ✅ чужая страница · 3829 знаков, фото есть · «On Christmas Eve, My Husband Called And Said, “My Ex And Her Son Are Here. Mom Is Delighted. There's…»
+- ✅ чужая страница · 4172 знаков, фото есть · «Minutes Before I Began an Eight-Hour Pediatric Heart Surgery, a Detective Called: “Your 8-Year-Old D…»
+- ✅ чужая страница · 2530 знаков, фото есть · «On the Morning of My Son’s Wedding, I Woke Up With My Head Shaved and a Note From His Bride: “Now Yo…»
+- ✅ чужая страница · 2353 знаков, фото есть · «My Mother-in-Law Laughed When I Walked Into Divorce Court Alone, And My Husband Smirked As He Sat Be…»
+- ✅ чужая страница · 1082 знаков, фото есть · «😲 " Papa ! Regarde ! C'est maman ! " a crié ma fille en apercevant une sans-abri. J'ai voulu lui exp…»
+- ✅ чужая страница · 2391 знаков, фото есть · «À 64 ans, j’ai cessé de rendre visite à mes enfants sans invitation, jusqu’au jour où leur réaction …»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 7
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -443,5 +464,12 @@
 - ⏭ уже взята (used, 2026-12-15 19:30): https://www.facebook.com/share/1ADMSTm5mS/
 - ⏭ уже взята (used, 2026-12-15 21:30): https://www.facebook.com/share/19Nww4hmyd/
 - ⏭ уже взята (used, 2026-12-16 00:00): https://www.facebook.com/share/1DiBF1UCJF/
-- ✅ чужая страница · 2559 знаков, фото есть · «Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istitu…»
+- ⏭ уже взята (used, 2026-12-16 02:00): https://www.facebook.com/share/p/1KBb6mtxdW/
+- ✅ чужая страница · 2723 знаков, фото есть · «Twenty-one years ago, my wife left our triplet daughters to begin a new life with another man. On th…»
+- ✅ чужая страница · 5693 знаков, фото есть · «My husband froze every card I had while I was at the Target checkout buying formula and diapers for …»
+- ✅ чужая страница · 6509 знаков, фото есть · «Three months after divorcing the only woman I had ever loved, a hospital called me at 10:03 p.m. to …»
+- ✅ чужая страница · 3627 знаков, фото есть · «When I Filed for Divorce After Discovering My Husband's Affair, He Canceled Our Children's Health In…»
+- ✅ чужая страница · 3029 знаков, фото есть · «For 25 Years, I Hung a Sign on My Fence Every Christmas Eve: “Nobody Eats Alone Tonight. Door's Open…»
+- ✅ чужая страница · 6885 знаков, фото есть · «Ma femme m’a abandonné avec nos sept enfants pour partir avec notre riche voisin. Dix ans plus tard,…»
+- ✅ чужая страница · 3224 знаков, фото есть · «J’ai adopté le fils de ma meilleure amie après sa mort… 12 ans plus tard, ma femme m’a révélé le ter…»
 
