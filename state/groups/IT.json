@@ -22485,12 +22485,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196885824740204_1874087776919991",
        "error": null,
        "last_attempt": "2026-12-15T02:42:34+04:00",
        "mode": "schedule",
        "photo_id": "122196885794740204",
        "post_id": "522563040946534_122196885824740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il boss più temuto di New York finse di dormire per mettere alla prova la nuova domestica, ma la figlia di lei gli sussurrò sei parole che lo fecero crollare",
@@ -22541,7 +22543,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1630-it.jpg"
    },
    "source_key": "post:61572044756992_122138185268734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
