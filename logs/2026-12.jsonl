@@ -11558,3 +11558,6 @@
 {"slot": "2026-12-16 16:30", "lang": "EN", "page": "1103608806180416", "action": "fb_schedule", "photo_id": "122143260885374395", "post_id": "1103608806180416_122143260915374395", "t": "2026-12-15T22:23:03+00:00", "group": "EN"}
 {"slot": "2026-12-16 13:30", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 924 слов (исходник 1092, цель ±10%)"], "t": "2026-12-15T22:23:07+00:00", "group": "IT"}
 {"slot": "2026-12-16 13:30", "lang": "IT", "action": "wp_post", "id": 40197, "status": "future", "t": "2026-12-15T22:23:08+00:00", "group": "IT"}
+{"slot": "2026-12-16 16:30", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-15T22:23:09+00:00", "group": "FR"}
+{"slot": "2026-12-16 16:30", "lang": "NL", "page": "1244444885420265", "action": "fb_schedule", "photo_id": "122137334511427595", "post_id": "1244444885420265_122137334541427595", "t": "2026-12-15T22:23:10+00:00", "group": "PT"}
+{"slot": "2026-12-16 16:30", "lang": "FR", "action": "wp_post", "id": 40198, "status": "future", "t": "2026-12-15T22:23:11+00:00", "group": "FR"}
