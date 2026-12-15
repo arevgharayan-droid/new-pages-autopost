@@ -112,6 +112,7 @@
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
+  "61ad8bd3e74a35571fba": "2026-12-15T22:37:18+00:00",
   "61f207eb4ee3d6822651": "2026-12-15T22:32:59+00:00",
   "62426d6d935aeb5ceeec": "2026-12-03T11:45:37+00:00",
   "630dec767ad03ea93da4": "2026-12-03T20:53:40+00:00",
@@ -228,6 +229,7 @@
   "c72443387c436db386d6": "2026-12-08T21:31:53+00:00",
   "c8058a7f82e94df3cd17": "2026-12-14T22:54:58+00:00",
   "c8dcbe8b0a220f4dfa19": "2026-12-10T22:59:54+00:00",
+  "c9bba1322d3657146d70": "2026-12-15T22:37:18+00:00",
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
   "ca6c4d77a7eb601e6982": "2026-12-07T22:22:21+00:00",
   "ca88b29e9c8d4543aa07": "2026-12-06T21:54:45+00:00",
@@ -252,6 +254,7 @@
   "d547e5a25ebfc83e097e": "2026-12-02T08:13:43+00:00",
   "d564567e379f9544c0c8": "2026-12-07T22:38:32+00:00",
   "d56a3e4578202a345a1a": "2026-12-13T23:56:27+00:00",
+  "d576d71ceca854745cd1": "2026-12-15T22:37:18+00:00",
   "d707b51d04bd9876d6e5": "2026-12-09T22:32:46+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
@@ -23243,9 +23246,108 @@
   },
   "2026-12-16 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie verließ ihren Mann mit sieben Kindern für den reichen Nachbarn – zehn Jahre später kam sie zu Lilys Geburtstag zurück, doch was die Tochter ihr auf dem Handy zeigte, ließ sie vor Wut schreien",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40219,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposa me dejó con siete hijos por nuestro vecino rico; diez años después volvió al cumpleaños de nuestra hija, pero lo que ella le mostró en su teléfono la hizo gritar de rabia",
+     "warnings": [
+      "длина текста FB 1012 слов (исходник 1212, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40221,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "gen_attempts": 1,
+     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
+     "pages": {}
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha esposa me abandonou com sete filhos para fugir com o vizinho rico. Dez anos depois, voltou no aniversário da nossa filha, mas o que ela viu no celular a fez gritar de raiva",
+     "warnings": [
+      "длина текста FB 1012 слов (исходник 1212, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40220,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-16T22:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/926346910_1478144674419870_7843140693609839839_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JVR7u-Wqk7AQ7kNvwGUQh8P&_nc_oc=AdphMsWRN9SSbz2j0kK9q5L-yozh_om5maqmzruQvmeXQZbbuR_jY7RSRuwU4Y9mWPQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RTUduCfx3oLnHt4Vh5921g&_nc_tpa=Q5bMBQJw_lskGjUVIzVvRVLmf4CW8INRHVNwBVtg5-T_Z7vA0RU4WtU5_eBhHtA4b77f4jEN-iWG2Ox5uQ&oh=00_AQVEy-LoE9tbDsn_zdnG_O0fJHsQX-uRjnuG_JOjkSHqHA&oe=6B2795F8",
+    "link": "https://www.facebook.com/share/1A2Kj1wpva/",
+    "origin": "manual",
+    "page_id": "100066730531753",
+    "text": "Ma femme m’a abandonné avec nos sept enfants pour partir avec notre riche voisin. Dix ans plus tard, elle est revenue pour l’anniversaire de notre fille… Mais ce que celle-ci lui a montré sur son téléphone l’a fait hurler de rage.\n\nJe me souviens de ce jeudi comme si c’était hier.\n\nNous étions en octobre 2016. Un chantier venait d’être annulé, ce qui m’avait permis de rentrer plus tôt que prévu. En passant devant le supermarché Kroger, j’avais acheté un poulet rôti. Je voulais simplement offrir une soirée de repos à ma femme. Après tout, avec sept enfants à la maison, elle avait largement de quoi s’occuper.\n\nMais en poussant la porte de notre chambre, j’ai découvert une scène que je n’aurais jamais imaginé voir un jour.\n\nClara, ma femme, était dans les bras de Daniel, notre voisin.\n\nPendant quelques secondes, je suis resté immobile, incapable de prononcer le moindre mot. J’avais l’impression que tout ce que j’avais construit venait de s’effondrer sous mes pieds.\n\nClara, elle, n’a même pas semblé honteuse. Elle a croisé les bras et m’a lancé froidement :\n\n— Tu t’attendais à quoi, Ethan ? Tu ne m’as jamais offert la vie que je mérite. Daniel, lui, peut me donner tout ce dont j’ai envie.\n\nDaniel n’était pas un simple voisin. Il habitait juste en face, dans une immense maison en briques avec un garage pouvant accueillir trois voitures. C’était aussi celui que je considérais comme mon meilleur ami. Pendant sept ans, nous avions même entraîné ensemble les équipes de baseball de nos enfants.\n\nCe jour-là, il était incapable de soutenir mon regard.\n\nLa voix tremblante, je me suis tourné vers Clara.\n\n— Comment as-tu pu nous faire ça ? Nous avons sept enfants ! Lily vient tout juste de fêter ses deux ans !\n\nÀ cet instant, un petit cri a retenti au bout du couloir. Lily venait de se réveiller de sa sieste et appelait sa maman en pleurant.\n\nClara n’a même pas bougé.\n\nElle a simplement sorti une valise de l’armoire et commencé à y entasser ses vêtements.\n\n— Tu trouveras une solution, Ethan. Tu as toujours su te débrouiller. J’ai besoin de penser à moi, de construire ma propre vie. Les enfants ne feraient que m’empêcher d’avancer.\n\nQuelques heures plus tard, elle avait disparu.\n\nAvant la fin du mois, Daniel avait vendu sa maison. Tous les deux étaient partis s’installer à Indianapolis, me laissant seul avec sept enfants et des milliers de questions sans réponse.\n\nDeux personnes en qui j’avais placé toute ma confiance venaient de me trahir.\n\nImaginez sept petits enfants qui se réveillent en pleine nuit, pleurent et réclament leur maman.\n\nJe n’ai pas eu besoin de l’imaginer.\n\nLa première nuit, Lily est restée debout dans son lit à barreaux, répétant le mot « Maman » jusqu’à une heure du matin. Je me suis assis par terre près d’elle, je lui ai pris la main et je lui ai promis qu’elle ne manquerait jamais d’amour, même si sa mère avait choisi de partir.\n\nPuis, dès le lendemain, il a fallu reprendre le travail.\n\nEn semaine, j’étais technicien en chauffage et climatisation. Le week-end, je travaillais de nuit à réapprovisionner les rayons du Kroger. Et lorsque mes deux emplois ne suffisaient toujours pas, je réparais des tondeuses dans mon garage pour quarante dollars chacune.\n\nChaque soir, je préparais sept boîtes à lunch pour le lendemain.\n\nJe n’ai jamais refait ma vie. Les rares fois où j’essayais de rencontrer quelqu’un, tout changeait dès que je mentionnais que j’élevais sept enfants seul.\n\nAlors j’ai cessé de chercher.\n\nMes enfants étaient devenus ma priorité absolue. Je leur ai consacré chaque minute, chaque effort et chaque dollar que je gagnais. Et si je devais recommencer, je referais exactement la même chose.\n\nAujourd’hui, ils sont devenus de belles personnes. L’un est infirmier, un autre électricien, tandis qu’une autre poursuit encore ses études à l’université. Je suis tellement fier d’eux que j’en ai parfois les larmes aux yeux.\n\nAu début, Clara appelait de temps en temps pour prendre de leurs nouvelles. Puis les appels sont devenus des messages. Ensuite, les messages se sont espacés, jusqu’à disparaître complètement.\n\nPourtant, à chaque anniversaire de mes enfants, je continuais à lui envoyer une photo.\n\nPendant dix longues années.\n\nLa plupart du temps, je ne recevais qu'une simple notification : « Distribué ».\n\nDix années avaient passé.\n\nEn octobre dernier, Lily a fêté ses douze ans. Pour l’occasion, nous avions organisé un barbecue dans le jardin. Les sept enfants étaient réunis à la maison. Les hamburgers grillaient, le gâteau coloré attendait sur la table et les feuilles d’automne recouvraient la pelouse.\n\nTout semblait parfait.\n\nJusqu’au moment où quelqu’un a frappé à la porte.\n\nLorsque je l’ai ouverte, mon estomac s’est noué.\n\nClara.\n\nEt juste derrière elle, Daniel.\n\nElle se tenait sur le perron avec un grand sourire, comme si nous nous étions quittés la veille. Sans même attendre que je l’invite, elle est entrée dans la maison, suivie de son compagnon.\n\nJe n’avais pourtant convié personne.\n\nDaniel tenait son téléphone à hauteur de poitrine, d’une manière étrangement rigide. Sur le moment, je n’y ai pas prêté attention.\n\nDans la cuisine, Lily était en train de se servir une deuxième part de gâteau lorsqu’elle a aperçu sa mère.\n\nClara a immédiatement ouvert les bras.\n\n— Ma chérie ! Regarde tout ce que je t’ai apporté ! Tu vois, j’ai travaillé dur pour construire une meilleure vie. Maintenant, tu peux avoir tout ce que tu veux ! Des jouets, des cadeaux… absolument tout !\n\nDaniel a fait entrer un vélo flambant neuf, décoré d’un immense ruban argenté.\n\nPuis Clara a tendu à Lily une boîte blanche.\n\nÀ l’intérieur se trouvait une tablette dernier cri.\n\nC’était exactement le modèle à 499 dollars dont Lily rêvait depuis des mois. Celui que je n’avais malheureusement jamais eu les moyens de lui acheter. Dans sa chambre, elle conservait même 212 dollars dans un vieux bocal à cornichons, économisés petit à petit pour pouvoir se l’offrir un jour.\n\nLily a regardé le cadeau, puis sa mère.\n\nContre toute attente, elle a souri.\n\n— Merci, maman. Je suis contente de te revoir. Mais justement, j’aimerais te montrer quelque chose. C’est sur mon téléphone.\n\nElle a tapoté plusieurs fois sur son écran avant de le tendre à Clara.\n\nDaniel s’est aussitôt penché pour regarder par-dessus son épaule.\n\nEn quelques secondes, le sourire de Clara a disparu.\n\nSon visage est devenu livide.\n\nDaniel, lui, semblait avoir reçu un coup en plein ventre.\n\nPuis Clara a poussé un cri si violent que tous les invités présents dans le jardin se sont précipités vers la cuisine.\n\n— COMMENT OSES-TU ME FAIRE ÇA, PETITE INSOLENTE ?!\n\nCe que Lily venait de leur montrer sur son téléphone allait révéler une vérité que Clara et Daniel auraient préféré garder enfouie à jamais.\n\nLa suite de cette histoire bouleversante est en 1er commentaire. Pensez à activer « Tous les commentaires » si le lien n’apparaît pas. 👇👇",
+    "wp_media_id": 40218,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-2230-pt.jpg"
+   },
+   "source_key": "post:100066730531753_1482941907273480",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-17 00:00": {
    "langs": {},
@@ -23934,6 +24036,14 @@
    "page_id": "100064502274900",
    "slot": "2026-12-16 16:30",
    "status": "used"
+  },
+  "post:100066730531753_1482941907273480": {
+   "fingerprint": "b75920f26aa9ba0b3377",
+   "link": "https://www.facebook.com/share/1A2Kj1wpva/",
+   "origin": "manual",
+   "page_id": "100066730531753",
+   "slot": "2026-12-16 22:30",
+   "status": "reserved"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
