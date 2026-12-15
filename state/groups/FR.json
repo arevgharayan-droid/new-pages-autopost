@@ -14,6 +14,7 @@
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
   "24f9cb62e4db273e8328": "2026-12-14T00:02:08+00:00",
   "2570798837c1b7879d19": "2026-12-15T22:16:22+00:00",
+  "2bfe739f7444a1a133dd": "2026-12-15T22:38:45+00:00",
   "376e03d3a2ba0ac0d4e1": "2026-12-03T21:01:59+00:00",
   "441605e6477d8af9ca96": "2026-12-09T00:13:09+00:00",
   "452a57935b2f85e900b5": "2026-12-14T23:11:45+00:00",
@@ -24644,7 +24645,72 @@
   },
   "2026-12-16 22:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À 17 ans, il devient père et élève seul sa fille : 18 ans plus tard, un policier sonne à sa porte avec une question qui change tout",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40229,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/936466850_1494125169488487_7490736855808823865_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RbSymehzSHoQ7kNvwFOWQa0&_nc_oc=AdpLdt8Ilu-bY8srjy8s7fTqBFEAhXD-cvjhWSe7pRQ-a-3gX03gzwcSdkNLkhBSHpQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=_WwtH1zXyjZ7GJZTSjS2_w&_nc_tpa=Q5bMBQIyyFdL3HrgAzO8WleGyru181crKS6pJa2NZAt3w_t9dzbqkOq1U6aVtq0vI45K5lzZuZdPgg7ikw&oh=00_AQUqYN-dPd6f6xwCTQ6ChXMQ8CuTplKmHU5YHgcpjpUquQ&oe=6B27A275",
@@ -24656,7 +24722,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-2230-fr.jpg"
    },
    "source_key": "post:100066730531753_1494706896096981",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25433,7 +25499,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-16 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1454362120157989": {
    "fingerprint": "16445f85c7463b6755a6",
