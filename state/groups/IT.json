@@ -19,6 +19,7 @@
   "46183d84fa30b3bacd61": "2026-12-14T22:43:18+00:00",
   "4a3c1d66844896b06c9d": "2026-12-02T08:13:26+00:00",
   "4cda581c3ec843bfb7b5": "2026-12-02T20:37:28+00:00",
+  "4eb37c413baca284f6d2": "2026-12-15T22:34:26+00:00",
   "4effd4885fe5279155d2": "2026-12-10T23:02:49+00:00",
   "4f4136c03ebac974d4c3": "2026-12-09T22:39:09+00:00",
   "51a1a12c8a1181431e78": "2026-12-12T11:15:02+00:00",
@@ -23400,7 +23401,69 @@
   },
   "2026-12-16 20:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ha cancellato l'assicurazione sanitaria dei nostri figli malati per punirmi del divorzio, ma una sola telefonata lo ha portato in lacrime alla mia porta",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-16T20:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939768567_1668220608333327_5625910702090492552_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ztQbA3FafGIQ7kNvwHWkxvP&_nc_oc=AdqAjlWB2LW7WZsvz61NLdq2tJrfQA-fVbFT3Akno0LxkmYNtY_8IWGkO68LBe8lLR8&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9OFg2k2Df9ZnafNCn36Evw&_nc_tpa=Q5bMBQI9_tNtwGY-aE10vKa9f21HDE021J8dB92CMPyNmHDKtHL-140YKYmlK9cqSifSksUcYJ9JgpgQsg&oh=00_AQXhusXvO4ll0lQckNuaw7xLALhtjPyufRTog946O-wzaw&oe=6B278E8A",
