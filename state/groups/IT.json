@@ -22535,7 +22535,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-16T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/961467687_122160106539170576_1864392131265500024_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bq3TrlmdY9UQ7kNvwGmjYDy&_nc_oc=AdqeS_OXeFzGQ2BiIFPl1I3YTFwBIjWyQUQKRIh1pTwITVHJos6tgAD7C86SpVWsPUQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=PWpy1sVO_FuPqvc9FP61Ww&_nc_tpa=Q5bMBQICb1a39AKDS4WbFocfD86o0OFQfNkxsdnAArh4G8EqjO8CRsDW1qpgLgRXkOKJ6BGhW-3YKTPPhw&oh=00_AQVVrJgvXZ9QlH1oLiEnK5Fzp3iramw9thRx85cHzNaY2Q&oe=6B277EFB",
+    "link": "https://www.facebook.com/share/18iREoYLbY/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "My ex-wife and her new husband refused to pay the $7,000-plus bill after I spent nearly a week fixing their severely damaged Mercedes. I didn't argue or demand payment. I simply smiled, said, “Fine,” and gave them a document to sign. Neither bothered to read a single word before signing it. But at exactly 5:03 the following morning, my phone rang, and my ex-wife was screaming in panic, “Craig! What have you done?!”...\n\nWhat neither of them realized was that the outstanding repair invoice would soon be the least of their concerns. Laura and I had spent eleven years together and welcomed two sons, Rick and Noah, before our marriage ultimately fell apart.\n\nShe abandoned our relationship for Brent, a financially successful man I had known since our school days. Before leaving, however, Laura made certain I understood just how little confidence she had in my future.\n\n“Face reality, Craig. You'll never amount to anything, and you'll certainly never earn serious money.”\n\nHer cruel assessment remained in my memory long after our divorce. Rather than allowing her prediction to define my future, I invested nearly every dollar I had remaining into a modest automotive repair business, determined to establish something that belonged entirely to me.\n\nThose first few months were financially exhausting, with every appointment and paid invoice making a difference to the survival of my business. Laura understood how much I was struggling, but she also knew that my greatest vulnerability had nothing to do with my finances. It was my relationship with Rick and Noah.\n\nWhenever she needed a favor, she frequently used my time with the boys as leverage. Consequently, when Laura unexpectedly appeared at my workshop one afternoon, I immediately suspected that she wanted something.\n\nMy suspicions were confirmed when I noticed the Mercedes outside. Its front end had sustained extensive damage, including a severely dented hood, a displaced headlight, and a front wheel that was visibly misaligned.\n\nLaura entered my office, tossed the car keys onto my desk, and issued her instructions without bothering to ask whether I was available.\n\n“I expect it finished by Friday.”\n\nI looked at her in disbelief.\n\n“Repairs like these will take at least seven days.”\n\n“Cancel something else, then.”\n\nAfter a brief pause, Laura brought up the custody arrangements for the approaching weekend.\n\n“Rick and Noah are scheduled to spend this weekend with you. I'd hate for something to interfere with that arrangement.”\n\nI couldn't believe how casually she was attempting to manipulate me.\n\n“Are you seriously using my time with my children to pressure me into fixing your car?”\n\nShe moved closer, her expression becoming noticeably colder.\n\n“Just cooperate, Craig. There's no reason to complicate things.”\n\nWith my weekend with the boys hanging in the balance, I reluctantly agreed to take the job. For six consecutive nights, I remained at the workshop until almost midnight, postponing other appointments, purchasing costly replacement components on credit, rebuilding the damaged suspension, and restoring the Mercedes' bodywork.\n\nBy the time I completed everything, the total repair cost amounted to exactly $7,018. Laura returned with Brent to collect the vehicle, and he immediately began examining my work with the exaggerated scrutiny of someone searching for an excuse to complain.\n\nHe eventually stopped beside one of the repaired body panels.\n\n“The spacing here seems uneven.”\n\nThe panel alignment was perfectly correct, but before I could respond, Laura began inspecting the newly painted surface.\n\n“This paint job looks inexpensive.”\n\nHer criticism was equally unfounded. Brent eventually picked up the invoice, briefly examined the amount, and intentionally let the document fall onto the workshop floor.\n\n“You're not getting paid.”\n\nI watched him carefully as a smug expression spread across his face.\n\n“Think of it as valuable professional experience. At least now you can advertise that you've repaired a Mercedes.”\n\nLaura then delivered the familiar ultimatum she apparently believed would prevent me from challenging their decision.\n\n“If you start making demands about payment, you can forget about spending time with the boys for the foreseeable future.”\n\nI remained silent for several moments before surprising them both with a relaxed smile.\n\n“Fair enough.”\n\nTheir expressions immediately softened, convinced that their intimidation had worked once again. However, before they could collect the keys and leave, I reached into my desk drawer and retrieved a document.\n\n“There's just one formality we need to complete.”\n\nBrent looked at me impatiently.\n\n“What now?”\n\nCurious about what happens next and how it all ends?\nLeave “KNOW” in the comments, and I’ll share the full ending!"
+   },
+   "source_key": "post:61585117295331_122160106575170576",
+   "status": "preparing"
   },
   "2026-12-16 12:00": {
    "langs": {},
@@ -23947,6 +23955,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-13 12:00",
    "status": "used"
+  },
+  "post:61585117295331_122160106575170576": {
+   "fingerprint": "898b474b8d207faa338f",
+   "link": "https://www.facebook.com/share/18iREoYLbY/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-16 11:00",
+   "status": "reserved"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
