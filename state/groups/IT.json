@@ -2535,7 +2535,7 @@
   "522563040946534_122196804518740204": "2026-12-14T17:13:31+00:00",
   "522563040946534_122196804818740204": "2026-12-14T20:13:26+00:00",
   "522563040946534_122196885824740204": "2026-12-15T12:43:57+00:00",
-  "522563040946534_122196886166740204": "2026-12-14T22:48:50+00:00",
+  "522563040946534_122196886166740204": "2026-12-15T15:43:56+00:00",
   "522563040946534_122196886694740204": "2026-12-14T22:55:22+00:00",
   "522563040946534_122196887006740204": "2026-12-14T23:01:40+00:00",
   "522563040946534_122196887432740204": "2026-12-15T10:13:36+00:00"
@@ -22464,21 +22464,24 @@
       "1429453570242845": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122127558501497242_1512625777675617",
        "error": null,
        "last_attempt": "2026-12-15T02:47:05+04:00",
        "mode": "schedule",
        "photo_id": "122127558471497242",
        "post_id": "1429453570242845_122127558501497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122196886166740204_4743981009205054",
        "error": null,
        "last_attempt": "2026-12-15T02:48:48+04:00",
        "mode": "schedule",
        "photo_id": "122196886136740204",
        "post_id": "522563040946534_122196886166740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mia figlia di cinque anni ha chiesto in prestito il cane del boss più temuto di Long Island, ma ciò che quel cane ha scoperto dietro un muro ci ha gelato il sangue",
@@ -22529,7 +22532,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-it.jpg"
    },
    "source_key": "post:61572044756992_122137947224734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
