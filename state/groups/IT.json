@@ -22239,7 +22239,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-16T02:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937546176_122109381680585572_7104758450733546223_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LvQZyTOyvEsQ7kNvwEilTTF&_nc_oc=AdqWFK4VquaP4FmTYQIGvNb0LPRGXSM0WNYBZjjBWAHLkjucaCdkIo7S13EhxZUqMhM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CLRkMhBNyZY32OTX6ojpqQ&_nc_tpa=Q5bMBQLp8k6NrFw5-FS1Y775mKrxy7zteEAhnGsxDHliCDw6AD3RK4djhKGSlZ3bDUYnxRRrhX3hOAnezQ&oh=00_AQVLICbyNQ6zGhrryJVA50eQhlm8tuydjssPsOEkM6QLLQ&oe=6B2768CD",
+    "link": "https://www.facebook.com/share/p/1KBb6mtxdW/",
+    "origin": "manual",
+    "page_id": "61567567164291",
+    "text": "Mia nipote di 12 anni è tornata da scuola con la testa rasata. Quando mi sono precipitata all'istituto per chiedere spiegazioni, nulla avrebbe potuto prepararmi a ciò che mi aspettava… 😳😱\n\nHo 73 anni e mi occupo di mia nipote Elsie da quando ne aveva appena tre. I suoi genitori l'hanno abbandonata, lasciandomi crescere la bambina con la mia modesta pensione.\n\nHa sempre avuto ottimi voti e non ho mai ricevuto una sola lamentela dai suoi insegnanti. È l'orgoglio della sua nonna.\n\nIeri Elsie è tornata a casa con quasi un'ora di ritardo e mi ha chiesto in prestito uno dei miei cappelli invernali.\n\n«Hai passato una bella giornata, tesoro?»\n\nHa borbottato qualcosa prima di ritirarsi nella sua cameretta.\n\nMezz'ora dopo, sono salita per portarle alcuni vestiti puliti. La porta era chiusa a chiave, ma non ci ho dato molta importanza.\n\nAll'ora di cena indossava ancora il cappello, nonostante in casa facesse abbastanza caldo.\n\n«Tesoro, togliti quel cappello prima di sporcarlo con il sugo.»\n\n«Ho freddo, nonna.»\n\nPoco dopo, si è chinata per raccogliere il tovagliolo e il cappello le è caduto.\n\nPer poco non mi è sfuggita la forchetta dalle mani.\n\nI meravigliosi capelli biondi di mia nipote erano scomparsi. La sua testa era rasata, con soltanto qualche ciocca irregolare.\n\nElsie si è immediatamente coperta la testa con entrambe le mani ed è scoppiata a piangere.\n\n«Perdonami, nonna. So quanto amavi i miei capelli.»\n\nL'ho stretta tra le braccia.\n\n«Chi ti ha fatto questo?!»\n\n«Sono stata io, nonna! A scuola! Te lo prometto!»\n\nTremava così tanto che l'ho stretta ancora più forte. Ma l'avevo cresciuta io e sapevo che mi stava nascondendo qualcosa.\n\nFuriosa, ho telefonato al preside.\n\n«Come ha potuto permettere che accadesse una cosa simile a mia nipote?!»\n\nLa sua risposta mi ha gelato il sangue.\n\n«Oh, grazie al cielo che ha chiamato! Signora, prima di spiegarle tutto, potrebbe riportare Elsie a scuola?»\n\nQuando mia nipote ha capito che stavo per uscire, si è aggrappata disperatamente al mio cappotto.\n\n«Nonna, no! Ti prego, non andare a scuola! Ti supplico!»\n\nNon l'avevo mai vista così angosciata, ma dovevo conoscere la verità.\n\nAppena siamo entrate nel parcheggio della scuola, mi si è stretto il cuore.\n\nC'erano diverse auto della polizia. I compagni di classe di Elsie e i loro genitori erano radunati vicino all'ingresso. Alcuni piangevano.\n\nQuando il preside si è avvicinato e mi ha rivelato il vero motivo per cui mia nipote si era rasata la testa, non sono riuscita a trattenere le lacrime… 😳😢\n\nIl resto della storia nel primo commento 👇"
+   },
+   "source_key": "post:61567567164291_122109381734585572",
+   "status": "preparing"
   },
   "2026-12-16 12:00": {
    "langs": {},
@@ -23179,6 +23187,14 @@
    "page_id": "61559846438723",
    "slot": "2026-12-05 15:00",
    "status": "used"
+  },
+  "post:61567567164291_122109381734585572": {
+   "fingerprint": "a5ef30deda2ae30f5a4c",
+   "link": "https://www.facebook.com/share/p/1KBb6mtxdW/",
+   "origin": "manual",
+   "page_id": "61567567164291",
+   "slot": "2026-12-16 02:00",
+   "status": "reserved"
   },
   "post:61571823878133_122187422564727462": {
    "fingerprint": "9422c4c3542b41a1a734",
