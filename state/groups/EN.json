@@ -68,6 +68,7 @@
   "dfb133a8a9a9fdeb2283": "2026-12-14T22:47:38+00:00",
   "dfe2a92d40f4a40d1adc": "2026-12-08T21:40:08+00:00",
   "e44db1de4a0aa5034fa8": "2026-12-12T11:14:40+00:00",
+  "ecb58f61d6327a32a1e0": "2026-12-15T22:46:04+00:00",
   "ee8ce4712db097379da1": "2026-12-02T08:13:31+00:00",
   "f6f10d1960b8e332df76": "2026-12-12T11:19:59+00:00",
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
@@ -22579,7 +22580,74 @@
   },
   "2026-12-16 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Sister Kicked Me While My Father Stood By, But Nobody Noticed What My Hand Was Doing in My Pocket",
+     "warnings": [
+      "длина статьи 1067 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40238,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-16T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936276194_122160084195170576_5678884899857004035_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=J3hpmZrPh60Q7kNvwEl4-pI&_nc_oc=Adq8EHvA3jeh5Bbhqm7Df8CkrXlennLnmN2JkyKI1Gk5O-53I1EF3R724edNnkYvgaQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=VOjoUudKVR2Fi8BzTFeWGA&_nc_tpa=Q5bMBQJ-tGUfdPlkKMd9afZmoQvIeO22tgzcXzA6cJnGlyerlKn4u_OUWeS4r5F8BehvxDg1Jsox2ni2og&oh=00_AQVYhOoggGZfJNW2So_WtwgJoKvFU5jRrny3KpeEyBOwQQ&oe=6B277DB3",
@@ -22591,7 +22659,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1100-en.jpg"
    },
    "source_key": "post:61585117295331_122160084219170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24497,7 +24565,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-16 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
