@@ -43,6 +43,7 @@
   "813dbbca1d8d1974941c": "2026-12-10T22:49:21+00:00",
   "8344ee96b3d3fbe18978": "2026-12-12T22:29:36+00:00",
   "86bf3da260767f46360a": "2026-12-03T23:11:04+00:00",
+  "8daed6b844e658e3e713": "2026-12-15T22:38:54+00:00",
   "8e327bdae57d5432c25f": "2026-12-03T11:47:08+00:00",
   "8ebe8befe8195f6ebfc2": "2026-12-07T22:38:16+00:00",
   "92b4f3f4e74caf16826a": "2026-12-03T20:41:55+00:00",
@@ -23773,7 +23774,72 @@
   },
   "2026-12-17 01:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Per i miei 18 anni mio padre mi chiese 250 dollari d'affitto. Lo odiai, finché il suo migliore amico non mi consegnò una scatola dopo il funerale",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40230,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T01:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/927925215_1481628530738151_5685192395045678098_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lR07YSxMOAUQ7kNvwEP5zpT&_nc_oc=AdrlsBQ5GYVgqLtRk6X2drXH2aMPeNF4zcJnzjWYtblhd17JG4ks3zmEs8nJK_dOTTc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=veWLNvkGuWzKAzM9u2lGPA&_nc_tpa=Q5bMBQK9dkBzFN9yQuj2GRlpxlQ2GYlR_0U-GRrbtF4PuLHcxX8L5J6s_v64mig6XNSHNFrDUF8wGWh9-A&oh=00_AQXVz-Jls880FIr5pZ3ez2BaBjVdiixl8pjkhYi3YD_prg&oe=6B27A3EB",
@@ -23785,7 +23851,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-0100-it.jpg"
    },
    "source_key": "post:100066730531753_1481628637404807",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24533,7 +24599,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-17 01:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1497658715801799": {
    "fingerprint": "3761d42ce5280eb3c08d",
