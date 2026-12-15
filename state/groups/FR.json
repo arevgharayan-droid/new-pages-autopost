@@ -22,6 +22,7 @@
   "46b9660f38ca458a54b1": "2026-12-03T18:35:14+00:00",
   "472ecc607999f8d00db5": "2026-12-03T20:41:52+00:00",
   "4942812ac1d00270f8ca": "2026-12-09T23:24:50+00:00",
+  "49a73dcd7857b56bde9d": "2026-12-15T22:43:09+00:00",
   "4a058a170c32aba53a83": "2026-12-07T22:12:28+00:00",
   "4ab4ca4a42b644bf6122": "2026-12-06T22:04:47+00:00",
   "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
@@ -24925,7 +24926,72 @@
   },
   "2026-12-17 01:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À 64 ans, j'ai cessé de rendre visite à mes enfants sans invitation, et quand mon téléphone a enfin sonné, rien n'était plus pareil",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40232,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T01:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/905969521_1470143045220033_5855243325175028072_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b1Ibsw6GnQ8Q7kNvwFraaGa&_nc_oc=AdpEJgmgV_W8GPhYlE3YcznA8oSe92-_oJ-cOAWAFFpLJu5gYiABL27NTNAFa3O9BiY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2KQ0S50VN9vXPe45Z691hA&_nc_tpa=Q5bMBQJ0MjYw3MIcOjrgX8JnDrsOyzCJT-VJpFYTRKGDSdeGczdnaHffEOLsjmMq8yGH5BaTzw98q_XmJg&oh=00_AQW-9UrhVJOGv2HAEPZMq98sWylDKfQiIKJz73--Q9gC9A&oe=6B27A379",
@@ -24937,7 +25003,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-0100-fr.jpg"
    },
    "source_key": "post:100066730531753_1470671921833812",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25703,7 +25769,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-17 01:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1494706896096981": {
    "fingerprint": "8754ebbae77529c146f0",
