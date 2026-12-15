@@ -43,6 +43,7 @@
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "20ad349d7ede4b3286d1": "2026-12-02T20:29:42+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
+  "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
   "22241bc91655c5bdfc1e": "2026-12-13T23:47:54+00:00",
   "225c14d27ebd5ddc7221": "2026-12-02T14:53:36+00:00",
@@ -23413,9 +23414,16 @@
      "skipped": "нет подключённых страниц"
     },
     "NL": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "NL: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vrouw liep weg met onze buurman en liet mij achter met zeven kinderen. Tien jaar later stond ze op de verjaardag van onze dochter voor de deur, tot Lily haar telefoon pakte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40243,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -23451,6 +23459,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-16T22:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/926346910_1478144674419870_7843140693609839839_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JVR7u-Wqk7AQ7kNvwGUQh8P&_nc_oc=AdphMsWRN9SSbz2j0kK9q5L-yozh_om5maqmzruQvmeXQZbbuR_jY7RSRuwU4Y9mWPQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RTUduCfx3oLnHt4Vh5921g&_nc_tpa=Q5bMBQJw_lskGjUVIzVvRVLmf4CW8INRHVNwBVtg5-T_Z7vA0RU4WtU5_eBhHtA4b77f4jEN-iWG2Ox5uQ&oh=00_AQVEy-LoE9tbDsn_zdnG_O0fJHsQX-uRjnuG_JOjkSHqHA&oe=6B2795F8",
@@ -23462,7 +23471,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-2230-pt.jpg"
    },
    "source_key": "post:100066730531753_1482941907273480",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24413,7 +24422,7 @@
    "origin": "manual",
    "page_id": "100066730531753",
    "slot": "2026-12-16 22:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1452930026967865": {
    "fingerprint": "c1876cf8f4b4cfec2655",
