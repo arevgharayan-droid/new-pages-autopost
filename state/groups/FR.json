@@ -23804,7 +23804,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-16T16:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/961465718_122156054763043653_2670434694909670673_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=D6xYxL20ZcIQ7kNvwFM4S66&_nc_oc=Adq9X1BowDp2XAhijy0mVUAh2Vadkm8IRgwCVm-dCesBqn0SAiaPdIPMT--CZ9gy4LQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=v6pu3hCUqSOvBtBAQrj0yQ&_nc_tpa=Q5bMBQJih8m_kae6dSCFrrsBqXgJDbc5SwNKI_DBjkS3bVumTtlgU7JjaMDYP9Bs83hOX_Y1A29aVJ8rxg&oh=00_AQUzokgPkvw5-qnXPnOmANVXnkD0ka9wTmP67wgQYk3pLA&oe=6B279D7F",
+    "link": "https://www.facebook.com/share/1ATnxGbzBt/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "Seven Months Pregnant, I Collapsed During Family Dinner. My Husband Pulled Out His Phone To Call 911, But His Mother Grabbed His Wrist And Hissed, “Put That Away. She's Just Faking For Attention!” He Obeyed While I Lay Struggling To Breathe. Neither Noticed My 10-Year-Old Niece Slip Into The Bathroom. Hours Later, In The Hospital, I Heard A Recording Of My Mother-In-Law Saying, “Six More Weeks, And All The Paperwork Would Have Been Ready!” When I Finally Discovered What That Paperwork Was, I Quietly Called An Attorney Of My Own...\nThe Evening My Niece Refused to Listen\n\nThe last thing I remember clearly about that Saturday evening in November was the sound of my husband's phone slipping back into his pocket while I lay on his mother's dining room floor, struggling to breathe and wondering whether the little girl growing inside me was experiencing the same frightening distress that had suddenly overtaken my body.\n\nI was thirty-two years old, seven months pregnant, and sitting through another family dinner at my mother-in-law's spacious colonial home outside Pittsburgh, Pennsylvania. Margaret Bennett had prepared roasted chicken, buttered vegetables, homemade bread, and an apple crumble that had been cooling beside the kitchen window since early afternoon. Under ordinary circumstances, it would have been a lovely family gathering.\n\nMy husband, Andrew, sat beside me, while his older sister, Susan, and her ten-year-old daughter, Emily, occupied the chairs opposite ours.\n\nI had been feeling unusually tired throughout the afternoon, but as dinner progressed, the pressure beneath my ribs became increasingly uncomfortable, and even the simple effort of lifting my glass seemed to require more strength than I possessed.\n\nMargaret glanced at my nearly untouched dinner.\n\n“Is something wrong with the food, Rachel? You've hardly eaten anything.”\n\n“The food is wonderful. I'm just having a little trouble breathing tonight.”\n\nShe released a familiar sigh, the kind that always made me feel as though I had inconvenienced everyone simply by mentioning how I felt.\n\n“You're pregnant, sweetheart, not helpless. Women have been having babies for thousands of years.”\n\nI attempted to excuse myself, thinking that perhaps a few minutes near an open window would help, but when I pushed my chair backward and tried to stand, the room seemed to tilt beneath my feet.\n\nI reached for the table, accidentally pulling several napkins and a glass of water onto the floor.\n\n“Andrew, something isn't right. My chest hurts.”\n\nHe stood immediately, reaching toward me as my knees weakened, but before he could catch me, I slipped beside my chair and landed heavily against the hardwood floor.\n\nThe cold surface against my cheek was strangely comforting, although I could no longer gather enough strength to lift my head.\n\nAndrew crouched beside me and pulled out his phone.\n\n“I'm calling 911. Rachel, stay with me.”\n\nBefore he could complete the call, Margaret stepped forward and firmly caught his wrist.\n\n“Put that phone away. She's looking for attention again, and you're giving her exactly what she wants.”\n\nAndrew stared at her.\n\n“Mom, she can't even stand up.”\n\n“I spent thirty-two years working in emergency medicine. I know the difference between a genuine medical emergency and someone putting on a performance.”\n\nSusan hurried around the table, kneeling beside me and gently touching my face.\n\n“Andrew, look at her mouth. Her lips are turning blue. She needs an ambulance!”\n\nFor several seconds, my husband remained motionless, his phone resting in his palm as he looked between his sister and his mother.\n\nMargaret gave him a disapproving look, and with a hesitation that would eventually change the course of our entire marriage, Andrew returned the phone to his pocket.\n\nSusan sprang to her feet.\n\n“Fine. I'll get my car. I'm taking her myself.”\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40190,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1630-fr.jpg"
+   },
+   "source_key": "post:61581309613138_122156054841043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-16 18:00": {
    "langs": {},
@@ -25140,6 +25156,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-16 00:00",
    "status": "used"
+  },
+  "post:61581309613138_122156054841043653": {
+   "fingerprint": "d278918c11351ffa983d",
+   "link": "https://www.facebook.com/share/1ATnxGbzBt/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-16 16:30",
+   "status": "reserved"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
