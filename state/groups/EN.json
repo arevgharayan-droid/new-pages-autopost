@@ -2592,7 +2592,7 @@
   "1332465683280302_122129747841419554": "2026-12-14T22:47:59+00:00",
   "1332465683280302_122129748333419554": "2026-12-14T22:52:28+00:00",
   "1332465683280302_122129748705419554": "2026-12-14T22:58:19+00:00",
-  "1332465683280302_122129749245419554": "2026-12-14T23:03:47+00:00"
+  "1332465683280302_122129749245419554": "2026-12-15T10:13:26+00:00"
  },
  "slots": {
   "2026-12-01 12:00": {
@@ -22512,21 +22512,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146891335384397_1886789932360522",
        "error": null,
        "last_attempt": "2026-12-15T03:07:53+04:00",
        "mode": "schedule",
        "photo_id": "122146891305384397",
        "post_id": "1305129636009664_122146891335384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129749245419554_1000422626122906",
        "error": null,
        "last_attempt": "2026-12-15T03:03:44+04:00",
        "mode": "schedule",
        "photo_id": "122129749215419554",
        "post_id": "1332465683280302_122129749245419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My 8-Year-Old Walked 14 Miles Barefoot Carrying His Baby Sister to My Office, Whispering That Dad and Grandma Had Locked Them in the Basement",
@@ -22591,7 +22595,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1400-en.jpg"
    },
    "source_key": "post:61572044756992_122138230346734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
