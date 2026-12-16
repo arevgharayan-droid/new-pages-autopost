@@ -23077,12 +23077,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129876955419554_1190457370339425",
        "error": null,
        "last_attempt": "2026-12-16T02:54:19+04:00",
        "mode": "schedule",
        "photo_id": "122129876895419554",
        "post_id": "1332465683280302_122129876955419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "My Daughter Screamed \"That's Mommy!\" at a Homeless Woman, and When I Saw Her Face, I Couldn't Speak",
@@ -23145,7 +23147,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-2230-en.jpg"
    },
    "source_key": "post:100066730531753_1492611322973205",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
