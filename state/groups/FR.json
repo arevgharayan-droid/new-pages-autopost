@@ -24473,12 +24473,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138674125478092_28898713693139821",
        "error": null,
        "last_attempt": "2026-12-16T02:30:53+04:00",
        "mode": "schedule",
        "photo_id": "122138674095478092",
        "post_id": "1359229170603183_122138674125478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon beau-frère ivre a acculé ma fille de 8 ans au Réveillon, et ma belle-mère a crié qu'il était temps qu'on lui apprenne les bonnes manières : j'ai posé mes lunettes sur la table",
@@ -24535,7 +24537,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1830-fr.jpg"
    },
    "source_key": "post:100054362119467_1680410560447665",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
