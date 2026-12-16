@@ -23945,12 +23945,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122138676327478092_1181315031055837",
        "error": null,
        "last_attempt": "2026-12-16T02:46:52+04:00",
        "mode": "schedule",
        "photo_id": "122138676297478092",
        "post_id": "1359229170603183_122138676327478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Vingt et un ans après son départ, trois écrins de velours sont arrivés le jour des 21 ans de mes triplées, avec un message pour moi seul",
@@ -24005,7 +24007,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1100-fr.jpg"
    },
    "source_key": "post:61585117295331_122159864397170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
