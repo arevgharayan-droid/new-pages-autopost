@@ -2638,7 +2638,7 @@
   "1332465683280302_122129749245419554": "2026-12-15T10:13:26+00:00",
   "1332465683280302_122129860941419554": "2026-12-15T22:13:19+00:00",
   "1332465683280302_122129872839419554": "2026-12-16T09:43:15+00:00",
-  "1332465683280302_122129873667419554": "2026-12-15T22:22:52+00:00",
+  "1332465683280302_122129873667419554": "2026-12-16T12:43:11+00:00",
   "1332465683280302_122129875857419554": "2026-12-16T07:13:14+00:00",
   "1332465683280302_122129876607419554": "2026-12-15T22:52:16+00:00",
   "1332465683280302_122129876955419554": "2026-12-15T22:54:22+00:00",
@@ -23130,21 +23130,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147094081384397_1026505979957396",
        "error": null,
        "last_attempt": "2026-12-16T02:26:25+04:00",
        "mode": "schedule",
        "photo_id": "122147094051384397",
        "post_id": "1305129636009664_122147094081384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122129873667419554_1196525899534659",
        "error": null,
        "last_attempt": "2026-12-16T02:22:49+04:00",
        "mode": "schedule",
        "photo_id": "122129873637419554",
        "post_id": "1332465683280302_122129873667419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Minutes Before an Eight-Hour Heart Surgery, an Army Surgeon Learned Her 8-Year-Old Daughter Was in the ER With Both Wrists Injured, and Her Stepmother Had Done It Over a Piano",
@@ -23207,7 +23211,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261216-1630-en.jpg"
    },
    "source_key": "post:61581309613138_122156055687043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
