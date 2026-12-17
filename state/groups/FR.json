@@ -24983,12 +24983,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139136713478092_1869037224344903",
        "error": null,
        "last_attempt": "2026-12-17T10:29:53+04:00",
        "mode": "schedule",
        "photo_id": "122139136683478092",
        "post_id": "1359229170603183_122139136713478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mes parents nous ont abandonnés, mon fils de 6 ans et moi, sur une route déserte d'Arizona à 2 h 13 du matin, persuadés que je ne pourrais appeler personne",
@@ -25043,7 +25045,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2300-fr.jpg"
    },
    "source_key": "post:61581309613138_122156257815043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
