@@ -24291,7 +24291,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-17T23:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/957599048_122156168889043653_52777491406752017_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=n2fwa1PqSIsQ7kNvwG5WaWI&_nc_oc=Ado7csJov8bFjKeIlXfQsU4ED7ksM-YANYBU4We0WoguqHPf2hkC2kDWgME1cJbgUDU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zAY248OoWDh8oQaM_Gw84A&_nc_tpa=Q5bMBQIN7_ZckaTdgwwo8eEov4zFfeakmYFpz-EEjk-J12wHjwy7A3DRY5mmG0fkNert5Oany4YCQzS_3g&oh=00_AQVvpxA-UHH19knvHT7rm1en0tqOx4q8ZQHVBkmOORJoHw&oe=6B296B57",
+    "link": "https://www.facebook.com/share/1dbpmse982/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“Anyone Willing To Take This Cheap Single Mom And Her 6-Year-Old Daughter Home?” My Mother Asked, Laughing In Front Of Nearly 80 Guests At My Sister’s Wedding Rehearsal Dinner. My Sister Raised Her Champagne Glass As My Little Girl’s Hand Trembled In Mine. I Said Nothing. The Next Afternoon, Just As My Sister Expected To Hear Her Groom Say “I Do,” He Walked Away From The Altar, Knelt Beside My Daughter, And Turned To The Guests. “About That Question You Asked Last Night… I Will.” Then He Reached Into His Jacket Pocket — And My Sister Suddenly Begged Me To Make Him Stop.\nThe Evening My Family Laughed at Me\n\nThe evening before my younger sister was supposed to marry one of the most successful businessmen in Richmond, Virginia, I sat beside my six-year-old daughter in a beautifully decorated dining room and listened as the people who were supposed to love me turned my circumstances into an evening's entertainment.\n\nMy sister, Brooke Langford, stood beneath a magnificent crystal chandelier, holding a glass of champagne and smiling at the nearly eighty guests who had gathered for her rehearsal dinner. Everything about the evening had been carefully arranged, from the ivory roses decorating the tables to the personalized menus printed on expensive cream-colored stationery.\n\n“And, of course, we couldn't have a family celebration without my older sister, Natalie,” she announced, directing everyone's attention toward me. “Our bargain-bin single mother. She's still trying to figure out how to survive in a world she obviously can't afford.”\n\nSeveral guests laughed, while others exchanged uncomfortable glances, apparently uncertain whether my sister was making an affectionate joke or deliberately embarrassing me.\n\nMy mother, Patricia, seemed determined to remove any doubt.\n\n“Now, Brooke, perhaps we should be a little more generous,” she said, leaning back in her chair with an amused expression. “Maybe there's a gentleman here who feels particularly charitable tonight. Anyone willing to take responsibility for a single mother, a little girl, and a considerable collection of unpaid bills?”\n\nThe laughter that followed was louder than before, and beneath the table, I felt my daughter, Lucy, reach for my hand.\n\nHer fingers were small and warm, but they tightened around mine with an uncertainty that no six-year-old should have experienced at a family gathering.\n\n“Mommy, are they talking about us?” she whispered.\n\nI turned toward her, smoothing a loose strand of hair away from her forehead.\n\n“You haven't done anything wrong, sweetheart. Remember that.”\n\nI wished I could have offered her a better explanation, but there was no gentle way to explain why her grandmother and aunt found amusement in circumstances neither of us had chosen.\n\nAcross the room, my sister continued smiling as though she had just delivered a particularly clever speech, while my mother accepted the approving laughter of several wealthy acquaintances.\n\nOnly one person at the head table wasn't smiling.\n\nMy sister's fiancé, Preston Caldwell, sat motionless beside her, his dinner untouched and his hands resting stiffly against the edge of the table.\n\nPreston owned a successful commercial property development company, and his engagement to Brooke had been celebrated throughout their social circle as the beginning of an enviable life together.\n\nYet as I watched him that evening, I saw none of the happiness one would expect from a man about to marry the woman he loved.\n\nInstead, I recognized the expression of someone who had spent too long pretending that everything was fine.\n\nIt was an expression I had become remarkably familiar with during the previous three years.\n\nAnd unlike everyone else in that room, I understood why he wore it.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Pin” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40351,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2300-it.jpg"
+   },
+   "source_key": "post:61581309613138_122156168985043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 00:00": {
    "langs": {},
@@ -25511,6 +25527,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-16 16:30",
    "status": "used"
+  },
+  "post:61581309613138_122156168985043653": {
+   "fingerprint": "6e6f0cf55f6e099d6989",
+   "link": "https://www.facebook.com/share/1dbpmse982/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-17 23:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
