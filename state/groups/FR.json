@@ -24580,12 +24580,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139419409478092_1103239939404816",
        "error": null,
        "last_attempt": "2026-12-18T01:00:05+04:00",
        "mode": "schedule",
        "photo_id": "122139419379478092",
        "post_id": "1359229170603183_122139419409478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Deux jours avant mon mariage, j'ai entendu mon fiancé dire pourquoi il m'avait choisie, et ce que j'ai découvert sur notre compte joint était pire encore",
@@ -24642,7 +24644,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-0115-fr.jpg"
    },
    "source_key": "post:61567567164291_122109438032585572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
