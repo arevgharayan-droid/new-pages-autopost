@@ -38,6 +38,7 @@
   "1be4de439a9fba4650c9": "2026-12-10T22:42:47+00:00",
   "1c298a2e65caf19c3402": "2026-12-14T23:08:19+00:00",
   "1cb23305ca7ae04caabb": "2026-12-17T06:01:03+00:00",
+  "1de02f1642d767763aed": "2026-12-17T06:10:39+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
@@ -170,6 +171,7 @@
   "9a3bb9862b7dc755e8db": "2026-12-12T22:20:47+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
   "9b5319e9a0c1b24c6132": "2026-12-14T00:05:14+00:00",
+  "9bdecd47b86f1219045d": "2026-12-17T06:10:39+00:00",
   "9bfd3bbb1bdbc33ec42c": "2026-12-12T22:19:51+00:00",
   "9bff868bb137a8cc5612": "2026-12-12T22:25:23+00:00",
   "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
@@ -180,6 +182,7 @@
   "9dd042322cd18fd61a58": "2026-12-15T22:16:40+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
   "a07fbfa21ce1193e2938": "2026-12-14T22:36:25+00:00",
+  "a0a524574dbcba1d4009": "2026-12-17T06:10:39+00:00",
   "a0c2aec550d31ef7011a": "2026-12-14T22:49:10+00:00",
   "a182b8690e8a9c1df730": "2026-12-14T22:54:58+00:00",
   "a1a3c834ac736fe768ad": "2026-12-03T20:48:12+00:00",
@@ -258,6 +261,7 @@
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
+  "da5f830f88acac903bdd": "2026-12-17T06:10:39+00:00",
   "da68d7d9106bd2153fde": "2026-12-12T22:13:27+00:00",
   "db8f0e66ddb9bdd72d74": "2026-12-13T23:51:51+00:00",
   "dc3a8f4ce3fdd8235d14": "2026-12-06T21:43:12+00:00",
@@ -23145,7 +23149,93 @@
   },
   "2026-12-17 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich kam drei Wochen früher vom Einsatz heim und fand meine Tochter allein – dann schrie mein Mann: „Öffnet niemals den Flurschrank!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40326,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví del despliegue tres semanas antes y encontré a mi hija de 4 años sola y hambrienta, mientras mi esposo gritaba: «¡No abras ese armario!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40328,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze kwam drie weken eerder thuis van haar uitzending en vond haar dochtertje alleen, terwijl haar man op cruise was: toen schreeuwde hij dat ze die kast nooit mocht openen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40325,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei da missão três semanas antes e encontrei minha filha de 4 anos sozinha e faminta, enquanto meu marido estava num cruzeiro. Então ele gritou: \"Não abra o armário!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40327,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936470384_122160406113170576_9191590310247495689_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0iurgoKlPIEQ7kNvwHIURwN&_nc_oc=Adq-6lyoOs7QEJeAhqOuuYifOEOW7kyyqGfrfa3sSJwh_4Cx3QYg9Yk_5DMNUZGmxEg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_xXE8JJBtrRsNUvnlZiuFw&_nc_tpa=Q5bMBQKeror8GthYk-UaxJlWRWoO8tWWKUQDZg4dN4VYxB_-6Ygg_1rJXJhw4YYJ9WttMtQ7L6fqTr-Muw&oh=00_AQXlzwqmDksmZ097FE-8NGCoAySBVJ5G5bnz3S5fFhPVCA&oe=6B29449A",
@@ -23157,7 +23247,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1600-pt.jpg"
    },
    "source_key": "post:61585117295331_122160406131170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24371,7 +24461,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-17 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
