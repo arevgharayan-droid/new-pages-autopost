@@ -14,6 +14,7 @@
   "2570798837c1b7879d19": "2026-12-15T22:16:22+00:00",
   "2bfe739f7444a1a133dd": "2026-12-15T22:38:45+00:00",
   "376e03d3a2ba0ac0d4e1": "2026-12-03T21:01:59+00:00",
+  "3fb921915d33a512d69d": "2026-12-17T06:00:56+00:00",
   "441605e6477d8af9ca96": "2026-12-09T00:13:09+00:00",
   "452a57935b2f85e900b5": "2026-12-14T23:11:45+00:00",
   "46425aebe11bddd828b0": "2026-12-03T20:55:23+00:00",
@@ -24117,7 +24118,75 @@
   },
   "2026-12-17 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je nourrissais chaque matin un garçon de 17 ans qui portait un nouveau-né sur 11 kilomètres, jusqu'au jour où je l'ai suivi en cachette",
+     "warnings": [
+      "длина текста FB 650 слов (исходник 537, цель ±10%)",
+      "длина статьи 961 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40305,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938611544_122148333819389212_2810282462467110674_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tjvd-Ew13q4Q7kNvwFPx_Xf&_nc_oc=AdrryIcKoObbfU9ZaOKfGJ4N4SuD-6MzrzwHJfS-VcIKczSGivxF_6Jcz96K_ZWjy6A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JZyuu4gg9nbV3zfauSmkKg&_nc_tpa=Q5bMBQIw-0p-Gh7bX0oObdFyGtxsqHUpcz9Brwq-KIGGXtEWZWWPcChXc1Vh77b7XAHiAzGsmSDYLXIUpQ&oh=00_AQVegwZsUAvFQCUoXloHS_e1YnJdD9lUdIFRupzqssVk9w&oe=6B29464D",
@@ -24129,7 +24198,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1100-fr.jpg"
    },
    "source_key": "post:61591676367738_122148333879389212",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25688,7 +25757,7 @@
    "origin": "manual",
    "page_id": "61591676367738",
    "slot": "2026-12-17 11:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
