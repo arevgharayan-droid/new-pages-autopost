@@ -23860,12 +23860,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197180316740204_2037819300220929",
        "error": null,
        "last_attempt": "2026-12-17T10:15:01+04:00",
        "mode": "schedule",
        "photo_id": "122197180286740204",
        "post_id": "522563040946534_122197180316740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio marito non camminava da tre anni, ma alle 2:07 del mattino l'ho visto in piedi in cucina: ciò che ho sentito mi ha gelato il sangue",
@@ -23916,7 +23918,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1330-it.jpg"
    },
    "source_key": "post:100067526447776_1485732693687598",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
