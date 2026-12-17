@@ -3,7 +3,6 @@
  "output_fps": {
   "003adeb50b23c6e95d15": "2026-12-14T22:42:55+00:00",
   "035f68d04cd093f99426": "2026-12-15T22:23:09+00:00",
-  "03dc83b4e918bac5a7ac": "2026-12-03T20:27:48+00:00",
   "097def168888a5a0ad31": "2026-12-14T22:56:18+00:00",
   "0e8108f1db301884cb16": "2026-12-07T22:19:06+00:00",
   "11388659168b896d40cc": "2026-12-12T22:33:50+00:00",
@@ -477,7 +476,6 @@
   "1159900437209294_122158487169387594": "2026-12-17T14:39:28+00:00",
   "1159900437209294_122158487397387594": "2026-12-17T19:09:12+00:00",
   "1159900437209294_122158488075387594": "2026-12-17T17:09:02+00:00",
-  "1173998629131613_122155153989389703": "2026-12-03T20:28:02+00:00",
   "1173998629131613_122155161603389703": "2026-12-04T08:36:32+00:00",
   "1173998629131613_122155162503389703": "2026-12-04T17:06:07+00:00",
   "1173998629131613_122155163637389703": "2026-12-04T17:14:02+00:00",
@@ -556,7 +554,6 @@
   "1173998629131613_122158244103389703": "2026-12-17T14:39:49+00:00",
   "1173998629131613_122158244817389703": "2026-12-17T19:09:36+00:00",
   "1173998629131613_122158245453389703": "2026-12-17T17:09:24+00:00",
-  "1218326538024602_122128075257368419": "2026-12-03T20:28:13+00:00",
   "1218326538024602_122128076535368419": "2026-12-04T08:36:56+00:00",
   "1218326538024602_122128077045368419": "2026-12-04T17:06:31+00:00",
   "1218326538024602_122128077723368419": "2026-12-04T17:14:24+00:00",
@@ -967,7 +964,6 @@
   "122128063533508316": "2026-12-05T16:27:00+00:00",
   "122128064589508316": "2026-12-05T16:30:25+00:00",
   "122128073925508316": "2026-12-05T17:17:32+00:00",
-  "122128075233368419": "2026-12-03T20:28:13+00:00",
   "122128076499368419": "2026-12-03T20:42:28+00:00",
   "122128077015368419": "2026-12-03T20:49:15+00:00",
   "122128077687368419": "2026-12-03T20:56:10+00:00",
@@ -1139,7 +1135,6 @@
   "122130348129508316": "2026-12-14T23:01:00+00:00",
   "122130348951508316": "2026-12-14T23:08:24+00:00",
   "122130349551508316": "2026-12-14T23:13:09+00:00",
-  "122130403653456471": "2026-12-03T20:28:31+00:00",
   "122130405873456471": "2026-12-03T20:42:50+00:00",
   "122130407589456471": "2026-12-03T20:49:38+00:00",
   "122130408405456471": "2026-12-03T20:56:32+00:00",
@@ -1464,7 +1459,6 @@
   "122134515567496699": "2026-12-09T22:44:34+00:00",
   "122134517187496699": "2026-12-09T22:50:45+00:00",
   "122134520865496699": "2026-12-09T23:28:09+00:00",
-  "122134722789478092": "2026-12-03T20:28:49+00:00",
   "122134724865478092": "2026-12-03T20:43:11+00:00",
   "122134725741478092": "2026-12-03T20:50:02+00:00",
   "122134726995478092": "2026-12-03T20:56:56+00:00",
@@ -1820,7 +1814,6 @@
   "122154749619386335": "2026-12-17T06:27:08+00:00",
   "122154750279386335": "2026-12-17T06:30:33+00:00",
   "122154750777386335": "2026-12-17T06:34:14+00:00",
-  "122155153959389703": "2026-12-03T20:28:02+00:00",
   "122155161573389703": "2026-12-03T20:42:04+00:00",
   "122155162473389703": "2026-12-03T20:48:52+00:00",
   "122155163607389703": "2026-12-03T20:55:46+00:00",
@@ -2136,7 +2129,6 @@
   "1250958421438233_122134327875429922": "2026-12-17T14:40:58+00:00",
   "1250958421438233_122134328601429922": "2026-12-17T19:10:40+00:00",
   "1250958421438233_122134329459429922": "2026-12-17T17:10:33+00:00",
-  "1299659449898366_122130403677456471": "2026-12-03T20:28:31+00:00",
   "1299659449898366_122130405903456471": "2026-12-04T08:38:03+00:00",
   "1299659449898366_122130407619456471": "2026-12-04T17:07:41+00:00",
   "1299659449898366_122130408441456471": "2026-12-04T17:15:34+00:00",
@@ -2689,7 +2681,6 @@
   "1349968994863034_122142773553427489": "2026-12-17T14:43:42+00:00",
   "1349968994863034_122142773961427489": "2026-12-17T19:13:17+00:00",
   "1349968994863034_122142774711427489": "2026-12-17T17:13:19+00:00",
-  "1359229170603183_122134722813478092": "2026-12-03T20:28:49+00:00",
   "1359229170603183_122134724895478092": "2026-12-04T08:40:34+00:00",
   "1359229170603183_122134725771478092": "2026-12-04T17:10:23+00:00",
   "1359229170603183_122134727025478092": "2026-12-04T17:17:57+00:00",
@@ -2770,289 +2761,6 @@
   "1359229170603183_122139137409478092": "2026-12-17T17:13:37+00:00"
  },
  "slots": {
-  "2026-12-04 00:00": {
-   "langs": {},
-   "slot_iso": "2026-12-04T00:00:00+04:00",
-   "status": "missed"
-  },
-  "2026-12-04 00:27": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117291624633559_1643420080869391",
-       "error": null,
-       "last_attempt": "2026-12-04T00:29:54+04:00",
-       "mode": "immediate",
-       "photo_id": "122117291600633559",
-       "post_id": "1005151039357476_122117291624633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115770942358526_3335827046618383",
-       "error": null,
-       "last_attempt": "2026-12-04T00:29:02+04:00",
-       "mode": "immediate",
-       "photo_id": "122115770918358526",
-       "post_id": "1056540504214867_122115770942358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151875913386335_1170950222222854",
-       "error": null,
-       "last_attempt": "2026-12-04T00:30:12+04:00",
-       "mode": "immediate",
-       "photo_id": "122151875889386335",
-       "post_id": "1123353334205600_122151875913386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122106003704574430_1682528756869725",
-       "error": null,
-       "last_attempt": "2026-12-04T00:29:20+04:00",
-       "mode": "immediate",
-       "photo_id": "122106003680574430",
-       "post_id": "1148197895034656_122106003704574430",
-       "status": "done"
-      },
-      "1159900437209294": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155602933387594_1018055811185580",
-       "error": null,
-       "last_attempt": "2026-12-04T00:32:30+04:00",
-       "mode": "immediate",
-       "photo_id": "122155602903387594",
-       "post_id": "1159900437209294_122155602933387594",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155153989389703_1509773567919689",
-       "error": null,
-       "last_attempt": "2026-12-04T00:27:58+04:00",
-       "mode": "immediate",
-       "photo_id": "122155153959389703",
-       "post_id": "1173998629131613_122155153989389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128075257368419_2587537915054178",
-       "error": null,
-       "last_attempt": "2026-12-04T00:28:10+04:00",
-       "mode": "immediate",
-       "photo_id": "122128075233368419",
-       "post_id": "1218326538024602_122128075257368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140510761395705_1002521035775624",
-       "error": null,
-       "last_attempt": "2026-12-04T00:29:37+04:00",
-       "mode": "immediate",
-       "photo_id": "122140510737395705",
-       "post_id": "1235065833020810_122140510761395705",
-       "status": "done"
-      },
-      "1250958421438233": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132416515429922_1843296176994007",
-       "error": null,
-       "last_attempt": "2026-12-04T00:30:46+04:00",
-       "mode": "immediate",
-       "photo_id": "122132416491429922",
-       "post_id": "1250958421438233_122132416515429922",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130403677456471_1493930258905813",
-       "error": null,
-       "last_attempt": "2026-12-04T00:28:27+04:00",
-       "mode": "immediate",
-       "photo_id": "122130403653456471",
-       "post_id": "1299659449898366_122130403677456471",
-       "status": "done"
-      },
-      "1300785143126297": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123411637512508_1792657871817515",
-       "error": null,
-       "last_attempt": "2026-12-04T00:31:56+04:00",
-       "mode": "immediate",
-       "photo_id": "122123411613512508",
-       "post_id": "1300785143126297_122123411637512508",
-       "status": "done"
-      },
-      "1306882635848098": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132769045496699_30192985363637226",
-       "error": null,
-       "last_attempt": "2026-12-04T00:31:20+04:00",
-       "mode": "immediate",
-       "photo_id": "122132769021496699",
-       "post_id": "1306882635848098_122132769045496699",
-       "status": "done"
-      },
-      "1327992080386870": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130941511402315_1897300328102482",
-       "error": null,
-       "last_attempt": "2026-12-04T00:32:13+04:00",
-       "mode": "immediate",
-       "photo_id": "122130941481402315",
-       "post_id": "1327992080386870_122130941511402315",
-       "status": "done"
-      },
-      "1330594363471272": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128970661483953_2528735064202979",
-       "error": null,
-       "last_attempt": "2026-12-04T00:31:03+04:00",
-       "mode": "immediate",
-       "photo_id": "122128970637483953",
-       "post_id": "1330594363471272_122128970661483953",
-       "status": "done"
-      },
-      "1345721248628713": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127609219508316_1101581289569809",
-       "error": null,
-       "last_attempt": "2026-12-04T00:31:38+04:00",
-       "mode": "immediate",
-       "photo_id": "122127609183508316",
-       "post_id": "1345721248628713_122127609219508316",
-       "status": "done"
-      },
-      "1349968994863034": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139386337427489_2342093939884612",
-       "error": null,
-       "last_attempt": "2026-12-04T00:30:29+04:00",
-       "mode": "immediate",
-       "photo_id": "122139386313427489",
-       "post_id": "1349968994863034_122139386337427489",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134722813478092_1621416993336790",
-       "error": null,
-       "last_attempt": "2026-12-04T00:28:44+04:00",
-       "mode": "immediate",
-       "photo_id": "122134722789478092",
-       "post_id": "1359229170603183_122134722813478092",
-       "status": "done"
-      }
-     },
-     "title": "Ma sœur m'a effacée de la liste des invités de son mariage royal et m'a interdit de porter mon uniforme, mais quand le roi a demandé où j'étais, elle a lâché son verre",
-     "warnings": [
-      "длина статьи 1037 слов"
-     ],
-     "wp_error": null,
-     "wp_id": 39040,
-     "wp_live": true,
-     "wp_status": "publish"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-04T00:27:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938727697_1469583331969201_4879824759574006449_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ggGWXfz_27gQ7kNvwG4RrAr&_nc_oc=Adr1N-sIpAj9CrRp_wvHcvUBlv8-l3_Wjtg1SH6-08iQSJuPP04G1yJ6OqWQeOFmYpA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Ym9AOgW3BxByGCk_v6_1Aw&_nc_tpa=Q5bMBQK7pYBLnxcMSmUazQ7bUeqcm6wp5f8uY7QUdpocMBSYNKhk6HPNnqGI9ygBHlTL3rxKmElb2NQJ2g&oh=00_AQV-kkwTMLTv5UdL0EP61FfQE3LpSjIh3Nrjs8wmhUQMvA&oe=6B178E4A",
-    "link": "https://www.facebook.com/share/1D78Y9qtia/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "My Sister Removed My Name From Her Royal Wedding Guest List and Banned My Uniform. When I Finally Appeared, Someone Stopped Smiling\n\nOn my sister’s royal wedding day, I discovered that I had been erased from the guest list simply because I wore a Navy uniform.\n\nI found out three weeks beforehand, in my little house in Annapolis, while folding sheets beside the window. My phone vibrated on the table, and I smiled when I saw Madison’s name. That smile disappeared the moment I heard her breathing on the other end.\n\n“Madison, did my invitation get lost?”\n\nThere was such a long pause that I could hear the refrigerator humming.\n\n“No, Hannah. The ceremony will be very intimate. Just close family.”\n\n“I’m your sister.”\n\n“I know.”\n\nHer words fell slowly, like coins dropping into a well.\n\n“Then why am I not invited?”\n\n“You wouldn’t fit in.”\n\nI glanced at the navy-blue uniform hanging behind the door. It was perfectly pressed, and my insignia gleamed in the afternoon light.\n\n“Because I serve in the Navy?”\n\n“Because this whole situation is complicated. And please, don’t show up dressed like that. It’s a royal wedding, not a military parade.”\n\nI clenched the sheet between my fingers. The fabric left white marks on my skin.\n\n“Have a beautiful wedding, Madison.”\n\n“Hannah, don’t make a scene.”\n\nI hung up before she could say anything else.\n\nThat night, I found myself remembering things she never bothered to mention. When we were thirteen, I had spent an entire summer mowing lawns to pay for her leadership course. When she moved to Miami and couldn't afford her rent, I sent her part of my salary every month for six months. I had even spoken to her on the phone the night she met Prince Granton, reminding her to breathe and not pretend to be someone she wasn't.\n\nApparently, I was the one who was expected to pretend.\n\nAt six-thirty on the morning of the wedding, I arrived at the veterans' memorial in Annapolis. The wind carried the smell of salt and damp metal. I put on my white cap and took my place beside the other officers. An old medal gently tapped against my chest whenever I breathed.\n\n“Are you going to the wedding afterward?” Captain Alvarez asked me.\n\n“I wasn't invited.”\n\nHe frowned.\n\n“To your own sister's wedding?”\n\n“According to Madison, my uniform would ruin the photographs.”\n\nThe captain glanced at the insignia on my shoulders.\n\n“One day, she'll understand what they represent.”\n\n“I wish she'd understood before someone had to explain it to her.”\n\nAt two in the afternoon, I returned home and switched on the television. Madison appeared beneath an arch covered in white flowers, standing beside Prince Granton, with the Potomac River sparkling in the background. She looked stunning. Despite the pain, I smiled.\n\n“Congratulations, little sister,” I whispered.\n\nAfter the ceremony, the cameras showed Granton speaking with our parents. King Raymond stood nearby, surrounded by his attendants. Suddenly, his expression changed.\n\n“Where is Hannah?” he asked.\n\nMadison answered immediately.\n\n“She’s on duty. She couldn't make it.”\n\nBut Dad lowered his eyes and said:\n\n“Hannah is off duty today. Madison didn't invite her.”\n\nThe king slowly raised his head.\n\n“Hannah Foster? Commander Hannah Foster?”\n\nMy father nodded.\n\nRaymond stared at my sister as though he had just heard an impossible name. Then he asked another question, and Madison dropped her glass onto the table. The crystal shattered as someone from security came running out of the ballroom...\n\nI am deeply grateful to everyone who stays until the end of each story. Part 2 is already in the first comment 😉 Type “LOVE” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 39039,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261204-0027-fr.jpg"
-   },
-   "source_key": "post:100067526447776_1470240305236837",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-04 03:11": {
    "adhoc": true,
    "langs": {
@@ -24765,6 +24473,11 @@
   "2026-12-18 21:00": {
    "langs": {},
    "slot_iso": "2026-12-18T21:00:00+04:00",
+   "status": "no_source"
+  },
+  "2026-12-19 00:00": {
+   "langs": {},
+   "slot_iso": "2026-12-19T00:00:00+04:00",
    "status": "no_source"
   }
  },
