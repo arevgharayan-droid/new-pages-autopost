@@ -45,6 +45,7 @@
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
+  "219c9101ad7902e5e81f": "2026-12-17T06:22:44+00:00",
   "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
   "22241bc91655c5bdfc1e": "2026-12-13T23:47:54+00:00",
@@ -143,6 +144,7 @@
   "7739fc3a1ae20d2b63d2": "2026-12-17T06:01:03+00:00",
   "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
+  "78a92d2aad6b41cc1f42": "2026-12-17T06:22:44+00:00",
   "78ebaec6b106d91909f3": "2026-12-15T22:28:58+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
@@ -155,6 +157,7 @@
   "8451c840f8a646f8be61": "2026-12-05T17:26:47+00:00",
   "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
   "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
+  "86944151ba6a4fd9c22d": "2026-12-17T06:22:44+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
   "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
@@ -264,6 +267,7 @@
   "d707b51d04bd9876d6e5": "2026-12-09T22:32:46+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
+  "d8b60fd55625e5df8978": "2026-12-17T06:22:44+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
   "da5f830f88acac903bdd": "2026-12-17T06:10:39+00:00",
   "da68d7d9106bd2153fde": "2026-12-12T22:13:27+00:00",
@@ -23695,7 +23699,93 @@
   },
   "2026-12-17 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nach 14 Jahren Funkstille standen meine Eltern mit drei Koffern vor meiner Villa und wollten einziehen – doch eine einzige Frage ließ meinem Vater das Lächeln gefrieren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40346,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis padres llegaron a mi mansión con tres maletas tras 14 años sin hablarme y exigieron mudarse hoy mismo, pero una sola pregunta les borró la sonrisa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40348,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na veertien jaar stonden mijn ouders met drie koffers voor mijn villa: \"We trekken bij je in.\" Toen stelde ik één vraag",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40345,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Depois de 14 anos de silêncio, meus pais chegaram à minha mansão com três malas e exigiram parte da minha fortuna",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40347,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/961465321_122156164389043653_1965590330844165156_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GPGhJgd4274Q7kNvwG0FG8w&_nc_oc=AdpV-oSYUT7-XYkzl9XuenYCbaQT7OyW7SarVWTzSYjirM97yXcE9ioTbQ9Joj8yEQM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bXiWChs30nFaCUbpQKLfAw&_nc_tpa=Q5bMBQITnvh1t2fuwqwsh_yYhVNXWoCM6_sC7avASnUSuAQGVkPd3XVW3CDE2nD8zrfsivXZaxxcEz2hmQ&oh=00_AQVR4FGHqcKFlYm52iPrHuW2aT-eKtvf4gDKXK4P48dw0g&oe=6B295053",
@@ -23707,7 +23797,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2300-pt.jpg"
    },
    "source_key": "post:61581309613138_122156163615043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24827,7 +24917,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
