@@ -23422,7 +23422,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-17T18:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/961967888_122160248199170576_6223636909359708708_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=28r0O8zuxsMQ7kNvwGiUNBC&_nc_oc=AdpDL-gWzMjfBpo6FoFLWzOCGmi1BudEK7zNhftafIMMd130vRHhzhOtdv7-8ezP3eI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3HypYnSIhHla19uroHbO8A&_nc_tpa=Q5bMBQJOg5QIjx2hZguXWR_JSshYtPyX64Ssh5aeGs20TZNP2QJEAR1V9Op3DCVDQL54_lAa4zTI5xyVGQ&oh=00_AQXqNPb_oUfmLbL_DKwB5dldnaoyWMW6KO6PprZZwewwnQ&oe=6B295A14",
+    "link": "https://www.facebook.com/share/1MuMx9PFBE/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "For a week, my husband and mother-in-law insisted my unbearable headaches were nothing serious. When I finally went to the hospital alone, the doctor noticed bruises on my wrist and immediately said, “We need to call the police.” Moments later, my husband texted me: “I know where you are. Mom and I are coming.” After reading the message, the doctor ordered security to lock down every entrance.\n\n“Call the police immediately! Get security outside this room, and don’t let anyone take this woman home!”\n\nI stared at the emergency room doctor in confusion. Moments earlier, he had been examining my numb legs, but after noticing several unusual white lines across my fingernails, his expression had changed completely.\n\nFor seven days, I had suffered nearly unbearable headaches while my husband and mother-in-law repeatedly insisted that I didn’t need medical attention. Now, watching the doctor urgently request toxicology tests, I began to wonder why they had been so determined to keep me away from a hospital.\n\nMy name is Elena Vance, and I’m thirty-two years old. Six months earlier, my parents, Walter and Susan Vance, had died in a devastating automobile accident outside Houston, Texas.\n\nThey were returning from a charity gala when their vehicle suffered a catastrophic brake failure. Their sudden deaths left me grieving and responsible for the considerable estate they had accumulated through decades of working in the oil and logistics industries.\n\nShortly after their funeral, my health began deteriorating.\n\nInitially, I experienced occasional numbness in my toes. Over the following months, the sensation spread throughout my legs, accompanied by severe headaches, persistent joint pain, blurred vision, and alarming hair loss.\n\nMy husband, Ethan Lawson, was a thirty-five-year-old luxury real estate agent. Following my parents’ deaths, he persuaded me to leave our downtown penthouse and relocate to an isolated suburban property where he believed I could recover peacefully.\n\nHis mother, Margaret, moved into our guest wing to help manage the household.\n\nWhenever I suggested visiting a doctor, Ethan immediately dismissed the idea.\n\n“Your body is reacting to grief, sweetheart. You don’t need strangers filling you with medication. Mom and I can take care of you.”\n\nMargaret regularly brought me herbal tea, insisting that it would relieve my discomfort and help me sleep. Despite their assurances, my symptoms continued worsening until walking across our bedroom became an exhausting challenge.\n\nDuring one particularly difficult week, my headaches became almost constant. Nevertheless, Ethan insisted that seeking medical attention would only create unnecessary complications.\n\nOn Tuesday evening, while Ethan and Margaret were collecting dinner from a restaurant, I experienced sudden, intense abdominal pain. I reached toward my bedside table before remembering that Ethan had left my phone charging in the kitchen.\n\nI attempted to stand, but my legs immediately gave way.\n\nTerrified by my rapidly deteriorating condition, I dragged myself across the bedroom floor and slowly made my way down the hallway. Reaching the front door took nearly all the strength I had left.\n\nOutside, a heavy thunderstorm had descended upon our neighborhood. My nightgown became soaked as I struggled across the front lawn toward the sidewalk.\n\nFortunately, a delivery driver was approaching in his vehicle. I waved desperately until he noticed me and stopped.\n\n“Please call 911. Something’s terribly wrong with me.”\n\nApproximately an hour later, I was lying inside the emergency department at Houston General Hospital. Dr. Michael Hayes performed a neurological examination, testing the sensation and reflexes in my legs.\n\n“Can you feel this, Elena?”\n\n“No. I can barely feel anything below my waist.”\n\nHe continued examining me before gently lifting my right hand beneath the overhead lights. Suddenly, he stopped.\n\nAcross each of my fingernails were distinctive horizontal white lines. I had previously assumed they were another consequence of my declining health, but Dr. Hayes appeared deeply concerned.\n\nHe immediately requested urgent toxicology screening, contacted hospital security, and instructed the nursing staff to notify the police.\n\nI was still trying to understand what was happening when my phone vibrated inside the belongings bag the paramedics had brought with me.\n\nIt was a message from Ethan.\n\nI know which hospital you’re at. Don’t let the doctors give you anything, and don’t sign any documents. You’re having a serious psychological episode. Mom and I are coming to take you home.\n\nI read his message several times.\n\nFor months, Ethan had convinced me that my physical symptoms were manifestations of emotional distress. Yet the doctor PART 2 in the first comment...Comment “NICE” below, and I’ll share the rest with you!",
+    "wp_media_id": 40332,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1830-pt.jpg"
+   },
+   "source_key": "post:61585117295331_122160248217170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-17 21:00": {
    "langs": {},
@@ -24612,6 +24628,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-16 11:00",
    "status": "used"
+  },
+  "post:61585117295331_122160248217170576": {
+   "fingerprint": "4b7a126472bfc7b1ef4a",
+   "link": "https://www.facebook.com/share/1MuMx9PFBE/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-17 18:30",
+   "status": "reserved"
   },
   "post:61585117295331_122160406131170576": {
    "fingerprint": "40a11bdb104d694135b5",

@@ -25,6 +25,7 @@
   "4825e311c65439439cfb": "2026-12-10T23:05:10+00:00",
   "4af6e7c937e4bcb220cf": "2026-12-05T13:40:44+00:00",
   "4b18763f2afb02ec8401": "2026-12-08T21:36:47+00:00",
+  "4eff9dfd8b2b7cb05811": "2026-12-17T06:16:09+00:00",
   "4f6ad2df5f4f443133ed": "2026-12-07T22:38:16+00:00",
   "520c66496f23ab33228a": "2026-12-03T08:00:08+00:00",
   "52b7c4405068eb67b5c6": "2026-12-03T20:27:50+00:00",
@@ -23631,7 +23632,72 @@
   },
   "2026-12-17 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Billionaire Father Disowned Me for Joining the Army, Then Mocked Me as a \"Mall Cop\" at the White House, Until a 4-Star General Walked Toward Us",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40333,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/961467646_122160252213170576_8212525593993149794_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=waUnIdvM4qgQ7kNvwEioXoW&_nc_oc=Adp7PBVta0fqqNYMMMsHjwgm95oA2MytlF2o9z3KapmEh-PKsOmM6I-yP5Fb_YJZsgo&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=esIkj2ORWynAlmq2FVg-ag&_nc_tpa=Q5bMBQLV01wRNnXTXl3kxPl-_jL3JbzBbP3tzTAnvfrO33MJyzfPrgKYL-HPEiu4QhRfCf1yR7-2nJsylw&oh=00_AQWQdyY_ofgtuBsM50NUN7tQanrpMqBrwNbkVXoeWIVLKg&oe=6B2939BD",
@@ -23643,7 +23709,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1830-en.jpg"
    },
    "source_key": "post:61585117295331_122160252243170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25050,7 +25116,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-17 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122160392733170576": {
    "fingerprint": "496feda15c4817e5594e",
