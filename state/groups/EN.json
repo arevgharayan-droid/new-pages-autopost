@@ -79,6 +79,7 @@
   "fb0a7db4f79674499008": "2026-12-09T22:51:41+00:00",
   "fb131c76b43446725136": "2026-12-14T22:41:38+00:00",
   "fcb41fe0f1570b2cccab": "2026-12-03T20:52:17+00:00",
+  "fd84dfbaa8094908c5f5": "2026-12-17T06:32:26+00:00",
   "fde2c3d233000b1a7142": "2026-12-14T22:52:04+00:00",
   "fed5896cf43dac8a2dea": "2026-12-15T22:16:24+00:00",
   "ff6116e22330c7190d8c": "2026-12-06T21:53:46+00:00"
@@ -23928,7 +23929,74 @@
    }
   },
   "2026-12-17 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Was in the Shower When His Secretary Texted \"I'm Pregnant,\" So I Replied From His Phone and Invited His Parents Over to Celebrate",
+     "warnings": [
+      "длина статьи 1010 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40357,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937938742_1640473824779344_4160138926917442337_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6bTqqsZwQ-sQ7kNvwFoJIfV&_nc_oc=AdqR3DNCY0mz5tbaPJS9crnY_jVBgrGxtdLNPeXG6LuRXuCMKadjEPCV7egPTzkOOMc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=J3Fyf2FDp1hAbaZS3VquEQ&_nc_tpa=Q5bMBQLAEYVtjR3uhtaJF-bjhn7x6k2midHDHYogw6lbsT4NfGIoZ6xpdj3z1DFBT7Pfij_COF_fYGcyfw&oh=00_AQXJG7AhB1fvcPWq87_58zi64mgIJK9vnSX2vj6CNvtQHw&oe=6B295136",
@@ -23940,7 +24008,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2100-en.jpg"
    },
    "source_key": "post:100064502274900_1640474184779308",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24944,7 +25012,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-17 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1470671921833812": {
    "fingerprint": "37a81253eee63e619db0",
