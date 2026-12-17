@@ -23763,12 +23763,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197182650740204_1055037384295207",
        "error": null,
        "last_attempt": "2026-12-17T10:39:53+04:00",
        "mode": "schedule",
        "photo_id": "122197182620740204",
        "post_id": "522563040946534_122197182650740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Fai finta di essere mio nonno!»: un bambino di 11 anni mi implorò in stazione, poi arrivarono quattro uomini e l'orologio rotto di suo padre svelò il segreto",
@@ -23819,7 +23821,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2100-it.jpg"
    },
    "source_key": "post:61581309613138_122156198649043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
