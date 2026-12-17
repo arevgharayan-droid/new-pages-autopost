@@ -50,6 +50,7 @@
   "92bba9d9c9c358fe7b15": "2026-12-15T22:22:46+00:00",
   "92d2c59bbb14bba7da0c": "2026-12-14T22:57:58+00:00",
   "9320487368e5241ee8c5": "2026-12-07T22:17:47+00:00",
+  "952e996b1849a733fa2b": "2026-12-17T06:10:10+00:00",
   "9bfefe98e51d290d8d1e": "2026-12-09T23:24:35+00:00",
   "9ca6793ddd6497b23983": "2026-12-06T21:59:32+00:00",
   "9ef4c7202121ea9abf8e": "2026-12-13T23:56:26+00:00",
@@ -23359,7 +23360,74 @@
   },
   "2026-12-17 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Water Broke at My Sister-in-Law's Vineyard Wedding, and My Husband and His Mother Locked Me in a Bathroom",
+     "warnings": [
+      "длина текста FB 485 слов (исходник 599, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40324,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938447408_122160392709170576_4742663235279188471_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sDwre4dnCo8Q7kNvwHwkiYb&_nc_oc=Adpi3iSjomkLxGESDnVWQs_d8JwIvmwSRsQxhP24PWJsgeF-3oenuOGoG0p-IJEMiyE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YgseDz_rlcHKv8H9inyh6g&_nc_tpa=Q5bMBQK_qoO6N00M4NSv9YqBjB-nyBLwH4s86wOIzl17V6hNzZJe4aFp6ncZbKY8UxUbzYWrTv_Fix3iiA&oh=00_AQXIOPuxNs1kecj9rNKlffvEv0kZwLEZVxK3SH9ayk1g-w&oe=6B294DD3",
@@ -23371,7 +23439,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1600-en.jpg"
    },
    "source_key": "post:61585117295331_122160392733170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24789,7 +24857,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-17 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
