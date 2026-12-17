@@ -7,6 +7,7 @@
   "11a3e62ddb785666a990": "2026-12-14T00:11:27+00:00",
   "1872b1e280467b735cdf": "2026-12-03T11:33:58+00:00",
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
+  "256f48cea5daf594067f": "2026-12-17T06:21:08+00:00",
   "2b65aadee82916d191f0": "2026-12-12T22:37:05+00:00",
   "2f31a5c04a97873d9d66": "2026-12-06T21:50:02+00:00",
   "37d6382c1b6bcc7084df": "2026-12-17T06:15:40+00:00",
@@ -24006,7 +24007,74 @@
   },
   "2026-12-17 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il poliziotto vide la patente di mia moglie e mi chiese di scendere dall'auto: quello che mi disse mi spinse a partire per l'Ohio",
+     "warnings": [
+      "длина текста FB 629 слов (исходник 841, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40342,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938412541_122160285339170576_6785412255762301309_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fmkdYp5wVrkQ7kNvwEQTX4w&_nc_oc=AdphSmng-7TQ4BUUlupZjTdD2I2a256fMl5QkSOPNiNlfG30A4Z2K9pbQzSSwIydMSs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=riuUl7oD31ePPqjPw9WlWw&_nc_tpa=Q5bMBQLPmxDDL8PVKcl_Gd3YghygZ6HOejN5ZgbCmGfH_7a5kg0uICTSmiZ5aa1X0xDh3sv1VU7GUV886g&oh=00_AQVRcl_Iho8EllgagE_g6kGVjzMBwA3FedbouIxjO8YFmQ&oe=6B2956FC",
@@ -24018,7 +24086,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1830-it.jpg"
    },
    "source_key": "post:61585117295331_122160285357170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25494,7 +25562,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-17 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
