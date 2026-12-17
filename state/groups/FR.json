@@ -38,6 +38,7 @@
   "69f4afa508502e9eb37f": "2026-12-03T11:34:06+00:00",
   "6caec2c8a8d80e739ebf": "2026-12-15T20:56:22+00:00",
   "792facf8948ccf9051e3": "2026-12-08T21:26:11+00:00",
+  "7a816b211a349737beaa": "2026-12-17T06:32:32+00:00",
   "7cb2dc40efe945133672": "2026-12-05T13:18:54+00:00",
   "834a0978b734f5013051": "2026-12-09T22:33:32+00:00",
   "840afddfda139f4e7fd5": "2026-12-13T23:49:41+00:00",
@@ -25273,7 +25274,72 @@
    }
   },
   "2026-12-17 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari était sous la douche quand sa secrétaire lui a écrit « Je suis enceinte ». J'ai répondu avec son téléphone, puis j'ai invité ses parents pour fêter la nouvelle",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40358,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937938742_1640473824779344_4160138926917442337_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6bTqqsZwQ-sQ7kNvwFoJIfV&_nc_oc=AdqR3DNCY0mz5tbaPJS9crnY_jVBgrGxtdLNPeXG6LuRXuCMKadjEPCV7egPTzkOOMc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=DOWtDLlY_hv_yIz5oR94vA&_nc_tpa=Q5bMBQK_rM0w88lSGY4eW9tn-snp9B2KPjKAbmlqJjodqUtoXZlas6lecw-vTvwNuxXKQ5IyE_L0XE_miw&oh=00_AQWGAe-yITvPfLzGADhxINKO70nNHldFX1EwxbCHUVCpkw&oe=6B295136",
@@ -25285,7 +25351,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2100-fr.jpg"
    },
    "source_key": "post:100064502274900_1640474184779308",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26321,7 +26387,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-17 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1470671921833812": {
    "fingerprint": "37a81253eee63e619db0",
