@@ -24143,7 +24143,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "last_attempt": "2026-12-17T10:01:06+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Je nourrissais chaque matin un garçon de 17 ans qui portait un nouveau-né sur 11 kilomètres, jusqu'au jour où je l'ai suivi en cachette",
      "warnings": [
       "длина текста FB 650 слов (исходник 537, цель ±10%)",

@@ -2,6 +2,7 @@
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
   "01087528e1f77e26ec8e": "2026-12-10T22:54:25+00:00",
+  "0111856c075771ac0263": "2026-12-17T06:01:03+00:00",
   "0165f37c76130c3bd9f9": "2026-12-03T08:00:38+00:00",
   "01a483f31f763fb74224": "2026-12-14T23:08:19+00:00",
   "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
@@ -36,6 +37,7 @@
   "1a6e0a8454990382fcbf": "2026-12-09T22:32:46+00:00",
   "1be4de439a9fba4650c9": "2026-12-10T22:42:47+00:00",
   "1c298a2e65caf19c3402": "2026-12-14T23:08:19+00:00",
+  "1cb23305ca7ae04caabb": "2026-12-17T06:01:03+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
@@ -89,6 +91,7 @@
   "4bafed3831983d3167d5": "2026-12-10T22:59:54+00:00",
   "4d628df36c461c20e5d2": "2026-12-07T22:16:27+00:00",
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
+  "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
   "5253ab2fcd13c7185223": "2026-12-08T21:42:50+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
   "54d5423da87d3a479796": "2026-12-03T20:53:40+00:00",
@@ -134,6 +137,7 @@
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
   "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
+  "7739fc3a1ae20d2b63d2": "2026-12-17T06:01:03+00:00",
   "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
   "78ebaec6b106d91909f3": "2026-12-15T22:28:58+00:00",
@@ -22595,7 +22599,93 @@
   },
   "2026-12-17 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vier Jahre nach der Scheidung rief mich ein kleines Mädchen mitten in einer 80-Millionen-Besprechung an: „Papa, bitte leg nicht auf",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40308,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cuatro años después del divorcio, una niña me llamó en plena reunión de 80 millones y susurró: «Papá, por favor, no cuelgues",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40310,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vier jaar na onze scheiding belde een meisje van vier me tijdens een vergadering van 80 miljoen dollar: «Papa, alsjeblieft, hang niet op",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40307,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quatro anos após o divórcio, uma menina ligou no meio de uma reunião de 80 milhões e sussurrou: \"Papai, por favor, não desligue",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40309,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/961467519_122148392289389212_4217597680866276665_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=MQPdLLgB7mwQ7kNvwHn2OMd&_nc_oc=AdrxWYt_zpDm_d--pM56ibonWls2buQtMl7EBsrJFxv9dueXze67XG3Aom1Dp5hzKs8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=03U_YnLGR7Rz5SdvgeFP3A&_nc_tpa=Q5bMBQLcx9GVE6I7oa_Ur-JS5XGPThKXL0KiNl4d4I8w-aNKUm9qwBV5Z0yTHUaB4qVV9hP-7-1qpPRWkQ&oh=00_AQXS72-2SblAoufbIdY6FmR2qbIsBa0MU0wOt3hQHuGjQA&oe=6B294C7D",
@@ -22607,7 +22697,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1100-pt.jpg"
    },
    "source_key": "post:61591676367738_122148392349389212",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23891,7 +23981,7 @@
    "origin": "manual",
    "page_id": "61591676367738",
    "slot": "2026-12-17 11:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
