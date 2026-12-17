@@ -21,6 +21,7 @@
   "0b0e16d0a53790ebbc09": "2026-12-03T18:35:15+00:00",
   "0b680bfbaf7c445bfc1a": "2026-12-10T23:05:41+00:00",
   "0b6bb5067f41327c5175": "2026-12-07T22:16:27+00:00",
+  "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
   "0dcac46e8be2a08f7f19": "2026-12-03T20:59:01+00:00",
   "0f17494b4d17f87e9c57": "2026-12-15T22:38:11+00:00",
   "0fa6f0a3dbd52361cb12": "2026-12-03T20:48:12+00:00",
@@ -72,6 +73,7 @@
   "36a65e31a33d67369f19": "2026-12-03T11:45:37+00:00",
   "3a8bbbc0d593738ca366": "2026-12-05T13:41:06+00:00",
   "3bc4d7ee02319cc1e92f": "2026-12-13T23:56:27+00:00",
+  "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
   "3ccdf82ff3d1ef006a33": "2026-12-05T14:21:11+00:00",
   "3de0c71edf8c1f2d4781": "2026-12-10T22:59:54+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
@@ -155,6 +157,7 @@
   "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
   "871df9337b2e965b935d": "2026-12-03T20:59:01+00:00",
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
+  "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
   "8adb421ae7026ecd6da6": "2026-12-09T22:43:47+00:00",
   "8cb98816f2adc8093530": "2026-12-09T22:43:47+00:00",
   "8cf01f2d4b870065469f": "2026-12-03T20:48:12+00:00",
@@ -162,6 +165,7 @@
   "8f9e598725c3842d51dc": "2026-12-05T13:29:19+00:00",
   "92224945258325b13dbe": "2026-12-10T22:48:58+00:00",
   "931f663b315c4dee57a9": "2026-12-12T22:19:51+00:00",
+  "9350c270220930ab4776": "2026-12-17T06:16:42+00:00",
   "93bb53ea34777b017479": "2026-12-15T22:22:54+00:00",
   "943baacc1878d81c482b": "2026-12-03T20:59:01+00:00",
   "94ad09482e5aeb4bbdf2": "2026-12-14T00:05:14+00:00",
@@ -23420,7 +23424,93 @@
   },
   "2026-12-17 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Eine Woche lang hieß es, meine Kopfschmerzen seien harmlos – dann sah der Notarzt meine Fingernägel und rief die Polizei",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40335,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo y mi suegra decían que mis dolores de cabeza no eran nada, pero al ver mis uñas el médico gritó: «¡Llamen a la policía!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40337,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een week lang zeiden ze dat mijn hoofdpijn niets was, tot de arts mijn nagels zag en riep: \"Bel de politie!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40334,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido e minha sogra diziam que minha dor de cabeça \"não era nada\", mas o médico olhou minhas unhas e mandou chamar a polícia",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40336,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/961967888_122160248199170576_6223636909359708708_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=28r0O8zuxsMQ7kNvwGiUNBC&_nc_oc=AdpDL-gWzMjfBpo6FoFLWzOCGmi1BudEK7zNhftafIMMd130vRHhzhOtdv7-8ezP3eI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3HypYnSIhHla19uroHbO8A&_nc_tpa=Q5bMBQJOg5QIjx2hZguXWR_JSshYtPyX64Ssh5aeGs20TZNP2QJEAR1V9Op3DCVDQL54_lAa4zTI5xyVGQ&oh=00_AQXqNPb_oUfmLbL_DKwB5dldnaoyWMW6KO6PprZZwewwnQ&oe=6B295A14",
@@ -23432,7 +23522,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1830-pt.jpg"
    },
    "source_key": "post:61585117295331_122160248217170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24635,7 +24725,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-17 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122160406131170576": {
    "fingerprint": "40a11bdb104d694135b5",
