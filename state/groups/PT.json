@@ -11,6 +11,7 @@
   "066345301e49accc18ca": "2026-12-05T13:17:42+00:00",
   "068e99fbc496de9b33f5": "2026-12-15T22:28:58+00:00",
   "06a03a081b2889ecb951": "2026-12-10T23:05:41+00:00",
+  "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
   "070f5b6338dd19b4a1e6": "2026-12-09T22:43:47+00:00",
   "075c62e117e3e1c1c07a": "2026-12-03T20:53:40+00:00",
   "07c20f18f99842af2005": "2026-12-08T21:42:50+00:00",
@@ -115,6 +116,7 @@
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f731ffbf0491252c3ea": "2026-12-03T20:59:01+00:00",
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
+  "614bc08f40c94cd27d9a": "2026-12-17T20:59:03+00:00",
   "61ad8bd3e74a35571fba": "2026-12-15T22:37:18+00:00",
   "61caf0f2c2077b1dc0da": "2026-12-15T22:38:11+00:00",
   "61f207eb4ee3d6822651": "2026-12-15T22:32:59+00:00",
@@ -124,6 +126,7 @@
   "665536fb8b35eb770597": "2026-12-14T22:48:06+00:00",
   "66dd6fbd4b2f121e9b12": "2026-12-15T22:32:59+00:00",
   "66f16e21261020ed8d63": "2026-12-08T21:36:54+00:00",
+  "681f05fc7f8006b9ea02": "2026-12-17T20:59:03+00:00",
   "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a11799f37bbadb88bee": "2026-12-03T20:41:56+00:00",
   "6a4657995a5f3162c51c": "2026-12-12T11:08:45+00:00",
@@ -206,6 +209,7 @@
   "ac4bf85daa786e256ae2": "2026-12-05T17:26:47+00:00",
   "ac6b4a4594ca29eebc67": "2026-12-06T21:54:45+00:00",
   "acc9e006d9c7e64bf06e": "2026-12-14T22:49:10+00:00",
+  "ad0919cd80e03bf1c005": "2026-12-17T20:59:03+00:00",
   "ad543c2dfc846335c34d": "2026-12-10T22:48:58+00:00",
   "af110ddaa4f3fb2571ab": "2026-12-06T21:49:05+00:00",
   "af1254f5ec8d0bdf3862": "2026-12-05T14:21:11+00:00",
@@ -23198,7 +23202,95 @@
   },
   "2026-12-18 01:15": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Um 22:47 Uhr flehte meine fünfjährige Tochter den gefürchtetsten Mafiaboss von Long Island an, ihr seinen Wachhund zu leihen – der Grund ließ mir das Blut in den Adern gefrieren",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40416,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hija de cinco años le pidió prestado su perro de guardia al capo más temido de Long Island, y lo que descubrimos tras la pared cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40418,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn dochter van vijf leende de waakhond van de gevreesdste maffiabaas van Long Island, en wat er achter die muur zat, veranderde alles wat ik over de dood van mijn man dacht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40415,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha filha de 5 anos pediu emprestado o cão de guarda do chefão da máfia: o motivo me deixou sem ar",
+     "warnings": [
+      "длина текста FB 530 слов (исходник 627, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40417,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T01:15:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938447483_122108083460556305_1050905700516444074_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8PRkDwO55hQQ7kNvwFByLnO&_nc_oc=Adq_CMhC04o3WjWuWRJsUJ-kFVzvmXcSSE8igcA82F_84Ng1Let9c8QaPbZnvKjCo1o&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=7mcDhcLrB679jjSJu9cizA&_nc_tpa=Q5bMBQL4knfemmg55H55-8KgdSd_PK5LdvEExeLrkmSmYyjn5mQ3_3UsFbDYbJh1z5RpumJ65x9U2muWgg&oh=00_AQWG_NEDCPdVLxONKSgIa7map5i4pku6-vT26tc8C73DRw&oe=6B2A1DB8",
@@ -23210,7 +23302,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-0115-pt.jpg"
    },
    "source_key": "post:61566689175708_122108083514556305",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24218,7 +24310,7 @@
    "origin": "manual",
    "page_id": "61566689175708",
    "slot": "2026-12-18 01:15",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61567567164291_122109381734585572": {
    "fingerprint": "a5ef30deda2ae30f5a4c",
