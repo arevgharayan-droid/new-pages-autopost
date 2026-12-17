@@ -15,6 +15,7 @@
   "28d96dae2312efa03569": "2026-12-14T23:03:21+00:00",
   "29a0bd468d535ea1665b": "2026-12-05T20:14:24+00:00",
   "29ba90f9c34199f2945f": "2026-12-08T21:48:14+00:00",
+  "309f29e1cff2a0c84a77": "2026-12-17T20:58:51+00:00",
   "36fd8f59444620aa423b": "2026-12-10T22:53:50+00:00",
   "381f61da194df5c34e07": "2026-12-05T17:18:59+00:00",
   "39e33a64eac9cccdc4c3": "2026-12-03T20:57:58+00:00",
@@ -23145,7 +23146,72 @@
   },
   "2026-12-18 01:15": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Two Days Before Our Wedding, I Overheard My Fiancé Admit Why He Really Chose Me, and What I Found in Our Bank Account Changed Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40413,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T01:15:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961467860_122109437972585572_8538151034067189256_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=r_DzQ-eOefAQ7kNvwHW4E0z&_nc_oc=AdrCHmGWdlwBApK8Ghvm6wQ2xytQpiKWRCnxVseqXDpOCJrMzvsUp3703MSLsYO0VJY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=oL08TZFoQJ_YfPkZCH7u5Q&_nc_tpa=Q5bMBQJYYQTmA64vrSSvqamSXF3e5Z3ILwVDrx_kp5pyf4CCzPf77EI48yW9Pby7rQ8cB_sILUahnqMd6Q&oh=00_AQX5j0ioeAybTl0Mb02ZrNfDA23yW7re8v9nh_PVCr2BvQ&oe=6B2A2B98",
@@ -23157,7 +23223,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-0115-en.jpg"
    },
    "source_key": "post:61567567164291_122109438032585572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24297,7 +24363,7 @@
    "origin": "manual",
    "page_id": "61567567164291",
    "slot": "2026-12-18 01:15",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136789386734695": {
    "fingerprint": "3cdfc9ba78894b6f1e4c",

@@ -77,6 +77,7 @@
   "f3a0b44ef8ea9e45349a": "2026-12-09T22:40:07+00:00",
   "f3cbfb01b33430e7d993": "2026-12-07T22:38:31+00:00",
   "f4d614fb0162f9dde0ff": "2026-12-07T22:49:59+00:00",
+  "fbd536038b1570480057": "2026-12-17T20:58:52+00:00",
   "fcd330f1e89429c7057e": "2026-12-09T22:46:08+00:00",
   "fea80a269fd467eeb3ea": "2026-12-12T11:15:16+00:00"
  },
@@ -24457,7 +24458,70 @@
   },
   "2026-12-18 01:15": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux jours avant mon mariage, j'ai entendu mon fiancé dire pourquoi il m'avait choisie, et ce que j'ai découvert sur notre compte joint était pire encore",
+     "warnings": [
+      "длина текста FB 1024 слов (исходник 828, цель ±10%)"
+     ]
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-18T01:15:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961467860_122109437972585572_8538151034067189256_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=r_DzQ-eOefAQ7kNvwHW4E0z&_nc_oc=AdrCHmGWdlwBApK8Ghvm6wQ2xytQpiKWRCnxVseqXDpOCJrMzvsUp3703MSLsYO0VJY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1aTzwHIP7wLw0AJisUtBdQ&_nc_tpa=Q5bMBQL-AHTENQ-E9O-LZyUjk-YVElqgemlfUBSSBfUP7AELtNxvVXrGqtUC9htJzKqmYH6sttA4OCGXnA&oh=00_AQWSmTpv1PdBvjSBkm8mt2m-bQi35WVTUCRgAM7-hzapGw&oe=6B2A2B98",
