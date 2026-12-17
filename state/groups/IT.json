@@ -23830,12 +23830,13 @@
       "522563040946534": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122197181030740204_1899551264563727",
        "error": null,
        "last_attempt": "2026-12-17T10:20:15+04:00",
        "mode": "schedule",
        "photo_id": "122197181000740204",
        "post_id": "522563040946534_122197181030740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ha detto al telefono che sposava mio figlio solo per i milioni di sua madre, senza sapere che la tassista alla guida ero io",
@@ -23888,7 +23889,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1600-it.jpg"
    },
    "source_key": "post:100067526447776_1485083187085882",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
