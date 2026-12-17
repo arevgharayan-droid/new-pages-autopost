@@ -29,6 +29,7 @@
   "5330566e832908287de1": "2026-12-12T11:08:41+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
   "5ceee76ade4c06ddb6f4": "2026-12-12T22:40:00+00:00",
+  "5e5c13b53f631a68dde5": "2026-12-17T06:09:41+00:00",
   "63e63042766e6ddf2fc7": "2026-12-05T13:25:25+00:00",
   "64ce63ae4105f92fbc7e": "2026-12-07T22:25:30+00:00",
   "69471054be8114c6f50f": "2026-12-09T00:18:28+00:00",
@@ -24401,7 +24402,72 @@
   },
   "2026-12-17 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon mari a emmené ma belle-fille fêter Noël avec son ex, puis m'a dit que je n'avais jamais été sa vraie mère. J'ai signé les papiers du divorce et je suis partie avant leur retour",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40321,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936038561_1485044840423050_5128233206335956078_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=P_YzNptEWMUQ7kNvwGCbJXz&_nc_oc=Adr_Hdc5v2P6yl_qAKqjFeXIV29yhF6VKvKPgOfhurAjz4Nj_-hfTcwuNg-FGi2_6ZA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Q-UmjEts-GuVD5F3KjsIHg&_nc_tpa=Q5bMBQJjvvKQ02uCvZd2Qb0OII67w35jgXLDztZ3oAtLLjO4sGlsuQRxIXxKVJ1bzi19_8ZEahcYkdAI2A&oh=00_AQWVfvp9LJ8Kx9rgBPSb3Gs6JsDTkntvGVtiPxpzqjj0hQ&oe=6B293804",
@@ -24413,7 +24479,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1330-fr.jpg"
    },
    "source_key": "post:100067526447776_1485574933703374",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25513,7 +25579,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-17 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
