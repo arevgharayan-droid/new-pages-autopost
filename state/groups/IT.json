@@ -24320,7 +24320,15 @@
   "2026-12-17 21:00": {
    "langs": {},
    "slot_iso": "2026-12-17T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939674384_122156198523043653_5590575135100028229_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cvwP8ZtJIHwQ7kNvwF1SD6h&_nc_oc=AdrX0t8_AaC0oXp7jRBalMCo1Vsa5LNkW4KITcsGTS5Nkcfeoi8th0DwlxV232xQQvY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5jvnfY1IXJ0F3ItXO_Kl9Q&_nc_tpa=Q5bMBQJiPzXDob9V9TBAIMgHP5dDmWfGJumRcQgZmq7piCc1MoUEpyf2q63bEU-HWERM4HuzQMG96cx1EQ&oh=00_AQVwbnI88QJC2iNZKjpo5iMt-ryek9OJuqrSggga1mZLmg&oe=6B29671F",
+    "link": "https://www.facebook.com/share/1JCRXn33yA/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“Please Pretend You're My Grandpa! They're Chasing Me!” An 11-Year-Old Boy Begged as He Clung to My Jacket at a Bus Station in Columbus, Ohio. Minutes Later, Four Men Appeared and Demanded That I Hand Him Over. At 69, I Simply Stood Up, Asked for Their IDs, and Called the Police. His Father Had Passed Away, and His Mother Had Been Missing for Four Years. The Men Knew the Boy Was Carrying Something They Wanted Back — But What They Didn't Know Was What His Father Had Hidden Inside the Broken Watch in His Jacket Pocket\nA Stranger Who Needed Me\nAt sixty-nine, I thought the most unexpected thing that could happen during my retirement was missing a doctor's appointment or forgetting where I had parked my car.\nMy name is Walter Bennett. I lived in a quiet neighborhood outside Columbus, Ohio, where I spent most of my days gardening, reading newspapers, and occasionally having dinner with my daughter, Natalie.\nSince losing my wife, Evelyn, my life had become painfully predictable.\nThat changed one afternoon at an interstate bus terminal in Columbus.\nI was sitting near a coffee shop, waiting for Natalie, when a little boy suddenly rushed toward me. He grabbed my jacket with trembling hands and pressed himself against my side.\n“Please pretend you're my grandpa! They're chasing me!”\nHe couldn't have been more than eleven. His brown hair was untidy, his sneakers were dirty, and his frightened blue eyes kept searching the crowded terminal.\n--------------------\n❤️ Thank you to all our wonderful readers who have always been with us and supported us along the way. Do you want to read the next part? C0mment “T0” and I’ll share it right away. ❤️👇"
+   },
+   "source_key": "post:61581309613138_122156198649043653",
+   "status": "preparing"
   },
   "2026-12-17 23:00": {
    "adhoc": true,
@@ -25789,6 +25797,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
    "status": "used"
+  },
+  "post:61581309613138_122156198649043653": {
+   "fingerprint": "2433ddc3510b1470eebb",
+   "link": "https://www.facebook.com/share/1JCRXn33yA/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-17 21:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
