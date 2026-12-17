@@ -33,6 +33,7 @@
   "14778a99907247510ad0": "2026-12-03T21:17:19+00:00",
   "15202c22205fa14f8571": "2026-12-08T21:31:53+00:00",
   "1592ad541609ae4653d3": "2026-12-05T13:05:51+00:00",
+  "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
   "16ab6c6630b3644deee7": "2026-12-09T22:44:40+00:00",
   "17edd4f9130c9a1741b2": "2026-12-09T22:26:52+00:00",
   "1a6e0a8454990382fcbf": "2026-12-09T22:32:46+00:00",
@@ -41,6 +42,7 @@
   "1cb23305ca7ae04caabb": "2026-12-17T06:01:03+00:00",
   "1de02f1642d767763aed": "2026-12-17T06:10:39+00:00",
   "1ee52b3ec05bd4021027": "2026-12-05T20:14:30+00:00",
+  "1f03af091b98a193f8c2": "2026-12-17T06:37:27+00:00",
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
   "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
@@ -82,6 +84,7 @@
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
+  "42cab27af64947adbb89": "2026-12-17T06:37:27+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
   "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
   "44dac9c415392667a61a": "2026-12-14T22:54:58+00:00",
@@ -135,6 +138,7 @@
   "6e17dd1fe8df55fd6893": "2026-12-14T22:36:25+00:00",
   "6e382c799f1ebb2e8b59": "2026-12-07T22:34:41+00:00",
   "6e75956ca5fdda845b83": "2026-12-12T11:22:03+00:00",
+  "6eec1775dbd1578e0e84": "2026-12-17T06:37:27+00:00",
   "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
   "6fffc93283440c824fd1": "2026-12-14T00:05:14+00:00",
   "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
@@ -23721,7 +23725,93 @@
    }
   },
   "2026-12-17 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sieben Tage nach der Geburt fand ich meinen Sohn schwer krank neben meiner bewusstlosen Frau – dann rief die Ärztin: „Holen Sie sofort die Polizei!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40363,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví antes de tiempo y encontré a mi bebé de siete días ardiendo de fiebre junto a mi esposa inconsciente; al verlos, la doctora gritó: «¡Llamen a la policía!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40365,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik kwam thuis en vond mijn zeven dagen oude zoon doodziek naast zijn bewusteloze moeder, en de dokter riep: \"Bel de politie!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40362,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei para casa antes do previsto e encontrei minha esposa desacordada e meu filho de 7 dias ardendo em febre — quando a médica os examinou, gritou: \"Chamem a polícia agora!",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40364,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939720981_1639961788163881_7721709384262070369_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=X00INrAikfkQ7kNvwHXKAsL&_nc_oc=Adq0Eh4Lfqru-bDyJ0P3lRGqar9mvIRUkRz8e76JhSwy4YYEdsuKhhTHvsCvrSBIy1A&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Gwo1bhoLdaF_AQ_16Z4oAw&_nc_tpa=Q5bMBQJ-H9bFsMt9FpMbcFDenJRi-HBq2Ax5WDd6BVMUSj2-GRGqw3dRKY9Jks77Mky-b2gpIK6XSZvivA&oh=00_AQUHc7kRgyLmTQMX_HQ5vqz0YZQUmkK_pY3mL59fImDT0Q&oe=6B294CDC",
@@ -23733,7 +23823,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2100-pt.jpg"
    },
    "source_key": "post:100064502274900_1639962281497165",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24691,7 +24781,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-17 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1465274115706926": {
    "fingerprint": "a52214b9ba7e23b29031",
