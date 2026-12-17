@@ -24119,7 +24119,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-17T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938611544_122148333819389212_2810282462467110674_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tjvd-Ew13q4Q7kNvwFPx_Xf&_nc_oc=AdrryIcKoObbfU9ZaOKfGJ4N4SuD-6MzrzwHJfS-VcIKczSGivxF_6Jcz96K_ZWjy6A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=JZyuu4gg9nbV3zfauSmkKg&_nc_tpa=Q5bMBQIw-0p-Gh7bX0oObdFyGtxsqHUpcz9Brwq-KIGGXtEWZWWPcChXc1Vh77b7XAHiAzGsmSDYLXIUpQ&oh=00_AQVegwZsUAvFQCUoXloHS_e1YnJdD9lUdIFRupzqssVk9w&oe=6B29464D",
+    "link": "https://www.facebook.com/share/p/1CbvnUMJtY/",
+    "origin": "manual",
+    "page_id": "61591676367738",
+    "text": "Da settimane offrivo da mangiare a un ragazzo affamato di 17 anni che percorreva 11 chilometri al giorno con un neonato tra le braccia. Una mattina decisi di seguirlo di nascosto fino a casa sua, e ciò che scoprii mi fece cadere in ginocchio… 😳😢\n\nHo 67 anni e da quasi trent'anni gestisco un piccolo bar lungo la strada. Mia moglie lavorava al mio fianco. Da quando è venuta a mancare, quel locale è diventato la mia unica ragione per andare avanti.\n\nIl mese scorso notai un adolescente davanti alla vetrina, con un minuscolo neonato stretto al petto.\n\nCullava delicatamente il piccolo con un braccio, mentre con l'altra mano contava alcune monetine.\n\nQuando finalmente entrò, evitò il mio sguardo.\n\n— Mi scusi, signore. Ottantasette centesimi bastano per qualcosa da mangiare? Anche solo una fetta di pane tostato.\n\nVedendo quel ragazzo così magro con un neonato tra le braccia, sentii un nodo alla gola.\n\n— Sei fortunato, figliolo. Oggi abbiamo una colazione speciale a ottantasette centesimi. Accomodati pure.\n\nGli servii uova strapazzate, bacon, pancake e succo d'arancia. La mia cameriera riscaldò il biberon del bambino.\n\n— È tutto per me? — domandò incredulo.\n\nAnnuii. Prima ancora di assaggiare qualcosa, nutrì il piccolo, asciugandogli delicatamente il latte dal mento.\n\nSi chiamava Ellis e aveva diciassette anni. Il suo modo di sorridere abbassando la testa mi ricordava mia figlia, Caroline.\n\nVent'anni prima, io e mia moglie le avevamo proibito di sposare un uomo che temevamo avrebbe distrutto il suo futuro.\n\nInvece di ascoltarla, però, le avevamo imposto un ultimatum.\n\n— Se esci da quella porta con lui, non tornare a cercarci quando le cose andranno male!\n\nFurono le ultime parole che rivolsi a mia figlia.\n\nQuella sera preparò le valigie e scomparve.\n\nPer anni la cercammo invano. Le nostre lettere tornavano indietro e il suo numero di telefono non era più attivo.\n\nL'ultimo desiderio di mia moglie era rivedere nostra figlia almeno un'altra volta. Non ero riuscito a esaudirlo.\n\nForse era proprio per questo che mi ero affezionato così tanto a Ellis.\n\nOgni mattina gli preparavo la colazione e tenevo dietro il bancone pannolini e altri prodotti per il neonato.\n\nNon gli chiesi mai nulla della madre del bambino. Quel ragazzo aveva già abbastanza problemi.\n\nUna mattina Ellis arrivò con quasi quaranta minuti di ritardo.\n\nQuando si tolse le scarpe, notai del sangue sul calzino.\n\n— Adesso basta, figliolo. Ti darò un paio di calzini puliti e dopo colazione vi accompagnerò a casa.\n\n— No, signore. Abito a cinque chilometri e mezzo da qui. Posso farcela.\n\nLo guardai incredulo.\n\n— Aspetta, Ellis. Percorri undici chilometri ogni giorno con questo bambino tra le braccia?\n\nAnnuì.\n\n— Non abbiamo una macchina, signore.\n\n— Non c'è nessuno che ti aiuti a prenderti cura del piccolo?\n\nIl suo sorriso svanì.\n\n— Sto facendo del mio meglio.\n\nMi si spezzò il cuore.\n\nDa quel giorno iniziai a osservare più attentamente il suo comportamento.\n\nFu allora che scoprii che Ellis mangiava appena qualche boccone e nascondeva il resto del cibo nello zaino.\n\nLa mattina seguente decisi di seguirlo.\n\nQuando arrivò davanti a una vecchia casa abbandonata e vidi chi lo stava aspettando sulla porta, le mie gambe cedettero.\n\nNon potevo credere ai miei occhi… 😳😱\n\nIl resto della storia nel primo commento. 👇",
+    "wp_media_id": 40301,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1100-fr.jpg"
+   },
+   "source_key": "post:61591676367738_122148333879389212",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-17 12:00": {
    "langs": {},
@@ -25665,6 +25681,14 @@
    "page_id": "61591429329254",
    "slot": "2026-12-07 21:00",
    "status": "used"
+  },
+  "post:61591676367738_122148333879389212": {
+   "fingerprint": "6bb37e094cc3a2c53399",
+   "link": "https://www.facebook.com/share/p/1CbvnUMJtY/",
+   "origin": "manual",
+   "page_id": "61591676367738",
+   "slot": "2026-12-17 11:00",
+   "status": "reserved"
   }
  },
  "tests": {},
