@@ -23361,7 +23361,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-17T16:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938447408_122160392709170576_4742663235279188471_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sDwre4dnCo8Q7kNvwHwkiYb&_nc_oc=Adpi3iSjomkLxGESDnVWQs_d8JwIvmwSRsQxhP24PWJsgeF-3oenuOGoG0p-IJEMiyE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=YgseDz_rlcHKv8H9inyh6g&_nc_tpa=Q5bMBQK_qoO6N00M4NSv9YqBjB-nyBLwH4s86wOIzl17V6hNzZJe4aFp6ncZbKY8UxUbzYWrTv_Fix3iiA&oh=00_AQXIOPuxNs1kecj9rNKlffvEv0kZwLEZVxK3SH9ayk1g-w&oe=6B294DD3",
+    "link": "https://www.facebook.com/share/1JqcrgXdeE/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "My water broke during my sister-in-law's extravagant vineyard wedding, leaving the marble floor beneath me soaked. \"Please—call an ambulance,\" I gasped, but my mother-in-law quickly ushered me into a nearby bathroom and shut the door. \"This baby can wait until the ceremony settles,\" she whispered. As my contractions intensified, I grabbed the emergency phone concealed in my purse—because the person I contacted would not only help save my baby but also expose a truth nobody at the wedding saw coming.\n\nMy water broke beneath a crystal chandelier as three hundred guests applauded my sister-in-law's first dance. When I whispered, \"Something's wrong,\" my mother-in-law was already posing for the cameras.\n\nWarm liquid pooled across the white marble terrace at Bellacourt Vineyard. A contraction stopped me in my tracks.\n\n\"Evan,\" I gasped, grabbing my husband's sleeve. \"Call an ambulance.\"\n\nHe looked toward the dance floor, where his sister, Celeste, spun in a wedding gown worth more than most people's houses. His face tightened—not from fear, but hesitation.\n\n\"Can you make it a little farther?\" he asked softly. \"The photographer is filming.\"\n\nMoments later, Victoria Bellacourt approached and gently grasped my arm.\n\n\"Let's step somewhere quieter,\" she said.\n\nShe led me along a service corridor, with Evan following almost silently. Another, more powerful contraction struck. I was just thirty-four weeks pregnant.\n\n\"Please,\" I whispered. \"The baby is early.\"\n\nVictoria opened a nearby bridal bathroom and suggested I sit down briefly.\n\n\"We'll be right back,\" she said. \"Everything will be fine.\"\n\nThe door shut behind me.\n\nI called out.\n\n\"Evan?\"\n\nHis voice came from beyond the door.\n\n\"Just a few minutes, Claire. Try to stay calm.\"\n\nTheir footsteps gradually disappeared down the corridor.\n\nFor years, they'd confused my reserved personality with weakness. They mocked my modest wardrobe, government paycheck, and the locked briefcase I always carried. Victoria referred to me as \"the little accountant.\" Celeste frequently joked that I counted grapes for a living. Evan laughed with them, then apologized privately, as if that could undo my public humiliation.\n\nNone of them had ever bothered asking which government agency I worked for.\n\nI was a forensic auditor working with the state attorney general's organized fraud unit.\n\nFor nine months, I'd been gathering evidence of suspicious transactions involving Bellacourt Vineyard—money funneled through fictitious vendors, falsified payroll accounts, and shell companies registered in the names of deceased relatives. I'd maintained my professionalism because Evan claimed he'd never participated.\n\nTwo weeks before, I'd uncovered his signature on every significant transfer.\n\nAs another contraction hit, I pulled the emergency phone I used during field assignments from my purse. It contained a single saved number.\n\nSpecial Agent Mara Voss picked up immediately.\n\n\"Claire?\"\n\n\"I'm in the east bridal bathroom at Bellacourt Vineyard,\" I said softly. \"My water broke, and I need medical assistance.\"\n\nHer tone became steady and attentive.\n\n\"Are you safe?\"\n\nI glanced at the closed door.\n\n\"I'm alone right now.\"\n\nA short silence followed.\n\nThen Mara responded,\n\n\"Stay where you are. Paramedics and our team are already on the way.\"\n\nRead the rest of the story in the first comment. 👇\nPart 2 is already in the first comment\nYou won’t believe what happened next…\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'YES' comment below and give us a \"Like \" to get full story )",
+    "wp_media_id": 40322,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1600-en.jpg"
+   },
+   "source_key": "post:61585117295331_122160392733170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-17 18:00": {
    "langs": {},
@@ -24766,6 +24782,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-16 11:00",
    "status": "used"
+  },
+  "post:61585117295331_122160392733170576": {
+   "fingerprint": "496feda15c4817e5594e",
+   "link": "https://www.facebook.com/share/1JqcrgXdeE/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-17 16:00",
+   "status": "reserved"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
