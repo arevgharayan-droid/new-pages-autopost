@@ -24487,7 +24487,10 @@
      "title": "Deux jours avant mon mariage, j'ai entendu mon fiancé dire pourquoi il m'avait choisie, et ce que j'ai découvert sur notre compte joint était pire encore",
      "warnings": [
       "длина текста FB 1024 слов (исходник 828, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40414,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -24522,6 +24525,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T01:15:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961467860_122109437972585572_8538151034067189256_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=r_DzQ-eOefAQ7kNvwHW4E0z&_nc_oc=AdrCHmGWdlwBApK8Ghvm6wQ2xytQpiKWRCnxVseqXDpOCJrMzvsUp3703MSLsYO0VJY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=1aTzwHIP7wLw0AJisUtBdQ&_nc_tpa=Q5bMBQL-AHTENQ-E9O-LZyUjk-YVElqgemlfUBSSBfUP7AELtNxvVXrGqtUC9htJzKqmYH6sttA4OCGXnA&oh=00_AQWSmTpv1PdBvjSBkm8mt2m-bQi35WVTUCRgAM7-hzapGw&oe=6B2A2B98",
@@ -24533,7 +24537,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-0115-fr.jpg"
    },
    "source_key": "post:61567567164291_122109438032585572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25744,7 +25748,7 @@
    "origin": "manual",
    "page_id": "61567567164291",
    "slot": "2026-12-18 01:15",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
