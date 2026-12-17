@@ -23193,7 +23193,10 @@
      "generated": true,
      "pages": {},
      "title": "Per settimane ho sfamato un ragazzo di 17 anni che portava un neonato per 11 chilometri al giorno: quando l'ho seguito, sono caduto in ginocchio",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40306,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -23224,6 +23227,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-17T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938611544_122148333819389212_2810282462467110674_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=tjvd-Ew13q4Q7kNvwFPx_Xf&_nc_oc=AdrryIcKoObbfU9ZaOKfGJ4N4SuD-6MzrzwHJfS-VcIKczSGivxF_6Jcz96K_ZWjy6A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WOrAuBOVBH6zIqDXeZfvKQ&_nc_tpa=Q5bMBQL1OlVgdY1L1hteg_rkVhQJyW9oh6Z30hBgBc31hTicgLWWQsXSi7TLBcDPtjwHwByr_79Q2tDbrw&oh=00_AQXazrNHK-hdIcSbk-L17-rIHVPtMVznGfmVGNY9KCB7Vg&oe=6B29464D",
@@ -23235,7 +23239,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1100-it.jpg"
    },
    "source_key": "post:61591676367738_122148333879389212",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24776,7 +24780,7 @@
    "origin": "manual",
    "page_id": "61591676367738",
    "slot": "2026-12-17 11:00",
-   "status": "reserved"
+   "status": "used"
   }
  },
  "tests": {},
