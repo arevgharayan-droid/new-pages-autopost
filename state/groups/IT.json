@@ -23641,21 +23641,24 @@
       "1429453570242845": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122128370223497242_1699838974923153",
        "error": null,
        "last_attempt": "2026-12-18T01:02:11+04:00",
        "mode": "schedule",
        "photo_id": "122128370193497242",
        "post_id": "1429453570242845_122128370223497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197237262740204_1618290950318239",
        "error": null,
        "last_attempt": "2026-12-18T01:16:49+04:00",
        "mode": "immediate",
        "photo_id": "122197237238740204",
        "post_id": "522563040946534_122197237262740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mi sono ritrovato padre a 17 anni e ho cresciuto mia figlia da solo: la sera del suo diploma, due poliziotti hanno bussato alla mia porta",
@@ -23706,7 +23709,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-0115-it.jpg"
    },
    "source_key": "post:61567567164291_122109450536585572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
