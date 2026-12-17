@@ -7,6 +7,7 @@
   "11a3e62ddb785666a990": "2026-12-14T00:11:27+00:00",
   "1872b1e280467b735cdf": "2026-12-03T11:33:58+00:00",
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
+  "25412b0b67616c137c7a": "2026-12-17T06:27:20+00:00",
   "256f48cea5daf594067f": "2026-12-17T06:21:08+00:00",
   "2b65aadee82916d191f0": "2026-12-12T22:37:05+00:00",
   "2f31a5c04a97873d9d66": "2026-12-06T21:50:02+00:00",
@@ -24289,7 +24290,72 @@
   },
   "2026-12-17 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "C'è qualcuno disposto a prendersi questa madre single e sua figlia?» Mia madre rise davanti a 80 invitati, ma il giorno dopo lo sposo lasciò l'altare e si inginocchiò accanto alla mia bambina",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40352,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/957599048_122156168889043653_52777491406752017_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=n2fwa1PqSIsQ7kNvwG5WaWI&_nc_oc=Ado7csJov8bFjKeIlXfQsU4ED7ksM-YANYBU4We0WoguqHPf2hkC2kDWgME1cJbgUDU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zAY248OoWDh8oQaM_Gw84A&_nc_tpa=Q5bMBQIN7_ZckaTdgwwo8eEov4zFfeakmYFpz-EEjk-J12wHjwy7A3DRY5mmG0fkNert5Oany4YCQzS_3g&oh=00_AQVvpxA-UHH19knvHT7rm1en0tqOx4q8ZQHVBkmOORJoHw&oe=6B296B57",
@@ -24301,7 +24367,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2300-it.jpg"
    },
    "source_key": "post:61581309613138_122156168985043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25534,7 +25600,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
