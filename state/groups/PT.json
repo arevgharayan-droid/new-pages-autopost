@@ -23697,7 +23697,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-17T23:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/961465321_122156164389043653_1965590330844165156_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GPGhJgd4274Q7kNvwG0FG8w&_nc_oc=AdpV-oSYUT7-XYkzl9XuenYCbaQT7OyW7SarVWTzSYjirM97yXcE9ioTbQ9Joj8yEQM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bXiWChs30nFaCUbpQKLfAw&_nc_tpa=Q5bMBQITnvh1t2fuwqwsh_yYhVNXWoCM6_sC7avASnUSuAQGVkPd3XVW3CDE2nD8zrfsivXZaxxcEz2hmQ&oh=00_AQVR4FGHqcKFlYm52iPrHuW2aT-eKtvf4gDKXK4P48dw0g&oe=6B295053",
+    "link": "https://www.facebook.com/share/1CLMoH9xYY/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "At 10:15 A.M., My Parents Showed Up At My $3 Million Mansion With Three Suitcases After 14 Years Of Refusing To Speak To Me. Mom Marched Inside And Declared, “We're Your Parents! We Deserve A Share Of Your Fortune, And We're Moving In Today!” Fourteen Years Earlier, Dad Had Made Me Sign Away My Inheritance For Refusing To Leave My Injured Army Veteran Husband, Calling Him A Financial Burden. Now He Expected That Same Man To Finance His Retirement. I Took My Husband's Hand, Reminded Dad Of His Exact Words From That Afternoon, And Asked Him One Question That Made His Confident Smile Disappear…\nChapter One: The Suitcases at My Front Door\n\nIt was a beautiful Saturday morning in October when my parents came back into my life, fourteen years after deciding that having a daughter married to an injured Army veteran was more embarrassing than having no daughter at all.\n\nI was standing in the kitchen of our home outside Asheville, North Carolina, preparing pancakes for my family when I heard the unmistakable sound of a car approaching along the winding driveway. Beyond the kitchen windows, the Blue Ridge Mountains were beginning to display their autumn colors, and the maple trees surrounding our property had turned a magnificent shade of crimson that seemed particularly bright beneath the morning sunshine.\n\nMy husband, Benjamin Caldwell, was sitting at the breakfast table with our thirteen-year-old twin sons, Oliver and Henry, helping them assemble a model airplane they had been working on throughout the week.\n\nNone of us was expecting visitors.\n\nWhen I opened the front door, still wearing my faded jeans and an oversized cream-colored sweater, I found my mother standing beneath the stone entrance with the same expression of entitlement that I remembered from my childhood.\n\nEleanor Prescott was sixty-eight now, although her carefully maintained appearance suggested that she devoted considerable time and money to concealing the passing years. Her silver-blonde hair was perfectly arranged, her expensive burgundy coat was fastened neatly at the waist, and a familiar strand of pearls rested against her collar.\n\nBeside her stood my seventy-one-year-old father, Charles Prescott, a retired commercial real estate executive whose polished appearance had always been accompanied by an unwavering belief in his own importance.\n\nBehind them were three enormous suitcases.\n\nFor a moment, I simply stared, struggling to reconcile the people standing before me with the memories I had spent fourteen years learning to live without.\n\nMy mother, however, appeared to experience no such difficulty.\n\n“Well, Abigail, aren't you going to invite your parents inside?” she asked, glancing past my shoulder toward the sweeping staircase.\n\nBefore I could answer, she stepped around me and entered the foyer, her eyes traveling appreciatively over the tall windows, the elegant chandelier, and the handcrafted oak furniture.\n\n“Goodness, Charles, look at this place. The photographs certainly didn't do it justice.”\n\nMy father followed, rolling their luggage across the polished stone floor without bothering to explain why they had come.\n\n“We passed a guesthouse on the way up,” he remarked. “Is that where your staff lives?”\n\nI remained beside the open door, feeling increasingly uneasy.\n\n“What are you doing here?” I finally asked.\n\nMother turned toward me as though the answer should have been obvious.\n\n“We've decided it's time to put the past behind us. You're clearly doing very well for yourself, and there's absolutely no reason your own parents should be living separately when you have all this space.”\n\nShe removed her leather gloves and placed them on a console table.\n\n“We're moving in, sweetheart. We're your parents, after all, and we're entitled to enjoy some of the prosperity you've been fortunate enough to acquire.”\n\nFourteen years had passed without a birthday card, a Christmas telephone call, or a single inquiry about the grandchildren they had never bothered to meet, yet here they were, discussing their accommodation as though they had returned from a pleasant weekend away.\n\nBefore I responded, my mind traveled back to another doorway, another October morning, and the moment when my father had made me choose between my family and the man I loved.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40343,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2300-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122156163615043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 00:00": {
    "langs": {},
@@ -24804,6 +24820,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-16 13:30",
    "status": "used"
+  },
+  "post:61581309613138_122156163615043653": {
+   "fingerprint": "f42b0a4718bf827a2bdc",
+   "link": "https://www.facebook.com/share/1CLMoH9xYY/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-17 23:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",

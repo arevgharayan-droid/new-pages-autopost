@@ -72,6 +72,7 @@
   "e464c9e645117f76b91e": "2026-12-17T06:00:46+00:00",
   "ecb58f61d6327a32a1e0": "2026-12-15T22:46:04+00:00",
   "ee085b5f75f5e078bd8e": "2026-12-15T22:52:08+00:00",
+  "f42b0a4718bf827a2bdc": "2026-12-17T06:21:31+00:00",
   "f6f10d1960b8e332df76": "2026-12-12T11:19:59+00:00",
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
   "fb057b86a07304b6277c": "2026-12-12T11:08:37+00:00",
@@ -23901,7 +23902,72 @@
   },
   "2026-12-17 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "After 14 Years of Silence, My Parents Showed Up at My $3 Million Mansion With Three Suitcases and Demanded a Share of My Fortune",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40344,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/961465321_122156164389043653_1965590330844165156_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GPGhJgd4274Q7kNvwG0FG8w&_nc_oc=AdpV-oSYUT7-XYkzl9XuenYCbaQT7OyW7SarVWTzSYjirM97yXcE9ioTbQ9Joj8yEQM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4_T-5KLaLHtYT18cZyf67A&_nc_tpa=Q5bMBQLp9Pd17vGkXcrAAXH4MfoWJYjSuo-DfZIavZiYnP-qT6fV8kXEYJK8I70X3n8FJoVs-aR6F0qTTA&oh=00_AQU0RVmsYTqMfacV-lQEo1JSed8PJYexfcWm9OVXlh_eJA&oe=6B295053",
@@ -23913,7 +23979,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-2300-en.jpg"
    },
    "source_key": "post:61581309613138_122156163615043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25229,7 +25295,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157800631170576": {
    "fingerprint": "4547f0744c45d4f2bd7d",
