@@ -23367,6 +23367,12 @@
        "photo_id": "122128142283497242",
        "post_id": "1429453570242845_122128142313497242",
        "status": "scheduled"
+      },
+      "522563040946534": {
+       "attempts": 1,
+       "last_attempt": "2026-12-17T10:07:01+04:00",
+       "mode": "schedule",
+       "status": "sending"
       }
      },
      "title": "Per settimane ho sfamato un ragazzo di 17 anni che portava un neonato per 11 chilometri al giorno: quando l'ho seguito, sono caduto in ginocchio",

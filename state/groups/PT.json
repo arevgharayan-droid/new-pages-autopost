@@ -175,6 +175,7 @@
   "9c07b7d9cedca0d0fd44": "2026-12-10T22:59:54+00:00",
   "9c5126b5af361e515ae0": "2026-12-05T13:23:18+00:00",
   "9cbe8c463e8451995685": "2026-12-14T22:54:58+00:00",
+  "9ce5fde6c92943d1150c": "2026-12-17T06:06:59+00:00",
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
   "9dd042322cd18fd61a58": "2026-12-15T22:16:40+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
@@ -215,9 +216,11 @@
   "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
   "b8a23750096bb62680ef": "2026-12-15T22:32:59+00:00",
   "b92ff7a19f44c6966ca4": "2026-12-07T22:38:32+00:00",
+  "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
   "be57594234b8e8f03ceb": "2026-12-03T08:00:38+00:00",
   "bf13ff7c7824386af93d": "2026-12-03T18:35:15+00:00",
   "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
+  "c1933e4859fccba481c2": "2026-12-17T06:06:59+00:00",
   "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
   "c3c1ad8c9592b84d6087": "2026-12-09T22:38:20+00:00",
   "c4347caf0dc10624142b": "2026-12-15T22:28:58+00:00",
@@ -288,6 +291,7 @@
   "f19d5022930928a0c403": "2026-12-12T11:09:32+00:00",
   "f23175f0391d225d2264": "2026-12-03T20:53:40+00:00",
   "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
+  "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
   "f52d9217ddd6785e7573": "2026-12-14T22:42:21+00:00",
   "f5cab4a603cc716597db": "2026-12-08T21:26:02+00:00",
   "f658190a8a8fd7c24218": "2026-12-03T21:17:19+00:00",
@@ -22870,7 +22874,93 @@
   },
   "2026-12-17 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er heiratete mich, um das Kind eines anderen als seins auszugeben – bis er in den Augen unseres Sohnes sein eigenes Gesicht erkannte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40315,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me casé con un millonario estando embarazada de tres meses, y él creía ser estéril: cuando mi bebé cumplió seis meses, descubrió que tenía sus mismos ojos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40317,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik trouwde met een miljonair die dacht onvruchtbaar te zijn, terwijl ik drie maanden zwanger was. Toen onze zoon zes maanden werd, keek hij in zijn eigen ogen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40314,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Casei grávida de três meses com um milionário que se achava infértil e prometeu criar o filho de outro homem, até que, aos seis meses do bebê, ele reconheceu os próprios olhos no rostinho do menino",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40316,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938394244_1485047663756101_7527269314807258605_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=KIEOJKRqohkQ7kNvwGwFww2&_nc_oc=AdrEz0Vaq3D7hYzxpBrXWkiQK_gh21FBvg8ZQrJC0utHKbd57lXZKtU-34yZAcJ2Fjo&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=RsL2E1tOOoNsac1IlG0OIA&_nc_tpa=Q5bMBQLJZYU1L4LRJ7K0j6K4Jdvr36WfqfUt-J7Ew5JRXkjuX-Pr0E7qWsFnorvOrmhDqeF5uSnqHH0jdw&oh=00_AQUEK3LiLOBtB0CgAKuAikpZf5e681xwBk_gRlmbvYJ2sQ&oe=6B2936C6",
@@ -22882,7 +22972,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1330-pt.jpg"
    },
    "source_key": "post:100067526447776_1485168103744057",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -23827,7 +23917,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-17 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
