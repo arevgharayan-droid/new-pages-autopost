@@ -9,6 +9,7 @@
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
   "2b65aadee82916d191f0": "2026-12-12T22:37:05+00:00",
   "2f31a5c04a97873d9d66": "2026-12-06T21:50:02+00:00",
+  "37d6382c1b6bcc7084df": "2026-12-17T06:15:40+00:00",
   "39a03d62dbdae461bec4": "2026-12-15T20:52:06+00:00",
   "39ea55a7a0d29cd3f91c": "2026-12-03T21:02:28+00:00",
   "3e1abda3f9c50de04d9a": "2026-12-12T11:21:30+00:00",
@@ -23723,7 +23724,74 @@
   },
   "2026-12-17 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ha detto al telefono che sposava mio figlio solo per i milioni di sua madre, senza sapere che la tassista alla guida ero io",
+     "warnings": [
+      "длина текста FB 871 слов (исходник 1038, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40330,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-17T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936038325_1485050417089159_6503130314750608706_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3LIrXCwV3nIQ7kNvwGvBuWG&_nc_oc=AdqzahtQAhZTRrajjtXreL33dunBeROa4E_bZuX5DlZRL1074jDq5UBhClTINsX5nUs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=338hV_WxCWk1-E2xE4oM9Q&_nc_tpa=Q5bMBQIbLz-Xb_AnMfym3jeLYkhCI-Isqhx-f_BcC2_XMKmtDfL2mRj0L40Pe7FiFu5faHBz9Kt_HFTHsQ&oh=00_AQVtnZnyCVBizI04HiE6QsQy375n--vh2czkTJrVTimX5g&oe=6B295351",
@@ -23735,7 +23803,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261217-1600-it.jpg"
    },
    "source_key": "post:100067526447776_1485083187085882",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24710,7 +24778,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-17 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1485732693687598": {
    "fingerprint": "2be2f2d5e29f44bcef69",
