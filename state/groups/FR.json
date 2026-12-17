@@ -24521,12 +24521,13 @@
       "1349968994863034": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122142769593427489_1196938922813368",
        "error": null,
        "last_attempt": "2026-12-17T10:04:28+04:00",
        "mode": "schedule",
        "photo_id": "122142769563427489",
        "post_id": "1349968994863034_122142769593427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
