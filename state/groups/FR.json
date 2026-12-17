@@ -25275,7 +25275,15 @@
   "2026-12-17 21:00": {
    "langs": {},
    "slot_iso": "2026-12-17T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937938742_1640473824779344_4160138926917442337_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6bTqqsZwQ-sQ7kNvwFoJIfV&_nc_oc=AdqR3DNCY0mz5tbaPJS9crnY_jVBgrGxtdLNPeXG6LuRXuCMKadjEPCV7egPTzkOOMc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=DOWtDLlY_hv_yIz5oR94vA&_nc_tpa=Q5bMBQK_rM0w88lSGY4eW9tn-snp9B2KPjKAbmlqJjodqUtoXZlas6lecw-vTvwNuxXKQ5IyE_L0XE_miw&oh=00_AQWGAe-yITvPfLzGADhxINKO70nNHldFX1EwxbCHUVCpkw&oe=6B295136",
+    "link": "https://www.facebook.com/share/1FaHj6KY7Q/",
+    "origin": "manual",
+    "page_id": "100064502274900",
+    "text": "My Husband Was in the Shower When His Secretary Texted Him: “I'm Pregnant.” I Replied From His Phone: “Come Over. My Wife Won't Be Here.” Then I Invited My In-Laws Over to Celebrate the Big News.\n\nWe had been married for five years.\n\nFor three years, I had been trying to get pregnant, enduring treatments, medications, and my mother-in-law's hurtful remarks.\n\nAnd that night, while my husband was in the shower, I discovered that another woman had achieved what I had suffered so much trying to accomplish.\n\nHis phone lit up on the table.\n\nMegan Lawson. Secretary.\n\nI'm pregnant.\n\nI stared at those two words for several seconds.\n\nThen I smiled.\n\nGavin Fletcher had always boasted that he kept no secrets from me. He had even registered my fingerprint on his phone to prove it.\n\nI used that access and replied to the message:\n\nCome over. My wife won't be here tonight.\n\nThen I opened the family group chat on my own phone.\n\nMom, Dad, please come over as soon as you can. We have some wonderful news to share with you.\n\nI left both phones on the table and went into the bedroom.\n\nI opened the wardrobe.\n\nFor five years, I had worn modest dresses, soft colors, and outfits chosen to suit Gavin's preferences.\n\nThat night, I picked out a black silk dress.\n\nI carefully applied my makeup and took out a ruby red lipstick my husband had given me but never allowed me to wear because he thought it was too flashy.\n\nWhen I finished, I barely recognized the woman in the mirror.\n\nShe was the woman I had been before I got married.\n\n“Camille! Bring me a towel!” Gavin shouted from the bathroom.\n\nI didn't answer.\n\nI picked up a thick folder of documents and returned to the living room.\n\nGavin had just stepped out of the shower.\n\nWhen he saw me, he frowned.\n\n“Why are you dressed like that? Are you going out?”\n\n“No. I'm waiting for someone.”\n\n“Who?”\n\n“Our guests.”\n\nI placed the folder beside his phone.\n\nGavin was used to having a submissive, quiet wife who seemed incapable of living without him.\n\nThat night, he was about to meet a completely different version of me.\n\nThe doorbell rang.\n\n“Who's coming over at this hour?” he complained.\n\n“Your parents. I invited them.”\n\nBrenda and Walter Fletcher walked in, looking excited.\n\n“Camille, are you finally pregnant?” my mother-in-law asked.\n\nI smiled.\n\n“There is a pregnancy to celebrate. But it isn't mine.”\n\nGavin turned pale.\n\nBefore he could ask anything, the doorbell rang again.\n\nI opened the door.\n\nMegan stood there in an elegant dress, holding a small gift bag.\n\n“Darling, I brought the pregnancy test…”\n\nShe froze when she saw me.\n\nThen she noticed my in-laws sitting in the living room.\n\n“Mrs. Fletcher?”\n\n“Come on in, Megan. We've been waiting for you.”\n\nGavin jumped to his feet.\n\n“Camille! What is all this supposed to mean?”\n\nI ignored his shouting.\n\n“Brenda, congratulations. You're finally going to have the grandchild you've always wanted.”\n\nMy mother-in-law looked at Megan's belly, then at her son.\n\n“Gavin, what's going on?”\n\nI opened the brown folder.\n\nInside were medical records, financial statements, and a divorce agreement.\n\n“Before we celebrate, I think there are two things you should know.”\n\nGavin tried to snatch the folder from me.\n\nWalter stopped him.\n\n“Let her finish.”\n\nI took out the first document.\n\n“For three years, I underwent treatments to get pregnant. But two weeks ago, I discovered that Gavin had been hiding something from me for a long time.”\n\nMy husband began to tremble.\n\nMegan's smile disappeared.\n\n“And after reviewing these medical results, I'd like someone to explain how Megan managed to get pregnant by a man whose own specialists had determined that his chances of conceiving naturally were extremely low.”\n\nPart 2 is already in the first comment 😉 Type “OK” and press LIKE if you want to continue reading till the end of this story 👇"
+   },
+   "source_key": "post:100064502274900_1640474184779308",
+   "status": "preparing"
   },
   "2026-12-17 23:00": {
    "adhoc": true,
@@ -26298,6 +26306,14 @@
    "page_id": "100064502274900",
    "slot": "2026-12-14 00:00",
    "status": "used"
+  },
+  "post:100064502274900_1640474184779308": {
+   "fingerprint": "0e215e41847eb9e02321",
+   "link": "https://www.facebook.com/share/1FaHj6KY7Q/",
+   "origin": "manual",
+   "page_id": "100064502274900",
+   "slot": "2026-12-17 21:00",
+   "status": "reserved"
   },
   "post:100066730531753_1470671921833812": {
    "fingerprint": "37a81253eee63e619db0",
