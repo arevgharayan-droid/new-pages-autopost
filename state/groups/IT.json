@@ -23422,7 +23422,10 @@
      "generated": true,
      "pages": {},
      "title": "Mio figlio mi chiuse la porta in faccia la Vigilia di Natale dicendo che non ero nessuno: la mattina dopo mi chiamò 25 volte",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40431,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -23453,6 +23456,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QmehJ4VA7iwQ7kNvwG9Jpur&_nc_oc=AdqWzlheYyZIDXjRNASdOncRvafukDV0zhZXZ7U0F_W6EeXM17ZBxjrAmrmVe0J64Ok&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=IsWUhz1j4BdeUhQ3oOM3jg&_nc_tpa=Q5bMBQIp3zMjdXuJ41fxGEzkCKhBnzF9X3tSSs1V46ulKR5y2SiVk3arnQVEMPRU1EU9ihYkgcE_5woBlA&oh=00_AQWc7n_hYvxE46tR-eEGscFkl1xUSlXe9-7ClWv9w7H_WQ&oe=6B2AA958",
@@ -23464,7 +23468,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24178,7 +24182,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
