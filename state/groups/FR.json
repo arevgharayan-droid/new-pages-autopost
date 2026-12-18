@@ -66,6 +66,7 @@
   "d4ed39fb611e0e3a1a67": "2026-12-05T20:14:57+00:00",
   "d743dddbcc61b8028b79": "2026-12-15T22:34:49+00:00",
   "d950e176db3011b3aa7b": "2026-12-12T22:21:23+00:00",
+  "e2d40b5907ff2ed47149": "2026-12-18T06:11:31+00:00",
   "e3c1221dbc451dc64f6e": "2026-12-14T23:03:21+00:00",
   "ea92b08e2e46f86c2894": "2026-12-13T23:54:07+00:00",
   "ef826fdd2c4e2a223e7a": "2026-12-05T16:27:48+00:00",
@@ -24624,7 +24625,72 @@
   },
   "2026-12-18 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Poussée dans la piscine devant quarante invités, la « petite souris » a surpris tout le monde, sauf son beau-père",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40446,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939781526_1486134156980785_6445189700755940526_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sgLXdRHG8csQ7kNvwGf92eo&_nc_oc=Adp4AIT0RBsc9FfCBIEmDYsdZogHRYXosudao4NYntmXIawl4NTqvoutKXxPjMD4vQQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3bNu1a0chg9Z2-sz3XFUTA&_nc_tpa=Q5bMBQI2cxbHnho7cUOgB9vWffNUPCY0IJGn1ygIqsfgySX5xAk_Kw4laZ_HUEZ8CHEew0GAVZyHmaM2OQ&oh=00_AQV86JLf8-b_f1lux5xVkhM5K8fPLdoLVbIvjFnXkINMzQ&oe=6B2ABAE5",
@@ -24636,7 +24702,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1330-fr.jpg"
    },
    "source_key": "post:100067526447776_1486453563615511",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25797,7 +25863,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
