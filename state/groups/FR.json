@@ -25021,12 +25021,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139527247478092_2329541517965669",
        "error": null,
        "last_attempt": "2026-12-18T10:37:43+04:00",
        "mode": "schedule",
        "photo_id": "122139527217478092",
        "post_id": "1359229170603183_122139527247478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Cachée dans la réserve d'un restaurant, poursuivie par les hommes de ma belle-mère, un petit garçon m'a demandé de l'épouser : son père était le parrain que tout New York redoute",
@@ -25083,7 +25085,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-fr.jpg"
    },
    "source_key": "post:61572044756992_122138748908734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
