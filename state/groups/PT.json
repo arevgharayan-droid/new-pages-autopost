@@ -22,6 +22,8 @@
   "0abfd3a0b0fbc3b14bb1": "2026-12-18T06:17:15+00:00",
   "0b680bfbaf7c445bfc1a": "2026-12-10T23:05:41+00:00",
   "0b6bb5067f41327c5175": "2026-12-07T22:16:27+00:00",
+  "0bda6b27dc555e4ad157": "2026-12-18T21:09:14+00:00",
+  "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
   "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
   "0f17494b4d17f87e9c57": "2026-12-15T22:38:11+00:00",
   "10af349cd3914c0905f5": "2026-12-05T13:17:42+00:00",
@@ -104,6 +106,7 @@
   "5253ab2fcd13c7185223": "2026-12-08T21:42:50+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
+  "5611f2e4ffb8095e46d8": "2026-12-18T21:09:14+00:00",
   "561add33e2e899af9673": "2026-12-14T22:42:21+00:00",
   "56b5b24c70b7bd45894a": "2026-12-12T22:19:51+00:00",
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
@@ -177,6 +180,7 @@
   "9350c270220930ab4776": "2026-12-17T06:16:42+00:00",
   "93bb53ea34777b017479": "2026-12-15T22:22:54+00:00",
   "94ad09482e5aeb4bbdf2": "2026-12-14T00:05:14+00:00",
+  "94bc45387b24064616dc": "2026-12-18T21:09:14+00:00",
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
@@ -23839,7 +23843,80 @@
   },
   "2026-12-19 01:25": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Wir passten im Weihnachtsflieger kurz auf den Hund eines älteren Herrn auf – dann kam die Notlandung, und sein Anwalt sagte: „Er hat es tatsächlich getan!",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cuidamos al perrito de un anciano durante un vuelo de Navidad, y lo que su abogado nos confesó nos dejó sin palabras",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een oude man vroeg ons even op zijn hondje te letten tijdens de kerstvlucht, maar na vijftien minuten maakte het vliegtuig zich klaar voor een noodlanding",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pedimos ao senhor do banco da frente que deixasse a cadelinha conosco por um minuto, mas 15 minutos depois o avião se preparava para um pouso de emergência",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-19T01:25:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936230218_1752697286248963_4221850415639467740_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VKvm3rKYar4Q7kNvwFcPUvE&_nc_oc=AdqLK8hp-PH0MstIsiv865aEk3XZ8DnIS2ltq77LtRKg_INwdUsuY-C-OBHcjDVflLw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hF2_sJSCYpqLVvwBTeKuSA&_nc_tpa=Q5bMBQKEj02I7vRsyy49IH8wIzN7YpA5MwLSnNJTWBex6-cr7urvCkicHxGPKBK0NaLVZng2hFzmS09RMw&oh=00_AQX7ll1GKyXi5NtqRtDnCfumOAHTgaQob5EkpLKtyxGn-w&oe=6B2B5A6B",
