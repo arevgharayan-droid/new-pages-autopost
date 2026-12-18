@@ -23877,6 +23877,12 @@
        "photo_id": "122128441137497242",
        "post_id": "1429453570242845_122128441191497242",
        "status": "scheduled"
+      },
+      "522563040946534": {
+       "attempts": 1,
+       "last_attempt": "2026-12-18T10:17:25+04:00",
+       "mode": "schedule",
+       "status": "sending"
       }
      },
      "title": "Ho salvato la nonna di un milionario sull'aereo sbagliato e sono stata licenziata, ma due giorni dopo un'auto con autista si è fermata davanti alla casa di riposo di mia madre",

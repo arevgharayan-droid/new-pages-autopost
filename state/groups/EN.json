@@ -58,6 +58,7 @@
   "bf754f9b820f59b55ca8": "2026-12-15T22:57:19+00:00",
   "bf7c0359fd0588ba1ff1": "2026-12-13T23:47:33+00:00",
   "c105bb8020200166b7cd": "2026-12-09T22:45:35+00:00",
+  "c54123405f008ebaeac7": "2026-12-18T06:17:25+00:00",
   "d8acd20fb588d0dd2220": "2026-12-07T22:05:53+00:00",
   "dfb133a8a9a9fdeb2283": "2026-12-14T22:47:38+00:00",
   "dfe2a92d40f4a40d1adc": "2026-12-08T21:40:08+00:00",
@@ -23880,7 +23881,72 @@
   },
   "2026-12-18 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Two Years After Our Divorce, I Boarded a Plane Furious at My Brother, and Found My Ex-Wife With Twin Babies Who Had My Eyes",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40454,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939781473_1486136013647266_3630979978789109110_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=E_ZA8srtJy8Q7kNvwF99w0F&_nc_oc=AdqOOwQMJtOvSpdANIvvIG3ryvTrSMPlMI4j0clGjTfhiJ-qhvo6-Y_LQzeBCloCqM4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=JIAubEU6G-zGZcWsUUg8CA&_nc_tpa=Q5bMBQJykaAOogGrtx8YFAkgQYYCa17i82rSN1HMnPdGWmm7pA-hEY2lqbXsMqn88yO4jh2IU8fxUCRIKQ&oh=00_AQU0N16l_UTNClXGXX_RaVyRPlalHmB1c-xZetQ3yY8G2Q&oe=6B2A994F",
@@ -23892,7 +23958,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1600-en.jpg"
    },
    "source_key": "post:100067526447776_1486730496921151",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24955,7 +25021,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",
