@@ -52,6 +52,7 @@
   "a15e2a3dc4e018a1cf55": "2026-12-05T16:18:52+00:00",
   "ac4381b0c916804e684c": "2026-12-05T13:05:54+00:00",
   "aeb14698f1248627ec95": "2026-12-12T22:13:14+00:00",
+  "b0d7e2b793d1e5b633a3": "2026-12-18T06:17:57+00:00",
   "b6495b458d848e38da76": "2026-12-17T06:23:54+00:00",
   "b98345a8b2e40031915d": "2026-12-05T13:31:41+00:00",
   "c06e182d6d84f8684521": "2026-12-13T23:41:41+00:00",
@@ -24905,7 +24906,72 @@
   },
   "2026-12-18 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a retrouvé les couvertures de ses petits-enfants dans une friperie à 4 et 6 dollars… et ce qu'elle y avait cousu a tout changé le soir de Noël",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40457,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937546920_122160549501170576_5179317630288109640_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iKAAK0i3CzsQ7kNvwEuo8q9&_nc_oc=AdqxvYsZ15BMtwM9tbX8NJqRiGspdV81hq4m3Q_H6Dvtotz3vcsOOQWgjpp0Dyk-xQ0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XZ_szeq5hJnyGRu_KWygLg&_nc_tpa=Q5bMBQI7Ah4NptjCy7OzQofVMXmoBSNeuX9pypLeKEF6KtBLA0kTrMdNS9B5K_be_y3_WyOEdk17_eadpw&oh=00_AQUxtAsgcKRKo8trjcCBWpR2x20c45tCvPWqr00qM5JAnA&oe=6B2AB8F2",
@@ -24917,7 +24983,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1600-fr.jpg"
    },
    "source_key": "post:61585117295331_122160549519170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26499,7 +26565,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-18 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
