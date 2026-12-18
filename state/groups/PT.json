@@ -91,6 +91,7 @@
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
   "4b7252fe2b864ed6680c": "2026-12-12T11:08:45+00:00",
   "4bafed3831983d3167d5": "2026-12-10T22:59:54+00:00",
+  "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
   "4d628df36c461c20e5d2": "2026-12-07T22:16:27+00:00",
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
@@ -105,6 +106,7 @@
   "5a0e2da1e1dca8f3a30f": "2026-12-09T22:38:20+00:00",
   "5a4aa4c248d2d3d31ade": "2026-12-06T21:54:45+00:00",
   "5a4faf4c7951da99f2d5": "2026-12-09T22:32:46+00:00",
+  "5b258118fe4fa25852d8": "2026-12-18T06:22:43+00:00",
   "5b5929881525c90dc925": "2026-12-09T22:26:52+00:00",
   "5bb1ad859473a6b8b342": "2026-12-05T13:05:51+00:00",
   "5befb5d595e31d4af1a0": "2026-12-08T21:36:54+00:00",
@@ -144,6 +146,7 @@
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
   "78a92d2aad6b41cc1f42": "2026-12-17T06:22:44+00:00",
   "78ebaec6b106d91909f3": "2026-12-15T22:28:58+00:00",
+  "78ef69e9a84556768e51": "2026-12-18T06:22:43+00:00",
   "7abb37d655faa2d533f5": "2026-12-09T22:44:40+00:00",
   "7b898e9cf3c52383e645": "2026-12-07T22:34:41+00:00",
   "7eade46e896b35174f83": "2026-12-05T13:29:19+00:00",
@@ -234,6 +237,7 @@
   "ca2aa5542e832c026e79": "2026-12-06T21:43:12+00:00",
   "ca6c4d77a7eb601e6982": "2026-12-07T22:22:21+00:00",
   "ca88b29e9c8d4543aa07": "2026-12-06T21:54:45+00:00",
+  "cab49323ebae1f8cd5c4": "2026-12-18T06:22:43+00:00",
   "cad532b5d8e79b47b760": "2026-12-10T23:05:41+00:00",
   "cc4432c789795d96b6fa": "2026-12-12T11:28:06+00:00",
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
@@ -24239,9 +24243,111 @@
   },
   "2026-12-18 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mama, in meinem Bauch schwimmen kleine Fische“: Was der Arzt auf den Aufnahmen des Vierjährigen sah, ließ ihn sofort die Polizei rufen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40461,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mamá, hay pececitos nadando en mi barriguita\": lo que el médico vio en las imágenes de mi hijo de 4 años lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40463,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mama, er zwemmen visjes in mijn buik\": wat een arts op de scans van mijn vierjarige zoon zag, en wat oma in haar geheime blauwe doos bewaarde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40460,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mamãe, Tem Peixinhos Nadando na Minha Barriga\": O Sussurro do Meu Filho de 4 Anos às 2 da Manhã e o Segredo da Caixa Azul da Avó",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40462,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T18:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/970295878_122156333577043653_8918293590820163763_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iiz3kiR5BLkQ7kNvwEX_yvW&_nc_oc=AdpbHLtruEwQzsjcB0VTkbhXLnkuaYr6o3LOO8w5l9TngDfbgrjzB30JKukkBKgzoyA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=6yd3qnvoO99jbyLeaBLcSQ&_nc_tpa=Q5bMBQJbFDIGxfER6ZHxY56fAFELqLRnlITIUe1dNu799JAKENM-7Re0KIxqQ7g-AR-M9X1EXwxyLCHL3Q&oh=00_AQUr-wwVl3CpdxVkcEETOZR71q5lCqayhcf5pudfxi9elA&oe=6B2A92FD",
+    "link": "https://www.facebook.com/share/196kNRUMyM/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“Mommy, There Are Little Fish Swimming Inside My Tummy, and They Keep Hurting Me,” My Four-Year-Old Son Whispered at 2 A.M. Hours Later, the Doctor Examined His Abdominal Scans and Immediately Called the Police. But It Was What My Son Told Me Next That Left Me Speechless: “Grandma Said I Have to Tell Everyone You Gave Them to Me.” When Investigators Opened Her Secret Blue Box, They Uncovered What She Had Been Planning for Three Months—and Why She Never Wanted Me Home in the Evenings.\nThe Night My Little Boy Told Me About the Fish\n\nIt was a little after two in the morning when my four-year-old son, Oliver, climbed into my bed and whispered something that I would remember for the rest of my life.\n\n“Mommy, there are little fish swimming around in my tummy, and they won't go to sleep.”\n\nHis blond hair was damp against his forehead, and his small fingers were curled tightly around the sleeve of my pajamas as he pressed himself against me. At first, I assumed he had awakened from a particularly upsetting dream, something that had become more common since we lost his father nearly a year earlier.\n\nI pulled him beneath the comforter, brushed his hair away from his eyes, and kissed his forehead.\n\n“They're just pretend fish, sweetheart. You're safe here with Mommy.”\n\nBut instead of relaxing, Oliver shook his head with an urgency that seemed unusual for a sleepy four-year-old.\n\n“They're not pretend. I can feel them moving, and sometimes they poke me.”\n\nI gently rested my hand against his stomach, asking him where it hurt and whether he felt sick, but he struggled to explain the sensation in words that made sense to an adult.\n\n“It hurts when the fish wake up,” he finally murmured.\n\nWe lived in a modest two-bedroom townhouse outside Pittsburgh, Pennsylvania, where I had been raising Oliver alone since my husband, Andrew Bennett, passed away following a serious road incident. Before that difficult chapter of our lives, I had worked part-time at a small home furnishings store, but the financial responsibilities of single motherhood had recently led me to accept a full-time position as a customer service coordinator at a regional insurance company.\n\nThe afternoon schedule wasn't ideal, although it allowed me to earn enough to cover our mortgage, groceries, preschool expenses, and the ordinary necessities that seemed to become more expensive every month.\n\nFortunately, Andrew's mother, Patricia Bennett, had generously volunteered to look after Oliver while I worked.\n\nAt least, that was how I understood the arrangement at the time.\n\nThat night, I stayed beside Oliver until his breathing became steady, although I barely slept myself, listening carefully whenever he shifted beneath the blankets and wondering whether I should take him to see our pediatrician in the morning.\n\nBy six-thirty, I was downstairs preparing cinnamon French toast, one of his favorite breakfasts, when I realized he hadn't come running into the kitchen as he usually did whenever he smelled something cooking.\n\nWhen I went upstairs, I found him curled into a small ball on his mattress, holding his stomach with both hands.\n\n“Honey, is your tummy still bothering you?”\n\nHe nodded without lifting his head.\n\nI helped him downstairs and encouraged him to take a few bites of breakfast, but almost immediately, he became terribly sick. Something about his condition made me realize that this was far more serious than an ordinary childhood stomachache.\n\nHis face had lost its usual color, his little body felt unusually weak, and when I tried to help him stand, he leaned against me as though he no longer had the strength to support himself.\n\nI immediately called 911.\n\nWhile we waited for the paramedics, I sat on the kitchen floor with Oliver resting against my chest, promising him that someone would come to help.\n\nHe looked up at me through tearful eyes.\n\n“Mommy, will the doctors take the fish out?”\n\nI held him closer, unaware that those innocent words were about to uncover something that had been happening beneath my own roof for nearly three months.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Pin” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40459,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1830-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122156332035043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 21:00": {
    "adhoc": true,
@@ -25427,6 +25533,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
+   "status": "used"
+  },
+  "post:61581309613138_122156332035043653": {
+   "fingerprint": "370afcc776f7cd71ae5c",
+   "link": "https://www.facebook.com/share/196kNRUMyM/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-18 18:30",
    "status": "used"
   },
   "post:61585117295331_122156953599170576": {
