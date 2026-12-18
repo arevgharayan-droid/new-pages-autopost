@@ -25740,7 +25740,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-18T23:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/920350311_122138748800734825_7080915007583807435_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PI31Wz8bdEkQ7kNvwFvEeBi&_nc_oc=AdrhE2eNcGj4yr6bz-03RIIEf2S7UVMGHsSMaKPU8HErI96agsdJbSpTpKfDqBZu038&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tajhZAiZxn_cX0ngg9S7UA&_nc_tpa=Q5bMBQJjAkOVSds0qNckmem9Btn5_Im5LjBdTYTLZgpBfM_OYrbQN5NanA6x4Tf-EJraZk8HKM-sfFGZIw&oh=00_AQXDlA2-0o24kFPXXjmaZcBSiD1TjCsg6-CTAqjULvkMYA&oe=6B2A9C62",
+    "link": "https://www.facebook.com/share/1AGDStns3D/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"My life had somehow come down to this: hiding in a freezing restaurant storage room while my stepmother’s men waited outside to collect me like property. Then a six-year-old boy in superhero pajamas looked me straight in the eyes and whispered, “Marry me. My dad scares everybody,” and somehow, that ridiculous proposal was about to become the most dangerous promise I’d ever made.\n\nMy back pressed against a cold metal shelf inside a cramped Italian restaurant in Brooklyn, and I gripped a dented frying pan with both hands. On the other side of the locked door, Regina’s voice cut through me like broken glass.\n\n“You can hide all night, Aurora!” my stepmother screamed. “Tony’s men are outside, and I’m not losing fifty thousand dollars because you suddenly found a backbone!”\n\nFifty thousand dollars.\n\nThat was what my life was worth to her.\n\nAfter gambling away nearly everything she owned, Regina had apparently decided her dead husband’s daughter was the last valuable thing she could trade. For months, I’d been running from Brooklyn to Queens to the Bronx, sleeping in filthy motels, working cash jobs, and disappearing whenever someone looked at me for too long.\n\nBut somehow, Regina always found me.\n\nA rustling sound came from behind several flour sacks, and every muscle in my body locked. I spun around with the frying pan raised, expecting one of Tony’s men, but a little boy slowly stepped into the light.\n\nHe couldn’t have been older than six. He wore an expensive wool coat over superhero pajamas, and his frightened eyes widened when he saw the pan above my head.\n\n“Please don’t hit me,” he whispered. “I’m not one of the bad guys.”\n\nHis name was Zach, and somehow he was hiding too. He told me he’d run away from his father because he was supposed to see a doctor the next morning, and despite the terror squeezing my chest, I almost laughed.\n\n“Then I guess we’re both fugitives,” I whispered. “I’m hiding from bad people too.”\n\nBANG.\n\nRegina slammed her fist against the door so hard that Zach jumped.\n\n“Aurora! Get out here before I let Tony’s men drag you out by your hair!”\n\nMy fingers tightened around the frying pan, but Zach wasn’t looking at the door anymore. His eyes had fallen to the purple bruises circling my wrist, and something about his little face suddenly became painfully serious.\n\n“In fairy tales,” he whispered, “when a princess gets chased by a witch, a knight saves her.”\n\nA bitter laugh slipped from my mouth. “I don’t see many knights around Brooklyn.”\n\n“Me.”\n\nHe puffed out his tiny chest.\n\nZach told me his father had money, men, and apparently scared everyone he met. According to flawless six-year-old logic, if I married him, Regina wouldn’t be allowed to hurt me anymore because I would belong to his family.\n\nThen he looked up at me.\n\n“Will you marry me, Miss Aurora?”\n\nSomething inside me cracked.\n\nMaybe it was exhaustion. Maybe it was the innocence of this little boy believing a pinky promise could protect me when every adult in my life had failed.\n\nI crouched in front of him and gently brushed his dark hair away from his forehead. “And if I marry you, you’ll protect me from the witch?”\n\n“One hundred percent.”\n\nHe held out his pinky.\n\n“Promise.”\n\nFor the first time in months, I smiled as I hooked my pinky around his. “Then yes. I’ll marry you.”\n\nHis entire face lit up.\n\nThen the storage-room door exploded open.\n\nI jumped in front of Zach with the frying pan raised, expecting Tony’s men, but the man filling the doorway wasn’t Tony. He was tall, broad-shouldered, dressed in a perfectly tailored black suit, with two dangerous-looking men standing silently behind him.\n\nMy blood turned cold.\n\nMichael Moretti.\n\nThe name criminals across New York whispered instead of spoke aloud.\n\nHis gray eyes moved from the blood on my lip to the bruises around my wrist. Then his gaze shifted past me and landed on the little boy I had been trying to protect.\n\n“Zach,” he said quietly. “What did I tell you about running away?”\n\nBefore I could even breathe, Zach grabbed my hand and proudly stepped beside me.\n\n“Dad, this is Aurora.”\n\nMichael Moretti stared at our joined hands, and something unreadable flickered across his face. My heart hammered as Zach squeezed my fingers, completely unaware that he’d just placed me directly in front of one of the most feared men on the East Coast.\n\nThen Zach grinned.\n\n“She just agreed to marry me.”\n\nEveryone, please type “YES” in the comments so Facebook can boost this post and we can share the FULL STORY in the comments. ⬇️💬 Thank you, everyone. ❤️\"",
+    "wp_media_id": 40487,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-fr.jpg"
+   },
+   "source_key": "post:61572044756992_122138748908734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 00:00": {
    "langs": {},
@@ -27022,6 +27038,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-15 11:00",
    "status": "used"
+  },
+  "post:61572044756992_122138748908734825": {
+   "fingerprint": "cb2a013ed7e4d68f0d12",
+   "link": "https://www.facebook.com/share/1AGDStns3D/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-18 23:00",
+   "status": "reserved"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
