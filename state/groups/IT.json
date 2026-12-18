@@ -24088,12 +24088,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197282070740204_2601232420399713",
        "error": null,
        "last_attempt": "2026-12-18T10:30:34+04:00",
        "mode": "schedule",
        "photo_id": "122197282040740204",
        "post_id": "522563040946534_122197282070740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Alle 2 di notte mio figlio di 4 anni mi sussurrò che nella pancia aveva dei pesciolini, ma fu ciò che disse della nonna a lasciarmi senza parole",
@@ -24144,7 +24146,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1830-it.jpg"
    },
    "source_key": "post:61581309613138_122156332035043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
