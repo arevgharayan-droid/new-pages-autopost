@@ -67,6 +67,7 @@
   "ee085b5f75f5e078bd8e": "2026-12-15T22:52:08+00:00",
   "f42b0a4718bf827a2bdc": "2026-12-17T06:21:31+00:00",
   "f6f10d1960b8e332df76": "2026-12-12T11:19:59+00:00",
+  "f83ce5b84b5f66cf3380": "2026-12-18T06:11:27+00:00",
   "fa569ec4e08e3449ae84": "2026-12-07T22:12:01+00:00",
   "fb057b86a07304b6277c": "2026-12-12T11:08:37+00:00",
   "fb0a7db4f79674499008": "2026-12-09T22:51:41+00:00",
@@ -23608,7 +23609,74 @@
   },
   "2026-12-18 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Bragged About His Unborn Son to His Ex-Wife's Doctor, Then the Doctor Placed Two Test Results on the Table",
+     "warnings": [
+      "длина текста FB 883 слов (исходник 1055, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40445,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936520255_1485051813755686_862096869781398104_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yz7pNOKbmgkQ7kNvwFej8B_&_nc_oc=AdqqyoauPu-03l2sn9E8IXMCXXI144JfCf9JZUsgJS0OWnymrcgg4Q0lpOLFOl35o3c&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bXLTd-4iATXgbZH-5j1Lcg&_nc_tpa=Q5bMBQLoEzEMRu7DLjHwA7CGN2DaMMWCqrMkVN9t_t9B_nkjfd51m1lN4EXUGhCCnJ9STjIrU7Sb8ashfA&oh=00_AQWnXURHHdcjK9YPi5r6b3cCFmulAP5fHmcfoyjLnsQhhA&oe=6B2A8CF9",
@@ -23620,7 +23688,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1330-en.jpg"
    },
    "source_key": "post:100067526447776_1486222313638636",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24686,7 +24754,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1095648843045467": {
    "fingerprint": "c11063cd998eb5211193",
