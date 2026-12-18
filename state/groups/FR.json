@@ -25188,7 +25188,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-18T18:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935359186_122156334285043653_3236140181153283384_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XfQfx9_GuqgQ7kNvwHLD9zl&_nc_oc=Ado60cFj7nSe44mnPfJOdAR1LDDjsC3-15qeyvR1fEDtAArvzlD5bv8wuYv-cjInkI4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Xsjua_A2gPHdFJ3NDnMxhg&_nc_tpa=Q5bMBQKhFinQZDLL0OS0wevLrgnhyKK3FHUyl9lDb7PL-jHtSLV30JtkzcRHhJk5MsEbbL4phi-BW93n7Q&oh=00_AQVLi2wGNgyRdJGWUFA4EChqEmIj19NXYI_BW_I5hAG4eQ&oe=6B2A8D5F",
+    "link": "https://www.facebook.com/share/1EnRfoQZoG/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“You're Not Her Mother. My Ex-Wife And I Want To Spend Christmas With Our Daughter. If That's A Problem, We Can Get Divorced,” My Husband Announced At Sunday Dinner While His Mother Nodded In Agreement. I'd Spent Seven Years Raising His Little Girl, But Instead Of Begging Him To Reconsider, I Simply Said, “All Right.” That Night, I Booked A One-Way Flight And Sent His Ex-Wife's Husband A Folder I'd Secretly Kept For Months. On January 6, They Returned To A Half-Empty House And Three Envelopes — My Husband's Was The First One Opened...\nThe Christmas I Finally Chose Myself\n\n“You’re her stepmother, Allison. That doesn't give you the right to decide how she spends Christmas with her actual parents.”\n\nMy husband, Peter Bennett, delivered those words over Sunday dinner with the remarkable composure of a man discussing a change in weekend plans, rather than telling his wife that the little girl she had raised for seven years was suddenly no longer hers to love in the same way.\n\nAcross the dining table, his mother, Eleanor, adjusted her napkin without looking at me, while his younger sister, Natalie, became unusually interested in her glass of wine. Propped against a decorative centerpiece was Peter's tablet, where his former wife, Brooke, watched the conversation through a video call from her home in Connecticut.\n\nUpstairs, ten-year-old Lucy was making homemade Christmas cards, completely unaware that the adults downstairs were discussing her future as though the affection she had given me since childhood could simply be reassigned.\n\nI placed my fork beside my plate.\n\n“What exactly have you decided, Peter?”\n\n“Brooke rented a beautiful cabin in Park City, Utah. We're taking Lucy there for Christmas, and we'll stay until January sixth. We thought it would be good for her to experience the holidays with both of her biological parents.”\n\nI waited for him to explain where I fit into those arrangements, although something about the expression on his mother's face suggested that I already knew the answer.\n\n“And what about the Christmas plans Lucy and I made?” I asked. “I've arranged two weeks away from the office. She's been talking about decorating gingerbread houses and visiting the Christmas lights since October.”\n\nEleanor reached across the table and briefly touched my wrist.\n\n“Allison, you've done a wonderful job helping Peter, but Brooke deserves an opportunity to reconnect with her daughter. Surely you understand that.”\n\nHelping Peter.\n\nI wondered whether she remembered the countless mornings I had driven Lucy to preschool before attending executive meetings, the nights I had remained beside her hospital bed when she was struggling with a respiratory infection, or the afternoons I had spent sewing costumes for school performances because neither of her parents had made themselves available.\n\nBrooke leaned closer to her camera.\n\n“I'm ready to be more involved now, Allison. Lucy needs to spend time with the woman who brought her into this world.”\n\n“I've never prevented you from spending time with her,” I replied. “But there is room in Lucy's life for both of us. Why does your involvement require my exclusion?”\n\nPeter released an impatient sigh.\n\n“Because you're making everything unnecessarily complicated. If you can't respect the boundaries of our family, perhaps we shouldn't remain married.”\n\nThere was no startled reaction from Eleanor, and Brooke didn't even blink.\n\nThat was when I understood that the conversation had been arranged long before I sat down for dinner.\n\n“Are you asking me for a divorce?”\n\nPeter looked toward his mother before answering.\n\n“I'm asking for a life that doesn't involve constant disagreements about what's best for my daughter.”\n\nFor nearly eight years, I had believed that marriage meant working through difficult seasons together, but as I looked around that dining room, inside the beautiful brick house in suburban Philadelphia that my income had largely made possible, I realized that I had been protecting something Peter had already decided to dismantle.\n\n“All right,” I said quietly. “I'll respect your decision.”\n\nHe appeared relieved, which hurt considerably more than anything he had said.\n\nWhat he didn't know was that upstairs, on my laptop, was an employment offer that would change the direction of my life, along with a folder containing information capable of changing his.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40466,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1830-fr.jpg"
+   },
+   "source_key": "post:61581309613138_122156334387043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 21:00": {
    "adhoc": true,
@@ -26650,6 +26666,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
    "status": "used"
+  },
+  "post:61581309613138_122156334387043653": {
+   "fingerprint": "95ff608d8e7f6dd64ee6",
+   "link": "https://www.facebook.com/share/1EnRfoQZoG/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-18 18:30",
+   "status": "reserved"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
