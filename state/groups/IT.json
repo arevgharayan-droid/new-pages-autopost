@@ -23839,7 +23839,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T01:25:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939721136_1751847933000565_4878791679760012112_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_aid=0&_nc_ohc=tbAisIBjH6gQ7kNvwGt3ZQT&_nc_oc=Adrbr_DKas6Euotu_q2uuGIIoAKbymsX8bfWruskj155oeV3ha9eBTUnsOd3Sbd5WoE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0fggcFDNnOGSebdGVYbVRQ&_nc_tpa=Q5bMBQJjiKIYFK6s3hbxwg0zu0a5bzcOwN90WxQG3NarbTttf4WurDDRqlNQ1DsK7eqbxQIGGHal5VkVdg&oh=00_AQWMW2SPSSgLJic2XlvTflJ33H2AzllRLABVh4IyFZVg2Q&oe=6B2B5ACF",
+    "link": "https://www.facebook.com/share/1MrgGNFCsB/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "After my boyfriend d:ied in a car accident, I (24F) completely fell apart. Then I discovered I was expecting — TWINS.\n\nThe emotional stress led to pregnancy complications, forcing my doctors to prescribe strict bed rest and continuous supervision. Living alone was no longer an option.\n\nWith nowhere else to turn, I moved in with my father. My mother had passed away years earlier, and Dad had married Veronica, a glamorous younger woman. I hoped things would work out — Dad could care for me, and my babies would have a stable environment.\n\nFor months, everything seemed fine. Still, Veronica always looked at me as though I didn't belong there. Dad cared for me as best he could without ever criticizing her.\n\nThen Dad became ill with aggressive can:cer. We tried to cherish the time we had left, but it slipped away cruelly fast.\n\nSadly, he passed away ABRUPTLY. I was overwhelmed with grief, and before I could even process my loss, Veronica showed her true nature. Within 36 hours, she'd claimed the house as hers. I had to leave. My pregnancy meant nothing to her.\n\n\"\"PACK YOUR THINGS! YOU'LL HAVE 36 HOURS. I DON'T WANT BASTARDS IN MY HOME!\"\" she snapped.\n\nI looked at her in disbelief. \"\"I'm due in two weeks! Where do you expect me to go?!\"\"\n\nShe shrugged dismissively. \"\"Motel? Shelter? NOT MY PROBLEM!\"\"\n\nMy knees trembled so much that I grabbed the counter. \"\"Dad would never—\"\"\n\n\"\"Dad's not here,\"\" she interrupted coldly. \"\"I am.\"\"\n\nWith a smug smile and a raised eyebrow, she called the boyfriend she'd been dating behind Dad's back.\n\n\"\"Throw her out!\"\" she demanded. \"\"SHE DOESN'T BELONG HERE!\"\"\n\nShe seized my arm, attempting to push me outside into the pouring rain. But she was TOO LATE. Less than 8 hours later, she was the one left without a roof over her head. ⬇️⬇️⬇️",
+    "wp_media_id": 40535,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-0125-it.jpg"
+   },
+   "source_key": "post:100045261260562_1751848099667215",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 12:00": {
    "langs": {},
@@ -24519,6 +24535,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1751848099667215": {
+   "fingerprint": "37df8c2927ef9a6d7794",
+   "link": "https://www.facebook.com/share/1MrgGNFCsB/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-19 01:25",
+   "status": "reserved"
   },
   "post:100045261260562_1752197862965572": {
    "fingerprint": "eabffef4450bffbbe355",

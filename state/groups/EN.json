@@ -23762,7 +23762,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T01:25:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939738725_1752844546234237_199276913910524395_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5bqcdeR2nHwQ7kNvwFcEI13&_nc_oc=AdqK0lSHLKfco-vRP-6yBa0pEb6MiwSkREi7A93zQIZ2ePpMQNW7pyR6qX_RSO-Lzjk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Md5jjhnweC7Mh3PiqAKFDA&_nc_tpa=Q5bMBQKtr9ZqsJZQwTOYYizjk-j2n4-Gj_rAWjpheEkQ4Bb7UeiYzEMEX48v10RpM8CJfRsMXC8iasvmwA&oh=00_AQXxU4hJDmCQNDgWjjMdkLRYN_3PVzTyjlEs3sD1g0CkCQ&oe=6B2B832D",
+    "link": "https://www.facebook.com/share/1FU6HQdH7t/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "When I arrived at the hotel, I spotted MY HUSBAND OF 26 YEARS with another woman — I nearly COLLAPSED when I discovered the truth.\n\nI'm 59. My husband, Kellan, is 61. We've been married for 26 years and have two adult children — a son and a daughter. Our eldest is in his early 30s.\n\nWe're not a dramatic couple. We're the \"\"boring but solid\"\" couple. Shared schedules. Identical coffee orders. Quiet affection.\n\nSo when work sent me to Chicago for a two-day conference, I expected nothing more than terrible hotel chicken and an uncomfortable bed.\n\nI checked in late. Completely drained. Pulling my suitcase across the lobby.\n\nThat's when I spotted HIM.\n\nKellan.\n\nMY HUSBAND.\n\nNear the elevators.\n\nWITH A WOMAN.\n\nA woman who APPEARED HALF HIS AGE.\n\nAround… my son's age.\n\nDark hair. Elegant coat. Pretty in an understated, sophisticated way. She carried a folder and leaned closer as he spoke softly.\n\nI stopped so abruptly that my suitcase wheels locked.\n\nMY HEART SANK into my stomach.\n\nBecause this wasn't \"\"maybe I'm imagining it.\"\"\n\nMy 61-year-old husband was in MY hotel with a woman WHO COULD'VE BEEN OUR CHILD.\n\nHe placed his hand on her arm.\n\nNot briefly. His touch lingered.\n\nThen he smiled at her. Genuinely.\n\nMy knees weakened. I thought I MIGHT ACTUALLY COLLAPSE onto the marble floor.\n\nKellan turned around.\n\nHis expression went blank momentarily.\n\nThen he called my name.\n\n\"\"MARIBEL!\"\"\n\nThe woman glanced at me, her face turning pale.\n\n\"\"OH,\"\" she whispered. \"\"YOU'RE HERE?!\"\"\n\nEXCUSE ME?!\n\nI clutched my suitcase handle as though it alone kept me standing.\n\n\"\"WHAT IS THIS?!\"\" I managed.\n\nKellan approached me. \"\"Maribel, please—\"\"\n\nThe woman's eyes widened as she looked over.\n\n\"\"Don't,\"\" I snapped. \"\"WHY ARE YOU HERE?\"\"\n\nHe swallowed hard, his eyes already glistening.\n\n\"\"I CAN EXPLAIN!\"\"\n\nThen he took out a key card and said softly, \"\"BUT I NEED YOU TO COME UPSTAIRS! ⬇️⬇️⬇️",
+    "wp_media_id": 40537,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-0125-en.jpg"
+   },
+   "source_key": "post:100045261260562_1752845012900857",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 12:00": {
    "langs": {},
@@ -24453,6 +24469,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-18 11:00",
    "status": "used"
+  },
+  "post:100045261260562_1752845012900857": {
+   "fingerprint": "d60bab71dd69d87007b2",
+   "link": "https://www.facebook.com/share/1FU6HQdH7t/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-19 01:25",
+   "status": "reserved"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
