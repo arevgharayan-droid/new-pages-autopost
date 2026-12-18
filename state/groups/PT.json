@@ -23431,7 +23431,10 @@
      "generated": true,
      "pages": {},
      "title": "Zwei Tage vor der Hochzeit hörte ich zufällig, wie mein Verlobter mit seiner Mutter über mein Haus lachte – am Samstag ließ ich mich trotzdem von meinem zwölfjährigen Sohn zum Altar führen",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40434,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -23443,7 +23446,10 @@
      "generated": true,
      "pages": {},
      "title": "Dos días antes de la boda, él olvidó colgar el teléfono: lo que ella escuchó la llevó a caminar hacia el altar con un plan",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40436,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -23459,7 +23465,10 @@
      "generated": true,
      "pages": {},
      "title": "Twee dagen voor onze bruiloft hing hij niet op: wat ik hoorde, veranderde alles en mijn twaalfjarige zoon leidde me naar het altaar",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40433,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -23473,7 +23482,10 @@
      "title": "Ele esqueceu de desligar o telefone dois dias antes do casamento, e o que ela ouviu a fez entrar na igreja com um plano",
      "warnings": [
       "длина текста FB 580 слов (исходник 724, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40435,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -23492,6 +23504,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939641376_1751830069669018_4435808126409410585_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PFYTpS28fxQQ7kNvwHUHlMc&_nc_oc=AdpDHwny5NwZTZw0ePuMyUPKX5Owmdwek4Wi0C3XIr6nvIc6bdhYzkr-RQXWsratabM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rEwUYSe9J8h0d1i1y3IlaQ&_nc_tpa=Q5bMBQJAgtHUbJuoE-Wbu5XtRDe9oSeG-7lUf1lsztWKwIRMTo1BnvCYuJ4QFT74tVzCgIaboFMzfYVLLQ&oh=00_AQXZrhQN71J2CNwITGNJNfu5tdnNNwzwfWzLoApqfkFbRw&oe=6B2A993A",
@@ -23503,7 +23516,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1100-pt.jpg"
    },
    "source_key": "post:100045261260562_1751830446335647",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24136,7 +24149,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",
