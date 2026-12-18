@@ -24808,7 +24808,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "last_attempt": "2026-12-19T01:09:07+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Deux heures après l'enterrement de ma fille enceinte de huit mois, le médecin m'a appelée : « Ne dites rien à votre gendre",
      "warnings": [
       "длина текста FB 465 слов (исходник 402, цель ±10%)",

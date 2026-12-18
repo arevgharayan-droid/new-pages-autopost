@@ -10,6 +10,7 @@
   "14a3c7dc13bd9335b97e": "2026-12-17T06:06:17+00:00",
   "14fb5d07f2f8ec2de2a5": "2026-12-12T22:27:24+00:00",
   "162b037eaf1d89dccd3d": "2026-12-08T21:32:14+00:00",
+  "16e4f23c440a400c52ba": "2026-12-18T21:09:07+00:00",
   "19e89305334d0812be21": "2026-12-10T22:48:40+00:00",
   "1ab125a24e1c7506a67d": "2026-12-07T22:05:23+00:00",
   "1d3aed6acdcf54fe0187": "2026-12-05T16:17:56+00:00",
@@ -23760,7 +23761,74 @@
   },
   "2026-12-19 01:25": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Spotted My Husband of 26 Years With a Younger Woman in My Chicago Hotel, and What He Told Me Upstairs Left Me Speechless",
+     "warnings": [
+      "длина статьи 984 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40539,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T01:25:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939738725_1752844546234237_199276913910524395_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5bqcdeR2nHwQ7kNvwFcEI13&_nc_oc=AdqK0lSHLKfco-vRP-6yBa0pEb6MiwSkREi7A93zQIZ2ePpMQNW7pyR6qX_RSO-Lzjk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Md5jjhnweC7Mh3PiqAKFDA&_nc_tpa=Q5bMBQKtr9ZqsJZQwTOYYizjk-j2n4-Gj_rAWjpheEkQ4Bb7UeiYzEMEX48v10RpM8CJfRsMXC8iasvmwA&oh=00_AQXxU4hJDmCQNDgWjjMdkLRYN_3PVzTyjlEs3sD1g0CkCQ&oe=6B2B832D",
@@ -23772,7 +23840,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-0125-en.jpg"
    },
    "source_key": "post:100045261260562_1752845012900857",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24476,7 +24544,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 01:25",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
