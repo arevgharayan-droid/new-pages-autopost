@@ -17,6 +17,7 @@
   "088580460bebdb9d0ed2": "2026-12-10T22:54:25+00:00",
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
   "0a3ada6ecea298bbc53b": "2026-12-07T22:16:27+00:00",
+  "0abfd3a0b0fbc3b14bb1": "2026-12-18T06:17:15+00:00",
   "0b680bfbaf7c445bfc1a": "2026-12-10T23:05:41+00:00",
   "0b6bb5067f41327c5175": "2026-12-07T22:16:27+00:00",
   "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
@@ -95,6 +96,7 @@
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
   "5253ab2fcd13c7185223": "2026-12-08T21:42:50+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
+  "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
   "561add33e2e899af9673": "2026-12-14T22:42:21+00:00",
   "56b5b24c70b7bd45894a": "2026-12-12T22:19:51+00:00",
   "57848700b58b2339a476": "2026-12-07T22:44:40+00:00",
@@ -118,6 +120,7 @@
   "61caf0f2c2077b1dc0da": "2026-12-15T22:38:11+00:00",
   "61f207eb4ee3d6822651": "2026-12-15T22:32:59+00:00",
   "648ecaf002040b6fba70": "2026-12-14T22:48:06+00:00",
+  "656cbf1fc4b9ea615edc": "2026-12-18T06:17:15+00:00",
   "65b9d64665e93465f85a": "2026-12-06T21:54:45+00:00",
   "665536fb8b35eb770597": "2026-12-14T22:48:06+00:00",
   "66dd6fbd4b2f121e9b12": "2026-12-15T22:32:59+00:00",
@@ -156,6 +159,7 @@
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
   "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
   "8adb421ae7026ecd6da6": "2026-12-09T22:43:47+00:00",
+  "8c754e6b444d74bff7ee": "2026-12-18T06:17:15+00:00",
   "8cb98816f2adc8093530": "2026-12-09T22:43:47+00:00",
   "8f3450bc4cbf2af1d786": "2026-12-12T11:22:03+00:00",
   "8f9e598725c3842d51dc": "2026-12-05T13:29:19+00:00",
@@ -23964,7 +23968,93 @@
   },
   "2026-12-18 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann kam vom Angelausflug heim – mit dem Abdruck eines Eherings, den er seit zwölf Jahren nicht mehr trug",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40451,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo volvió de pescar con la marca de un anillo que no usaba desde hacía doce años",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40453,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man kwam thuis van zijn visweekend met een bleke ringstreep om zijn vinger, terwijl hij al twaalf jaar geen trouwring droeg",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40450,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido voltou da pescaria com a marca de uma aliança no dedo, mas ele não usava aliança havia doze anos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40452,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939742191_122160556959170576_8105875403587197228_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eehAarE-xxsQ7kNvwHEdQb-&_nc_oc=AdoWgbWgZGjxd2gmDjjv4xaCIVDk7cyKO3j_XUh73GIsee3G1YjszBvPTDYzD2QcgII&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ahZ-B-BiCaN_4HStRT_ong&_nc_tpa=Q5bMBQJu4FzFYKdwG0fMjGnqLVUzrkMByBhQYC28s7Rcc3LFDpp0QqaPbGVq8tscmhNAkGHOZTVsLBEIHg&oh=00_AQVnJFTwa48_TvycEbvY5Heg2BVRguHM04hHhv5gWgQOxw&oe=6B2AAA7F",
@@ -23976,7 +24066,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1600-pt.jpg"
    },
    "source_key": "post:61585117295331_122160556977170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25275,7 +25365,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-18 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
