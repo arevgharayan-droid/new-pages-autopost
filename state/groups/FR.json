@@ -24650,7 +24650,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "last_attempt": "2026-12-18T10:11:44+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Poussée dans la piscine devant quarante invités, la « petite souris » a surpris tout le monde, sauf son beau-père",
      "warnings": [],
      "wp_error": null,
