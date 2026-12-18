@@ -55,6 +55,7 @@
   "292b9bf42187190a08ba": "2026-12-05T13:23:18+00:00",
   "29a18c6648665c0a434c": "2026-12-08T21:31:53+00:00",
   "2a88add35c4df4cdd2b8": "2026-12-07T22:05:35+00:00",
+  "2acbd0c864f12ace196a": "2026-12-18T06:11:21+00:00",
   "2baf5ebfebd21146eabf": "2026-12-09T22:43:47+00:00",
   "2c44468cf62e35b172f7": "2026-12-15T20:52:14+00:00",
   "2c538b8fd6a7fd7fec86": "2026-12-05T17:21:03+00:00",
@@ -70,6 +71,7 @@
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3bc4d7ee02319cc1e92f": "2026-12-13T23:56:27+00:00",
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
+  "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
   "3ccdf82ff3d1ef006a33": "2026-12-05T14:21:11+00:00",
   "3de0c71edf8c1f2d4781": "2026-12-10T22:59:54+00:00",
   "3e5e47365c81d028f1a8": "2026-12-05T13:17:42+00:00",
@@ -277,10 +279,12 @@
   "ee08ee2f47722fe3bcf5": "2026-12-07T22:11:13+00:00",
   "eeeb3861bae2e6221a65": "2026-12-07T22:34:41+00:00",
   "f042397ae959ae60234d": "2026-12-12T22:25:23+00:00",
+  "f07ccf8c2a09d2db3b45": "2026-12-18T06:11:21+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
   "f19d5022930928a0c403": "2026-12-12T11:09:32+00:00",
   "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
   "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
+  "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
   "f52d9217ddd6785e7573": "2026-12-14T22:42:21+00:00",
   "f5cab4a603cc716597db": "2026-12-08T21:26:02+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
@@ -23689,7 +23693,93 @@
   },
   "2026-12-18 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann ist am Tag der Geburt meines Sohnes gestorben“: Wie eine Mutter nach 18 Jahren dem Millionär gegenüberstand, der von seinem Sohn nichts wusste",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40442,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dieciocho años después de divorciarme del millonario que me engañó, mi hijo subió al escenario y mi exmarido descubrió la verdad: \"Mi esposo murió el día que nació mi hijo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40444,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn ex, de miljonair die vreemdging, zat in de zaal toen onze zoon de hoogste onderscheiding kreeg, zonder te weten dat hij zijn vader was",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40441,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dezoito anos depois do divórcio, ela subiu ao palco com o filho e, diante do ex-marido milionário, disse: \"Meu marido morreu no dia em que meu filho nasceu",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40443,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/941123330_1486132493647618_4831088933346618673_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=s4vywMxla6kQ7kNvwHL_OEh&_nc_oc=AdqoJjjKDnfCcOvfQRBvFOf1FB3PKiZXhycMw7F5YUY8J8UXinGnwuNgdZQxsoaIpOk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=m3c7AZ--PntKtPr2IjkJaw&_nc_tpa=Q5bMBQJOz7tWJ2u1VPNH-GXZN4xwrTwLAe1gDwLjf4x2P49E9ssUsYfuDPxDnrVKB6kr64Z5QaPFeNk_oQ&oh=00_AQV6Usc1b4SPPSDB-R1vLuF7skOuiEGJ0159rqEis2rdNQ&oe=6B2A8B1C",
@@ -23701,7 +23791,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1330-pt.jpg"
    },
    "source_key": "post:100067526447776_1486808550246679",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24699,7 +24789,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-18 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
