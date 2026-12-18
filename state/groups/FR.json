@@ -23,6 +23,7 @@
   "4ab4ca4a42b644bf6122": "2026-12-06T22:04:47+00:00",
   "4e2d8d1b60abc8ceaffb": "2026-12-15T22:46:01+00:00",
   "4e8ce891cb968ffc6867": "2026-12-18T06:05:02+00:00",
+  "4f9b6141f985a8b0325d": "2026-12-18T06:30:55+00:00",
   "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
   "5330566e832908287de1": "2026-12-12T11:08:41+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
@@ -25462,7 +25463,72 @@
   },
   "2026-12-18 21:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon père a fêté ses 60 ans sans mes jumeaux de 7 ans : quand ma sœur m'a réclamé 1 900 $, j'ai bloqué ma carte, et une photo envoyée par ma tante a tout révélé",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40479,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961468071_122156333163043653_2417791580463203636_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SCwRf4ADZUoQ7kNvwGvjG8h&_nc_oc=Adq3KMsN4j8_gCL8HBfU0LNHuFwSymHQNKEwwxommNpGdk28m4N6hSlIKQ453-Smw1E&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=geaoKM3CdJ5eJNg04ipr1A&_nc_tpa=Q5bMBQJRNx76FMUv9XU1GlVwq-6f4yNjC96uuqZHBC9A1fC2rOEupw5cuJNe4yDnrCnPmN6ykOGDi7yR6g&oh=00_AQUR4hTIzjmh1LnS0pd8PZNDgllBmIWSF9G81ze_BBBk8Q&oe=6B2AB2CA",
@@ -25474,7 +25540,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122156333943043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26943,7 +27009,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-18 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122156334387043653": {
    "fingerprint": "95ff608d8e7f6dd64ee6",

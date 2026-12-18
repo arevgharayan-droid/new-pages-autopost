@@ -24515,7 +24515,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-18T21:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939705271_122156472729043653_8417249269709055088_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_8Owp8xpomgQ7kNvwHKF-ue&_nc_oc=Adr1ofPfV0yjtlGjGUWomISpckCqnTOOaqm55qzNEdpSCJXsEF20bMCQrZs2JrpNvHc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=b2hmX8J3_r4fSGbe-mBGVg&_nc_tpa=Q5bMBQL7c2kb2qdKPJ3MiHQtUCfpTMWP_z2NXTfum_MQ1AveoTyzSQipFQwcTQKws0myblN_5ZtgUK6z6A&oh=00_AQX_2BZM7cK3vvaz3uYpncEIYCwacykK0CPBf7hhYOelSQ&oe=6B2AB027",
+    "link": "https://www.facebook.com/share/1STgtjgMfr/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“It’s Your Fault You Got Pregnant.” The Billionaire I Loved Accused Me Of Wanting His Fortune And Sent Me Away When I Was Three Months Pregnant. He Never Learned What The Doctors Discovered Days Later. Two And A Half Years Later, He Dropped His Coffee On A Boston Sidewalk When He Saw Me Pushing A Triple Stroller With Three Children Who Had His Unmistakable Eyes. But When The Woman Beside Him Mentioned Money I Had Never Received, He Slowly Turned Toward Her And Asked A Question That Made Her Face Go Pale...\n\nChapter 1: The Afternoon That Changed Everything\n\nThe November wind swept through downtown Boston as I carefully adjusted the blankets covering my three children. At two years old, Wesley, June, and Ellis were already developing their own little personalities. Getting them dressed and out of our apartment was an accomplishment in itself, but I had learned to appreciate these afternoon walks.\n\nMy name is Tessa Whitmore. Nearly three years earlier, I had imagined a completely different future for myself. I thought I would be raising my children beside the man I loved, sharing midnight feedings, celebrating their first steps, and building a home together.\n\nInstead, I had learned how to do everything alone.\n\nIt had been two years and five months since the evening Preston Callahan asked me to leave his penthouse. I was three months pregnant at the time. Five months later, I welcomed two beautiful boys and a little girl into the world without him beside me.\n\nSince then, my children had become the center of my universe.\n\nI was passing a coffee shop on Newbury Street when someone called my name.\n\n“Tessa? Is that really you?”\n\nI stopped immediately. Even after all that time, I recognized that voice.\n\n--------------------\n\n💕 Still here with us? We'd love to share the rest of the story with you! Just say “T0” in the c0mments if you'd like to keep reading. 👇",
+    "wp_media_id": 40478,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2100-it.jpg"
+   },
+   "source_key": "post:61581309613138_122156472879043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 23:00": {
    "adhoc": true,
@@ -25817,6 +25833,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-18 18:30",
    "status": "used"
+  },
+  "post:61581309613138_122156472879043653": {
+   "fingerprint": "80e7e92a23a7c5b6a7e8",
+   "link": "https://www.facebook.com/share/1STgtjgMfr/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-18 21:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
