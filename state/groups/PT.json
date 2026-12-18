@@ -67,6 +67,7 @@
   "3535f95e3bf8396cd16c": "2026-12-10T22:54:25+00:00",
   "35d6a0eab4067ee4f9fa": "2026-12-09T22:44:40+00:00",
   "3a8bbbc0d593738ca366": "2026-12-05T13:41:06+00:00",
+  "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3bc4d7ee02319cc1e92f": "2026-12-13T23:56:27+00:00",
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
   "3ccdf82ff3d1ef006a33": "2026-12-05T14:21:11+00:00",
@@ -108,6 +109,7 @@
   "5d137e4746c9acac4842": "2026-12-10T22:42:47+00:00",
   "5d1c527069a1be74fbcf": "2026-12-12T22:13:27+00:00",
   "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
+  "5f9d76644ddebefcdca1": "2026-12-18T06:05:08+00:00",
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
   "614bc08f40c94cd27d9a": "2026-12-17T20:59:03+00:00",
   "61ad8bd3e74a35571fba": "2026-12-15T22:37:18+00:00",
@@ -163,6 +165,7 @@
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "9585f9e8abf9181e2959": "2026-12-05T13:05:51+00:00",
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
+  "982310e7846c2dff2431": "2026-12-18T06:05:08+00:00",
   "9a3bb9862b7dc755e8db": "2026-12-12T22:20:47+00:00",
   "9afbebff57e12b5881c1": "2026-12-08T21:42:50+00:00",
   "9b5319e9a0c1b24c6132": "2026-12-14T00:05:14+00:00",
@@ -236,6 +239,7 @@
   "d269cb00e97fbc0deba6": "2026-12-08T21:36:54+00:00",
   "d37d79a6170057760cd5": "2026-12-07T22:16:27+00:00",
   "d3d1df243f5e6b46b4a1": "2026-12-14T22:48:06+00:00",
+  "d487cbf39d3c2f9eb746": "2026-12-18T06:05:08+00:00",
   "d4d8c91da62db499fda4": "2026-12-06T23:18:20+00:00",
   "d50f0cc48382df368bed": "2026-12-15T22:16:40+00:00",
   "d564567e379f9544c0c8": "2026-12-07T22:38:32+00:00",
@@ -23412,7 +23416,82 @@
   },
   "2026-12-18 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Zwei Tage vor der Hochzeit hörte ich zufällig, wie mein Verlobter mit seiner Mutter über mein Haus lachte – am Samstag ließ ich mich trotzdem von meinem zwölfjährigen Sohn zum Altar führen",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dos días antes de la boda, él olvidó colgar el teléfono: lo que ella escuchó la llevó a caminar hacia el altar con un plan",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Twee dagen voor onze bruiloft hing hij niet op: wat ik hoorde, veranderde alles en mijn twaalfjarige zoon leidde me naar het altaar",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele esqueceu de desligar o telefone dois dias antes do casamento, e o que ela ouviu a fez entrar na igreja com um plano",
+     "warnings": [
+      "длина текста FB 580 слов (исходник 724, цель ±10%)"
+     ]
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-18T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939641376_1751830069669018_4435808126409410585_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PFYTpS28fxQQ7kNvwHUHlMc&_nc_oc=AdpDHwny5NwZTZw0ePuMyUPKX5Owmdwek4Wi0C3XIr6nvIc6bdhYzkr-RQXWsratabM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=rEwUYSe9J8h0d1i1y3IlaQ&_nc_tpa=Q5bMBQJAgtHUbJuoE-Wbu5XtRDe9oSeG-7lUf1lsztWKwIRMTo1BnvCYuJ4QFT74tVzCgIaboFMzfYVLLQ&oh=00_AQXZrhQN71J2CNwITGNJNfu5tdnNNwzwfWzLoApqfkFbRw&oe=6B2A993A",

@@ -15,6 +15,7 @@
   "28d96dae2312efa03569": "2026-12-14T23:03:21+00:00",
   "29a0bd468d535ea1665b": "2026-12-05T20:14:24+00:00",
   "29ba90f9c34199f2945f": "2026-12-08T21:48:14+00:00",
+  "2fbad40e94e43c38b80e": "2026-12-18T06:05:07+00:00",
   "309f29e1cff2a0c84a77": "2026-12-17T20:58:51+00:00",
   "36fd8f59444620aa423b": "2026-12-10T22:53:50+00:00",
   "381f61da194df5c34e07": "2026-12-05T17:18:59+00:00",
@@ -23336,7 +23337,74 @@
   },
   "2026-12-18 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "She Stole the Gas I Paid For and Sneered, \"What Does an Old Lady Like You Need It For?\" So I Gave Her a Reason to Regret It",
+     "warnings": [
+      "длина статьи 976 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40432,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939769245_1752276949624330_8434861555169101446_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G4B2wSTLp70Q7kNvwEO3EFJ&_nc_oc=AdovhgObZ3aZUNwqejyuuNfh5vjCK-18dltaji0BZSdBQsvFdowUytIBFhras08EgU4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=a6XXgRUNspoXCBIUiQ3OhA&_nc_tpa=Q5bMBQJcmf4tOp6mAbZ5-Drx7AwUVfBgGQMPJ-aUyoiSRpf5ivJZsdFJShbDVfUfCzkfRpunnn92PCEzTw&oh=00_AQX8pYbKlwxU12Zvwns6LEfpiHhdynVJEk6cg25aOvz0Cg&oe=6B2A879B",
@@ -23348,7 +23416,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1100-en.jpg"
    },
    "source_key": "post:100045261260562_1752277582957600",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24057,7 +24125,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-18 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
