@@ -71,6 +71,7 @@
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
   "ecde0b4a07e98302eb7f": "2026-12-15T22:16:36+00:00",
   "f3ac42884e605590b9ff": "2026-12-17T06:09:20+00:00",
+  "f57ea590669b084c7439": "2026-12-18T06:24:41+00:00",
   "fa97cb1285562ae7250e": "2026-12-17T06:37:09+00:00",
   "fc492cca445de9207501": "2026-12-06T21:43:28+00:00",
   "fe870bcb077e53eb4ea9": "2026-12-18T06:11:43+00:00"
@@ -24237,7 +24238,72 @@
   },
   "2026-12-18 18:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Alle 2 di notte mio figlio di 4 anni mi sussurrò che nella pancia aveva dei pesciolini, ma fu ciò che disse della nonna a lasciarmi senza parole",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40469,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T18:30:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/970295878_122156333577043653_8918293590820163763_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=iiz3kiR5BLkQ7kNvwEX_yvW&_nc_oc=AdpbHLtruEwQzsjcB0VTkbhXLnkuaYr6o3LOO8w5l9TngDfbgrjzB30JKukkBKgzoyA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3vQIzHnsObnZURx72TKp-g&_nc_tpa=Q5bMBQIDmd02OTf5s7gTKK_7z6G6x0OZMa3A3zzFifXtRd7UNSLtK8X4UIfE_VDfBZFYHz2_xe12kFCqPg&oh=00_AQVrF7JPEKcRuBYGa4K_5DCcY2yaQ66_E_gKs44awr0spQ&oe=6B2A92FD",
@@ -24249,7 +24315,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1830-it.jpg"
    },
    "source_key": "post:61581309613138_122156332035043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25562,7 +25628,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-18 18:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
