@@ -24791,7 +24791,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-18T23:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/926649765_122138838194734825_4479086270989536276_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XdJ2Kf0x7JAQ7kNvwGbQ63g&_nc_oc=AdqZJRBWr43NkuUAb5Sp0J0IPIa1POG3SZ6qkeI7pSpLG-B48jzVThxbAH3G7FWtCZU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-JNoe_u-LJP8E12pFn7wIA&_nc_tpa=Q5bMBQLC0IeqCGLACVc_fk9cI3mBk280JGV3V7b055QeUDYWst5qu89TXrVlddK2e2y-k698vEtWaJgW4g&oh=00_AQXPQCg8u_a3Sz8eaQ4giUh8vWxZcOfiCvkpLi4P44NSLg&oe=6B2A8F3A",
+    "link": "https://www.facebook.com/share/19umxcJzQL/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"\"\"My six-year-old nephew crawled to my door with a broken leg while his three-year-old sister clung to his shirt, sobbing, “Please don't make us go back to Mommy.”\n\nTheir father, my brother, had been dead for only three months, and his widow thought his children had nobody left to protect them.\n\nShe was wrong about one thing: the uncle they had escaped to was the most feared mafia boss in Austin.\n\nI found Leo collapsed outside my gate.\n\nHis face was gray. One leg dragged uselessly behind him, and Maya stood barefoot beside him, gripping his filthy shirt.\n\n“Uncle Thomas,” he whispered.\n\nI lifted Maya first, then carefully gathered Leo into my arms.\n\n“What happened?”\n\nHe buried his face against my chest.\n\n“Rebecca locked us downstairs again.”\n\nAgain.\n\nThat word changed everything.\n\nMy brother Ethan had died from a sudden heart attack three months earlier. Leo was six. Maya was only three.\n\nThey remained with Rebecca, their stepmother, because it seemed like the kindest choice. It was their home. Their beds were there. Their father's photographs were still on the walls.\n\nAt Ethan's funeral, Rebecca had held Maya and cried against my shoulder.\n\n“I'll protect them like they're my own.”\n\nI believed her.\n\nThat was my mistake.\n\nMy name is Thomas Moretti.\n\nTo the children, I was Uncle Thomas.\n\nTo everyone else, I was a man whose phone calls opened doors people preferred to keep locked.\n\nEthan hated that world. Before he died, he made me promise his children would never become part of it.\n\nSo when Rebecca began canceling visits, I stayed away.\n\n“They're grieving.”\n\n“Leo isn't sleeping.”\n\n“Maya keeps asking for her father.”\n\nI thought I was respecting my brother's wishes.\n\nThen Maya saw bread on my kitchen counter.\n\nShe ate like someone might take it away.\n\nLeo was shaking from pain, yet he reached over and whispered, “Slow down, Maya. You'll get sick.”\n\nI stared at him.\n\nA six-year-old had become his little sister's protector.\n\nI called 911.\n\nLeo grabbed my sleeve.\n\n“Rebecca said nobody would believe us.”\n\nI crouched beside him.\n\n“I believe you.”\n\nAt the hospital, doctors treated Maya for dehydration while Leo was rushed into X-ray.\n\nI expected them to tell me he'd broken his leg escaping the basement.\n\nInstead, the doctor closed the consultation-room door.\n\n“Mr. Moretti, I need you to understand something.”\n\nHe placed Leo's X-ray in front of me.\n\n“This fracture didn't happen today.”\n\nI went still.\n\n“How old?”\n\n“Several weeks.”\n\nThen he pointed to two other places on the image.\n\nMy phone began ringing.\n\nOne of my men was outside Rebecca's house.\n\nI answered.\n\n“Boss,” he whispered. “The police opened the basement.”\n\nI waited.\n\nThen his voice changed.\n\n“You need to see what they found down here.”\n\n…FULL STORY IN THE COMMENT 👇👇👇\"",
+    "wp_media_id": 40488,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-it.jpg"
+   },
+   "source_key": "post:61572044756992_122138838260734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 00:00": {
    "langs": {},
@@ -25943,6 +25959,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-15 14:00",
    "status": "used"
+  },
+  "post:61572044756992_122138838260734825": {
+   "fingerprint": "22d342417e63eab652da",
+   "link": "https://www.facebook.com/share/19umxcJzQL/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-18 23:00",
+   "status": "reserved"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",

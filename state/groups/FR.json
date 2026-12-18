@@ -65,6 +65,7 @@
   "cbd98c3b6c419ac9a0c5": "2026-12-14T22:36:21+00:00",
   "cc94494cce4467d64cb2": "2026-12-10T22:56:06+00:00",
   "ce8f8f8b4fdf603bbdca": "2026-12-06T21:49:20+00:00",
+  "d0cbf97deccc7151fb88": "2026-12-18T06:36:43+00:00",
   "d1b0d7d3af51d1fcc972": "2026-12-14T22:49:30+00:00",
   "d4ed39fb611e0e3a1a67": "2026-12-05T20:14:57+00:00",
   "d743dddbcc61b8028b79": "2026-12-15T22:34:49+00:00",
@@ -25738,7 +25739,74 @@
   },
   "2026-12-18 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cachée dans la réserve d'un restaurant, poursuivie par les hommes de ma belle-mère, un petit garçon m'a demandé de l'épouser : son père était le parrain que tout New York redoute",
+     "warnings": [
+      "длина статьи 988 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40489,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/920350311_122138748800734825_7080915007583807435_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PI31Wz8bdEkQ7kNvwFvEeBi&_nc_oc=AdrhE2eNcGj4yr6bz-03RIIEf2S7UVMGHsSMaKPU8HErI96agsdJbSpTpKfDqBZu038&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=tajhZAiZxn_cX0ngg9S7UA&_nc_tpa=Q5bMBQJjAkOVSds0qNckmem9Btn5_Im5LjBdTYTLZgpBfM_OYrbQN5NanA6x4Tf-EJraZk8HKM-sfFGZIw&oh=00_AQXDlA2-0o24kFPXXjmaZcBSiD1TjCsg6-CTAqjULvkMYA&oe=6B2A9C62",
@@ -25750,7 +25818,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-fr.jpg"
    },
    "source_key": "post:61572044756992_122138748908734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -27045,7 +27113,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-18 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
