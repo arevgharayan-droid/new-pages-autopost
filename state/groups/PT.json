@@ -24799,7 +24799,9 @@
      "pages": {},
      "title": "Ich zahlte 95.000 Dollar für meine Wohnung am Haus meines Sohnes – an Heiligabend fuhr der Umzugswagen seiner Schwiegermutter vor und ich saß schon auf der Terrasse",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 40491,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24867,6 +24869,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-18T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/929768383_1706804687489612_1357578081324950123_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MoPcx_qfaGoQ7kNvwFy0eUE&_nc_oc=AdrnpRqkyj6qClw2nO7t-4jy3dunjhqXxUKCXK4AAAygGJp8R8EQ4OwtWtdwXIdFc1U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=95gUgLnHIqUlwcKfvU67ow&_nc_tpa=Q5bMBQIwakyfrBCHHp7M6rjckm3PXJd0mKNXsdbuh9A6mgZQi6wnDD4TYWF992euA8mQ0cV-SVItGySU1g&oh=00_AQXIFIi84UBdcyiK925kdOJdYd4LW0FiJqXP9VaDa6koXg&oe=6B2A9CD6",
@@ -24878,7 +24881,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-pt.jpg"
    },
    "source_key": "post:100044802900629_1706804764156271",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25378,7 +25381,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-18 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1729013045284054": {
    "fingerprint": "40b342bc63e895fea3b5",
