@@ -12,6 +12,7 @@
   "256f48cea5daf594067f": "2026-12-17T06:21:08+00:00",
   "2b65aadee82916d191f0": "2026-12-12T22:37:05+00:00",
   "2f31a5c04a97873d9d66": "2026-12-06T21:50:02+00:00",
+  "340eb65d7b674e2c3678": "2026-12-18T06:36:47+00:00",
   "37d6382c1b6bcc7084df": "2026-12-17T06:15:40+00:00",
   "39a03d62dbdae461bec4": "2026-12-15T20:52:06+00:00",
   "3e1abda3f9c50de04d9a": "2026-12-12T11:21:30+00:00",
@@ -24789,7 +24790,72 @@
   },
   "2026-12-18 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Un bimbo di sei anni è arrivato a carponi alla porta dello zio con una gamba rotta e la sorellina aggrappata alla maglia: «Non farci tornare dalla mamma",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40490,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T23:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/926649765_122138838194734825_4479086270989536276_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XdJ2Kf0x7JAQ7kNvwGbQ63g&_nc_oc=AdqZJRBWr43NkuUAb5Sp0J0IPIa1POG3SZ6qkeI7pSpLG-B48jzVThxbAH3G7FWtCZU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-JNoe_u-LJP8E12pFn7wIA&_nc_tpa=Q5bMBQLC0IeqCGLACVc_fk9cI3mBk280JGV3V7b055QeUDYWst5qu89TXrVlddK2e2y-k698vEtWaJgW4g&oh=00_AQXPQCg8u_a3Sz8eaQ4giUh8vWxZcOfiCvkpLi4P44NSLg&oe=6B2A8F3A",
@@ -24801,7 +24867,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-it.jpg"
    },
    "source_key": "post:61572044756992_122138838260734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25966,7 +26032,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-18 23:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
