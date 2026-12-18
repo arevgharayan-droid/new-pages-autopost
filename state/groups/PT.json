@@ -23858,7 +23858,10 @@
      "generated": true,
      "pages": {},
      "title": "Wir passten im Weihnachtsflieger kurz auf den Hund eines älteren Herrn auf – dann kam die Notlandung, und sein Anwalt sagte: „Er hat es tatsächlich getan!",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40542,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -23870,7 +23873,10 @@
      "generated": true,
      "pages": {},
      "title": "Cuidamos al perrito de un anciano durante un vuelo de Navidad, y lo que su abogado nos confesó nos dejó sin palabras",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40544,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -23886,7 +23892,10 @@
      "generated": true,
      "pages": {},
      "title": "Een oude man vroeg ons even op zijn hondje te letten tijdens de kerstvlucht, maar na vijftien minuten maakte het vliegtuig zich klaar voor een noodlanding",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40541,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -23898,7 +23907,10 @@
      "generated": true,
      "pages": {},
      "title": "Pedimos ao senhor do banco da frente que deixasse a cadelinha conosco por um minuto, mas 15 minutos depois o avião se preparava para um pouso de emergência",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40543,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -23917,6 +23929,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T01:25:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936230218_1752697286248963_4221850415639467740_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VKvm3rKYar4Q7kNvwFcPUvE&_nc_oc=AdqLK8hp-PH0MstIsiv865aEk3XZ8DnIS2ltq77LtRKg_INwdUsuY-C-OBHcjDVflLw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=hF2_sJSCYpqLVvwBTeKuSA&_nc_tpa=Q5bMBQKEj02I7vRsyy49IH8wIzN7YpA5MwLSnNJTWBex6-cr7urvCkicHxGPKBK0NaLVZng2hFzmS09RMw&oh=00_AQX7ll1GKyXi5NtqRtDnCfumOAHTgaQob5EkpLKtyxGn-w&oe=6B2B5A6B",
@@ -23928,7 +23941,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-0125-pt.jpg"
    },
    "source_key": "post:100045261260562_1752697339582291",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24556,7 +24569,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 01:25",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",
