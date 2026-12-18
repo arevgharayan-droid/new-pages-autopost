@@ -25030,12 +25030,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139526557478092_1847251722991137",
        "error": null,
        "last_attempt": "2026-12-18T10:32:11+04:00",
        "mode": "schedule",
        "photo_id": "122139526527478092",
        "post_id": "1359229170603183_122139526557478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon père a fêté ses 60 ans sans mes jumeaux de 7 ans : quand ma sœur m'a réclamé 1 900 $, j'ai bloqué ma carte, et une photo envoyée par ma tante a tout révélé",
@@ -25090,7 +25092,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122156333943043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
