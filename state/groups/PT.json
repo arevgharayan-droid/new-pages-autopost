@@ -14,6 +14,7 @@
   "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
   "070f5b6338dd19b4a1e6": "2026-12-09T22:43:47+00:00",
   "07c20f18f99842af2005": "2026-12-08T21:42:50+00:00",
+  "07c46733f77b35825f2b": "2026-12-18T06:28:01+00:00",
   "088580460bebdb9d0ed2": "2026-12-10T22:54:25+00:00",
   "0947bb231bbcaefc0f31": "2026-12-06T21:49:05+00:00",
   "0a3ada6ecea298bbc53b": "2026-12-07T22:16:27+00:00",
@@ -87,7 +88,9 @@
   "45b996297d1c0e655919": "2026-12-12T11:15:37+00:00",
   "461f5357afed9d65418d": "2026-12-05T14:21:11+00:00",
   "46226162e4cad9ce009a": "2026-12-06T23:18:20+00:00",
+  "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
   "491ac86ffd8451399569": "2026-12-08T21:31:53+00:00",
+  "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
   "4b7252fe2b864ed6680c": "2026-12-12T11:08:45+00:00",
   "4bafed3831983d3167d5": "2026-12-10T22:59:54+00:00",
@@ -280,6 +283,7 @@
   "e9b12e767c6304ef7b0a": "2026-12-10T22:48:58+00:00",
   "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
   "ea852d972c9a15dabbec": "2026-12-12T22:20:47+00:00",
+  "eba071ad761d643ce5c4": "2026-12-18T06:28:01+00:00",
   "ebd4cd0c5a974c930271": "2026-12-14T23:08:19+00:00",
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ed2f8972d8e58d0fad66": "2026-12-05T17:21:03+00:00",
@@ -24509,9 +24513,111 @@
   },
   "2026-12-18 21:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Während ich im Armeekrankenhaus notoperiert wurde, ließ mein Mann unser fünf Wochen altes Baby bei der Nachbarin und flog zur Party – danach strich ich ihm die 5.000 Dollar im Monat",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40472,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mientras me llevaban a cirugía de urgencia, mi esposo dejó a nuestro bebé de 5 semanas con una vecina y se fue a una despedida de soltero: \"Tú eres la soldado, arréglatelas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40474,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Terwijl ik 's nachts voor een noodoperatie klaarlag, liet mijn man onze baby van vijf weken bij de buurvrouw achter en vloog hij naar een vrijgezellenfeest",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40471,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Às 4 da manhã, enquanto eu ia para a cirurgia num hospital do Exército, meu marido deixou nosso bebê de 5 semanas com a vizinha e viajou para uma despedida de solteiro",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40473,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T21:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936169194_122156329353043653_2615768502190060402_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SUo0ZhNcZvgQ7kNvwEMFilf&_nc_oc=Adr8-3yfvdVDiL9_qXTolKxXB0ZCVn7lwpuZIXFmNnTojBv9iG8hZU9o1eh8IYHm6VM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3xQO5dKtmr7qwatrLjrQDA&_nc_tpa=Q5bMBQK4PMpWyrV_AGQDARYmQwx-NwhLBMeO45SiD53WmIez09YMp6rFCdn0beBLkwp1_J4139fR33L_lA&oh=00_AQVk7SCSKTz91F25Fkv3_Iu5XAJqNWrkTMP8LajGxNLKlA&oe=6B2AB494",
+    "link": "https://www.facebook.com/share/1Fdqwje2iu/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "At 4 A.M., As I Lay On An Operating Table At An Army Hospital, My Husband Left Our 5-Week-Old Baby With A Neighbor And Flew To His Brother’s Bachelor Party. “You’re The Soldier. Handle It Yourself!” He Told Me Coldly. When I Woke Up, I Canceled The $5,000 Monthly Allowance He’d Been Living On For Over Two Years. Hours Later, My First Sergeant Arrived With An Urgent Financial Report. My Husband Had No Idea What We Had Discovered — Or Why His Mother’s Luxury SUV Was About To Become Their Biggest Problem…\nThe Morning I Finally Stopped Carrying Everything\n\nAt a little after four o’clock on a Saturday morning, while a team of surgeons at an Army hospital in North Carolina prepared me for an emergency operation, I listened to the unmistakable sound of my husband closing his suitcase over the telephone.\n\nMy temperature had climbed dangerously high, complications from my recent Cesarean delivery had left me in considerable pain, and the attending physician had explained that delaying surgery could have serious consequences. Yet what frightened me most was not what might happen in the operating room, but the whereabouts of my five-week-old son.\n\n“Scott, please listen to me,” I whispered, struggling to keep my voice steady. “They're taking me into surgery. I need you to stay home with Benjamin, and I need to know that somebody will be here when I wake up.”\n\nMy husband released an impatient sigh.\n\n“Natalie, my flight leaves in a couple of hours. Austin's bachelor weekend has been planned since spring. I'm his best man, and everyone is expecting me in Charleston.”\n\nFor a moment, I wondered whether the medication had affected my hearing.\n\n“Our baby is five weeks old, Scott. I don't even know how long I'll be in surgery.”\n\n“I've already arranged everything. Mrs. Caldwell across the street has him. She's raised children before, so he'll be perfectly fine.”\n\nI barely knew Mrs. Caldwell beyond exchanging occasional greetings when we collected our mail, and although she had always seemed pleasant, I couldn't comprehend how my husband had entrusted our newborn to someone without even consulting me.\n\n“You left Benjamin with our neighbor so you could go to a party?”\n\nHis response came with a casualness that would remain in my memory long after my surgical wounds had healed.\n\n“You're the one in the Army, Natalie. Figure it out. Isn't that what you do?”\n\nThe call ended before I could answer.\n\nA nurse named Emily Sutton, who had been preparing my intravenous medication, looked down at me with an expression of quiet concern. Without saying anything, she took my hand and remained beside me until the anesthesiologist arrived.\n\nAs the operating room gradually faded from view, I pictured Benjamin sleeping against my chest, his impossibly small fingers wrapped around mine, and beneath the fear and uncertainty, something inside me began to change.\n\nFor years, I had believed that being strong meant never allowing the people I loved to struggle. That morning, I began to understand how terribly expensive that belief had become.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40470,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2100-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122156329509043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 23:00": {
    "adhoc": true,
@@ -25691,6 +25797,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-17 23:00",
+   "status": "used"
+  },
+  "post:61581309613138_122156329509043653": {
+   "fingerprint": "16b429a9643ce9895ec8",
+   "link": "https://www.facebook.com/share/1Fdqwje2iu/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-18 21:00",
    "status": "used"
   },
   "post:61581309613138_122156332035043653": {
