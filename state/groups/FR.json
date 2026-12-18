@@ -21,6 +21,7 @@
   "4a058a170c32aba53a83": "2026-12-07T22:12:28+00:00",
   "4ab4ca4a42b644bf6122": "2026-12-06T22:04:47+00:00",
   "4e2d8d1b60abc8ceaffb": "2026-12-15T22:46:01+00:00",
+  "4e8ce891cb968ffc6867": "2026-12-18T06:05:02+00:00",
   "501b8d4f3f6b6db112df": "2026-12-07T22:06:00+00:00",
   "5330566e832908287de1": "2026-12-12T11:08:41+00:00",
   "53c7528ad4f7d18d82b2": "2026-12-05T17:14:48+00:00",
@@ -24341,9 +24342,92 @@
   },
   "2026-12-18 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma mère m'a craché au visage le soir de Noël, mais le lendemain matin, un appel de mon père a tout changé",
+     "warnings": [
+      "длина статьи 1088 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40430,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-18T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939740934_1751834806335211_6301573160977407040_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tsV8IctOIDwQ7kNvwHUiveJ&_nc_oc=AdrVuegDrCYSQlITr7ELvP4HS77QpcoWclWU9vBSQmzQrJ3dXRXl4NQxetYwRuuDiNs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=_bJbSFbc3P5qaLIY72tXlw&_nc_tpa=Q5bMBQL2UM1h8NplEPqYwtNvkdw4cUskviNXUtw_qDLTs1B8ImRxWpkQWebUm25BWVpLz1SAnb6lRRX2Yw&oh=00_AQXs6eAz5IWCO3QJp6NK3Hg7MJKkBAprF_Zbtb0RVp8q1A&oe=6B2AA3E8",
+    "link": "https://www.facebook.com/share/1AEtwT47yn/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "During Christmas dinner, an argument with my sister ended with Mom spitting in my face and shouting, “You are a leech. My money is not for you.” She then pointed at my five-year-old daughter, calling her a burden. My husband grabbed my hand and said, “Let’s go.” The following morning, Dad phoned me about the house.\n\nWe had barely reached dessert at my parents’ Christmas dinner in suburban Ohio when my sister, Lauren, leaned forward and remarked, “Must be nice to show up empty-handed and still expect Mom and Dad to rescue you.”\n\nI set my fork down. “I didn’t ask anyone to rescue me.”\n\nLauren laughed. Mom, Diane, remained serious.\n\nFor months, she'd been telling relatives that my husband, Ethan, and I were “struggling.” Reality was far less dramatic. Ethan had switched jobs after his company downsized, and we'd spent a year reducing expenses while I worked part-time from home and looked after our five-year-old daughter, Lily. We weren't rich, but we paid our bills.\n\nLauren refused to drop the subject. “Then why did Dad give you money last spring?”\n\nMy father, Robert, lowered his eyes to his plate.\n\n“That was repayment,” I said. “Dad borrowed from me.”\n\nSilence filled the room.\n\nMom's expression hardened. She rose so abruptly that her chair scraped against the floor.\n\n“You liar.”\n\n“Mom, I have the bank records.”\n\nShe approached me and spat straight into my face.\n\nEveryone froze.\n\n“You are a leech,” she screamed. “My money is not for you.”\n\nThen she gestured toward Lily, who was crying beside Ethan.\n\n“Take that burden and get out.”\n\nBefore I could respond, Ethan stood and reached for my hand.\n\n“Let’s go.”\n\nI cleaned my face with a napkin, grabbed Lily's coat, and left as Lauren watched with an oddly satisfied expression. Dad followed us outside but merely said, “I’m sorry.”\n\nI said nothing.\n\nWe spent the forty-minute drive home in silence. After Lily fell asleep, Ethan locked the front door and asked, “Do you think your mom knows?”\n\n“Knows what?”\n\nHe looked toward the hallway leading to our office, where closing documents were stored in a locked drawer.\n\nThree weeks earlier, Ethan and I had secretly finalized a home purchase.\n\nNot the townhouse we lived in.\n\nA second property.\n\nIt was a renovated four-bedroom house outside Columbus, purchased partly with funds from an investment account my grandmother had left exclusively to me years earlier. We intended to move after New Year's and rent out our townhouse. I'd kept the purchase from Mom because every financial matter in our family turned into a competition.\n\nThe following morning, my phone rang at 7:12.\n\nDad.\n\nI nearly let it ring.\n\nWhen I answered, he sounded out of breath.\n\n“Emily,” he said, “your mother just found out about the house.”\n\nMy stomach twisted. “How?”\n\n“Lauren saw the county property transfer online. She showed her.”\n\nI shut my eyes.\n\nDad spoke more quietly.\n\n“Your mother thinks you stole the money from us.”\n\nThen Diane's shouting echoed in the background.\n\nAnd Dad whispered, “She’s coming to your house.”\n\nContinue reading the full story in the comments 👇",
+    "wp_media_id": 40428,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-1100-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1751835073001851",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-18 12:00": {
    "langs": {},
@@ -25037,6 +25121,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-14 12:00",
+   "status": "used"
+  },
+  "post:100045261260562_1751835073001851": {
+   "fingerprint": "1d708e32f4a15f77b430",
+   "link": "https://www.facebook.com/share/1AEtwT47yn/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-18 11:00",
    "status": "used"
   },
   "post:100053521322779_1687262506401111": {
