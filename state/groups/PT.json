@@ -5,6 +5,7 @@
   "0111856c075771ac0263": "2026-12-17T06:01:03+00:00",
   "01a483f31f763fb74224": "2026-12-14T23:08:19+00:00",
   "01ad2c6fa1187aa777aa": "2026-12-08T21:42:50+00:00",
+  "03796a5be3e82246dabe": "2026-12-18T06:33:32+00:00",
   "03fd14bcd16c050ea261": "2026-12-15T20:52:14+00:00",
   "04efe316e5ee5985e779": "2026-12-13T23:51:51+00:00",
   "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
@@ -62,6 +63,7 @@
   "2c44468cf62e35b172f7": "2026-12-15T20:52:14+00:00",
   "2c538b8fd6a7fd7fec86": "2026-12-05T17:21:03+00:00",
   "2c8f36e251ed75ed839b": "2026-12-13T23:51:51+00:00",
+  "2e6a24b9601b94aa34d7": "2026-12-18T06:33:32+00:00",
   "2f02d6108efb28dd8a72": "2026-12-13T23:41:50+00:00",
   "2f06b0932e384b2bf4d2": "2026-12-07T22:05:35+00:00",
   "324e1ed1fe8bc77f2aaa": "2026-12-15T22:22:54+00:00",
@@ -82,6 +84,7 @@
   "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
   "42cab27af64947adbb89": "2026-12-17T06:37:27+00:00",
+  "42ef4ec1bec39a21139c": "2026-12-18T06:33:32+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
   "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
   "44dac9c415392667a61a": "2026-12-14T22:54:58+00:00",
@@ -225,6 +228,7 @@
   "b8932cc879038fc27dfa": "2026-12-05T13:41:06+00:00",
   "b8a23750096bb62680ef": "2026-12-15T22:32:59+00:00",
   "b92ff7a19f44c6966ca4": "2026-12-07T22:38:32+00:00",
+  "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
   "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
   "c1933e4859fccba481c2": "2026-12-17T06:06:59+00:00",
@@ -24779,9 +24783,108 @@
   },
   "2026-12-18 23:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich zahlte 95.000 Dollar für meine Wohnung am Haus meines Sohnes – an Heiligabend fuhr der Umzugswagen seiner Schwiegermutter vor und ich saß schon auf der Terrasse",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gasté 95.000 dólares en un apartamento junto a la casa de mi hijo, y en Navidad su esposa me dio 30 días para irme",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40484,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik betaalde $95.000 voor een appartement bij mijn zoon, maar op eerste kerstdag kreeg zijn schoonmoeder mijn plek. Ik zei alleen: \"Goed.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40482,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Gastei 95 mil dólares num apartamento para viver perto do meu filho, mas no Natal minha nora me deu 30 dias para sair. Respondi apenas: \"Tudo bem.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40483,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-18T23:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/929768383_1706804687489612_1357578081324950123_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=MoPcx_qfaGoQ7kNvwFy0eUE&_nc_oc=AdrnpRqkyj6qClw2nO7t-4jy3dunjhqXxUKCXK4AAAygGJp8R8EQ4OwtWtdwXIdFc1U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=95gUgLnHIqUlwcKfvU67ow&_nc_tpa=Q5bMBQIwakyfrBCHHp7M6rjckm3PXJd0mKNXsdbuh9A6mgZQi6wnDD4TYWF992euA8mQ0cV-SVItGySU1g&oh=00_AQXIFIi84UBdcyiK925kdOJdYd4LW0FiJqXP9VaDa6koXg&oe=6B2A9CD6",
+    "link": "https://www.facebook.com/share/18wf61TQTo/",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "I spent $95,000 constructing an apartment attached to my son’s home so I could live near him. Three years afterward, during Christmas dinner, his wife announced that her mother needed the space more. “You have 30 days.” At 72, I simply responded, “Alright.” On Christmas Eve, her mother’s moving truck pulled backward into the driveway. I was already sitting on the patio.\n\nMy name is Beatrice. I'm seventy-two years old, and my home is a small apartment connected to the rear of my son's house in Scottsdale, Arizona.\n\nI say \"live.\" For another three weeks, apparently.\n\nMy husband, Arthur, passed away four years ago. We'd shared forty-five years of marriage. Once he was gone, our Tucson house seemed impossibly large and quiet. My son, Marcus, lived two hours away. Although he phoned every week, it wasn't the same.\n\nThen Marcus approached me with a suggestion.\n\n\"Mom, why don't you sell the house and move in with us? We will build you your own place right off the back of ours. You will have your own kitchen, your own door, and your own little patio. You will have your privacy, and we will be right here.\"\n\nHis wife, Vanessa, supported the idea. She had been incredibly sweet about everything at the time.\n\n\"We would truly love to have you, Beatrice. Really.\"\n\nI sold my Tucson home for one hundred and sixty thousand dollars. I handed ninety-five thousand dollars directly to the contractor for the extension. The six-hundred-square-foot apartment included one bedroom, a small kitchen, a walk-in shower equipped with grab bars, and a patio overlooking Vanessa's lavender garden.\n\nArthur used to say, \"Beatrice, family is family, but paper is paper.\"\n\nBefore writing the first check, therefore, I requested that Marcus sign a straightforward agreement. My friend Martha from church is a notary. Marcus, Vanessa, and I gathered around the kitchen table and signed the document together.\n\nMarcus laughed about the arrangement back then.\n\n\"Mom, do you not trust me?\"\n\n\"I trust you, honey,\" I replied. \"Your father taught me to trust paper too.\"\n\nFor three years, life was wonderful. Every Sunday, I prepared dinner for the family. Whenever Vanessa's back hurt, I took her to her medical appointments. I cared for the lavender during their vacations. Each month, I contributed one hundred and fifty dollars toward utilities without anyone needing to ask.\n\nBut last spring, everything started changing.\n\nVanessa's mother, Mrs. Morales, lived in San Antonio. She was sixty-nine. Her husband had died that spring, leaving her with a house that had become too much to manage. Vanessa began mentioning her mother increasingly often.\n\n\"My mom is all alone down there,\" she would remark. \"It is just not fair.\"\n\nI knew exactly how that felt. I'd experienced that loneliness myself.\n\nAt our Christmas dinner on the twentieth, held several days early because Marcus was working on the twenty-fifth, Vanessa tapped her wineglass with her fork.\n\n\"We have some news,\" she announced. \"My mom is moving to Phoenix. She is going to live with us.\"\n\n\"That is wonderful,\" I replied sincerely. \"Where will she stay?\"\n\nVanessa glanced toward Marcus, who lowered his eyes to his plate.\n\n\"Well, Beatrice,\" Vanessa said, \"that is the thing. We think the apartment makes the most sense for her. She is going to be lonely, being new here. You already have so many friends from church. Plus, there is a lovely senior apartment building in Mesa with a waiting list that just opened up.\"\n\nSlowly, I placed my fork on the table.\n\n\"You want me to move out of my apartment.\"\n\n\"It is not really your apartment,\" Vanessa replied gently. \"It is part of our house. We just let you live there.\"\n\n\"I paid ninety-five thousand dollars for it.\"\n\n\"And you have lived there rent-free for three years,\" she responded. \"That is worth a lot too, if you think about it. Marcus and I have talked about it, and we think it is fair.\"\n\n\"Marcus?\" I questioned.\n\nMy son continued avoiding my eyes.\n\n\"It is just what makes sense right now, Mom,\" he muttered. \"Mrs. Morales cannot do stairs. You can.\"\n\n\"You have thirty days,\" Vanessa told me. \"That is very generous. Mom's moving truck is coming on Christmas Eve, so she can stay in our guest room until you are settled.\"\n\nOnly four days remained until Christmas Eve.\n\nSitting at my own son's Christmas table, facing the ham I'd prepared, I felt a cold sensation settle inside my chest.\n\n\"Alright,\" I answered quietly.\n\nI returned to my little apartment and sat on the bed. No tears came. Instead, I retrieved the gray accordion folder from the top of my closet. Arthur had always stored our important documents inside it, and I'd brought it with me from Tucson.\n\nThe family agreement was at the very front, protected by a clear plastic sleeve. It was notarized, bearing Marcus's and Vanessa's signatures directly beneath mine.\n\nI examined the second paragraph three times. Afterward, I went through my bank statements from three years earlier and located all four cancelled checks written to the contractor.\n\nThe following morning, I phoned Martha.\n\n\"Do you still have your notary book from that day?\" I asked.\n\n\"Beatrice, I keep every notary book for ten years. Why do you ask?\"\n\nI explained everything. For a long while, she remained silent on the phone.\n\n\"I will bring it over right away,\" she said.\n\nOnly one more thing remained for me to discover. I found it on Vanessa's laptop, which she'd left open on the kitchen counter beside my coffee maker. It was an email addressed to her sister in San Antonio.\n\nReading the first three lines was enough.\n\nOn Christmas Eve morning, a moving truck slowly reversed into Marcus's driveway. A petite woman with silver hair and a red scarf stepped down from the passenger seat. She appeared exhausted and extremely nervous.\n\nI sat on my patio wearing my winter coat, the gray accordion folder lying across my lap. She approached me directly and extended her hand.\n\n\"You must be Beatrice,\" she said. \"I am Gabriela. I have heard so much about you.\"\n\n\"I have been waiting for you, Gabriela,\" I replied. \"There is something you should see before you unpack.\"\n\nType SUITE and I'll continue.\n\n…PART 2 👇👇👇",
+    "wp_media_id": 40481,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261218-2300-pt.jpg"
+   },
+   "source_key": "post:100044802900629_1706804764156271",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 00:00": {
    "langs": {},
@@ -25268,6 +25371,14 @@
    "page_id": "100044802900629",
    "slot": "2026-12-12 21:00",
    "status": "used"
+  },
+  "post:100044802900629_1706804764156271": {
+   "fingerprint": "d0f3185ddf900852b432",
+   "link": "https://www.facebook.com/share/18wf61TQTo/",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2026-12-18 23:00",
+   "status": "reserved"
   },
   "post:100045261260562_1729013045284054": {
    "fingerprint": "40b342bc63e895fea3b5",
