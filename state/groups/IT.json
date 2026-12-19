@@ -24064,12 +24064,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197375010740204_2732099573892879",
        "error": null,
        "last_attempt": "2026-12-19T15:25:40+04:00",
        "mode": "schedule",
        "photo_id": "122197374980740204",
        "post_id": "522563040946534_122197375010740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Dopo tre anni lontano, mio marito ha iniziato ad abbracciarmi nel sonno. Quando gli ho chiesto chi gli avesse insegnato, la sua risposta mi ha gelato il sangue",
@@ -24122,7 +24124,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-it.jpg"
    },
    "source_key": "post:100070164069260_1489205223428266",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
