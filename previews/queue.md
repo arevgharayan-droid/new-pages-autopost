@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 1
+### FR (17 стр.) — ждут публикации: 0
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -141,9 +141,9 @@
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/1EhcU2bXpH/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1GA2d8K2ub/
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1Ds5Rs7KEH/
-- ✅ чужая страница · 5733 знаков, фото есть · «On Christmas Eve, I arrived at my son's house carrying a turkey dish I'd prepared and gifts for my g…»
+- ⏭ уже взята (used, 2026-12-19 21:40): https://www.facebook.com/share/p/19dG94ujvv/
 
-### IT (17 стр.) — ждут публикации: 0
+### IT (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -282,8 +282,9 @@
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1AZrf35eFG/
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1GsYULgpar/
 - ⏭ уже взята (used, 2026-12-18 11:00): https://www.facebook.com/share/p/19dG94ujvv/
+- ✅ чужая страница · 6212 знаков, фото есть · «Seven days after our divorce, my ex husband showed up at my 1.2 million dollar condominium with twel…»
 
-### EN (16 стр.) — ждут публикации: 1
+### EN (16 стр.) — ждут публикации: 0
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -422,9 +423,9 @@
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/18aQXWPChv/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1LhCWzweTd/
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1HHVdgPai6/
-- ✅ чужая страница · 5733 знаков, фото есть · «On Christmas Eve, I arrived at my son's house carrying a turkey dish I'd prepared and gifts for my g…»
+- ⏭ уже взята (used, 2026-12-19 21:40): https://www.facebook.com/share/p/19dG94ujvv/
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 0
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -542,4 +543,5 @@
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/1AL9yyp2ng/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1CCpP2egbm/
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1Ds5Rs7KEH/
+- ✅ чужая страница · 5733 знаков, фото есть · «On Christmas Eve, I arrived at my son's house carrying a turkey dish I'd prepared and gifts for my g…»
 
