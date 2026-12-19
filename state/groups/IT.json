@@ -24037,7 +24037,7 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T21:40:00+04:00",
-   "status": "new"
+   "status": "no_source"
   },
   "2026-12-20 00:00": {
    "langs": {},
@@ -24220,6 +24220,7 @@
    "resolved": "https://www.facebook.com/61585117295331/posts/122156813373170576/?rdid=bXnW7NQkDaUl53ln&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1NMxu7NZ4N%2F"
   },
   "link:3a39c69fca473aab5196": {
+   "dup_logged": true,
    "link": "https://www.facebook.com/share/p/19dG94ujvv/",
    "resolved": "https://www.facebook.com/story.php?story_fbid=1752197862965572&id=100045261260562"
   },
