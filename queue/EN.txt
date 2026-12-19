@@ -280,3 +280,5 @@ https://www.facebook.com/share/1FU6HQdH7t/
 https://www.facebook.com/share/18aQXWPChv/
 # 19.12.2026: 16:30 (Ереван)
 https://www.facebook.com/share/1LhCWzweTd/
+# 19.12.2026: 19:45 (Ереван) — «сейчас»
+https://www.facebook.com/share/1HHVdgPai6/
