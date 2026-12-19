@@ -10,6 +10,7 @@
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
   "25412b0b67616c137c7a": "2026-12-17T06:27:20+00:00",
   "256f48cea5daf594067f": "2026-12-17T06:21:08+00:00",
+  "28ab5429edade302822a": "2026-12-19T11:26:14+00:00",
   "2b65aadee82916d191f0": "2026-12-12T22:37:05+00:00",
   "2f31a5c04a97873d9d66": "2026-12-06T21:50:02+00:00",
   "340eb65d7b674e2c3678": "2026-12-18T06:36:47+00:00",
@@ -24419,7 +24420,72 @@
   },
   "2026-12-19 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito ha lasciato nostro figlio di 2 anni in un'auto con il motore acceso fuori da un bar per \"cinque minuti\": quando è uscito, l'auto non c'era più",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40572,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/932671880_1487320466950075_529836891630870396_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=axXg2x4i7SMQ7kNvwGNeY94&_nc_oc=AdpIoBt_Eg8xu3TSLcrAiek0iaIMsN1RN0AdUdptvRk-dZmIN512Go8dfa5PTFarRz8&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kL_e4ILv0omHRswVHQOHbQ&_nc_tpa=Q5bMBQJpr0w5RfBwlwiIeFqUES_c8wtYIlwrT-kDn-HiYL_b4hk4JXxZPsAFBSBg7ls9bzqljfzZUv5Ezw&oh=00_AQX1bOqNASsR-x6SSO5072afgc7yj_equpLvefkHu8yMxg&oe=6B2C550A",
@@ -24431,7 +24497,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-it.jpg"
    },
    "source_key": "post:100070164069260_1487635806918541",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25474,7 +25540,7 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2026-12-19 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1489205223428266": {
    "fingerprint": "9e5c4b009663b846d6ab",
