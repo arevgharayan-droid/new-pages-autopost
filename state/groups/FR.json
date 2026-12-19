@@ -2730,7 +2730,7 @@
   "1359229170603183_122139789093478092": "2026-12-19T12:38:31+00:00",
   "1359229170603183_122139791601478092": "2026-12-19T12:44:42+00:00",
   "1359229170603183_122139841677478092": "2026-12-19T15:58:51+00:00",
-  "1359229170603183_122139859989478092": "2026-12-19T17:15:56+00:00"
+  "1359229170603183_122139859989478092": "2026-12-19T17:53:24+00:00"
  },
  "slots": {
   "2026-12-06 00:00": {
@@ -24865,21 +24865,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143479747427489_1034191109737452",
        "error": null,
        "last_attempt": "2026-12-19T21:17:02+04:00",
        "mode": "schedule",
        "photo_id": "122143479693427489",
        "post_id": "1349968994863034_122143479747427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139859989478092_1475754077484094",
        "error": null,
        "last_attempt": "2026-12-19T21:15:53+04:00",
        "mode": "schedule",
        "photo_id": "122139859935478092",
        "post_id": "1359229170603183_122139859989478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mon fils m'a fermé la porte le soir de Noël en disant « Personne », alors j'ai annulé tous mes virements",
@@ -24934,7 +24938,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2140-fr.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
