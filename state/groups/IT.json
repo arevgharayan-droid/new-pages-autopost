@@ -24343,12 +24343,13 @@
       "522563040946534": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122197375454740204_1485195470434007",
        "error": null,
        "last_attempt": "2026-12-19T15:31:49+04:00",
        "mode": "schedule",
        "photo_id": "122197375424740204",
        "post_id": "522563040946534_122197375454740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio marito ha lasciato nostro figlio di 2 anni in un'auto con il motore acceso fuori da un bar per \"cinque minuti\": quando è uscito, l'auto non c'era più",
@@ -24399,7 +24400,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-it.jpg"
    },
    "source_key": "post:100070164069260_1487635806918541",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
