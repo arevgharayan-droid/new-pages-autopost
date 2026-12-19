@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 2
+### FR (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -138,10 +138,11 @@
 - ⏭ уже взята (used, 2026-12-18 21:00): https://www.facebook.com/share/1VfE9LzAQs/
 - ⏭ уже взята (used, 2026-12-18 23:00): https://www.facebook.com/share/1AGDStns3D/
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1AVMfsNccY/
-- ✅ чужая страница · 6922 знаков, фото есть · «At 2:07 a.m., I found my husband, who had been unable to walk for three years, standing in the kitch…»
-- ✅ чужая страница · 5332 знаков, фото есть · «Five years after abandoning my boyfriend, I ran into him in a hospital elevator with my daughter in …»
+- ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/1EhcU2bXpH/
+- ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1GA2d8K2ub/
+- ✅ чужая страница · 2051 знаков, фото есть · «My stepfather raised me like his own daughter after my mom died when I was 4 — during his funeral, a…»
 
-### IT (17 стр.) — ждут публикации: 2
+### IT (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -276,10 +277,11 @@
 - ⏭ уже взята (used, 2026-12-18 21:00): https://www.facebook.com/share/1STgtjgMfr/
 - ⏭ уже взята (used, 2026-12-18 23:00): https://www.facebook.com/share/19umxcJzQL/
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1MrgGNFCsB/
-- ✅ чужая страница · 4858 знаков, фото есть · «After three years of working out of town, my husband returned with a bizarre new routine: every sing…»
-- ✅ чужая страница · 3496 знаков, фото есть · «My husband left our 2-year-old in a running car outside a sports bar for "five minutes" to watch the…»
+- ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/p/1ERR4cvTEi/
+- ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1AZrf35eFG/
+- ✅ чужая страница · 3277 знаков, фото есть · «"Everyone doubted that my daughter's husband truly loved her because she has Down syndrome — but the…»
 
-### EN (16 стр.) — ждут публикации: 2
+### EN (16 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -415,10 +417,11 @@
 - ⏭ уже взята (used, 2026-12-18 21:00): https://www.facebook.com/share/1VfE9LzAQs/
 - ⏭ уже взята (used, 2026-12-18 23:00): https://www.facebook.com/share/19sq3n798m/
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1FU6HQdH7t/
-- ✅ чужая страница · 5803 знаков, фото есть · «After being awake for 22 hours, I accidentally boarded a millionaire's private jet. He was a man who…»
-- ✅ чужая страница · 2442 знаков, фото есть · «Just hours before my heart surgery, I secretly returned home and overheard my husband raising a glas…»
+- ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/18aQXWPChv/
+- ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1LhCWzweTd/
+- ✅ чужая страница · 3147 знаков, фото есть · «I married for love, but during my first night at my in-laws’ home, I heard my husband tell his mothe…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 2
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -533,6 +536,7 @@
 - ⏭ уже взята (used, 2026-12-18 21:00): https://www.facebook.com/share/1Fdqwje2iu/
 - ⏭ уже взята (used, 2026-12-18 23:00): https://www.facebook.com/share/18wf61TQTo/
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1JPgqHmrf6/
-- ✅ чужая страница · 5883 знаков, фото есть · «I took my pregnant mistress to an appointment in Minneapolis and bragged to my ex-wife’s doctor, “I’…»
-- ✅ чужая страница · 3280 знаков, фото есть · «I quietly packed my things and left my daughter's house after overhearing one phone call I was never…»
+- ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/1AL9yyp2ng/
+- ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1CCpP2egbm/
+- ✅ чужая страница · 2051 знаков, фото есть · «My stepfather raised me like his own daughter after my mom died when I was 4 — during his funeral, a…»
 
