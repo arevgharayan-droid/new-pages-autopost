@@ -122,6 +122,7 @@
   "61ad8bd3e74a35571fba": "2026-12-15T22:37:18+00:00",
   "61caf0f2c2077b1dc0da": "2026-12-15T22:38:11+00:00",
   "61f207eb4ee3d6822651": "2026-12-15T22:32:59+00:00",
+  "629f6af4437a5be055c0": "2026-12-19T19:20:37+00:00",
   "648ecaf002040b6fba70": "2026-12-14T22:48:06+00:00",
   "656cbf1fc4b9ea615edc": "2026-12-18T06:17:15+00:00",
   "65b9d64665e93465f85a": "2026-12-06T21:54:45+00:00",
@@ -269,6 +270,7 @@
   "e8ec643a2b61b3b074d4": "2026-12-06T21:43:12+00:00",
   "e9b12e767c6304ef7b0a": "2026-12-10T22:48:58+00:00",
   "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
+  "ea813f695ea4de621f79": "2026-12-19T19:20:37+00:00",
   "ea852d972c9a15dabbec": "2026-12-12T22:20:47+00:00",
   "eba071ad761d643ce5c4": "2026-12-18T06:28:01+00:00",
   "ebd4cd0c5a974c930271": "2026-12-14T23:08:19+00:00",
@@ -276,6 +278,7 @@
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ee08ee2f47722fe3bcf5": "2026-12-07T22:11:13+00:00",
   "eeeb3861bae2e6221a65": "2026-12-07T22:34:41+00:00",
+  "efbe7cbbb17d7d9f1492": "2026-12-19T19:20:37+00:00",
   "f042397ae959ae60234d": "2026-12-12T22:25:23+00:00",
   "f07ccf8c2a09d2db3b45": "2026-12-18T06:11:21+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
@@ -284,6 +287,7 @@
   "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
   "f52d9217ddd6785e7573": "2026-12-14T22:42:21+00:00",
   "f5cab4a603cc716597db": "2026-12-08T21:26:02+00:00",
+  "f6d7e682e400099827da": "2026-12-19T19:20:37+00:00",
   "f7fb1ee6f3579f47ece1": "2026-12-06T21:43:12+00:00",
   "f912ebb9fa433a6736fc": "2026-12-06T21:49:05+00:00",
   "f96ff640b762b40db54e": "2026-12-14T22:49:10+00:00",
@@ -23659,7 +23663,95 @@
   },
   "2026-12-19 23:40": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Alle zweifelten an der Liebe zu meiner Tochter mit Down-Syndrom – doch am Tag der Geburt ihres Babys verschwand ihr Mann spurlos",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40632,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Todos dudaban de que el esposo de mi hija con síndrome de Down la amara de verdad, pero el día que dio a luz, él desapareció",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40634,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Iedereen twijfelde of haar man écht van haar hield, omdat ze het syndroom van Down heeft. Toen ze beviel, was hij spoorloos, en zijn moeder kwam met een onthulling",
+     "warnings": [
+      "длина статьи 1070 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40631,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Todos duvidavam de que o marido da minha filha a amasse por causa da síndrome de Down, mas no dia do parto ele sumiu, e a mãe dele me disse algo que me gelou",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40633,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T23:40:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/968258022_122109519758585572_5813536918113928372_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8q7cy-dnFpIQ7kNvwHz1WNx&_nc_oc=Adrgl_NsFVkzDVlB2nSJ2l01H29431F98luzkdbH6WuDlCic17rNF5mnsHSSjNveA0g&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sN3h9S5W4Sz-3AxuAF_MRQ&_nc_tpa=Q5bMBQJQ6-dvvcj--ldbSkUK60p4XI-Bb7w90zxGP8vB1YFyMmHwoTTDtjzbZgnYmhYGQN56CaPljj0ERA&oh=00_AQVW34QKrka-cHB1zqS-IckwRinsvvuHMp9g92hGEkzgDg&oe=6B2CA96C",
@@ -23671,7 +23763,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2340-pt.jpg"
    },
    "source_key": "post:61567567164291_122109519812585572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24807,7 +24899,7 @@
    "origin": "manual",
    "page_id": "61567567164291",
    "slot": "2026-12-19 23:40",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
