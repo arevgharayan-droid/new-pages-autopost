@@ -23815,6 +23815,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 40652,
+     "wp_live": true,
      "wp_status": "future"
     },
     "FR": {
@@ -23907,6 +23908,7 @@
      "warnings": [],
      "wp_error": null,
      "wp_id": 40651,
+     "wp_live": true,
      "wp_status": "future"
     },
     "RO": {
