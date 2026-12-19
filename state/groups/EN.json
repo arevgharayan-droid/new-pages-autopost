@@ -2557,7 +2557,7 @@
   "1332465683280302_122130310779419554": "2026-12-19T12:44:17+00:00",
   "1332465683280302_122130334029419554": "2026-12-19T15:58:25+00:00",
   "1332465683280302_122130348693419554": "2026-12-19T17:52:45+00:00",
-  "1332465683280302_122130360237419554": "2026-12-19T19:20:29+00:00"
+  "1332465683280302_122130360237419554": "2026-12-19T19:53:25+00:00"
  },
  "slots": {
   "2026-12-06 00:00": {
@@ -23810,21 +23810,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147884953384397_1164067396534812",
        "error": null,
        "last_attempt": "2026-12-19T23:24:24+04:00",
        "mode": "schedule",
        "photo_id": "122147884917384397",
        "post_id": "1305129636009664_122147884953384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130360237419554_1152819134235883",
        "error": null,
        "last_attempt": "2026-12-19T23:20:26+04:00",
        "mode": "schedule",
        "photo_id": "122130360207419554",
        "post_id": "1332465683280302_122130360237419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Everyone Doubted That My Daughter's Husband Truly Loved Her Because She Has Down Syndrome, But the Day She Gave Birth, He Vanished",
@@ -23887,7 +23891,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2340-en.jpg"
    },
    "source_key": "post:61567567164291_122109519812585572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
