@@ -24,10 +24,13 @@
   "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
   "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
   "0f17494b4d17f87e9c57": "2026-12-15T22:38:11+00:00",
+  "0f330fd04862f24a102d": "2026-12-19T17:48:47+00:00",
+  "0f72306a03676de963ff": "2026-12-19T17:48:47+00:00",
   "11a9cc0dc835659a6c2d": "2026-12-13T23:47:54+00:00",
   "1234e3a4063b7d8e83e0": "2026-12-12T22:25:23+00:00",
   "1314ef597b8fa3afba14": "2026-12-15T22:38:11+00:00",
   "13cee3ad84bb2c320b8b": "2026-12-06T23:18:20+00:00",
+  "13e59e5f80750badaaad": "2026-12-19T17:48:47+00:00",
   "15202c22205fa14f8571": "2026-12-08T21:31:53+00:00",
   "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
   "16ab6c6630b3644deee7": "2026-12-09T22:44:40+00:00",
@@ -191,6 +194,7 @@
   "a35122ce0064cc161385": "2026-12-07T22:05:35+00:00",
   "a35c91f46661336339eb": "2026-12-07T22:11:13+00:00",
   "a40a03fc438d0c60eb61": "2026-12-14T22:42:21+00:00",
+  "a6939800793dfeba57cc": "2026-12-19T17:48:47+00:00",
   "a77c35ed5e3e251777e2": "2026-12-07T22:11:13+00:00",
   "a95713f13dacd06b5120": "2026-12-12T22:20:47+00:00",
   "a9ec2a82b3574b1ff4ab": "2026-12-07T22:22:21+00:00",
@@ -23705,7 +23709,93 @@
   },
   "2026-12-19 22:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Heiligabend sagte mein Sohn, ich sei nicht eingeladen – am Weihnachtsmorgen hatte er 25 Anrufe verpasst",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40616,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo me cerró la puerta en Nochebuena diciendo que no era nadie, así que esa noche cancelé todos los pagos que sostenían su casa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40618,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op kerstavond zei mijn zoon tegen zijn kind dat er niemand aan de deur was, maar op eerste kerstdag stonden er 25 gemiste oproepen op mijn telefoon",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40615,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na véspera de Natal, meu filho fechou a porta na minha cara e disse que ninguém estava ali. Quando cancelei tudo, ele ligou 25 vezes",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40617,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T22:10:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QmehJ4VA7iwQ7kNvwGoritl&_nc_oc=AdrHT4xLCNAdlZTqC2N6T928TpLYJvQ3dmvCaQ8DNnaXelESi4ZROlz9zl_Z1EPBY_Y&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=BM6bMYDu04MUHG3fnrdJ3w&_nc_tpa=Q5bMBQIH1pVlQJYby7cIrYhXWLOR_pa2ZCl3cQaCz7cBFeZVOkNVQmObx5fKBWPvzHFNZYIK9TiALlbBJA&oh=00_AQXoIyVXH_vAc1TOd2Je6AuPHSjCxJDPdUC3HNUx_t7w8g&oe=6B2CA398",
@@ -23717,7 +23807,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2210-pt.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24361,7 +24451,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 22:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752697339582291": {
    "fingerprint": "97dc35d59c2f8cc79254",
