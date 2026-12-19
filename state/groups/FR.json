@@ -35,6 +35,7 @@
   "6caec2c8a8d80e739ebf": "2026-12-15T20:56:22+00:00",
   "792facf8948ccf9051e3": "2026-12-08T21:26:11+00:00",
   "7a816b211a349737beaa": "2026-12-17T06:32:32+00:00",
+  "7c930a02e6257506ef34": "2026-12-19T19:20:26+00:00",
   "834a0978b734f5013051": "2026-12-09T22:33:32+00:00",
   "840afddfda139f4e7fd5": "2026-12-13T23:49:41+00:00",
   "8b2b5bd52c73ac4477b9": "2026-12-10T22:42:33+00:00",
@@ -24930,7 +24931,74 @@
   },
   "2026-12-19 23:40": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tout le monde doutait de l'amour du mari de ma fille trisomique, et le jour de l'accouchement, il a disparu : sa mère m'a alors révélé la vérité",
+     "warnings": [
+      "длина текста FB 681 слов (исходник 557, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40629,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T23:40:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/968258022_122109519758585572_5813536918113928372_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8q7cy-dnFpIQ7kNvwHz1WNx&_nc_oc=Adrgl_NsFVkzDVlB2nSJ2l01H29431F98luzkdbH6WuDlCic17rNF5mnsHSSjNveA0g&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sipcGlIjO0kOaHdD__fNXw&_nc_tpa=Q5bMBQJcGzPwIbVO_nSPCrmrcPeAbVr8BZYbhmoD6_6yMcLC2sd4I9x2qW2TwgjRMipLb8RNIHKFWADqLw&oh=00_AQV6IX5QFXnk0rab2l1aTShFY4T5r2vb_W8YlFMe_VNakQ&oe=6B2CA96C",
@@ -24942,7 +25010,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2340-fr.jpg"
    },
    "source_key": "post:61567567164291_122109519812585572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -26265,7 +26333,7 @@
    "origin": "manual",
    "page_id": "61567567164291",
    "slot": "2026-12-19 23:40",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
