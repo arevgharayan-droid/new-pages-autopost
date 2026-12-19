@@ -24045,12 +24045,24 @@
   "2026-12-19 12:00": {
    "langs": {},
    "slot_iso": "2026-12-19T12:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
   },
   "2026-12-19 15:00": {
    "langs": {},
    "slot_iso": "2026-12-19T15:00:00+04:00",
-   "status": "no_source"
+   "status": "cancelled"
+  },
+  "2026-12-19 15:45": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-19T15:45:00+04:00",
+   "status": "new"
+  },
+  "2026-12-19 16:30": {
+   "adhoc": true,
+   "langs": {},
+   "slot_iso": "2026-12-19T16:30:00+04:00",
+   "status": "new"
   },
   "2026-12-19 18:00": {
    "langs": {},
