@@ -83,7 +83,6 @@
  "outputs": {
   "1005151039357476_122117383616633559": "2026-12-05T17:07:46+00:00",
   "1005151039357476_122117383898633559": "2026-12-05T20:08:06+00:00",
-  "1005151039357476_122117386220633559": "2026-12-05T15:37:56+00:00",
   "1005151039357476_122117391986633559": "2026-12-06T08:08:08+00:00",
   "1005151039357476_122117392226633559": "2026-12-06T11:08:08+00:00",
   "1005151039357476_122117392478633559": "2026-12-06T14:08:25+00:00",
@@ -164,7 +163,6 @@
   "1005151039357476_122118159260633559": "2026-12-19T15:53:01+00:00",
   "1056540504214867_122115875522358526": "2026-12-05T17:08:11+00:00",
   "1056540504214867_122115876692358526": "2026-12-05T20:08:29+00:00",
-  "1056540504214867_122115885836358526": "2026-12-05T15:38:13+00:00",
   "1056540504214867_122115891740358526": "2026-12-06T08:08:21+00:00",
   "1056540504214867_122115892004358526": "2026-12-06T11:08:34+00:00",
   "1056540504214867_122115892394358526": "2026-12-06T14:08:41+00:00",
@@ -245,7 +243,6 @@
   "1056540504214867_122116667306358526": "2026-12-19T15:53:17+00:00",
   "1123353334205600_122152194051386335": "2026-12-05T17:08:35+00:00",
   "1123353334205600_122152195275386335": "2026-12-05T20:08:43+00:00",
-  "1123353334205600_122152203201386335": "2026-12-05T15:38:33+00:00",
   "1123353334205600_122152224063386335": "2026-12-06T08:08:40+00:00",
   "1123353334205600_122152225629386335": "2026-12-06T11:08:52+00:00",
   "1123353334205600_122152226607386335": "2026-12-06T14:08:55+00:00",
@@ -326,7 +323,6 @@
   "1123353334205600_122155239609386335": "2026-12-19T15:53:32+00:00",
   "1148197895034656_122106053828574430": "2026-12-05T17:08:57+00:00",
   "1148197895034656_122106054068574430": "2026-12-05T20:09:07+00:00",
-  "1148197895034656_122106055304574430": "2026-12-05T15:38:55+00:00",
   "1148197895034656_122106058166574430": "2026-12-06T08:09:05+00:00",
   "1148197895034656_122106058388574430": "2026-12-06T11:09:16+00:00",
   "1148197895034656_122106058736574430": "2026-12-06T14:09:17+00:00",
@@ -407,7 +403,6 @@
   "1148197895034656_122106488474574430": "2026-12-19T15:53:56+00:00",
   "1159900437209294_122155989969387594": "2026-12-05T17:09:22+00:00",
   "1159900437209294_122155991019387594": "2026-12-05T20:09:30+00:00",
-  "1159900437209294_122155999059387594": "2026-12-05T15:39:17+00:00",
   "1159900437209294_122156019333387594": "2026-12-06T08:09:28+00:00",
   "1159900437209294_122156020545387594": "2026-12-06T11:09:39+00:00",
   "1159900437209294_122156021193387594": "2026-12-06T14:09:40+00:00",
@@ -488,7 +483,6 @@
   "1159900437209294_122158991817387594": "2026-12-19T15:54:20+00:00",
   "1173998629131613_122155677255389703": "2026-12-05T17:09:44+00:00",
   "1173998629131613_122155678773389703": "2026-12-05T20:09:54+00:00",
-  "1173998629131613_122155688271389703": "2026-12-05T15:39:41+00:00",
   "1173998629131613_122155708215389703": "2026-12-06T08:09:51+00:00",
   "1173998629131613_122155709913389703": "2026-12-06T11:10:03+00:00",
   "1173998629131613_122155710555389703": "2026-12-06T14:10:02+00:00",
@@ -569,7 +563,6 @@
   "1173998629131613_122158686609389703": "2026-12-19T15:54:42+00:00",
   "1218326538024602_122128284375368419": "2026-12-05T17:10:07+00:00",
   "1218326538024602_122128285329368419": "2026-12-05T20:10:17+00:00",
-  "1218326538024602_122128306329368419": "2026-12-05T15:40:04+00:00",
   "1218326538024602_122128329993368419": "2026-12-06T08:10:16+00:00",
   "1218326538024602_122128330707368419": "2026-12-06T11:10:24+00:00",
   "1218326538024602_122128331211368419": "2026-12-06T14:10:26+00:00",
@@ -1976,7 +1969,6 @@
   "122158991763387594": "2026-12-19T15:30:17+00:00",
   "1235065833020810_122140856763395705": "2026-12-05T17:10:30+00:00",
   "1235065833020810_122140857945395705": "2026-12-05T20:10:40+00:00",
-  "1235065833020810_122140864905395705": "2026-12-05T15:40:28+00:00",
   "1235065833020810_122140880253395705": "2026-12-06T08:10:40+00:00",
   "1235065833020810_122140881003395705": "2026-12-06T11:10:49+00:00",
   "1235065833020810_122140881717395705": "2026-12-06T14:10:47+00:00",
@@ -2057,7 +2049,6 @@
   "1235065833020810_122143637853395705": "2026-12-19T15:55:29+00:00",
   "1250958421438233_122132679075429922": "2026-12-05T17:10:52+00:00",
   "1250958421438233_122132680197429922": "2026-12-05T20:11:05+00:00",
-  "1250958421438233_122132687067429922": "2026-12-05T15:40:51+00:00",
   "1250958421438233_122132703519429922": "2026-12-06T08:11:01+00:00",
   "1250958421438233_122132704317429922": "2026-12-06T11:11:11+00:00",
   "1250958421438233_122132705007429922": "2026-12-06T14:11:11+00:00",
@@ -2138,7 +2129,6 @@
   "1250958421438233_122134705743429922": "2026-12-19T15:55:52+00:00",
   "1299659449898366_122130704181456471": "2026-12-05T17:11:14+00:00",
   "1299659449898366_122130705453456471": "2026-12-05T20:11:28+00:00",
-  "1299659449898366_122130713595456471": "2026-12-05T15:41:15+00:00",
   "1299659449898366_122130734025456471": "2026-12-06T08:11:25+00:00",
   "1299659449898366_122130734571456471": "2026-12-06T11:11:35+00:00",
   "1299659449898366_122130734919456471": "2026-12-06T14:11:33+00:00",
@@ -2219,7 +2209,6 @@
   "1299659449898366_122133082179456471": "2026-12-19T15:56:17+00:00",
   "1300785143126297_122123930949512508": "2026-12-05T17:11:38+00:00",
   "1300785143126297_122123933535512508": "2026-12-05T20:11:52+00:00",
-  "1300785143126297_122123944695512508": "2026-12-05T15:41:36+00:00",
   "1300785143126297_122123968905512508": "2026-12-06T08:11:47+00:00",
   "1300785143126297_122123969745512508": "2026-12-06T11:11:56+00:00",
   "1300785143126297_122123970423512508": "2026-12-06T14:11:54+00:00",
@@ -2300,7 +2289,6 @@
   "1300785143126297_122127665979512508": "2026-12-19T15:56:38+00:00",
   "1306882635848098_122133200379496699": "2026-12-05T17:12:01+00:00",
   "1306882635848098_122133201339496699": "2026-12-05T20:12:14+00:00",
-  "1306882635848098_122133210111496699": "2026-12-05T15:41:59+00:00",
   "1306882635848098_122133233883496699": "2026-12-06T08:12:10+00:00",
   "1306882635848098_122133234651496699": "2026-12-06T11:12:19+00:00",
   "1306882635848098_122133235125496699": "2026-12-06T14:12:20+00:00",
@@ -2381,7 +2369,6 @@
   "1306882635848098_122137406211496699": "2026-12-19T15:57:03+00:00",
   "1327992080386870_122131175025402315": "2026-12-05T17:12:23+00:00",
   "1327992080386870_122131176213402315": "2026-12-05T20:12:38+00:00",
-  "1327992080386870_122131180587402315": "2026-12-05T15:42:21+00:00",
   "1327992080386870_122131194693402315": "2026-12-06T08:12:32+00:00",
   "1327992080386870_122131195173402315": "2026-12-06T11:12:41+00:00",
   "1327992080386870_122131195653402315": "2026-12-06T14:12:42+00:00",
@@ -2462,7 +2449,6 @@
   "1327992080386870_122133358335402315": "2026-12-19T15:57:25+00:00",
   "1330594363471272_122129274987483953": "2026-12-05T17:12:47+00:00",
   "1330594363471272_122129276103483953": "2026-12-05T20:13:01+00:00",
-  "1330594363471272_122129282379483953": "2026-12-05T15:42:44+00:00",
   "1330594363471272_122129300769483953": "2026-12-06T08:12:54+00:00",
   "1330594363471272_122129301573483953": "2026-12-06T11:13:05+00:00",
   "1330594363471272_122129302173483953": "2026-12-06T14:13:05+00:00",
@@ -2543,7 +2529,6 @@
   "1330594363471272_122131928601483953": "2026-12-19T15:57:49+00:00",
   "1345721248628713_122128028469508316": "2026-12-05T17:13:10+00:00",
   "1345721248628713_122128029477508316": "2026-12-05T20:13:29+00:00",
-  "1345721248628713_122128037937508316": "2026-12-05T15:43:07+00:00",
   "1345721248628713_122128062495508316": "2026-12-06T08:13:17+00:00",
   "1345721248628713_122128063563508316": "2026-12-06T11:13:27+00:00",
   "1345721248628713_122128064631508316": "2026-12-06T14:13:28+00:00",
@@ -2624,7 +2609,6 @@
   "1345721248628713_122132384187508316": "2026-12-19T15:58:10+00:00",
   "1349968994863034_122139867867427489": "2026-12-05T17:13:25+00:00",
   "1349968994863034_122139868977427489": "2026-12-05T20:13:49+00:00",
-  "1349968994863034_122139876345427489": "2026-12-05T15:43:24+00:00",
   "1349968994863034_122139898893427489": "2026-12-06T08:13:42+00:00",
   "1349968994863034_122139903093427489": "2026-12-06T11:13:48+00:00",
   "1349968994863034_122139910191427489": "2026-12-06T14:13:54+00:00",
@@ -2705,7 +2689,6 @@
   "1349968994863034_122143445655427489": "2026-12-19T15:58:36+00:00",
   "1359229170603183_122135131881478092": "2026-12-05T17:13:38+00:00",
   "1359229170603183_122135133399478092": "2026-12-05T20:14:08+00:00",
-  "1359229170603183_122135143497478092": "2026-12-05T15:43:40+00:00",
   "1359229170603183_122135162727478092": "2026-12-06T08:13:56+00:00",
   "1359229170603183_122135163801478092": "2026-12-06T11:14:01+00:00",
   "1359229170603183_122135164473478092": "2026-12-06T14:14:08+00:00",
@@ -2786,285 +2769,6 @@
   "1359229170603183_122139841677478092": "2026-12-19T15:58:51+00:00"
  },
  "slots": {
-  "2026-12-05 19:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117386220633559_1087429751020926",
-       "error": null,
-       "last_attempt": "2026-12-05T18:18:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122117386190633559",
-       "post_id": "1005151039357476_122117386220633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122115885836358526_2189328428335961",
-       "error": null,
-       "last_attempt": "2026-12-05T18:17:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122115885806358526",
-       "post_id": "1056540504214867_122115885836358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122152203201386335_1155245777398983",
-       "error": null,
-       "last_attempt": "2026-12-05T18:19:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122152203165386335",
-       "post_id": "1123353334205600_122152203201386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122106055304574430_29065760849791165",
-       "error": null,
-       "last_attempt": "2026-12-05T18:18:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122106055268574430",
-       "post_id": "1148197895034656_122106055304574430",
-       "status": "done"
-      },
-      "1159900437209294": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155999059387594_1283333241117283",
-       "error": null,
-       "last_attempt": "2026-12-05T18:21:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122155999029387594",
-       "post_id": "1159900437209294_122155999059387594",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155688271389703_1729378688531682",
-       "error": null,
-       "last_attempt": "2026-12-05T18:16:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122155688241389703",
-       "post_id": "1173998629131613_122155688271389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128306329368419_1058684753926612",
-       "error": null,
-       "last_attempt": "2026-12-05T18:16:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122128306299368419",
-       "post_id": "1218326538024602_122128306329368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140864905395705_1134047916081699",
-       "error": null,
-       "last_attempt": "2026-12-05T18:18:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122140864875395705",
-       "post_id": "1235065833020810_122140864905395705",
-       "status": "done"
-      },
-      "1250958421438233": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132687067429922_1506686331352090",
-       "error": null,
-       "last_attempt": "2026-12-05T18:20:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122132687025429922",
-       "post_id": "1250958421438233_122132687067429922",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130713595456471_2641362683037329",
-       "error": null,
-       "last_attempt": "2026-12-05T18:17:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122130713559456471",
-       "post_id": "1299659449898366_122130713595456471",
-       "status": "done"
-      },
-      "1300785143126297": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122123944695512508_1828146918440814",
-       "error": null,
-       "last_attempt": "2026-12-05T18:21:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122123944665512508",
-       "post_id": "1300785143126297_122123944695512508",
-       "status": "done"
-      },
-      "1306882635848098": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133210111496699_2218664865716670",
-       "error": null,
-       "last_attempt": "2026-12-05T18:20:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122133210081496699",
-       "post_id": "1306882635848098_122133210111496699",
-       "status": "done"
-      },
-      "1327992080386870": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131180587402315_1015692711606834",
-       "error": null,
-       "last_attempt": "2026-12-05T18:21:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122131180551402315",
-       "post_id": "1327992080386870_122131180587402315",
-       "status": "done"
-      },
-      "1330594363471272": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129282379483953_1672810491014252",
-       "error": null,
-       "last_attempt": "2026-12-05T18:20:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122129282349483953",
-       "post_id": "1330594363471272_122129282379483953",
-       "status": "done"
-      },
-      "1345721248628713": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128037937508316_1460109566234971",
-       "error": null,
-       "last_attempt": "2026-12-05T18:21:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122128037907508316",
-       "post_id": "1345721248628713_122128037937508316",
-       "status": "done"
-      },
-      "1349968994863034": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139876345427489_1728609072110463",
-       "error": null,
-       "last_attempt": "2026-12-05T18:19:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122139876315427489",
-       "post_id": "1349968994863034_122139876345427489",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135143497478092_1468890321446014",
-       "error": null,
-       "last_attempt": "2026-12-05T18:17:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122135143467478092",
-       "post_id": "1359229170603183_122135143497478092",
-       "status": "done"
-      }
-     },
-     "title": "Ma mère m'a dit de laisser mon fils de 4 ans en réanimation pour venir à la fête de ma sœur, alors mon mari a pris mon téléphone",
-     "warnings": [
-      "длина текста FB 1467 слов (исходник 1268, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 39197,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "note": "история пропущенного выпуска 05.12 12:00 (лимит Claude) — по просьбе владелицы",
-   "prepared": true,
-   "slot_iso": "2026-12-05T19:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935065735_122195646098740204_5544523644802094947_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FTYhojcQQw4Q7kNvwFt5VMS&_nc_oc=Ado6EbtYE2LNdPtVD-w5GPjfuuhfjlo09l7FYGU-5gLeVx6ttdwHrWqqPgi5QC235S4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJfPMC4EAAAA&_nc_gid=QkrgTyLU2jv8AAHEaxfPXw&_nc_tpa=Q5bMBQK0bXKtzisO_vksvD5VrQxxcJ0dNWsx6iNYH8KJZLlm7rr0nCAeRNpxOY_7uG-IWfNDB2bc8t3afQ&oh=00_AQWdlJb4yhh1lpx8PHF0WpqgQvNVB6Sw8Zabyr-7ZAkgEQ&oe=6B183994",
-    "link": "https://www.facebook.com/share/p/1JW1pXRTri/",
-    "origin": "manual",
-    "page_id": "522563040946534",
-    "text": "Quando ho detto a mia madre che mio figlio di 4 anni aveva 40 di febbre in terapia intensiva, lei ha risposto: «Tua sorella compie 18 anni una volta sola. Lascialo a tuo marito». Cinquanta parenti aspettavano alla festa. Non ho discusso. Ho guardato mio marito e gli ho passato il telefono. Ciò che ha detto dopo le ha fatto smettere di ridere.\n\nAlle 19:30 di quella sera ero seduta accanto al letto di mio figlio di 4 anni, nel reparto di terapia intensiva pediatrica, e guardavo il suo piccolo petto lottare per trovare aria.\n\nLiam aveva la febbre da quasi 36 ore. Appena venti minuti prima era salita a 40,2.\n\nUna mascherina per l'ossigeno gli copriva metà del viso, aveva una flebo nel braccio e un sensore stretto attorno a un dito così minuscolo che sembrava sparire sotto il cerotto azzurro.\n\nOgni bip del monitor mi faceva sobbalzare.\n\n«Dai, tesoro» sussurrai, stringendogli la mano. «Respira. La mamma è qui.»\n\nMio marito, Connor, era seduto dall'altra parte del letto.\n\nIndossava jeans vecchi, scarponi da lavoro e una camicia a quadri con le maniche arrotolate. A chi lo guardava sembrava esattamente l'uomo che la mia famiglia aveva sempre detto che fosse: uno qualunque, che viveva di lavori a contratto e non sarebbe mai stato all'altezza dei nostri standard.\n\nMia madre lo chiamava «il manovale».\n\nMia sorella Madison prendeva in giro il nostro appartamento, la nostra auto di seconda mano e perfino la fede che Connor mi aveva comprato.\n\nLui non rispondeva mai.\n\nQuella notte restò in silenzio come sempre.\n\nAccarezzava piano la gamba di Liam, senza staccare gli occhi dal monitor.\n\nPoi il mio telefono vibrò sul tavolino di metallo.\n\nGuardai il nome sullo schermo.\n\nMamma.\n\nLo stomaco mi si strinse.\n\nConnor alzò lo sguardo.\n\n«Non rispondere, Hannah.»\n\n«Forse è preoccupata per Liam.»\n\nConnor non aggiunse altro.\n\nAvevo ancora bisogno di credere che fosse così.\n\nRisposi.\n\n«Mamma, i medici hanno appena cambiato gli antibiotici. La febbre è risalita e stanno aspettando gli esami per escludere un'infezione più grave...»\n\n«Dove sei?»\n\nLa sua voce non suonava preoccupata.\n\nSuonava furiosa.\n\n«In ospedale.»\n\n«So che sei in ospedale. Ti sto chiedendo perché non sei ancora arrivata al Grand Biltmore.»\n\nSbattei le palpebre.\n\nIn lontananza sentivo musica, tintinnio di bicchieri, voci che chiacchieravano.\n\nPoi mi ricordai.\n\nLa festa di Madison.\n\nI suoi 18 anni.\n\nMia madre la preparava da mesi.\n\nAveva prenotato un enorme salone, ingaggiato musicisti e fotografi, assunto un'intera squadra per gli addobbi. Quasi cinquanta tra parenti e ospiti importanti erano stati invitati.\n\n«Mamma, Liam è in terapia intensiva.»\n\n«Hannah, non cominciare.»\n\nGuardai mio figlio.\n\nIl suo respiro ricominciava ad accelerare.\n\n«Il dottore ha detto che se l'ossigeno scende ancora potrebbero doverlo intubare.»\n\nMia madre sbuffò, irritata.\n\n«Ha l'influenza. I bambini si ammalano. Smettila di trasformare tutto in una tragedia.»\n\nSentii qualcosa rimpicciolirsi dentro di me.\n\n«Non è influenza.»\n\n«Madison compie 18 anni una volta sola.»\n\nNon riuscivo a credere a quello che sentivo.\n\n«Liam potrebbe...»\n\nLa voce mi si spezzò.\n\nMia madre mi interruppe.\n\n«Lascialo con Connor. Quell'uomo dovrà pur servire a qualcosa.»\n\nConnor sollevò lentamente gli occhi.\n\nAveva sentito ogni parola.\n\n«Mamma...»\n\n«Mettiti il vestito verde che ti ho mandato a casa e vieni subito. Il tuo posto al tavolo di famiglia è vuoto e la gente sta già chiedendo dove sei.»\n\nChiusi gli occhi.\n\nPer 29 anni avevo vissuto così.\n\nMia madre aveva deciso cosa dovessi studiare, come mi dovessi vestire, chi dovessi frequentare e cosa avessi il permesso di considerare importante.\n\nMadison era sempre stata la figlia perfetta.\n\nIo ero quella che doveva sistemare i problemi di tutti.\n\nOgni volta che Madison piangeva, in qualche modo era colpa mia.\n\nOgni volta che mia madre aveva bisogno di soldi, chiamava me.\n\nQuando Connor e io ci siamo sposati in comune, senza una grande festa, mia madre ha passato mesi a ripetermi che avevo buttato via la vita con un uomo senza futuro.\n\nE io avevo sopportato tutto, perché in fondo alla mente aspettavo ancora il giorno in cui mi avrebbe guardata e detto:\n\n«Sono orgogliosa di te.»\n\nMa quella notte non riusciva nemmeno a trattare mio figlio come un essere umano.\n\n«Hannah» disse, gelida. «Hai quindici minuti.»\n\n«Non lascio Liam.»\n\nSilenzio.\n\nPoi la sentii dire:\n\n«Allora considerati fuori da questa famiglia.»\n\nSpalancai gli occhi.\n\n«Cosa?»\n\n«Ti taglio fuori da tutto. Non chiedermi mai più aiuto, non presentarti mai più a casa mia e scordati di vedere un solo centesimo quando morirò.»\n\nDeglutii a fatica.\n\n«Mamma... è tuo nipote.»\n\n«Stasera non è altro che un fastidio.»\n\nLa chiamata finì.\n\nFissai lo schermo spento.\n\nNon piansi.\n\nEra la cosa strana.\n\nDopo anni passati a piangere per ogni crudeltà di mia madre, stavolta non riuscivo a versare una lacrima.\n\nSentivo invece qualcosa di diverso.\n\nCome se dentro di me si fosse finalmente chiusa una porta.\n\nConnor si alzò.\n\n«Cosa ha detto?»\n\n«Vuole che lasci Liam con te e vada a distribuire i programmi alla festa.»\n\nConnor non si mosse.\n\n«Ha detto anche che se non vado non sono più sua figlia.»\n\nSi avvicinò al letto e scostò con delicatezza una ciocca umida dalla fronte di Liam.\n\nPoi parlò.\n\n«Per cinque anni ho lasciato che la tua famiglia credesse che io fossi un fallito.»\n\nLo guardai, confusa.\n\n«Cosa?»\n\n«Ho lasciato che tua madre prendesse in giro i miei vestiti, il mio lavoro e la nostra casa, perché sapevo che tu avevi ancora bisogno di sentire di avere una famiglia.»\n\nConnor infilò la mano in tasca.\n\nTirò fuori un piccolo portafoglio nero che non avevo mai visto.\n\nNe estrasse una tessera di metallo senza alcun numero stampato.\n\nPoi posò sul tavolino un telefono sottile, di colore scuro.\n\n«Connor...»\n\n«Non lavoro a progetti per altre aziende, Hannah.»\n\nLa sua voce era cambiata.\n\n«Sono il fondatore e l'azionista di maggioranza di Summit Peak Capital.»\n\nLo fissai, incapace di capire cosa avesse appena detto.\n\nQuel nome lo conoscevo.\n\nTutta la California conosceva Summit Peak Capital.\n\nFondi immobiliari, infrastrutture, hotel, private banking.\n\nMiliardi.\n\nLasciai uscire una risata nervosa.\n\n«Non è divertente.»\n\n«Non sto scherzando.»\n\nSbloccò il telefono.\n\nSullo schermo comparve una piattaforma finanziaria con cifre che il mio cervello impiegò diversi secondi a comprendere.\n\n«Il gruppo che controlla una quota importante del Grand Biltmore appartiene a uno dei nostri fondi. La linea di credito che tua madre usa per mantenere il suo tenore di vita è garantita da una società che ho acquistato quattro anni fa.»\n\nFaticavo a respirare.\n\n«Perché non me l'hai mai detto?»\n\n«Perché volevo sapere se saresti riuscita ad amarmi quando credevi che non avessi niente.»\n\nMi prese il viso tra le mani, con dolcezza.\n\n«E ci sei riuscita.»\n\nSentii finalmente le lacrime salirmi agli occhi.\n\n«Ho anche coperto, in silenzio, diversi debiti della tua famiglia. L'ho fatto senza dirlo a nessuno, perché non volevo che venissi trascinata nei loro problemi.»\n\nGuardò Liam.\n\n«Ma tua madre ha appena definito la vita di nostro figlio un fastidio.»\n\nLa sua espressione si fece dura.\n\n«Questo finisce oggi.»\n\nPrese il mio telefono.\n\n«In venti minuti posso togliere loro tutto ciò che in realtà non è mai stato davvero loro.»\n\nIl pollice restò sospeso sullo schermo.\n\n«Ma voglio che sia tu a decidere.»\n\nMi guardò dritto negli occhi.\n\n«Sei ancora la figlia di Gloria Foster?»\n\nPoi indicò Liam.\n\n«O sei la madre di questo bambino?»\n\nGuardai mio figlio.\n\nUna sua mano si muoveva debolmente sul lenzuolo.\n\nE per la prima volta in 29 anni, la mia risposta non mi fece sentire in colpa.\n\n«Chiamala.»\n\nConnor attivò il vivavoce.\n\nContinua a leggere nel primo commento.",
-    "wp_media_id": 39111,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1200-fr.jpg"
-   },
-   "source_key": "post:522563040946534_122195646116740204",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-05 21:00": {
    "langs": {
     "AR": {

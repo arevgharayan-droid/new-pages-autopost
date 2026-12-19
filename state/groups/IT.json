@@ -24258,12 +24258,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197388192740204_1847284556516791",
        "error": null,
        "last_attempt": "2026-12-19T19:30:02+04:00",
        "mode": "schedule",
        "photo_id": "122197388162740204",
        "post_id": "522563040946534_122197388192740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Tutti dubitavano dell'amore di suo genero per sua figlia con la sindrome di Down, ma il giorno del parto lui è sparito: poi sua madre è arrivata in ospedale",
@@ -24314,7 +24316,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-it.jpg"
    },
    "source_key": "post:100045261260562_1753785482806810",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
