@@ -7,6 +7,7 @@
   "10f42f1929f64a045b46": "2026-12-10T23:09:13+00:00",
   "11a3e62ddb785666a990": "2026-12-14T00:11:27+00:00",
   "19cdb87e63ece271ea5d": "2026-12-07T22:05:42+00:00",
+  "1a471eb420f8874b82b0": "2026-12-19T15:24:26+00:00",
   "25412b0b67616c137c7a": "2026-12-17T06:27:20+00:00",
   "256f48cea5daf594067f": "2026-12-17T06:21:08+00:00",
   "28ab5429edade302822a": "2026-12-19T11:26:14+00:00",
@@ -24015,7 +24016,72 @@
   },
   "2026-12-19 19:45": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tutti dubitavano dell'amore di suo genero per sua figlia con la sindrome di Down, ma il giorno del parto lui è sparito: poi sua madre è arrivata in ospedale",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40593,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T19:45:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937979868_1753785442806814_1555985530362405655_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PJ4mPNYcsGcQ7kNvwEiDUc6&_nc_oc=AdqXMCQZflFjVeks-2XRkOf4H0XyRK8xH9oXLc1ElyPmaOrdYh0ZTXDcu94GQ_BXdls&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sao8zO_oV_6STSP3xWjsoA&_nc_tpa=Q5bMBQLY7rLx2vaBBBWaw9Ngc2nccWDX2bp_nsW6AfmHs56gqtlWwOh-zft1qceNqGdUJf5-8Jjz7ekkBw&oh=00_AQUJ-Xe3BZ7inBoGP2oD3xQPnOAN5mJ2Rby6Yifr_2uhUQ&oe=6B2C6DAD",
@@ -24027,7 +24093,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-it.jpg"
    },
    "source_key": "post:100045261260562_1753785482806810",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24748,7 +24814,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:45",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
