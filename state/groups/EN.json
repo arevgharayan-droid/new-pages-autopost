@@ -2707,7 +2707,7 @@
   "1332465683280302_122130164469419554": "2026-12-18T17:13:31+00:00",
   "1332465683280302_122130165105419554": "2026-12-18T19:13:35+00:00",
   "1332465683280302_122130243525419554": "2026-12-18T21:32:32+00:00",
-  "1332465683280302_122130310281419554": "2026-12-19T11:19:44+00:00",
+  "1332465683280302_122130310281419554": "2026-12-19T12:38:15+00:00",
   "1332465683280302_122130310779419554": "2026-12-19T11:25:54+00:00"
  },
  "slots": {
@@ -23950,21 +23950,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122147811633384397_1450745233486194",
        "error": null,
        "last_attempt": "2026-12-19T15:23:46+04:00",
        "mode": "schedule",
        "photo_id": "122147811579384397",
        "post_id": "1305129636009664_122147811633384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130310281419554_3975058785968581",
        "error": null,
        "last_attempt": "2026-12-19T15:19:40+04:00",
        "mode": "schedule",
        "photo_id": "122130310227419554",
        "post_id": "1332465683280302_122130310281419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Was Fired for Performing CPR on a Millionaire's Grandmother After Boarding the Wrong Plane, but Two Days Later His Car Was Waiting Outside My Mother's Care Home",
@@ -24027,7 +24031,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-en.jpg"
    },
    "source_key": "post:100070164069260_1488097110205744",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
