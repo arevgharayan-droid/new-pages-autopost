@@ -24001,7 +24001,10 @@
      "generated": true,
      "pages": {},
      "title": "Mein Stiefvater zog mich nach Mamas Tod groß wie seine eigene Tochter – auf seiner Beerdigung flüsterte mir ein fremder alter Mann zu, ich solle in der Garage nachsehen",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40596,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24013,7 +24016,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi padrastro me crió como a su hija tras la muerte de mamá, pero en su funeral un anciano me susurró: \"Revisa el cajón de abajo en su garaje",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40598,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -24031,7 +24037,10 @@
      "title": "Op de begrafenis van mijn stiefvader fluisterde een vreemde: \"Kijk in de onderste la in zijn garage als je de waarheid over je moeder wilt weten",
      "warnings": [
       "длина статьи 951 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40595,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -24043,7 +24052,10 @@
      "generated": true,
      "pages": {},
      "title": "Meu padrasto me criou como filha depois que minha mãe morreu, mas no funeral dele um senhor sussurrou: \"Abra a última gaveta da garagem",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40597,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24062,6 +24074,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T19:45:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939720044_1752859936232698_3239558259923425357_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3ZqNPCIg6RQQ7kNvwECEgd6&_nc_oc=AdpWXab9YWh5nJ00E6aFqlyTzKkSWXswtIuPafuXIpamqHW75vsQmgVR6j6JWtixDv8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yVFswjEPY4omIJDiywt7Wg&_nc_tpa=Q5bMBQLOABfG7M19AnTSQ7NSBIv2mUW1lHQGOuHpvUtEz5wpDCd-iFxEwejXkQkS4ihj9f0RTn8XIifLgg&oh=00_AQUgCRJnDBR-y8ubHLiPRSeXcvhCkMB36TN3RUIlw_AXUg&oe=6B2C7041",
@@ -24073,7 +24086,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-pt.jpg"
    },
    "source_key": "post:100045261260562_1752860406232651",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24721,7 +24734,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:45",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",
