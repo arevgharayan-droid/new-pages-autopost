@@ -23987,7 +23987,10 @@
      "generated": true,
      "pages": {},
      "title": "Dreizehn Jahre nach der Scheidung traf ich meinen Ex-Mann beim Landeswettbewerb wieder – und er fauchte: „Wie kannst du es wagen, hier aufzutauchen?",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40650,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -23999,7 +24002,10 @@
      "generated": true,
      "pages": {},
      "title": "Me lo encontré trece años después del divorcio y me gritó: «¿Cómo te atreves a venir?». Pero cuando mis gemelos subieron al escenario, su cara cambió por completo",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40652,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -24015,7 +24021,10 @@
      "generated": true,
      "pages": {},
      "title": "Dertien jaar na de scheiding kwam ik mijn ex tegen op een wedstrijd, en hij beet me toe: \"Hoe durf je hier te komen?\" Tot mijn tweeling het podium op liep",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40649,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -24027,7 +24036,10 @@
      "generated": true,
      "pages": {},
      "title": "Treze anos depois do divórcio, encontrei meu ex-marido num campeonato escolar e ele me perguntou: \"Como você ousa vir aqui?\" Até meus gêmeos subirem ao palco",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40651,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24046,6 +24058,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-20T02:20:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/941123497_1486135516980649_3210298242030603875_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rYWIVNTyDb0Q7kNvwElZLN6&_nc_oc=Adosh3w82RnA_fWT-3MjsPu2V-O64IgDNwroegsCiUJcWJN1LABd0WLTXK2_zTX0OtE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pqW_wyUiVWmMIr2v0R2qGg&_nc_tpa=Q5bMBQLN2KaQg6ucIAKZ5zxlypmAqZDrPviKKDUoTdNnyPOXOS3RiYULqcubemsvB7rDeFsaIEBPYcqdRQ&oh=00_AQVOKafqu3W0vsW_zoah1_NwR5qGyFxESNllPf2ggq7u1g&oe=6B2CEC86",
@@ -24057,7 +24070,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-0220-pt.jpg"
    },
    "source_key": "post:100067526447776_1487823926811808",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25104,7 +25117,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-20 02:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
