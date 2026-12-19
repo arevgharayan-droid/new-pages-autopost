@@ -85,6 +85,7 @@
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
   "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
   "44dac9c415392667a61a": "2026-12-14T22:54:58+00:00",
+  "44ed5658b87776ab72f5": "2026-12-19T21:59:13+00:00",
   "45b996297d1c0e655919": "2026-12-12T11:15:37+00:00",
   "46226162e4cad9ce009a": "2026-12-06T23:18:20+00:00",
   "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
@@ -155,6 +156,7 @@
   "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
   "86944151ba6a4fd9c22d": "2026-12-17T06:22:44+00:00",
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
+  "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
   "8adb421ae7026ecd6da6": "2026-12-09T22:43:47+00:00",
   "8c754e6b444d74bff7ee": "2026-12-18T06:17:15+00:00",
@@ -215,6 +217,7 @@
   "b92ff7a19f44c6966ca4": "2026-12-07T22:38:32+00:00",
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
+  "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
   "c1933e4859fccba481c2": "2026-12-17T06:06:59+00:00",
   "c218f44aee70f18e5963": "2026-12-06T21:49:05+00:00",
@@ -275,6 +278,7 @@
   "eba071ad761d643ce5c4": "2026-12-18T06:28:01+00:00",
   "ebd4cd0c5a974c930271": "2026-12-14T23:08:19+00:00",
   "ecb0f10669b294576507": "2026-12-19T11:25:50+00:00",
+  "ecd3a2fc74c2b1f3bc67": "2026-12-19T21:59:13+00:00",
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ee08ee2f47722fe3bcf5": "2026-12-07T22:11:13+00:00",
   "eeeb3861bae2e6221a65": "2026-12-07T22:34:41+00:00",
@@ -23968,7 +23972,80 @@
   },
   "2026-12-20 02:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dreizehn Jahre nach der Scheidung traf ich meinen Ex-Mann beim Landeswettbewerb wieder – und er fauchte: „Wie kannst du es wagen, hier aufzutauchen?",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me lo encontré trece años después del divorcio y me gritó: «¿Cómo te atreves a venir?». Pero cuando mis gemelos subieron al escenario, su cara cambió por completo",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dertien jaar na de scheiding kwam ik mijn ex tegen op een wedstrijd, en hij beet me toe: \"Hoe durf je hier te komen?\" Tot mijn tweeling het podium op liep",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Treze anos depois do divórcio, encontrei meu ex-marido num campeonato escolar e ele me perguntou: \"Como você ousa vir aqui?\" Até meus gêmeos subirem ao palco",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-20T02:20:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/941123497_1486135516980649_3210298242030603875_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rYWIVNTyDb0Q7kNvwElZLN6&_nc_oc=Adosh3w82RnA_fWT-3MjsPu2V-O64IgDNwroegsCiUJcWJN1LABd0WLTXK2_zTX0OtE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pqW_wyUiVWmMIr2v0R2qGg&_nc_tpa=Q5bMBQLN2KaQg6ucIAKZ5zxlypmAqZDrPviKKDUoTdNnyPOXOS3RiYULqcubemsvB7rDeFsaIEBPYcqdRQ&oh=00_AQVOKafqu3W0vsW_zoah1_NwR5qGyFxESNllPf2ggq7u1g&oe=6B2CEC86",
