@@ -309,7 +309,6 @@
  "outputs": {
   "1024244057448787_122131470861305242": "2026-12-05T17:10:14+00:00",
   "1024244057448787_122131471761305242": "2026-12-05T20:10:54+00:00",
-  "1024244057448787_122131476825305242": "2026-12-05T15:40:16+00:00",
   "1024244057448787_122131477593305242": "2026-12-05T18:39:44+00:00",
   "1024244057448787_122131486857305242": "2026-12-06T08:10:57+00:00",
   "1024244057448787_122131487307305242": "2026-12-06T11:10:37+00:00",
@@ -389,7 +388,6 @@
   "1024244057448787_122133485397305242": "2026-12-19T15:55:47+00:00",
   "1087024577829555_122128559859306568": "2026-12-05T17:12:09+00:00",
   "1087024577829555_122128560357306568": "2026-12-05T20:12:51+00:00",
-  "1087024577829555_122128564509306568": "2026-12-05T15:42:10+00:00",
   "1087024577829555_122128565151306568": "2026-12-05T18:40:45+00:00",
   "1087024577829555_122128577547306568": "2026-12-06T08:12:50+00:00",
   "1087024577829555_122128578003306568": "2026-12-06T11:12:31+00:00",
@@ -469,7 +467,6 @@
   "1087024577829555_122129750583306568": "2026-12-19T15:57:44+00:00",
   "1152263657979221_122126938689422051": "2026-12-05T17:07:59+00:00",
   "1152263657979221_122126939427422051": "2026-12-05T20:08:32+00:00",
-  "1152263657979221_122126947263422051": "2026-12-05T15:38:03+00:00",
   "1152263657979221_122126948067422051": "2026-12-05T18:38:39+00:00",
   "1152263657979221_122126976207422051": "2026-12-06T08:08:35+00:00",
   "1152263657979221_122126976747422051": "2026-12-06T11:08:24+00:00",
@@ -549,7 +546,6 @@
   "1152263657979221_122128840233422051": "2026-12-19T15:53:27+00:00",
   "1171031499435218_122136206025427262": "2026-12-05T17:08:18+00:00",
   "1171031499435218_122136207909427262": "2026-12-05T20:08:59+00:00",
-  "1171031499435218_122136215709427262": "2026-12-05T15:38:21+00:00",
   "1171031499435218_122136216801427262": "2026-12-05T18:38:48+00:00",
   "1171031499435218_122136241623427262": "2026-12-06T08:09:02+00:00",
   "1171031499435218_122136242661427262": "2026-12-06T11:08:44+00:00",
@@ -629,7 +625,6 @@
   "1171031499435218_122138534049427262": "2026-12-19T15:53:52+00:00",
   "1173139019226829_122128867731434484": "2026-12-05T17:08:39+00:00",
   "1173139019226829_122128868631434484": "2026-12-05T20:09:19+00:00",
-  "1173139019226829_122128874265434484": "2026-12-05T15:38:43+00:00",
   "1173139019226829_122128874685434484": "2026-12-05T18:38:57+00:00",
   "1173139019226829_122128895007434484": "2026-12-06T08:09:21+00:00",
   "1173139019226829_122128895715434484": "2026-12-06T11:09:05+00:00",
@@ -709,7 +704,6 @@
   "1173139019226829_122131018275434484": "2026-12-19T15:54:15+00:00",
   "1174850269054562_122132724651429628": "2026-12-05T17:09:04+00:00",
   "1174850269054562_122132725023429628": "2026-12-05T20:09:42+00:00",
-  "1174850269054562_122132729625429628": "2026-12-05T15:39:05+00:00",
   "1174850269054562_122132730543429628": "2026-12-05T18:39:08+00:00",
   "1174850269054562_122132754039429628": "2026-12-06T08:09:47+00:00",
   "1174850269054562_122132754651429628": "2026-12-06T11:09:27+00:00",
@@ -789,7 +783,6 @@
   "1174850269054562_122134897359429628": "2026-12-19T15:54:37+00:00",
   "1177473045460010_122131472637417362": "2026-12-05T17:09:28+00:00",
   "1177473045460010_122131473513417362": "2026-12-05T20:10:05+00:00",
-  "1177473045460010_122131483251417362": "2026-12-05T15:39:30+00:00",
   "1177473045460010_122131484403417362": "2026-12-05T18:39:19+00:00",
   "1177473045460010_122131507413417362": "2026-12-06T08:10:09+00:00",
   "1177473045460010_122131507743417362": "2026-12-06T11:09:51+00:00",
@@ -1933,7 +1926,6 @@
   "122172954674730181": "2026-12-19T15:29:48+00:00",
   "1235586376308601_122127730227438484": "2026-12-05T17:09:50+00:00",
   "1235586376308601_122127730869438484": "2026-12-05T20:10:28+00:00",
-  "1235586376308601_122127736887438484": "2026-12-05T15:39:53+00:00",
   "1235586376308601_122127737673438484": "2026-12-05T18:39:32+00:00",
   "1235586376308601_122127754461438484": "2026-12-06T08:10:34+00:00",
   "1235586376308601_122127755517438484": "2026-12-06T11:10:14+00:00",
@@ -2013,7 +2005,6 @@
   "1235586376308601_122129593755438484": "2026-12-19T15:55:23+00:00",
   "1244444885420265_122135494287427595": "2026-12-05T17:07:46+00:00",
   "1244444885420265_122135495517427595": "2026-12-05T20:08:06+00:00",
-  "1244444885420265_122135500899427595": "2026-12-05T15:37:55+00:00",
   "1244444885420265_122135501805427595": "2026-12-05T18:38:30+00:00",
   "1244444885420265_122135524851427595": "2026-12-06T08:08:08+00:00",
   "1244444885420265_122135525259427595": "2026-12-06T11:08:08+00:00",
@@ -2093,7 +2084,6 @@
   "1244444885420265_122138046387427595": "2026-12-19T15:53:01+00:00",
   "1302761819594789_122129889087502416": "2026-12-05T17:10:37+00:00",
   "1302761819594789_122129891433502416": "2026-12-05T20:11:22+00:00",
-  "1302761819594789_122129908383502416": "2026-12-05T15:40:40+00:00",
   "1302761819594789_122129909973502416": "2026-12-05T18:39:57+00:00",
   "1302761819594789_122130185787502416": "2026-12-06T08:11:23+00:00",
   "1302761819594789_122130186843502416": "2026-12-06T11:11:02+00:00",
@@ -2173,7 +2163,6 @@
   "1302761819594789_122135187963502416": "2026-12-19T15:56:13+00:00",
   "1415822921604354_122126560557501700": "2026-12-05T17:10:58+00:00",
   "1415822921604354_122126561781501700": "2026-12-05T20:11:41+00:00",
-  "1415822921604354_122126569749501700": "2026-12-05T15:41:03+00:00",
   "1415822921604354_122126571579501700": "2026-12-05T18:40:09+00:00",
   "1415822921604354_122126605821501700": "2026-12-06T08:11:41+00:00",
   "1415822921604354_122126606697501700": "2026-12-06T11:11:24+00:00",
@@ -2253,7 +2242,6 @@
   "1415822921604354_122130269835501700": "2026-12-19T15:56:32+00:00",
   "1419259861265391_122120124051514001": "2026-12-05T17:11:21+00:00",
   "1419259861265391_122120126367514001": "2026-12-05T20:12:04+00:00",
-  "1419259861265391_122120137263514001": "2026-12-05T15:41:26+00:00",
   "1419259861265391_122120139129514001": "2026-12-05T18:40:20+00:00",
   "1419259861265391_122120171139514001": "2026-12-06T08:12:03+00:00",
   "1419259861265391_122120171709514001": "2026-12-06T11:11:45+00:00",
@@ -2333,7 +2321,6 @@
   "1419259861265391_122123344233514001": "2026-12-19T15:56:57+00:00",
   "1493487907172332_122119130889520102": "2026-12-05T17:11:44+00:00",
   "1493487907172332_122119131999520102": "2026-12-05T20:12:26+00:00",
-  "1493487907172332_122119141023520102": "2026-12-05T15:41:47+00:00",
   "1493487907172332_122119143555520102": "2026-12-05T18:40:33+00:00",
   "1493487907172332_122119174275520102": "2026-12-06T08:12:26+00:00",
   "1493487907172332_122119174923520102": "2026-12-06T11:12:08+00:00",
@@ -2413,7 +2400,6 @@
   "1493487907172332_122122569885520102": "2026-12-19T15:57:20+00:00",
   "580671671787911_122171880194730181": "2026-12-05T17:12:31+00:00",
   "580671671787911_122171880728730181": "2026-12-05T20:13:17+00:00",
-  "580671671787911_122171884196730181": "2026-12-05T15:42:35+00:00",
   "580671671787911_122171884760730181": "2026-12-05T18:40:59+00:00",
   "580671671787911_122171895452730181": "2026-12-06T08:13:16+00:00",
   "580671671787911_122171895908730181": "2026-12-06T11:12:57+00:00",
@@ -2493,277 +2479,6 @@
   "580671671787911_122172954728730181": "2026-12-19T15:58:06+00:00"
  },
  "slots": {
-  "2026-12-05 19:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126947263422051_3625309784310222",
-       "error": null,
-       "last_attempt": "2026-12-05T18:15:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122126947227422051",
-       "post_id": "1152263657979221_122126947263422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136215709427262_1067685499695170",
-       "error": null,
-       "last_attempt": "2026-12-05T18:16:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122136215679427262",
-       "post_id": "1171031499435218_122136215709427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128874265434484_1830136361438420",
-       "error": null,
-       "last_attempt": "2026-12-05T18:17:30+04:00",
-       "mode": "schedule",
-       "photo_id": "122128874235434484",
-       "post_id": "1173139019226829_122128874265434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132729625429628_1487902550194275",
-       "error": null,
-       "last_attempt": "2026-12-05T18:16:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122132729595429628",
-       "post_id": "1174850269054562_122132729625429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131483251417362_4690995694491149",
-       "error": null,
-       "last_attempt": "2026-12-05T18:15:35+04:00",
-       "mode": "schedule",
-       "photo_id": "122131483221417362",
-       "post_id": "1177473045460010_122131483251417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127736887438484_2319951875623277",
-       "error": null,
-       "last_attempt": "2026-12-05T18:17:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122127736857438484",
-       "post_id": "1235586376308601_122127736887438484",
-       "status": "done"
-      }
-     },
-     "title": "Mit 13 warf mein Vater mich an einer Landstraße raus – 18 Jahre später lag in der Hochzeitseinladung ein Brief meiner toten Mutter",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39193,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128564509306568_2633502263825892",
-       "error": null,
-       "last_attempt": "2026-12-05T18:19:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122128564479306568",
-       "post_id": "1087024577829555_122128564509306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122171884196730181_1471051695193653",
-       "error": null,
-       "last_attempt": "2026-12-05T18:20:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122171884166730181",
-       "post_id": "580671671787911_122171884196730181",
-       "status": "done"
-      }
-     },
-     "title": "Mi padre me dejó en un camino de tierra a los 13 años; 18 años después llegó una invitación de boda con un sobre que decía: «Léeme primero",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39195,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135500899427595_1676875127175871",
-       "error": null,
-       "last_attempt": "2026-12-05T18:15:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122135500821427595",
-       "post_id": "1244444885420265_122135500899427595",
-       "status": "done"
-      }
-     },
-     "title": "Mijn vader zette me op een landweg langs de kant en reed weg. Achttien jaar later viel er een bruiloftsuitnodiging in mijn brievenbus, met een envelop met het opschrift \"Lees dit eerst",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39192,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131476825305242_985736350963134",
-       "error": null,
-       "last_attempt": "2026-12-05T18:19:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122131476789305242",
-       "post_id": "1024244057448787_122131476825305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129908383502416_1904138910466680",
-       "error": null,
-       "last_attempt": "2026-12-05T18:18:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122129908353502416",
-       "post_id": "1302761819594789_122129908383502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126569749501700_1635729975238449",
-       "error": null,
-       "last_attempt": "2026-12-05T18:18:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122126569623501700",
-       "post_id": "1415822921604354_122126569749501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120137263514001_1621385916426358",
-       "error": null,
-       "last_attempt": "2026-12-05T18:17:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122120137233514001",
-       "post_id": "1419259861265391_122120137263514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119141023520102_1162885956233060",
-       "error": null,
-       "last_attempt": "2026-12-05T18:18:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122119140993520102",
-       "post_id": "1493487907172332_122119141023520102",
-       "status": "done"
-      }
-     },
-     "title": "Aos 13 anos, meu pai me jogou numa estrada de terra e disse \"volte andando\". 18 anos depois, chegou um convite de casamento com um envelope secreto",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39194,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "note": "история пропущенного выпуска 05.12 12:00 (лимит Claude) — по просьбе владелицы",
-   "prepared": true,
-   "slot_iso": "2026-12-05T19:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935878854_122237430890328214_2813793615945615193_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=jrkoRG8RXG8Q7kNvwE8B_gK&_nc_oc=AdqjWk5BS0rqlHyF9oM3mVljJwxyF65vnAdsd-SP6I78VXCQ4N6Ri8X797id5mOs05Y&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=aXNwsklmZskElNt2UbHryA&_nc_tpa=Q5bMBQKbv513b7OoiTQ1SEpa5dEBxducchG5zZLNZktYs6V_M9fKrrmUdbvLoqiUJrlc_lFd7dJd634ZnQ&oh=00_AQXcDG3tmmdB_NnhdFHh8Kxd0kjMDaKpFhOK4dzPPezKGw&oe=6B183536",
-    "link": "https://www.facebook.com/share/1EKduQa8nA/",
-    "origin": "manual",
-    "page_id": "61559846438723",
-    "text": "At 13, my dad pulled over on a back road, threw my suitcase into the dirt, and said, \"Walk home. Maybe it'll toughen you up.\" I never spoke to my family again. Last week, a wedding invitation arrived in my mailbox... with an envelope marked, \"Please read this first.\"\n“Get out.”\nMy father didn't even put his truck into park. He kept his foot on the brake and stared through the windshield while the August heat rose from the empty dirt road.\nI was thirteen. My duffel bag sat between my sneakers. I looked at him, waiting for the joke to end.\n“I'm serious, Thomas. Get out.”\nI climbed down, pulling my bag after me.\nThere were no houses, no passing cars, only fields, fence posts, and gravel stretching toward the highway.\nDad leaned across the seat.\n“Walk home. Maybe it'll toughen you up.”\nThe passenger door slammed.\nHis tires kicked dust into the air, and his truck disappeared around the bend.\nI stood beside the road with one hand gripping the duffel strap and the other shading my eyes.\nEvery time dust moved in the distance, I thought it was his truck coming back.\nI waited for the brake lights to reappear.\nFive minutes. Maybe thirty.\nAt thirteen, standing alone in that heat, I couldn't tell anymore.\nThey never came back.\nTo understand why that roadside became the last place I saw my father, you need to know what home had been like before it.\nMy mom died from ovarian cancer when I was eight.\nShe was only thirty-one.\nI cried at her funeral, and Dad later told me I had embarrassed him.\nHis name was Ray.\nHe worked roofing jobs, believed boys needed discipline instead of comfort, and treated silence like a lesson I was supposed to understand.\nI was quiet.\nI liked books.\nNeither quality impressed him.\nWhen I was ten, he married Cheryl.\nShe was polite to me in the brief way people are polite to a stranger's child.\nShe never asked about my mother or what I missed.\nI started spending weekends with Aunt Diane, my mom's older sister, at her small house near the lake.\nDiane taught me how to make eggs without burning them.\nShe helped me with algebra.\nWhen she asked how school had gone, she stayed at the table long enough to hear the answer.\nDad called her a meddler.\nEvery time I returned, he found something else to criticize: how I stood, how I talked, even how often I said please.\nThat August, I'd been staying with Diane for two weeks.\nDad picked me up with his jaw clenched and his knuckles white around the steering wheel.\nWe drove for forty minutes without speaking.\nThen came the dirt road.\nAfter his truck disappeared, I walked until my legs hurt.\nAlmost two hours later, I reached a gas station and asked the woman behind the register if I could use her phone.\nI called Diane.\nI remember holding the receiver with both hands because I didn't want the woman behind the counter to see them shaking.\nWhen Diane answered, I gave her my name and the location.\nShe didn't ask what I had done wrong.\nShe drove out, found me, and placed a hand on my shoulder.\n“You're staying with me now.”\nThe next week, she filed for emergency custody.\nDad signed the papers without fighting.\nHe didn't ask for another visit or even call to make sure I'd gotten somewhere safely.\nFor eighteen years, I didn't hear his voice.\nNo birthday call.\nNo message asking how school was going.\nNothing when I finished my apprenticeship.\nAt first, I kept expecting him to change his mind.\nThen I stopped checking.\nI'm thirty-one now.\nI own a small heating and air-conditioning company with twelve employees, steady contracts, and vans that constantly need repairs.\nI started as an apprentice at sixteen.\nWhen I was twenty-two, Diane co-signed the loan for my first service van.\nI paid her back within fourteen months.\nI still sleep with the television on sometimes.\nQuiet rooms can take me straight back to that roadside.\nBut I've built a life that belongs to me.\nDiane is my family.\nThe people who show up when work gets hard are my people.\nI stopped waiting for Ray to decide I was worth coming back for.\nI knew he'd had a daughter with Cheryl.\nHer name was Megan.\nShe was around twenty-three now, and we'd never met.\nSometimes her photos appeared when I searched for relatives online.\nI saw ordinary birthdays and smiling family pictures.\nI closed the screen and went back to work.\nThen last Tuesday, I came home from a job site and found an ivory envelope inside my mailbox.\nGold lettering.\nMy address neatly written across the front.\nInside was a wedding invitation.\nMegan and a man named Kyle were getting married in October.\nI stood at the kitchen counter in my work boots, holding an invitation from a sister who had never once spoken to me.\nI almost threw it away.\nI set it beside my keys, picked it up again, and ran my thumb across the raised gold lettering.\nI couldn't decide whether the invitation was an olive branch or another way for that family to pretend nothing had ever happened.\nWrong address, I thought.\nOr maybe someone had added my name to a mailing list without asking.\nThen something slipped from behind the thick invitation card.\nA second envelope.\nSmaller.\nHandwritten.\nNo return address.\nOn the front, in careful cursive, were five words:\n“Please read this first.”\nI stared at them.\nI wondered what Ray had told his new family about me.\nI hadn't spoken to any of them in eighteen years, and Megan had grown up without knowing my side.\nHad she been told I'd left on purpose?\nThat I didn't want to know her?\nThat Diane had somehow kept us apart?\nI didn't know.\nThe paper felt strangely heavy in my hand.\nThe kitchen was silent except for the refrigerator humming and a car passing outside.\nI laid the wedding invitation flat and opened the smaller envelope.\nTwo folded letters slid onto the counter.\nOne was newer, covered front and back in handwriting I didn't recognize.\nThe other was old.\nIts edges had yellowed, and the creases were worn as though someone had opened it many times.\nI unfolded the older page.\nAnd recognized the handwriting immediately.\nIt belonged to my mother.\n\n(I know you’re curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. Please leave a ‘YES’ comment below and give us a “Like” to get the full story.)",
-    "wp_media_id": 39109,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-1200-pt.jpg"
-   },
-   "source_key": "post:61559846438723_122237473088328214",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-05 21:00": {
    "langs": {
     "AR": {

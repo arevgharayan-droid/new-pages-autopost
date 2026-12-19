@@ -24132,12 +24132,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130334029419554_3519672508215235",
        "error": null,
        "last_attempt": "2026-12-19T19:24:25+04:00",
        "mode": "schedule",
        "photo_id": "122130333975419554",
        "post_id": "1332465683280302_122130334029419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "I Married for Love, But on Our Wedding Night I Overheard My Husband Whisper, \"She's Finally in My Trap",
@@ -24202,7 +24204,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-en.jpg"
    },
    "source_key": "post:100045261260562_1751849956333696",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
