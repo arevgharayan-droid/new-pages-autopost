@@ -73,6 +73,7 @@
   "e4650c02272d8e27bb3f": "2026-12-08T21:42:27+00:00",
   "e78d873706af2cf686ff": "2026-12-06T21:50:47+00:00",
   "ecde0b4a07e98302eb7f": "2026-12-15T22:16:36+00:00",
+  "eda80859c4287a247e78": "2026-12-19T11:19:37+00:00",
   "f3ac42884e605590b9ff": "2026-12-17T06:09:20+00:00",
   "f57ea590669b084c7439": "2026-12-18T06:24:41+00:00",
   "fa97cb1285562ae7250e": "2026-12-17T06:37:09+00:00",
@@ -24141,7 +24142,74 @@
   },
   "2026-12-19 15:45": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dopo tre anni lontano, mio marito ha iniziato ad abbracciarmi nel sonno. Quando gli ho chiesto chi gli avesse insegnato, la sua risposta mi ha gelato il sangue",
+     "warnings": [
+      "длина текста FB 644 слов (исходник 879, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40557,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T15:45:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939721977_1489205136761608_8549479391162594210_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wjLIT8mh0P0Q7kNvwG0N27c&_nc_oc=Ado5ZU_aMmSZmqgMoqjD1IhW0HpxMQJmnGrRq3zoDdpl9NgPLBIpmxdArBJNgDsRLxk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GuO-YMXpn41PlnA7fKIpJA&_nc_tpa=Q5bMBQKW4VEl2FVLNimQfnYf5P2oEYL0ujwuZ65tQOGH6XNiY8yoHr7m2WnNg6WkwsVZA8M_CXXrUsXGNw&oh=00_AQWKr1KdTKXTT6ALTWyLtIN3JmIBC5tmf11iUOPf3GRYEA&oe=6B2C326F",
@@ -24153,7 +24221,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-it.jpg"
    },
    "source_key": "post:100070164069260_1489205223428266",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25202,7 +25270,7 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2026-12-19 15:45",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_1006843655538232": {
    "fingerprint": "6cb676a51d56d047bea1",
