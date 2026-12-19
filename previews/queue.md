@@ -140,9 +140,10 @@
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1AVMfsNccY/
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/1EhcU2bXpH/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1GA2d8K2ub/
-- ✅ чужая страница · 2051 знаков, фото есть · «My stepfather raised me like his own daughter after my mom died when I was 4 — during his funeral, a…»
+- ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1Ds5Rs7KEH/
+- ✅ чужая страница · 5733 знаков, фото есть · «On Christmas Eve, I arrived at my son's house carrying a turkey dish I'd prepared and gifts for my g…»
 
-### IT (17 стр.) — ждут публикации: 1
+### IT (17 стр.) — ждут публикации: 0
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -279,7 +280,8 @@
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1MrgGNFCsB/
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/p/1ERR4cvTEi/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1AZrf35eFG/
-- ✅ чужая страница · 3277 знаков, фото есть · «"Everyone doubted that my daughter's husband truly loved her because she has Down syndrome — but the…»
+- ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1GsYULgpar/
+- ⏭ уже взята (used, 2026-12-18 11:00): https://www.facebook.com/share/p/19dG94ujvv/
 
 ### EN (16 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -419,9 +421,10 @@
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1FU6HQdH7t/
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/18aQXWPChv/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1LhCWzweTd/
-- ✅ чужая страница · 3147 знаков, фото есть · «I married for love, but during my first night at my in-laws’ home, I heard my husband tell his mothe…»
+- ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1HHVdgPai6/
+- ✅ чужая страница · 5733 знаков, фото есть · «On Christmas Eve, I arrived at my son's house carrying a turkey dish I'd prepared and gifts for my g…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 0
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -538,5 +541,5 @@
 - ⏭ уже взята (used, 2026-12-19 01:25): https://www.facebook.com/share/1JPgqHmrf6/
 - ⏭ уже взята (used, 2026-12-19 15:45): https://www.facebook.com/share/1AL9yyp2ng/
 - ⏭ уже взята (used, 2026-12-19 16:30): https://www.facebook.com/share/1CCpP2egbm/
-- ✅ чужая страница · 2051 знаков, фото есть · «My stepfather raised me like his own daughter after my mom died when I was 4 — during his funeral, a…»
+- ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1Ds5Rs7KEH/
 
