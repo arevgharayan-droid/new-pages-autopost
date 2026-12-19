@@ -2872,7 +2872,7 @@
   "1359229170603183_122139527247478092": "2026-12-18T19:13:45+00:00",
   "1359229170603183_122139669147478092": "2026-12-18T21:33:05+00:00",
   "1359229170603183_122139789093478092": "2026-12-19T12:38:31+00:00",
-  "1359229170603183_122139791601478092": "2026-12-19T11:27:56+00:00"
+  "1359229170603183_122139791601478092": "2026-12-19T12:44:42+00:00"
  },
  "slots": {
   "2026-12-05 18:00": {
@@ -25273,21 +25273,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143417563427489_1180566194954154",
        "error": null,
        "last_attempt": "2026-12-19T15:30:12+04:00",
        "mode": "schedule",
        "photo_id": "122143417533427489",
        "post_id": "1349968994863034_122143417563427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139791601478092_1580580187237479",
        "error": null,
        "last_attempt": "2026-12-19T15:27:53+04:00",
        "mode": "schedule",
        "photo_id": "122139791565478092",
        "post_id": "1359229170603183_122139791601478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Cinq ans après l'avoir quitté, je l'ai croisé dans un ascenseur d'hôpital avec notre fille dans les bras, et ce soir-là, je l'ai entendu appeler son père",
@@ -25342,7 +25346,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-fr.jpg"
    },
    "source_key": "post:100070164069260_1487310270284428",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
