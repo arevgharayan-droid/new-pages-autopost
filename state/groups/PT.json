@@ -24156,7 +24156,10 @@
      "generated": true,
      "pages": {},
      "title": "Er prahlte vor dem Arzt seiner Ex-Frau mit seinem ungeborenen Sohn – dann legte der Doktor zwei Testergebnisse auf den Tisch",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40560,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -24168,7 +24171,10 @@
      "generated": true,
      "pages": {},
      "title": "Presumió que por fin tendría un hijo varón, pero el médico de su exesposa puso sobre la mesa dos resultados de hace cinco años",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40562,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -24184,7 +24190,10 @@
      "generated": true,
      "pages": {},
      "title": "Hij pochte bij de arts van zijn ex dat hij eindelijk een zoon kreeg, maar de dokter legde twee uitslagen van vijf jaar geleden op tafel",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40559,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -24196,7 +24205,10 @@
      "generated": true,
      "pages": {},
      "title": "Levei minha amante grávida à consulta e me gabei ao médico da minha ex: \"Finalmente vou ter um filho!\" Ele colocou dois exames sobre a mesa",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40561,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -24215,6 +24227,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-19T15:45:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939738851_1487004400315015_6902523355235660845_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IAVH5HeKTv0Q7kNvwGmp225&_nc_oc=AdqRNWdRmzQKoDvps8DbBX_cBz-x6RGEtMj254to_JVUZABGVSleq_vWdnPslX8UcnI&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jMBaBLrLspoyOSfHlmbloQ&_nc_tpa=Q5bMBQLYGZt5QQGpUuOwrJ3JYi3omqbfgijazlnHyoFtd73k-tHmsSpvUZWicyZFfsd3_7Hs2o53s6qWxg&oh=00_AQWZeg6HbUtIePquNTqBrl6mdotqpVqD9XoMGXFf1zTGsw&oe=6B2C32E8",
@@ -24226,7 +24239,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-pt.jpg"
    },
    "source_key": "post:100070164069260_1487848653563923",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25242,7 +25255,7 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2026-12-19 15:45",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100086378217913_971979759024622": {
    "fingerprint": "1196b9f0534e6328f39f",
