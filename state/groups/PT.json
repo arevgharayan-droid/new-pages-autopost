@@ -24409,7 +24409,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T16:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/932700746_1484651003883688_1648818288199275636_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mqMgp_t1J_IQ7kNvwEOdbnf&_nc_oc=AdqlKiBVyre5nOMm1_uwo5p1BrB_6uOa_WXzzgrWP5KaN8Vc2zJ8VvEnDiF4fKSU_l0&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0EYwhT8taA2RuTfEwAhQJw&_nc_tpa=Q5bMBQLE95cJWqythuRriesWyVuyyRQAu4pJJnbcMliPNXjD2IFeMP8QiweZC_MxP_qjEPxI8uMias41ng&oh=00_AQWh9izeiUFIZ3pqGACnccNy0nCHmWurtwY59NExdHd9qw&oe=6B2C556D",
+    "link": "https://www.facebook.com/share/1CCpP2egbm/",
+    "origin": "manual",
+    "page_id": "100070164069260",
+    "text": "I quietly packed my things and left my daughter's house after overhearing one phone call I was never supposed to hear.\n\nPart 1\n\nI quietly packed my things and left my daughter's house after overhearing one phone call I was never supposed to hear.\n\nThree months earlier, I had sold the house in Ashland, Ohio, where I had raised my children, cared for my husband through his final illness, and said goodbye to the life I understood.\n\nAfter the sale, I had $242,000 left, a few carefully packed boxes, and more trust than I realized. When my daughter asked me to move in with her family outside Cincinnati, it sounded like comfort.\n\nAfter a long drive through November rain, I pulled into their neat cul-de-sac, passed the row of matching mailboxes, and told myself I was being welcomed, not folded into someone else's plan.\n\nAt first, it felt like home in all the ways that matter when you are grieving. My granddaughter showed me how to use the streaming apps on the living room television. My daughter made weekend brunch while school forms and paper plates spread across the kitchen island.\n\nMy son-in-law carried in my boxes, praised my soup, asked thoughtful questions about my years as a nurse, and moved through the house with the easy confidence of a man who liked being seen as dependable. I let myself relax. I let myself believe I had landed somewhere safe.\n\nThen the money conversations began.\n\nNot sharply.\n\nNot all at once.\n\nJust a small comment here, a careful question there.\n\nA friend in financial planning. A suggestion that my savings should be doing more for me. A folder left open on the table beside a Costco fruit tray, as if decisions about my future belonged naturally among the ordinary clutter of family life. Every time I hesitated, the tone stayed patient. Every time I told myself not to read too much into it.\n\nThen one rainy Thursday evening, while my daughter was out with my granddaughter, I heard my son-in-law talking on the phone in the hallway just outside my room. He did not know I was home. I am not someone who exaggerates, and I know the difference between fear and observation.\n\nWhat I heard was careful, calm, and impossible to hear twice. It was not concern. It was not confusion. It was the kind of conversation that changes the temperature of a house in an instant.\n\nI did not confront him that night. Age teaches you that speaking too soon can turn you into the problem, especially when all you have is your own memory and someone else's polished explanation. So the next morning, I poured my coffee, smiled across the breakfast table, and acted as though nothing had changed.\n\nBut from that point on, I stopped thinking like a guest and started thinking like a woman who still knew how to protect what was hers.\n\nOver the next several days, I said very little and noticed everything. I made a few quiet calls from my car. I sorted my things without making it look like packing. And by the time they came home one morning, the guest room looked almost untouched. I was already miles away on the interstate, and what I left on the kitchen counter said far more than anything I could have said out loud.\n\nPart 2 is already in the first comment 😉 Type “GREAT” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40563,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-pt.jpg"
+   },
+   "source_key": "post:100070164069260_1484652827216839",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 18:00": {
    "langs": {},
@@ -25406,6 +25422,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-18 13:30",
    "status": "used"
+  },
+  "post:100070164069260_1484652827216839": {
+   "fingerprint": "f39c97adbd13239798c2",
+   "link": "https://www.facebook.com/share/1CCpP2egbm/",
+   "origin": "manual",
+   "page_id": "100070164069260",
+   "slot": "2026-12-19 16:30",
+   "status": "reserved"
   },
   "post:100070164069260_1487848653563923": {
    "fingerprint": "041d612323a62c482780",
