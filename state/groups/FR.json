@@ -2783,7 +2783,7 @@
   "1359229170603183_122139669147478092": "2026-12-18T21:33:05+00:00",
   "1359229170603183_122139789093478092": "2026-12-19T12:38:31+00:00",
   "1359229170603183_122139791601478092": "2026-12-19T12:44:42+00:00",
-  "1359229170603183_122139841677478092": "2026-12-19T15:26:06+00:00"
+  "1359229170603183_122139841677478092": "2026-12-19T15:58:51+00:00"
  },
  "slots": {
   "2026-12-05 19:30": {
@@ -25189,21 +25189,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143445655427489_1166873635924771",
        "error": null,
        "last_attempt": "2026-12-19T19:28:13+04:00",
        "mode": "schedule",
        "photo_id": "122143445601427489",
        "post_id": "1349968994863034_122143445655427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139841677478092_1903567427519969",
        "error": null,
        "last_attempt": "2026-12-19T19:26:02+04:00",
        "mode": "schedule",
        "photo_id": "122139841623478092",
        "post_id": "1359229170603183_122139841677478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Aux obsèques de mon beau-père, un inconnu m'a glissé de fouiller le tiroir du bas de son garage pour connaître la vérité sur la mort de ma mère",
@@ -25261,7 +25265,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-fr.jpg"
    },
    "source_key": "post:100045261260562_1752860406232651",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
