@@ -25250,7 +25250,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-20T02:20:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/941123497_1486135516980649_3210298242030603875_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rYWIVNTyDb0Q7kNvwElZLN6&_nc_oc=Adosh3w82RnA_fWT-3MjsPu2V-O64IgDNwroegsCiUJcWJN1LABd0WLTXK2_zTX0OtE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=m8ZizERVvX8KBokiKm5KyQ&_nc_tpa=Q5bMBQLj2q414iwX_w0ipV4swBAklnQJ-YShgpwRCKDPS34urVXYs5udC5nmuCOih7hDnTsj3bHWmhvPYA&oh=00_AQX8C0GdB3HdBAVU6WX26Tw74aUNBZ1J2Rb0VwsHiJUvfQ&oe=6B2CEC86",
+    "link": "https://www.facebook.com/share/1AFGPoav48/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic competition. He looked at me and snapped: “How dare you come here?” But when my twin boys walked onto the stage to receive their gold medals, his expression changed completely.\n\nThirteen years after Kevin walked away from our marriage, I never imagined I would see him again like this.\n\nBut there he was.\n\nStanding at one of the state's biggest youth academic competitions.\n\nLauren was right beside him.\n\nAnd her son, Cody, was wearing the colors of a prestigious private school.\n\nThe moment Kevin saw me, his expression changed.\n\n“Rachel?”\n\nIt was the first time in thirteen years that he had said my name directly to my face.\n\nThen his surprise turned into irritation.\n\n“What are you doing here?”\n\nLauren stepped toward me.\n\n“This is a private academic event.”\n\nI looked at her calmly.\n\n“Actually, it's a state competition.”\n\nKevin lowered his voice.\n\nBut anyone standing nearby could hear the bitterness in it.\n\n“How dare you show up here today?”\n\nHe hadn't noticed what really mattered.\n\nStanding behind me were Lucas and Noah.\n\nMy twins.\n\nThe two boys he had barely known for thirteen years.\n\nKevin looked past them.\n\nOr perhaps he simply had no idea who they had grown into.\n\n“I'm here for my sons,” I said.\n\nHe laughed.\n\n“Your sons?”\n\nHis eyes shifted toward them for barely a second.\n\nHe noticed their simple jackets.\n\nHe noticed their competition badges.\n\nBut he had no idea what those two boys were about to prove.\n\n“This weekend is important for Cody,” Kevin said.\n\nI looked at my sons.\n\n“It matters just as much to Lucas and Noah.”\n\nFor thirteen years, Kevin had missed their birthdays.\n\nTheir school concerts.\n\nTheir science projects.\n\nTheir late-night fevers.\n\nTheir victories.\n\nAnd every little moment that had turned two children into extraordinary young men.\n\nAnd yet he still believed I was there because of him.\n\nI didn't argue.\n\nI turned around.\n\n“Come on, boys.”\n\n“Registration closes in ten minutes.”\n\nAs we walked toward the university auditorium, Noah asked quietly:\n\n“Mom.”\n\n“That was him, wasn't it?”\n\nI nodded.\n\n“Yes.”\n\nLucas glanced back just once.\n\n“Our father?”\n\n“Yes.”\n\nThey said nothing more.\n\nBut Kevin had no idea that, a few hours later, he would finally see exactly what the sons he had ignored for so many years had become.\n\nPart 2 is already in the first comment 😉 Type “BEST” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40645,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-0220-fr.jpg"
+   },
+   "source_key": "post:100067526447776_1487823926811808",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-20 12:00": {
    "langs": {},
@@ -26439,6 +26455,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-18 13:30",
    "status": "used"
+  },
+  "post:100067526447776_1487823926811808": {
+   "fingerprint": "f99c10ff4193bfb091c6",
+   "link": "https://www.facebook.com/share/1AFGPoav48/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-20 02:20",
+   "status": "reserved"
   },
   "post:100070164069260_1487310270284428": {
    "fingerprint": "96e060f9665b170374d7",
