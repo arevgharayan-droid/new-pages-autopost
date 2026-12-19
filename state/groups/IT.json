@@ -24017,7 +24017,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T19:45:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937979868_1753785442806814_1555985530362405655_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PJ4mPNYcsGcQ7kNvwEiDUc6&_nc_oc=AdqXMCQZflFjVeks-2XRkOf4H0XyRK8xH9oXLc1ElyPmaOrdYh0ZTXDcu94GQ_BXdls&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=sao8zO_oV_6STSP3xWjsoA&_nc_tpa=Q5bMBQLY7rLx2vaBBBWaw9Ngc2nccWDX2bp_nsW6AfmHs56gqtlWwOh-zft1qceNqGdUJf5-8Jjz7ekkBw&oh=00_AQUJ-Xe3BZ7inBoGP2oD3xQPnOAN5mJ2Rby6Yifr_2uhUQ&oe=6B2C6DAD",
+    "link": "https://www.facebook.com/share/1GsYULgpar/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"Everyone doubted that my daughter's husband truly loved her because she has Down syndrome — but the day she delivered their baby, he vanished. Then his mother arrived at the hospital and asked, \"\"Do you really still not understand what's going on?\"\"\n\nMy daughter Meredith has Down syndrome. She'd never imagined finding true love.\n\nI always encouraged her, assuring her that someone as wonderful as her would eventually meet the right person.\n\nAnd she did.\n\nOr so I believed.\n\nThree years earlier, Meredith introduced me to Adam.\n\nHe was a tall, handsome, successful businessman who treated my daughter with such affection that seeing them together always made me smile.\n\nHowever, Meredith's friends and several relatives doubted Adam's motives.\n\n\"\"Be realistic,\"\" my sister told me. \"\"A man like him could be with anyone. Why would he choose Meredith?\"\"\n\nHer friends frequently made remarks like:\n\n\"\"He's rich and handsome, and he chose Meredith? What's in it for him?\"\"\n\nOr:\n\n\"\"You realize he must have some other reason for being with you, right? Do you really think he loves you?\"\"\n\nI watched those hurtful remarks make Meredith increasingly withdrawn and tearful.\n\nI tried my best to comfort her, encouraging her to ignore their opinions.\n\nSeeing my daughter happy was enough for me.\n\nEven after their wedding, people continued doubting Adam's intentions.\n\nI encouraged Meredith to disregard their comments and enjoy her marriage.\n\nThen Meredith and Adam announced they were having a baby.\n\nI was absolutely thrilled for them!\n\nThey both radiated happiness.\n\nEven our friends and relatives finally stopped making remarks. Everything seemed to be falling into place.\n\nBut yesterday evening, Meredith called, saying she believed she was going into labor. Adam hadn't returned from work, and she couldn't get hold of him.\n\nSince I lived nearby, I arrived within ten minutes and called an ambulance.\n\nMeredith was rushed to the hospital.\n\nThroughout her labor, I repeatedly called Adam, but he never answered.\n\nAfter ten unsuccessful attempts, I gave up and concentrated on supporting my daughter.\n\nLater that evening, my beautiful granddaughter was born.\n\nMeredith cradled her against her chest, tears rolling down her face.\n\n\"\"Mom, where's Adam? Did you call him?\"\"\n\nI had no idea what was happening, but I didn't want to distress her. I assured her he was probably on his way.\n\nEventually, Meredith drifted off to sleep.\n\nI carefully settled my granddaughter into the bassinet beside her mother's bed, walked into the hallway, and repeatedly tried reaching Adam.\n\nJust then, Adam's mother, Clarissa, appeared in the corridor.\n\nShe looked pale and exhausted, her eyes red from crying.\n\nI hurried over to her.\n\n\"\"Where's your son?! He never came home from work yesterday evening, and Meredith hasn't been able to reach him!\"\"\n\nShe glanced at Meredith's room before quickly averting her gaze.\n\n\"\"So you really don't know why Adam hasn't shown up?\"\"\n\nMy throat suddenly felt dry.\n\n\"\"How would I know?!\"\"\n\nShe studied my face for several moments.\n\nThen she whispered,\n\n\"\"Do you really still not understand what's going on? I guess it's time you learned the truth about why Adam married Meredith.\"\"\n\nMy heart dropped.\n\nRead the FULL STORY in the comment section of THIS post. 👇\"",
+    "wp_media_id": 40589,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-it.jpg"
+   },
+   "source_key": "post:100045261260562_1753785482806810",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 21:00": {
    "langs": {},
@@ -24725,6 +24741,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-18 11:00",
    "status": "used"
+  },
+  "post:100045261260562_1753785482806810": {
+   "fingerprint": "09a9f9c5855b727af49b",
+   "link": "https://www.facebook.com/share/1GsYULgpar/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-19 19:45",
+   "status": "reserved"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",

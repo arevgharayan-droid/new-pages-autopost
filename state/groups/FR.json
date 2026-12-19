@@ -24963,7 +24963,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T19:45:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939720044_1752859936232698_3239558259923425357_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3ZqNPCIg6RQQ7kNvwECEgd6&_nc_oc=AdpWXab9YWh5nJ00E6aFqlyTzKkSWXswtIuPafuXIpamqHW75vsQmgVR6j6JWtixDv8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_PsMBBqofvUBWmH9wN-Ahw&_nc_tpa=Q5bMBQJTTarTlqOOabuGDhcUwHWct6969iyGlpXCAcia7GPOujzS9wbru0Z90Mi3KuvKMNhOIzCO7HtEjQ&oh=00_AQUKfNh4rDfDcOwL_AW3rf9wctTSbcGY176tMiCcEtVOWQ&oe=6B2C7041",
+    "link": "https://www.facebook.com/share/1Ds5Rs7KEH/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My stepfather raised me like his own daughter after my mom died when I was 4 — during his funeral, an elderly man approached me and whispered, \"Check the bottom drawer in your stepfather's garage if you want the truth about what really happened to your mom.\"\n\nMy biological father abandoned us before I was born. He left while Mom was pregnant and never returned.\n\nMichael entered our lives when I was two. He married my mother in a quiet ceremony without much fuss. I couldn't remember life without him. In my earliest memories, he'd always been there.\n\nThen Mom died when I was four.\n\nThat's the reality I'd lived with my entire life.\n\nMichael always told me she'd died in a car accident. A rainy evening. A truck running a red light. It happened quickly. There was nothing she could've done. His story never changed. Not once.\n\nFrom then on, he became my whole world.\n\nHe prepared my school lunches. Sat in the front row during school performances. Showed me how to ride a bicycle, change a tire, and defend myself without being unkind. Whenever someone asked about me, he'd simply say, \"That's my daughter,\" as though nothing could be more obvious.\n\nI never questioned his love.\n\nNot once.\n\nWhen he became ill years later, I moved closer to him. Whenever he needed assistance, I was there. And when he died at 78, I felt I'd lost the only real parent I'd ever known.\n\nHis funeral was peaceful. Respectful. Everyone reminded me how fortunate I'd been to have him.\n\nThen an unfamiliar older man walked toward me.\n\nInstead of expressing sympathy, he leaned closer and lowered his voice, as though afraid someone might overhear.\n\n\"Check the bottom drawer in your stepfather's garage if you want the truth about what really happened to your mom,\" he said.\n\nThen he disappeared.\n\nI remained motionless, his words ringing louder in my ears than the organ playing behind me.\n\nAfter the funeral, I returned to the house he'd left me, unable to resist my curiosity.\n\nI headed directly into the garage.\n\nAnd pulled open the bottom drawer of his workbench. ⬇️",
+    "wp_media_id": 40590,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1945-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1752860406232651",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 21:00": {
    "langs": {},
@@ -25665,6 +25681,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-19 01:25",
    "status": "used"
+  },
+  "post:100045261260562_1752860406232651": {
+   "fingerprint": "0b138a67574512842baf",
+   "link": "https://www.facebook.com/share/1Ds5Rs7KEH/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-19 19:45",
+   "status": "reserved"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
