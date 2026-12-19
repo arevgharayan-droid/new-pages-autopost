@@ -65,6 +65,7 @@
   "2e6a24b9601b94aa34d7": "2026-12-18T06:33:32+00:00",
   "2f02d6108efb28dd8a72": "2026-12-13T23:41:50+00:00",
   "2f06b0932e384b2bf4d2": "2026-12-07T22:05:35+00:00",
+  "319dc582a97cdb4d5a55": "2026-12-19T15:24:40+00:00",
   "324e1ed1fe8bc77f2aaa": "2026-12-15T22:22:54+00:00",
   "33b7967ef04dfe896675": "2026-12-05T17:21:03+00:00",
   "34b33ac41eabf3eb832e": "2026-12-09T22:38:20+00:00",
@@ -76,6 +77,7 @@
   "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
   "3de0c71edf8c1f2d4781": "2026-12-10T22:59:54+00:00",
   "3efe5dbc5397234038d7": "2026-12-09T22:26:52+00:00",
+  "3fb2bf61627a4c798b12": "2026-12-19T15:24:40+00:00",
   "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
   "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
@@ -207,6 +209,7 @@
   "ad543c2dfc846335c34d": "2026-12-10T22:48:58+00:00",
   "adc797277e544014ea2d": "2026-12-19T11:19:45+00:00",
   "af110ddaa4f3fb2571ab": "2026-12-06T21:49:05+00:00",
+  "afe37382aa4be9bd0ac5": "2026-12-19T15:24:40+00:00",
   "b1b50ce046837ebc05c4": "2026-12-05T17:21:03+00:00",
   "b2d038f2c53825ff1466": "2026-12-14T00:05:14+00:00",
   "b5afbb7025ec4e429abf": "2026-12-08T21:37:49+00:00",
@@ -254,6 +257,7 @@
   "d6d78470b948df0df0ea": "2026-12-15T22:46:07+00:00",
   "d707b51d04bd9876d6e5": "2026-12-09T22:32:46+00:00",
   "d7c747d1304bb409be70": "2026-12-07T22:05:35+00:00",
+  "d7fadf000c3e71d3c6f6": "2026-12-19T15:24:40+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
   "d8b60fd55625e5df8978": "2026-12-17T06:22:44+00:00",
   "d9ac92773bbd990701f2": "2026-12-05T17:26:47+00:00",
@@ -23982,7 +23986,82 @@
   },
   "2026-12-19 19:45": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Stiefvater zog mich nach Mamas Tod groß wie seine eigene Tochter – auf seiner Beerdigung flüsterte mir ein fremder alter Mann zu, ich solle in der Garage nachsehen",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padrastro me crió como a su hija tras la muerte de mamá, pero en su funeral un anciano me susurró: \"Revisa el cajón de abajo en su garaje",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op de begrafenis van mijn stiefvader fluisterde een vreemde: \"Kijk in de onderste la in zijn garage als je de waarheid over je moeder wilt weten",
+     "warnings": [
+      "длина статьи 951 слов"
+     ]
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu padrasto me criou como filha depois que minha mãe morreu, mas no funeral dele um senhor sussurrou: \"Abra a última gaveta da garagem",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-19T19:45:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939720044_1752859936232698_3239558259923425357_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3ZqNPCIg6RQQ7kNvwECEgd6&_nc_oc=AdpWXab9YWh5nJ00E6aFqlyTzKkSWXswtIuPafuXIpamqHW75vsQmgVR6j6JWtixDv8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yVFswjEPY4omIJDiywt7Wg&_nc_tpa=Q5bMBQLOABfG7M19AnTSQ7NSBIv2mUW1lHQGOuHpvUtEz5wpDCd-iFxEwejXkQkS4ihj9f0RTn8XIifLgg&oh=00_AQUgCRJnDBR-y8ubHLiPRSeXcvhCkMB36TN3RUIlw_AXUg&oe=6B2C7041",
