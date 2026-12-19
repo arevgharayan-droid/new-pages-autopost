@@ -8,7 +8,6 @@
   "03796a5be3e82246dabe": "2026-12-18T06:33:32+00:00",
   "03fd14bcd16c050ea261": "2026-12-15T20:52:14+00:00",
   "04efe316e5ee5985e779": "2026-12-13T23:51:51+00:00",
-  "05aad53c0e2ed4a52fe1": "2026-12-05T16:19:26+00:00",
   "068e99fbc496de9b33f5": "2026-12-15T22:28:58+00:00",
   "06a03a081b2889ecb951": "2026-12-10T23:05:41+00:00",
   "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
@@ -43,7 +42,6 @@
   "1f03af091b98a193f8c2": "2026-12-17T06:37:27+00:00",
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
-  "20355a839904db0fafcd": "2026-12-05T16:19:26+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
   "219c9101ad7902e5e81f": "2026-12-17T06:22:44+00:00",
   "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
@@ -117,7 +115,6 @@
   "5c5a5589fe64452bac5e": "2026-12-08T21:37:49+00:00",
   "5d137e4746c9acac4842": "2026-12-10T22:42:47+00:00",
   "5d1c527069a1be74fbcf": "2026-12-12T22:13:27+00:00",
-  "5eb8428665ce8967d97f": "2026-12-05T16:19:26+00:00",
   "5f9d76644ddebefcdca1": "2026-12-18T06:05:08+00:00",
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
   "614bc08f40c94cd27d9a": "2026-12-17T20:59:03+00:00",
@@ -131,7 +128,6 @@
   "66dd6fbd4b2f121e9b12": "2026-12-15T22:32:59+00:00",
   "66f16e21261020ed8d63": "2026-12-08T21:36:54+00:00",
   "681f05fc7f8006b9ea02": "2026-12-17T20:59:03+00:00",
-  "686b4657e7e218db062d": "2026-12-05T16:18:32+00:00",
   "6a4657995a5f3162c51c": "2026-12-12T11:08:45+00:00",
   "6cc42360dd1331309efc": "2026-12-15T22:22:54+00:00",
   "6e17dd1fe8df55fd6893": "2026-12-14T22:36:25+00:00",
@@ -140,7 +136,6 @@
   "6eec1775dbd1578e0e84": "2026-12-17T06:37:27+00:00",
   "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
   "6fffc93283440c824fd1": "2026-12-14T00:05:14+00:00",
-  "70f8d97be085a27f5cca": "2026-12-05T16:18:32+00:00",
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
   "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
@@ -156,7 +151,6 @@
   "82c1514e9f042904d60c": "2026-12-10T22:48:58+00:00",
   "83c495649e62a4f6c7fd": "2026-12-08T21:37:49+00:00",
   "8451c840f8a646f8be61": "2026-12-05T17:26:47+00:00",
-  "864fa0867cd8a63aeeeb": "2026-12-05T16:19:26+00:00",
   "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
   "86944151ba6a4fd9c22d": "2026-12-17T06:22:44+00:00",
   "87f35d45ee13d537931d": "2026-12-09T22:38:20+00:00",
@@ -290,7 +284,6 @@
   "f07ccf8c2a09d2db3b45": "2026-12-18T06:11:21+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
   "f19d5022930928a0c403": "2026-12-12T11:09:32+00:00",
-  "f319442046994c67a7b8": "2026-12-05T16:18:32+00:00",
   "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
   "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
   "f52d9217ddd6785e7573": "2026-12-14T22:42:21+00:00",
@@ -302,12 +295,10 @@
   "fbc4d9e67b8aeafe5cce": "2026-12-09T22:44:40+00:00",
   "fc0cc87d1ce1aeb17c7a": "2026-12-07T22:22:21+00:00",
   "fc497ee92162d14d3db4": "2026-12-10T23:05:41+00:00",
-  "fd4c777161ae521295d3": "2026-12-05T16:18:32+00:00",
   "fe70de237853d0031287": "2026-12-07T22:38:32+00:00",
   "ff7d90ddbce768696dc7": "2026-12-15T20:52:14+00:00"
  },
  "outputs": {
-  "1024244057448787_122131470861305242": "2026-12-05T17:10:14+00:00",
   "1024244057448787_122131471761305242": "2026-12-05T20:10:54+00:00",
   "1024244057448787_122131477593305242": "2026-12-05T18:39:44+00:00",
   "1024244057448787_122131486857305242": "2026-12-06T08:10:57+00:00",
@@ -386,7 +377,6 @@
   "1024244057448787_122133465621305242": "2026-12-19T12:35:23+00:00",
   "1024244057448787_122133466191305242": "2026-12-19T12:40:48+00:00",
   "1024244057448787_122133485397305242": "2026-12-19T15:55:47+00:00",
-  "1087024577829555_122128559859306568": "2026-12-05T17:12:09+00:00",
   "1087024577829555_122128560357306568": "2026-12-05T20:12:51+00:00",
   "1087024577829555_122128565151306568": "2026-12-05T18:40:45+00:00",
   "1087024577829555_122128577547306568": "2026-12-06T08:12:50+00:00",
@@ -465,7 +455,6 @@
   "1087024577829555_122129730627306568": "2026-12-19T12:37:18+00:00",
   "1087024577829555_122129730993306568": "2026-12-19T12:42:43+00:00",
   "1087024577829555_122129750583306568": "2026-12-19T15:57:44+00:00",
-  "1152263657979221_122126938689422051": "2026-12-05T17:07:59+00:00",
   "1152263657979221_122126939427422051": "2026-12-05T20:08:32+00:00",
   "1152263657979221_122126948067422051": "2026-12-05T18:38:39+00:00",
   "1152263657979221_122126976207422051": "2026-12-06T08:08:35+00:00",
@@ -544,7 +533,6 @@
   "1152263657979221_122128813731422051": "2026-12-19T12:33:11+00:00",
   "1152263657979221_122128814289422051": "2026-12-19T12:38:30+00:00",
   "1152263657979221_122128840233422051": "2026-12-19T15:53:27+00:00",
-  "1171031499435218_122136206025427262": "2026-12-05T17:08:18+00:00",
   "1171031499435218_122136207909427262": "2026-12-05T20:08:59+00:00",
   "1171031499435218_122136216801427262": "2026-12-05T18:38:48+00:00",
   "1171031499435218_122136241623427262": "2026-12-06T08:09:02+00:00",
@@ -623,7 +611,6 @@
   "1171031499435218_122138504013427262": "2026-12-19T12:33:31+00:00",
   "1171031499435218_122138504763427262": "2026-12-19T12:38:51+00:00",
   "1171031499435218_122138534049427262": "2026-12-19T15:53:52+00:00",
-  "1173139019226829_122128867731434484": "2026-12-05T17:08:39+00:00",
   "1173139019226829_122128868631434484": "2026-12-05T20:09:19+00:00",
   "1173139019226829_122128874685434484": "2026-12-05T18:38:57+00:00",
   "1173139019226829_122128895007434484": "2026-12-06T08:09:21+00:00",
@@ -702,7 +689,6 @@
   "1173139019226829_122130980679434484": "2026-12-19T12:33:52+00:00",
   "1173139019226829_122130981519434484": "2026-12-19T12:39:13+00:00",
   "1173139019226829_122131018275434484": "2026-12-19T15:54:15+00:00",
-  "1174850269054562_122132724651429628": "2026-12-05T17:09:04+00:00",
   "1174850269054562_122132725023429628": "2026-12-05T20:09:42+00:00",
   "1174850269054562_122132730543429628": "2026-12-05T18:39:08+00:00",
   "1174850269054562_122132754039429628": "2026-12-06T08:09:47+00:00",
@@ -781,7 +767,6 @@
   "1174850269054562_122134874739429628": "2026-12-19T12:34:13+00:00",
   "1174850269054562_122134875525429628": "2026-12-19T12:39:37+00:00",
   "1174850269054562_122134897359429628": "2026-12-19T15:54:37+00:00",
-  "1177473045460010_122131472637417362": "2026-12-05T17:09:28+00:00",
   "1177473045460010_122131473513417362": "2026-12-05T20:10:05+00:00",
   "1177473045460010_122131484403417362": "2026-12-05T18:39:19+00:00",
   "1177473045460010_122131507413417362": "2026-12-06T08:10:09+00:00",
@@ -1924,7 +1909,6 @@
   "122172939362730181": "2026-12-19T11:25:16+00:00",
   "122172939896730181": "2026-12-19T11:30:48+00:00",
   "122172954674730181": "2026-12-19T15:29:48+00:00",
-  "1235586376308601_122127730227438484": "2026-12-05T17:09:50+00:00",
   "1235586376308601_122127730869438484": "2026-12-05T20:10:28+00:00",
   "1235586376308601_122127737673438484": "2026-12-05T18:39:32+00:00",
   "1235586376308601_122127754461438484": "2026-12-06T08:10:34+00:00",
@@ -2003,7 +1987,6 @@
   "1235586376308601_122129570709438484": "2026-12-19T12:35:00+00:00",
   "1235586376308601_122129571393438484": "2026-12-19T12:40:23+00:00",
   "1235586376308601_122129593755438484": "2026-12-19T15:55:23+00:00",
-  "1244444885420265_122135494287427595": "2026-12-05T17:07:46+00:00",
   "1244444885420265_122135495517427595": "2026-12-05T20:08:06+00:00",
   "1244444885420265_122135501805427595": "2026-12-05T18:38:30+00:00",
   "1244444885420265_122135524851427595": "2026-12-06T08:08:08+00:00",
@@ -2082,7 +2065,6 @@
   "1244444885420265_122138005935427595": "2026-12-19T12:32:46+00:00",
   "1244444885420265_122138006655427595": "2026-12-19T12:38:04+00:00",
   "1244444885420265_122138046387427595": "2026-12-19T15:53:01+00:00",
-  "1302761819594789_122129889087502416": "2026-12-05T17:10:37+00:00",
   "1302761819594789_122129891433502416": "2026-12-05T20:11:22+00:00",
   "1302761819594789_122129909973502416": "2026-12-05T18:39:57+00:00",
   "1302761819594789_122130185787502416": "2026-12-06T08:11:23+00:00",
@@ -2161,7 +2143,6 @@
   "1302761819594789_122135139507502416": "2026-12-19T12:35:45+00:00",
   "1302761819594789_122135140497502416": "2026-12-19T12:41:11+00:00",
   "1302761819594789_122135187963502416": "2026-12-19T15:56:13+00:00",
-  "1415822921604354_122126560557501700": "2026-12-05T17:10:58+00:00",
   "1415822921604354_122126561781501700": "2026-12-05T20:11:41+00:00",
   "1415822921604354_122126571579501700": "2026-12-05T18:40:09+00:00",
   "1415822921604354_122126605821501700": "2026-12-06T08:11:41+00:00",
@@ -2240,7 +2221,6 @@
   "1415822921604354_122130224253501700": "2026-12-19T12:36:08+00:00",
   "1415822921604354_122130224961501700": "2026-12-19T12:41:33+00:00",
   "1415822921604354_122130269835501700": "2026-12-19T15:56:32+00:00",
-  "1419259861265391_122120124051514001": "2026-12-05T17:11:21+00:00",
   "1419259861265391_122120126367514001": "2026-12-05T20:12:04+00:00",
   "1419259861265391_122120139129514001": "2026-12-05T18:40:20+00:00",
   "1419259861265391_122120171139514001": "2026-12-06T08:12:03+00:00",
@@ -2319,7 +2299,6 @@
   "1419259861265391_122123304453514001": "2026-12-19T12:36:31+00:00",
   "1419259861265391_122123305539514001": "2026-12-19T12:41:56+00:00",
   "1419259861265391_122123344233514001": "2026-12-19T15:56:57+00:00",
-  "1493487907172332_122119130889520102": "2026-12-05T17:11:44+00:00",
   "1493487907172332_122119131999520102": "2026-12-05T20:12:26+00:00",
   "1493487907172332_122119143555520102": "2026-12-05T18:40:33+00:00",
   "1493487907172332_122119174275520102": "2026-12-06T08:12:26+00:00",
@@ -2398,7 +2377,6 @@
   "1493487907172332_122122538697520102": "2026-12-19T12:36:53+00:00",
   "1493487907172332_122122539603520102": "2026-12-19T12:42:19+00:00",
   "1493487907172332_122122569885520102": "2026-12-19T15:57:20+00:00",
-  "580671671787911_122171880194730181": "2026-12-05T17:12:31+00:00",
   "580671671787911_122171880728730181": "2026-12-05T20:13:17+00:00",
   "580671671787911_122171884760730181": "2026-12-05T18:40:59+00:00",
   "580671671787911_122171895452730181": "2026-12-06T08:13:16+00:00",
@@ -2479,285 +2457,6 @@
   "580671671787911_122172954728730181": "2026-12-19T15:58:06+00:00"
  },
  "slots": {
-  "2026-12-05 21:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_attempts": 10,
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126938689422051_1159359670344196",
-       "error": null,
-       "last_attempt": "2026-12-05T17:24:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122126938659422051",
-       "post_id": "1152263657979221_122126938689422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136206025427262_1102102019537634",
-       "error": null,
-       "last_attempt": "2026-12-05T17:24:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122136205995427262",
-       "post_id": "1171031499435218_122136206025427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128867731434484_1918191239382232",
-       "error": null,
-       "last_attempt": "2026-12-05T17:25:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122128867701434484",
-       "post_id": "1173139019226829_122128867731434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132724651429628_1683748449821979",
-       "error": null,
-       "last_attempt": "2026-12-05T17:25:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122132724621429628",
-       "post_id": "1174850269054562_122132724651429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131472637417362_2384773355702621",
-       "error": null,
-       "last_attempt": "2026-12-05T17:24:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122131472607417362",
-       "post_id": "1177473045460010_122131472637417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127730227438484_1671789907934403",
-       "error": null,
-       "last_attempt": "2026-12-05T17:25:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122127730197438484",
-       "post_id": "1235586376308601_122127730227438484",
-       "status": "done"
-      }
-     },
-     "title": "Er verschwand zwei Jahre lang, doch beim Vater-Tochter-Tanz stand er plötzlich im rosa Tutu vor unserer Tochter",
-     "warnings": [
-      "длина текста FB 509 слов (исходник 614, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 39172,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_attempts": 10,
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128559859306568_1850372209539385",
-       "error": null,
-       "last_attempt": "2026-12-05T17:28:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122128559829306568",
-       "post_id": "1087024577829555_122128559859306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122171880194730181_959206910457870",
-       "error": null,
-       "last_attempt": "2026-12-05T17:28:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122171880164730181",
-       "post_id": "580671671787911_122171880194730181",
-       "status": "done"
-      }
-     },
-     "title": "Mi esposo me pidió una pausa y desapareció dos años, pero en el espectáculo escolar de nuestra hija de 8 años apareció con un tutú rosa y dijo algo que me dejó sin aliento",
-     "warnings": [
-      "длина текста FB 511 слов (исходник 614, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 39175,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_attempts": 10,
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122135494287427595_1155848717422662",
-       "error": null,
-       "last_attempt": "2026-12-05T17:23:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122135494239427595",
-       "post_id": "1244444885420265_122135494287427595",
-       "status": "done"
-      }
-     },
-     "title": "Mijn man vroeg om een pauze en verdween twee jaar lang, tot hij tijdens het vader-dochterdansje van onze dochter plotseling op het podium stond",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39171,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_attempts": 10,
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131470861305242_2362966721165859",
-       "error": null,
-       "last_attempt": "2026-12-05T17:27:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122131470831305242",
-       "post_id": "1024244057448787_122131470861305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129889087502416_1067826903033166",
-       "error": null,
-       "last_attempt": "2026-12-05T17:27:15+04:00",
-       "mode": "schedule",
-       "photo_id": "122129889051502416",
-       "post_id": "1302761819594789_122129889087502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122126560557501700_1143081668348189",
-       "error": null,
-       "last_attempt": "2026-12-05T17:26:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122126560521501700",
-       "post_id": "1415822921604354_122126560557501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120124051514001_1470212577962364",
-       "error": null,
-       "last_attempt": "2026-12-05T17:26:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122120124021514001",
-       "post_id": "1419259861265391_122120124051514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122119130889520102_1794108225220919",
-       "error": null,
-       "last_attempt": "2026-12-05T17:26:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122119130859520102",
-       "post_id": "1493487907172332_122119130889520102",
-       "status": "done"
-      }
-     },
-     "title": "Meu marido sumiu por dois anos, mas na apresentação de pai e filha da escola apareceu de tutu rosa e revelou a verdade que mudou tudo",
-     "warnings": [
-      "длина текста FB 504 слов (исходник 614, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 39173,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-05T21:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/914661420_122128780233316334_3664093742251226626_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UnhqSWuBpF4Q7kNvwH1lWUZ&_nc_oc=Adpeg7gagku6OtzVdEtfjWBDxgKeqo8iOklZkCBM4R9JxfptoSmitDfu4lNRUjHgSE4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pZXsqnpWWuFKLWMvcycqHg&_nc_tpa=Q5bMBQLsxugkSH3tR4J-tOLwvF0E8FtcsBQlRCLH9C5wzs0rXZRB8IPbi_pHhkVVHiTWVE5-pbdhgQxiwg&oh=00_AQWGZ_TXQXs31jCQ0WWyW5y3qTfbIGbB9Ud80rtiXiukQg&oe=6B18D9C9",
-    "link": "https://www.facebook.com/share/1FL3p5FFa2/",
-    "origin": "manual",
-    "page_id": "61589490035610",
-    "text": "Mon mari m’a demandé de faire une pause dans notre mariage, puis il a disparu pendant deux ans. Mais lorsque notre fille de 8 ans devait participer à un spectacle père-fille à l’école, il est soudainement apparu sur scène et a déclaré : « J’ai quelque chose de très important à vous dire. » 😱 😨\n\nDeux ans plus tôt, mon mari m’avait annoncé qu’il avait besoin de temps et d’espace pour mettre de l’ordre dans ses pensées. Nous ne nous étions pas disputés, il n’y avait eu aucun problème. Son départ avait été totalement inattendu.\n\nIl avait embrassé notre petite fille, lui avait promis de revenir bientôt, puis il était parti.\n\nMais les jours avaient passé, puis les semaines. Au début, il appelait de temps en temps, mais ses appels étaient de plus en plus courts, jusqu’au jour où ils avaient complètement cessé.\n\nUn soir, ma fille serrait son jouet préféré contre elle et m’a demandé tout doucement :\n\n— Maman, est-ce que papa ne m’aime plus ?\n\nJe l’ai serrée très fort dans mes bras, en essayant de retenir mes larmes.\n\n— Mais bien sûr qu’il t’aime, ma chérie.\n\nPourtant, moi-même, je ne savais plus quoi croire.\n\nLa semaine dernière, l’école a annoncé qu’un spectacle de danse père-fille allait avoir lieu. Ma fille est rentrée à la maison avec un petit flyer rose à la main.\n\n— Maman, est-ce que papa pourrait venir ? Juste cette fois ?\n\n— Je vais essayer, ma chérie.\n\nJ’ai appelé mon mari dix-sept fois, mais il n’a pas répondu.\n\nLe jour du spectacle, ma fille a enfilé sa petite tenue de danse rose et a même noué un ruban autour du cou de son jouet préféré.\n\n— Peut-être que papa me reconnaîtra si je porte sa couleur préférée.\n\nCes mots m’ont brisé le cœur.\n\nÀ l’école, tous les pères se préparaient joyeusement à danser avec leurs filles. Ils ajustaient leurs petites robes, prenaient des photos et souriaient. Quant à ma petite fille, elle ne cessait de regarder l’entrée, espérant que son père finirait par arriver.\n\nLorsque le tour de sa classe est arrivé, ma fille est montée seule sur scène.\n\nLa musique a commencé, mais elle n’a pas bougé. Elle regardait simplement la chaise vide à côté de moi.\n\nSoudain, une voix d’homme a retenti au fond de la salle :\n\n— Attendez ! S’il vous plaît, attendez !\n\nUn homme avançait précipitamment entre les rangées de sièges. Il portait un tutu rose par-dessus son jean, ses cheveux étaient en bataille et il était complètement essoufflé.\n\nC’était mon mari.\n\n— Papa !\n\nMa fille a crié de joie et s’est précipitée dans ses bras.\n\nMon mari l’a soulevée et l’a fait tourner dans les airs. Toute la salle a éclaté en applaudissements, tandis que je n’arrivais plus à retenir mes larmes.\n\nMais ensuite, il a reposé notre fille, a demandé le micro à l’institutrice et s’est adressé à toutes les personnes présentes.\n\nLe silence est tombé dans la salle.\n\nIl m’a regardée droit dans les yeux.\n\n— Je sais que rien ne pourra justifier ce que j’ai fait. Mais vous devez savoir pourquoi j’ai réellement abandonné ma famille. Je ne peux plus cacher la vérité.\n\nIl a glissé la main sous sa chemise et en a sorti quelque chose. Ses mains tremblaient.\n\nJe souriais encore, mais son expression m’a fait comprendre que ce retour n’avait rien d'ordinaire.\n\nEt lorsque j’ai entendu ses paroles suivantes, mes jambes ont flanché et j’ai failli m’évanouir… 😲  Lire la suite dans le 1er commentaire 👇👇",
-    "wp_media_id": 39135,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261205-2100-pt.jpg"
-   },
-   "source_key": "post:61589490035610_122128861851316334",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-05 22:30": {
    "adhoc": true,
    "langs": {
@@ -24022,6 +23721,11 @@
   "2026-12-20 18:00": {
    "langs": {},
    "slot_iso": "2026-12-20T18:00:00+04:00",
+   "status": "no_source"
+  },
+  "2026-12-20 21:00": {
+   "langs": {},
+   "slot_iso": "2026-12-20T21:00:00+04:00",
    "status": "no_source"
   }
  },
