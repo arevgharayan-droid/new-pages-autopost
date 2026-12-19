@@ -85,6 +85,7 @@
   "401a1cad45020034c65e": "2026-12-05T13:29:19+00:00",
   "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42733ba79b1c3049e18e": "2026-12-10T22:54:25+00:00",
+  "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
   "42cab27af64947adbb89": "2026-12-17T06:37:27+00:00",
   "42ef4ec1bec39a21139c": "2026-12-18T06:33:32+00:00",
   "43baf559c8866b81cd9a": "2026-12-07T22:34:41+00:00",
@@ -96,6 +97,7 @@
   "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
   "491ac86ffd8451399569": "2026-12-08T21:31:53+00:00",
   "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
+  "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "4a931ab1331b029769ab": "2026-12-05T13:41:06+00:00",
   "4b7252fe2b864ed6680c": "2026-12-12T11:08:45+00:00",
   "4bafed3831983d3167d5": "2026-12-10T22:59:54+00:00",
@@ -103,6 +105,7 @@
   "4d628df36c461c20e5d2": "2026-12-07T22:16:27+00:00",
   "4e65f0b444cffcb85706": "2026-12-05T13:17:42+00:00",
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
+  "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
   "5253ab2fcd13c7185223": "2026-12-08T21:42:50+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
@@ -219,6 +222,7 @@
   "acc9e006d9c7e64bf06e": "2026-12-14T22:49:10+00:00",
   "ad0919cd80e03bf1c005": "2026-12-17T20:59:03+00:00",
   "ad543c2dfc846335c34d": "2026-12-10T22:48:58+00:00",
+  "adc797277e544014ea2d": "2026-12-19T11:19:45+00:00",
   "af110ddaa4f3fb2571ab": "2026-12-06T21:49:05+00:00",
   "af1254f5ec8d0bdf3862": "2026-12-05T14:21:11+00:00",
   "b1b50ce046837ebc05c4": "2026-12-05T17:21:03+00:00",
@@ -24137,7 +24141,80 @@
   },
   "2026-12-19 15:45": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er prahlte vor dem Arzt seiner Ex-Frau mit seinem ungeborenen Sohn – dann legte der Doktor zwei Testergebnisse auf den Tisch",
+     "warnings": []
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Presumió que por fin tendría un hijo varón, pero el médico de su exesposa puso sobre la mesa dos resultados de hace cinco años",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hij pochte bij de arts van zijn ex dat hij eindelijk een zoon kreeg, maar de dokter legde twee uitslagen van vijf jaar geleden op tafel",
+     "warnings": []
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Levei minha amante grávida à consulta e me gabei ao médico da minha ex: \"Finalmente vou ter um filho!\" Ele colocou dois exames sobre a mesa",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-19T15:45:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939738851_1487004400315015_6902523355235660845_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IAVH5HeKTv0Q7kNvwGmp225&_nc_oc=AdqRNWdRmzQKoDvps8DbBX_cBz-x6RGEtMj254to_JVUZABGVSleq_vWdnPslX8UcnI&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jMBaBLrLspoyOSfHlmbloQ&_nc_tpa=Q5bMBQLYGZt5QQGpUuOwrJ3JYi3omqbfgijazlnHyoFtd73k-tHmsSpvUZWicyZFfsd3_7Hs2o53s6qWxg&oh=00_AQWZeg6HbUtIePquNTqBrl6mdotqpVqD9XoMGXFf1zTGsw&oe=6B2C32E8",
