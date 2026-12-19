@@ -9,6 +9,7 @@
   "0e8108f1db301884cb16": "2026-12-07T22:19:06+00:00",
   "11388659168b896d40cc": "2026-12-12T22:33:50+00:00",
   "1143b305cc606cefa088": "2026-12-12T11:52:15+00:00",
+  "1c633b287c4ece597c5f": "2026-12-19T17:15:10+00:00",
   "20b0c70f617d73ef7b15": "2026-12-06T21:43:03+00:00",
   "230c24b1d733b81409f4": "2026-12-19T15:24:40+00:00",
   "24f9cb62e4db273e8328": "2026-12-14T00:02:08+00:00",
@@ -24984,7 +24985,72 @@
   },
   "2026-12-19 21:40": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils m'a fermé la porte le soir de Noël en disant « Personne », alors j'ai annulé tous mes virements",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40609,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T21:40:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QmehJ4VA7iwQ7kNvwHk6aee&_nc_oc=Ado-cAMLT4u6h7uKRkjxP4nfWzA8gA8nIiDCzBMIYBNjuzGzybqFRdMJxOF9zaeSrlU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=3sFnp5Ec6umA5rDRKk86ew&_nc_tpa=Q5bMBQJAatdz2RoDSMRnrOswSbbrS5eBq7vX2ggVP44rkS51Sp2-CIwzUpKljYeWJcwX0SgBuEy7GFsGVg&oh=00_AQVYINLghVaUSRuDX-dXaT_XwifsjvHnAFK_aYOkAaC8Lw&oe=6B2CA398",
@@ -24996,7 +25062,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2140-fr.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25702,7 +25768,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 21:40",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752842336234458": {
    "fingerprint": "4f5afb45bc718d46c9c7",
