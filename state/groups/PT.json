@@ -36,6 +36,7 @@
   "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
   "16ab6c6630b3644deee7": "2026-12-09T22:44:40+00:00",
   "17edd4f9130c9a1741b2": "2026-12-09T22:26:52+00:00",
+  "18c3b4c95150cb83aa6c": "2026-12-19T11:25:50+00:00",
   "1a6e0a8454990382fcbf": "2026-12-09T22:32:46+00:00",
   "1be4de439a9fba4650c9": "2026-12-10T22:42:47+00:00",
   "1c298a2e65caf19c3402": "2026-12-14T23:08:19+00:00",
@@ -201,6 +202,7 @@
   "9d1b2bfe6f50bfbbe1bb": "2026-12-08T21:37:49+00:00",
   "9dd042322cd18fd61a58": "2026-12-15T22:16:40+00:00",
   "a04bfe8a3e3c43e6cac9": "2026-12-05T17:26:47+00:00",
+  "a06115a1187ddd5a9c53": "2026-12-19T11:25:50+00:00",
   "a07fbfa21ce1193e2938": "2026-12-14T22:36:25+00:00",
   "a0a524574dbcba1d4009": "2026-12-17T06:10:39+00:00",
   "a0c2aec550d31ef7011a": "2026-12-14T22:49:10+00:00",
@@ -258,6 +260,7 @@
   "cd789bc3d5577999f23d": "2026-12-05T20:14:30+00:00",
   "cf3977f8c69c7c7dcc08": "2026-12-12T11:08:45+00:00",
   "cf8bfc942f61c506bd91": "2026-12-05T14:21:11+00:00",
+  "cf9f56bc70a55422138d": "2026-12-19T11:25:50+00:00",
   "d00158ff6fdd6ccab759": "2026-12-15T22:16:40+00:00",
   "d09fcff9b4309e14f701": "2026-12-07T22:44:40+00:00",
   "d180ef2e3d863df98325": "2026-12-15T22:28:58+00:00",
@@ -297,6 +300,7 @@
   "ea852d972c9a15dabbec": "2026-12-12T22:20:47+00:00",
   "eba071ad761d643ce5c4": "2026-12-18T06:28:01+00:00",
   "ebd4cd0c5a974c930271": "2026-12-14T23:08:19+00:00",
+  "ecb0f10669b294576507": "2026-12-19T11:25:50+00:00",
   "ed12334513fc200aebdb": "2026-12-07T22:44:40+00:00",
   "ed2f8972d8e58d0fad66": "2026-12-05T17:21:03+00:00",
   "ed899b8e6af6c6a00b85": "2026-12-05T13:05:51+00:00",
@@ -24407,7 +24411,93 @@
   },
   "2026-12-19 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich hörte ein Telefonat, das ich nie hören sollte – und verließ das Haus meiner Tochter still und leise",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40568,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Escuché una llamada que nunca debí oír en casa de mi hija, y esa misma semana me fui sin decir una palabra",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40571,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik pakte stilletjes mijn spullen en verliet het huis van mijn dochter nadat ik één telefoongesprek had gehoord dat niet voor mijn oren bestemd was",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40567,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ouvi uma ligação que nunca deveria ter ouvido na casa da minha filha — e, em silêncio, fiz as malas e fui embora",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40569,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/932700746_1484651003883688_1648818288199275636_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=mqMgp_t1J_IQ7kNvwEOdbnf&_nc_oc=AdqlKiBVyre5nOMm1_uwo5p1BrB_6uOa_WXzzgrWP5KaN8Vc2zJ8VvEnDiF4fKSU_l0&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=0EYwhT8taA2RuTfEwAhQJw&_nc_tpa=Q5bMBQLE95cJWqythuRriesWyVuyyRQAu4pJJnbcMliPNXjD2IFeMP8QiweZC_MxP_qjEPxI8uMias41ng&oh=00_AQWh9izeiUFIZ3pqGACnccNy0nCHmWurtwY59NExdHd9qw&oe=6B2C556D",
@@ -24419,7 +24509,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-pt.jpg"
    },
    "source_key": "post:100070164069260_1484652827216839",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25429,7 +25519,7 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2026-12-19 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1487848653563923": {
    "fingerprint": "041d612323a62c482780",
