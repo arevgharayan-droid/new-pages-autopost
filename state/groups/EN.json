@@ -42,6 +42,7 @@
   "753e885c341e84e77941": "2026-12-12T22:21:12+00:00",
   "78cae33c45e1b2295dfb": "2026-12-13T23:51:31+00:00",
   "7a53b53441f9c17a3ea0": "2026-12-13T23:56:58+00:00",
+  "7b27dbdcde405958a3f1": "2026-12-19T17:15:04+00:00",
   "7c072dee19a92016f9d8": "2026-12-07T22:23:30+00:00",
   "9106fd7b2ca0b8403892": "2026-12-12T22:39:37+00:00",
   "92bba9d9c9c358fe7b15": "2026-12-15T22:22:46+00:00",
@@ -23935,7 +23936,74 @@
   },
   "2026-12-19 21:40": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Son Shut the Door on Me on Christmas Eve and Told His Child I Was \"Nobody,\" So I Canceled Everything I'd Been Paying for 14 Years",
+     "warnings": [
+      "длина текста FB 738 слов (исходник 961, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40608,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T21:40:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939722296_1752197456298946_6402042409901987443_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QmehJ4VA7iwQ7kNvwHk6aee&_nc_oc=Ado-cAMLT4u6h7uKRkjxP4nfWzA8gA8nIiDCzBMIYBNjuzGzybqFRdMJxOF9zaeSrlU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=oNB9cs7edUgf9q4iFWwJyw&_nc_tpa=Q5bMBQJmVxNvew1gIZd3CGG4GEjk2GOtGIeekNN5KRiw5-zZYyo5bUdAvBYSFTWv9d_afoEBJpLSVlqvhg&oh=00_AQVB-B3e24V46GfkkPghuBDcMvj1qhGCWFliqhXbTItc-g&oe=6B2CA398",
@@ -23947,7 +24015,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2140-en.jpg"
    },
    "source_key": "post:100045261260562_1752197862965572",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24662,7 +24730,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-19 21:40",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1752277582957600": {
    "fingerprint": "5db9dc69f80ca90fa55e",
