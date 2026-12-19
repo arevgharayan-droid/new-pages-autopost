@@ -32,6 +32,7 @@
   "5482a46ed350dc1b3b36": "2026-12-12T11:29:40+00:00",
   "58638f5019070ae79c05": "2026-12-09T22:26:56+00:00",
   "5884d5b0eaff42f4ff11": "2026-12-19T11:19:32+00:00",
+  "5c9f4acad24070aa013b": "2026-12-19T11:25:46+00:00",
   "6403b5df42a2940460cd": "2026-12-12T11:25:02+00:00",
   "6614fbd2bb5f29438ae2": "2026-12-13T23:41:39+00:00",
   "678c1665778cee31ee4e": "2026-12-09T22:39:18+00:00",
@@ -24319,7 +24320,74 @@
   },
   "2026-12-19 16:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hours Before My Heart Surgery, I Overheard My Husband Toast to My Death in Front of 30 Guests, and What I Did Next Left Him on His Knees",
+     "warnings": [
+      "длина текста FB 353 слов (исходник 423, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40565,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-19T16:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933252680_1485819860433469_8834116693324176134_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HrGNpTQHGUkQ7kNvwHbb_tW&_nc_oc=AdrNVnYdUmDQszfGK7DhrDUmxKgz4VpIZyFXra7dX6sU1am6h3ymJb7xpqMSed-vBTo&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RBEo7HjPNk69p5fXdrpa6w&_nc_tpa=Q5bMBQLIA7orXmgAW-E9Rr8xzXdPSH-y4pNvMHobqM2Uz11VnnTSNealGxVpqNjAo9lgPcMNaYcNndpUQA&oh=00_AQWVnkbXFHofgR8jLyfr0JAFgWratNOiP9_huK0WIZ45rQ&oe=6B2C246D",
@@ -24331,7 +24399,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-en.jpg"
    },
    "source_key": "post:100070164069260_1486499343698854",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25417,7 +25485,7 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2026-12-19 16:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1488097110205744": {
    "fingerprint": "bddefa204a487fb135f5",
