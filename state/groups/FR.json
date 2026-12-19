@@ -25169,12 +25169,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139883827478092_1219684134323335",
        "error": null,
        "last_attempt": "2026-12-19T23:21:36+04:00",
        "mode": "schedule",
        "photo_id": "122139883797478092",
        "post_id": "1359229170603183_122139883827478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Tout le monde doutait de l'amour du mari de ma fille trisomique, et le jour de l'accouchement, il a disparu : sa mère m'a alors révélé la vérité",
@@ -25231,7 +25233,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-2340-fr.jpg"
    },
    "source_key": "post:61567567164291_122109519812585572",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
