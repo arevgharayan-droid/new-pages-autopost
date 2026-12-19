@@ -24321,7 +24321,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-19T16:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933252680_1485819860433469_8834116693324176134_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=HrGNpTQHGUkQ7kNvwHbb_tW&_nc_oc=AdrNVnYdUmDQszfGK7DhrDUmxKgz4VpIZyFXra7dX6sU1am6h3ymJb7xpqMSed-vBTo&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=RBEo7HjPNk69p5fXdrpa6w&_nc_tpa=Q5bMBQLIA7orXmgAW-E9Rr8xzXdPSH-y4pNvMHobqM2Uz11VnnTSNealGxVpqNjAo9lgPcMNaYcNndpUQA&oh=00_AQWVnkbXFHofgR8jLyfr0JAFgWratNOiP9_huK0WIZ45rQ&oe=6B2C246D",
+    "link": "https://www.facebook.com/share/1LhCWzweTd/",
+    "origin": "manual",
+    "page_id": "100070164069260",
+    "text": "Just hours before my heart surgery, I secretly returned home and overheard my husband raising a glass in front of 30 guests. “By tomorrow at nine, she’ll be dead, and her $350 million fortune will be ours!” His entire family burst out laughing.\n\nI secretly recorded every word. But then I uncovered something even more terrifying: a dark secret behind my parents’ deaths. I didn't cry or confront anyone. I simply handed the video straight to federal prosecutors. The next morning, when my husband walked into the operating room in his surgical scrubs, his legs gave out, and he dropped to his knees on the hospital floor...\n\nPART 1\n\n\"Tomorrow at nine a.m., my wife will be dead! And her $350 million will finally belong to our family!\"\n\nThat was my husband, Spencer Aldridge, a celebrated cardiovascular surgeon, raising his glass in front of thirty millionaire guests.\n\nI stood frozen behind the mansion doors, recording everything.\n\nIn less than eight hours, I was scheduled for open-heart surgery. And the man I had trusted for seven years was planning my death.\n\nMy mother-in-law, Gloria, smiled triumphantly.\n\n\"We can finally stop pretending to love that girl after seven years!\"\n\nThen my father-in-law, Franklin, burst out laughing.\n\n\"Excellent work, son! First the plane crash that killed her parents three years ago, and now the heart surgery!\"\n\n\"DAD, SHUT UP!\" Spencer roared.\n\nI almost dropped my phone.\n\nThree years ago, my parents had died in a mysterious plane crash and left me a fortune of $350 million. Spencer had held me through those terrible nights.\n\nIt had all been a lie.\n\nSuddenly, a security light flicked on.\n\n\"Is someone out there?\" Spencer shouted.\n\nI ducked behind a planter and made it to my car. Then I called Walter Pennington, my late father's attorney.\n\n\"Walter! Spencer is planning to kill me during tomorrow's surgery! I have it on tape!\"\n\nHe was silent for a moment before he answered.\n\n\"Go straight to hospital security, Corinne. And listen to this. Six months before he died, your father hired a private investigator because he discovered Spencer was secretly paying the mechanic who serviced your parents' plane.\"\n\nI couldn't breathe.\n\nHe didn't only want my fortune. He was the monster who had caused my parents' deaths.\n\nAnd the battle for my survival had just begun...\n\nPart 2 is already in the first comment 😉 Type “GREAT” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40564,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1630-en.jpg"
+   },
+   "source_key": "post:100070164069260_1486499343698854",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-19 18:00": {
    "langs": {},
@@ -25394,6 +25410,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-18 16:00",
    "status": "used"
+  },
+  "post:100070164069260_1486499343698854": {
+   "fingerprint": "ae99fd409862273a14d9",
+   "link": "https://www.facebook.com/share/1LhCWzweTd/",
+   "origin": "manual",
+   "page_id": "100070164069260",
+   "slot": "2026-12-19 16:30",
+   "status": "reserved"
   },
   "post:100070164069260_1488097110205744": {
    "fingerprint": "bddefa204a487fb135f5",
