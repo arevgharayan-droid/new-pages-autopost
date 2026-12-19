@@ -25008,12 +25008,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122139789093478092_29676350292058591",
        "error": null,
        "last_attempt": "2026-12-19T15:21:10+04:00",
        "mode": "schedule",
        "photo_id": "122139789045478092",
        "post_id": "1359229170603183_122139789093478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "À 2 h 07 du matin, j'ai surpris mon mari, paralysé depuis trois ans, debout dans la cuisine : ce que je l'ai entendu dire m'a glacée",
@@ -25068,7 +25070,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-fr.jpg"
    },
    "source_key": "post:100070164069260_1488187576863364",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
