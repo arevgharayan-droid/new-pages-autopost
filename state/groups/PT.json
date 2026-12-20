@@ -23958,7 +23958,32 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1152263657979221": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1171031499435218": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1173139019226829": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1174850269054562": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1177473045460010": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1235586376308601": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Fünfzehn Minuten vor dem Heiratsantrag fand ich vier sechsjährige Jungen, die genauso aussahen wie ich",
      "warnings": [],
      "wp_error": null,
@@ -23973,7 +23998,16 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1087024577829555": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "580671671787911": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Quince minutos antes de pedirle matrimonio a una heredera, encontré a cuatro niños idénticos a mí en el baño del restaurante",
      "warnings": [],
      "wp_error": null,
@@ -23992,7 +24026,12 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1244444885420265": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Vijftien minuten voor mijn aanzoek aan een rijke erfgename vond ik vier jongetjes die sprekend op mij leken",
      "warnings": [],
      "wp_error": null,
@@ -24007,7 +24046,28 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1024244057448787": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1302761819594789": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1415822921604354": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1419259861265391": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1493487907172332": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Quinze minutos antes de pedir a herdeira em casamento, encontrei quatro meninos iguaizinhos a mim no banheiro do restaurante",
      "warnings": [],
      "wp_error": null,
@@ -24043,7 +24103,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-pt.jpg"
    },
    "source_key": "post:61576792898556_122134782056893096",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
