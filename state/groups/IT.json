@@ -44,6 +44,7 @@
   "8ebe8befe8195f6ebfc2": "2026-12-07T22:38:16+00:00",
   "91f4d7fa7f7741fde59e": "2026-12-18T06:05:03+00:00",
   "92ee4946e82c515614ff": "2026-12-12T11:08:33+00:00",
+  "954c93f5e68b021a1563": "2026-12-20T08:43:57+00:00",
   "969cd562fc6a413cd710": "2026-12-06T23:20:47+00:00",
   "97d026f0e8ca53e13a96": "2026-12-15T22:46:15+00:00",
   "a025be36c1611985fced": "2026-12-12T22:21:27+00:00",
@@ -24275,7 +24276,72 @@
   },
   "2026-12-20 13:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Alle 00:07 mia suocera ha nascosto qualcosa nel mio bagaglio a mano e ha ordinato: «Chiamate la sicurezza dell'aeroporto alle sei». Io ho sorriso",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40663,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T13:10:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1Slqnx3irc8Q7kNvwEWoH93&_nc_oc=AdqIl2phP6WHsMYuTSUEQFS8qyuKkZcMpTgabsN2c3W7HPRWFkvS8acPXyC2Sm3Iasw&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=R98uFqYMxn9srUAITN9vwg&_nc_tpa=Q5bMBQKQFnBp5QqWaraLbeBDdiq29ckvIUWiLJWyLWMMfJOXFH_5P7m_uL0NI1GVKppaVQ196yo2iKJIJw&oh=00_AQXenSSqwxpMQ7JHoU6QKHAr6aLcUkk9U9X1DmSc8x35qA&oe=6B2D6626",
@@ -24287,7 +24353,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-it.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25040,7 +25106,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-20 13:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
