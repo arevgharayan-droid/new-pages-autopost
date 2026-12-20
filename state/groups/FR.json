@@ -25246,7 +25246,76 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1005151039357476": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1056540504214867": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1123353334205600": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1148197895034656": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1159900437209294": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1173998629131613": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1218326538024602": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1235065833020810": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1250958421438233": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1299659449898366": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1300785143126297": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1306882635848098": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1327992080386870": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1330594363471272": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1345721248628713": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1349968994863034": {
+       "attempts": 0,
+       "status": "new"
+      },
+      "1359229170603183": {
+       "attempts": 0,
+       "status": "new"
+      }
+     },
      "title": "Au guichet de la banque, j'ai entendu mon mari ordonner de vider tout notre argent… alors qu'il était censé être en voyage d'affaires",
      "warnings": [],
      "wp_error": null,
@@ -25298,7 +25367,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-fr.jpg"
    },
    "source_key": "post:61576792898556_122134795790893096",
-   "status": "prepared",
+   "status": "in_progress",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
