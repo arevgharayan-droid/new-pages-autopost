@@ -52,6 +52,7 @@
   "9ef4c7202121ea9abf8e": "2026-12-13T23:56:26+00:00",
   "a8e65c1185667b1341ec": "2026-12-15T22:54:12+00:00",
   "b320d5b926c26f2654f8": "2026-12-06T21:42:49+00:00",
+  "bf5ef28f897e51687018": "2026-12-20T08:46:12+00:00",
   "bf754f9b820f59b55ca8": "2026-12-15T22:57:19+00:00",
   "bf7c0359fd0588ba1ff1": "2026-12-13T23:47:33+00:00",
   "c105bb8020200166b7cd": "2026-12-09T22:45:35+00:00",
@@ -23600,7 +23601,72 @@
   },
   "2026-12-20 13:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Mother-in-Law Slipped Something Into My Suitcase at Midnight, Not Knowing I Was Watching Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40670,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T13:10:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1Slqnx3irc8Q7kNvwEWoH93&_nc_oc=AdqIl2phP6WHsMYuTSUEQFS8qyuKkZcMpTgabsN2c3W7HPRWFkvS8acPXyC2Sm3Iasw&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=I_GsoarivdPY42JgCsJUFQ&_nc_tpa=Q5bMBQLTn0lALi5uaUXwzXqjzKPQkgdPytMUeqeURjXpDG1r01_6pyLUFr9OcPGutUok0AmyynrSApZb6g&oh=00_AQVs9-okHdqM05MJsqEKBd1SYwkmo5PPVlhiKj8B0Pv89A&oe=6B2D6626",
@@ -23612,7 +23678,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-en.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -24368,7 +24434,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-20 13:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
