@@ -28,6 +28,7 @@
   "0f72306a03676de963ff": "2026-12-19T17:48:47+00:00",
   "11a9cc0dc835659a6c2d": "2026-12-13T23:47:54+00:00",
   "1234e3a4063b7d8e83e0": "2026-12-12T22:25:23+00:00",
+  "126a12ec34ffeb39ff62": "2026-12-20T08:44:03+00:00",
   "1314ef597b8fa3afba14": "2026-12-15T22:38:11+00:00",
   "13cee3ad84bb2c320b8b": "2026-12-06T23:18:20+00:00",
   "13e59e5f80750badaaad": "2026-12-19T17:48:47+00:00",
@@ -55,6 +56,7 @@
   "2641abb278ad6ddd9576": "2026-12-14T22:42:21+00:00",
   "275a32713743897280e1": "2026-12-07T22:22:21+00:00",
   "28b51f69b74a6c49e6f3": "2026-12-13T23:47:54+00:00",
+  "28c8cc6db2536d961ca0": "2026-12-20T08:44:03+00:00",
   "29a18c6648665c0a434c": "2026-12-08T21:31:53+00:00",
   "2a88add35c4df4cdd2b8": "2026-12-07T22:05:35+00:00",
   "2acbd0c864f12ace196a": "2026-12-18T06:11:21+00:00",
@@ -253,6 +255,7 @@
   "d7fadf000c3e71d3c6f6": "2026-12-19T15:24:40+00:00",
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
   "d8b60fd55625e5df8978": "2026-12-17T06:22:44+00:00",
+  "da22da1b416b1a94853d": "2026-12-20T08:44:03+00:00",
   "da5f830f88acac903bdd": "2026-12-17T06:10:39+00:00",
   "da68d7d9106bd2153fde": "2026-12-12T22:13:27+00:00",
   "db8f0e66ddb9bdd72d74": "2026-12-13T23:51:51+00:00",
@@ -283,6 +286,7 @@
   "f07ccf8c2a09d2db3b45": "2026-12-18T06:11:21+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
   "f19d5022930928a0c403": "2026-12-12T11:09:32+00:00",
+  "f42655b147146a0ddac8": "2026-12-20T08:44:03+00:00",
   "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
   "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
   "f52d9217ddd6785e7573": "2026-12-14T22:42:21+00:00",
@@ -23941,7 +23945,93 @@
   },
   "2026-12-20 13:10": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fünfzehn Minuten vor dem Heiratsantrag fand ich vier sechsjährige Jungen, die genauso aussahen wie ich",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40665,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quince minutos antes de pedirle matrimonio a una heredera, encontré a cuatro niños idénticos a mí en el baño del restaurante",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40667,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vijftien minuten voor mijn aanzoek aan een rijke erfgename vond ik vier jongetjes die sprekend op mij leken",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40664,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quinze minutos antes de pedir a herdeira em casamento, encontrei quatro meninos iguaizinhos a mim no banheiro do restaurante",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40666,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-20T13:10:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/932874880_122134781972893096_8670076168850653806_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OJBL3uAItjYQ7kNvwE2-Svk&_nc_oc=Adra8w2y6q1RKvN5vnEqBwgeuLqIVktI7jB7Uc5JiVDH3CTAGTr3xlT0o9W73Kfibz8&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ySfQOIGXF0lT9CKQEyglJQ&_nc_tpa=Q5bMBQI8ZXroXEVNmeegTSF9eLGcMVpTq41f9wE71GHQaBas8Jr0Adp44Q-VwQzzQ6k9F0mCM0wlbeFH2w&oh=00_AQWc1p6ztrd71yCrWp-kMDI4X4zrl-fz73Bd82vc7ZkI8A&oe=6B2D50F7",
@@ -23953,7 +24043,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-pt.jpg"
    },
    "source_key": "post:61576792898556_122134782056893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -25172,7 +25262,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-20 13:10",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122154880221043653": {
    "fingerprint": "0197a79feb8b60bacd96",
