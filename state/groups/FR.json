@@ -24927,7 +24927,17 @@
    "slot_iso": "2026-12-20T12:00:00+04:00",
    "status": "cancelled"
   },
-  "2026-12-20 13:10": {
+  "2026-12-20 15:00": {
+   "langs": {},
+   "slot_iso": "2026-12-20T15:00:00+04:00",
+   "status": "no_source"
+  },
+  "2026-12-20 18:00": {
+   "langs": {},
+   "slot_iso": "2026-12-20T18:00:00+04:00",
+   "status": "no_source"
+  },
+  "2026-12-20 18:15": {
    "adhoc": true,
    "langs": {
     "AR": {
@@ -25063,8 +25073,9 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "moved_from": "2026-12-20 13:10",
    "prepared": true,
-   "slot_iso": "2026-12-20T13:10:00+04:00",
+   "slot_iso": "2026-12-20T18:15:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/931884698_122134795706893096_3815008236583717282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fp2qtEmj5MQQ7kNvwGIMh7j&_nc_oc=AdqyXYJbXe4i3yqhVaunyXce4T5dYua05ugojiLXgQ1FORJ9t1-KO01YFn3D_JU9zAs&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5GqISMg_3DZLd3r-lqkfDg&_nc_tpa=Q5bMBQKmvUDpglRYFQzRS67LpmW6XE7TZBffLoXdcOpg2gJ4QZd9PSu9f7TKsVddZxBfg0b40wyrivJ9dA&oh=00_AQUPFBdCN_oiUH3aHJnj-ZvZU0js8a2HrtncloPyc4VHow&oe=6B2D7A9B",
     "link": "https://www.facebook.com/share/1AN7Kj7b44/",
@@ -25075,23 +25086,13 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-fr.jpg"
    },
    "source_key": "post:61576792898556_122134795790893096",
-   "status": "in_progress",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
     "url": "https://1tari.ru",
     "wp_auth": "make_connector"
    }
-  },
-  "2026-12-20 15:00": {
-   "langs": {},
-   "slot_iso": "2026-12-20T15:00:00+04:00",
-   "status": "no_source"
-  },
-  "2026-12-20 18:00": {
-   "langs": {},
-   "slot_iso": "2026-12-20T18:00:00+04:00",
-   "status": "no_source"
   },
   "2026-12-20 21:00": {
    "langs": {},
