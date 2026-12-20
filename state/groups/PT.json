@@ -23943,7 +23943,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-20T13:10:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/932874880_122134781972893096_8670076168850653806_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OJBL3uAItjYQ7kNvwE2-Svk&_nc_oc=Adra8w2y6q1RKvN5vnEqBwgeuLqIVktI7jB7Uc5JiVDH3CTAGTr3xlT0o9W73Kfibz8&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ySfQOIGXF0lT9CKQEyglJQ&_nc_tpa=Q5bMBQI8ZXroXEVNmeegTSF9eLGcMVpTq41f9wE71GHQaBas8Jr0Adp44Q-VwQzzQ6k9F0mCM0wlbeFH2w&oh=00_AQWc1p6ztrd71yCrWp-kMDI4X4zrl-fz73Bd82vc7ZkI8A&oe=6B2D50F7",
+    "link": "https://www.facebook.com/share/1FjTC2Fd6r/",
+    "origin": "manual",
+    "page_id": "61576792898556",
+    "text": "Just 15 minutes before I was supposed to propose to a wealthy heiress, I found four six-year-old boys in a restaurant bathroom. All four looked exactly like me. Then their mother called their names, and my heart almost stopped.\n\nShe was the woman my mother had claimed took $50,000 to leave me six years ago. I didn't think twice. I threw my $1 million engagement ring into the trash and walked back into the room where 50 VIP guests were waiting. My mother was still smiling, with no idea what I had just found out...\n\nPART 1: THE PROPOSAL I NEVER WANTED\n\n\"Spencer, you have ten minutes left. Don't keep our guests waiting.\"\n\nMy mother's impatient voice followed me into the hallway as I stepped away from one of Boston's most exclusive restaurants.\n\nI was thirty-two years old, president of Aldridge Holdings, and, by most people's standards, a man who had every reason to feel fortunate.\n\nFrom the outside, my life looked almost perfect.\n\nI had financial independence, an impressive corporate position, and a future most people could only imagine.\n\nPeople often described me as one of Massachusetts's most eligible bachelors.\n\nBut none of those achievements brought me any happiness that evening.\n\nInstead, I felt cornered, as though I were being pushed toward a future I had never chosen for myself.\n\nBehind the doors of the private dining room, fifty wealthy and influential guests were waiting for an important announcement.\n\nThey had gathered to witness my proposal to Delaney Crawford.\n\nDelaney was the daughter of a powerful real estate developer whose family had considerable influence throughout the business community.\n\nTo everyone attending that evening, our engagement represented much more than a romantic commitment.\n\nIt meant bringing two influential families together.\n\nMore importantly, it would open the door to a business partnership worth hundreds of millions of dollars.\n\nThat was what mattered most to my mother.\n\nConstance Aldridge had spent nearly an entire year planning this particular evening.\n\nShe had personally overseen almost every detail.\n\nShe selected the flowers, approved the music, decided who would receive invitations, and even determined the exact moment I was expected to kneel and offer the ring.\n\nNothing had been left to chance.\n\nShe wanted everything to look perfect in front of our distinguished guests.\n\nShe had even chosen the engagement ring herself.\n\nInside my jacket pocket was a velvet box containing a diamond ring worth one million dollars.\n\nIt was an extraordinary piece of jewelry, the kind most people would only ever see inside an exclusive showroom.\n\nYet every time I thought about taking it out, an uneasy feeling tightened in my chest.\n\nThe problem wasn't the price.\n\nIt was knowing I was expected to place it on the finger of a woman I didn't love.\n\nDelaney had every quality my mother considered essential in an ideal wife.\n\nShe came from a wealthy family, had an excellent education, and was admired for her beauty and social standing.\n\nIn Constance's eyes, those qualities were more than enough to justify a marriage.\n\nEarlier that evening, she had repeated her reasons for believing Delaney was the perfect choice.\n\n\"Delaney is exactly the kind of woman you should marry,\" my mother had insisted. \"She's intelligent, beautiful, well educated, and comes from a respected family. This marriage will help secure everything our families have worked so hard to build.\"\n\nI understood exactly what she meant.\n\nTo my mother, this engagement was about money, influence, and a profitable business arrangement.\n\nBut standing alone in that restaurant hallway, with the expensive ring still hidden in my pocket, I couldn't ignore one simple truth.\n\nEveryone around me was celebrating the future they had planned for me.\n\nPart 2 is already in the first comment 😉 Type “LOVE” and press LIKE if you want to continue reading till the end of this story 👇"
+   },
+   "source_key": "post:61576792898556_122134782056893096",
+   "status": "preparing"
   },
   "2026-12-20 15:00": {
    "langs": {},
@@ -25149,6 +25157,14 @@
    "page_id": "61576792898556",
    "slot": "2026-12-05 00:00",
    "status": "used"
+  },
+  "post:61576792898556_122134782056893096": {
+   "fingerprint": "06e664b6f9774416a6c3",
+   "link": "https://www.facebook.com/share/1FjTC2Fd6r/",
+   "origin": "manual",
+   "page_id": "61576792898556",
+   "slot": "2026-12-20 13:10",
+   "status": "reserved"
   },
   "post:61581309613138_122154880221043653": {
    "fingerprint": "0197a79feb8b60bacd96",

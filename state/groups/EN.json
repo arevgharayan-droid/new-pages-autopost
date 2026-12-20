@@ -23882,7 +23882,15 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2026-12-20T13:10:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1Slqnx3irc8Q7kNvwEWoH93&_nc_oc=AdqIl2phP6WHsMYuTSUEQFS8qyuKkZcMpTgabsN2c3W7HPRWFkvS8acPXyC2Sm3Iasw&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=I_GsoarivdPY42JgCsJUFQ&_nc_tpa=Q5bMBQLTn0lALi5uaUXwzXqjzKPQkgdPytMUeqeURjXpDG1r01_6pyLUFr9OcPGutUok0AmyynrSApZb6g&oh=00_AQVs9-okHdqM05MJsqEKBd1SYwkmo5PPVlhiKj8B0Pv89A&oe=6B2D6626",
+    "link": "https://www.facebook.com/share/18P89Mu6Fd/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I mentioned to my mother-in-law that I had an early flight the next morning before going to bed. Shortly after midnight, I heard my bedroom door quietly open. She rummaged through my suitcase, slipped something into an inner pocket, and whispered: 'It's in her carry-on. Tip off airport security at six.' I pretended to remain asleep. But the next morning...\n\nPART 1: THE MIDNIGHT BETRAYAL\n\nAt 12:07 a.m., I watched my mother-in-law discreetly slip something into my carry-on. Thirty seconds later, she whispered into her phone, “It's in her bag. Call airport security at six. By breakfast, she'll be finished.”\n\nI kept my eyes closed.\n\nInstead, I smiled.\n\nI'm Evelyn Carter, 36 years old, and for seven years of marriage, my husband's family had mistaken my silence for stupidity.\n\nMy mother-in-law, Margaret, could destroy someone's reputation while serving them homemade cookies. Her son, Daniel, my husband, shared both her cruelty and obsession with money.\n\nThree months earlier, I'd discovered nearly $2.4 million missing from Carter Holdings, the hospitality company my late father had founded.\n\nDaniel was the CEO. Margaret managed public relations.\n\nAnd I owned fifty-two percent of the company.\n\nThey called me their “little decorative shareholder.”\n\nWhat neither realized was that I'd spent eleven years working as a forensic accountant before marrying Daniel.\n\nOver dinner that evening, I'd casually mentioned my early flight to Chicago.\n\n“Business again?” Margaret asked, rolling her eyes.\n\n“Just a meeting.”\n\nDaniel laughed. “Sweetheart, leave the important decisions to people who understand money.”\n\nI smiled at him.\n\n“Of course.”\n\nNow, lying beneath the covers, I heard Margaret carefully close my suitcase.\n\nA faint metallic click broke the silence.\n\nSeconds later, her footsteps receded.\n\nI stayed motionless until the hallway fell silent.\n\nOnly then did I open my eyes.\n\nMy heart raced, but I didn't go near the suitcase.\n\nInstead, I reached for my phone.\n\nThe tiny surveillance camera hidden inside my dresser's digital clock was still recording.\n\nI'd installed it two weeks earlier after noticing someone repeatedly entering my bedroom while I was away.\n\nI opened the live recording.\n\nThere she was.\n\nMargaret Carter, wearing her expensive silk robe, unzipping the inner compartment of my carry-on.\n\nShe retrieved a small, dark object from her pocket.\n\nThen slipped it into my luggage.\n\nNext, she called someone.\n\n“Daniel, it's done. Make the anonymous report at six sharp.”\n\nMy stomach turned cold.\n\nMy own husband.\n\nThe man who'd promised to protect me.\n\nThe same man sleeping less than twenty feet away.\n\nThey weren't simply trying to humiliate me.\n\nThey wanted airport security to detain me over a concealed weapon I'd never knowingly possessed.\n\nI continued watching the footage.\n\nThen I called a number I'd hoped I'd never need.\n\n“Detective Ramirez,” I whispered when he answered. “I have the evidence you asked me to preserve.”\n\nHis voice instantly became serious.\n\n“Evelyn, what happened?”\n\n“My husband and his mother just made a very serious mistake.”\n\nBefore sunrise, they would discover exactly how costly that mistake would be...\n\nTo be continued in C0mments 👇"
+   },
+   "source_key": "post:100045261260562_1754004222784936",
+   "status": "preparing"
   },
   "2026-12-20 15:00": {
    "langs": {},
@@ -24620,6 +24628,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-19 01:25",
    "status": "used"
+  },
+  "post:100045261260562_1754004222784936": {
+   "fingerprint": "67c59302f020ff8f65a4",
+   "link": "https://www.facebook.com/share/18P89Mu6Fd/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-20 13:10",
+   "status": "reserved"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
