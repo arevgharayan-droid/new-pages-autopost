@@ -143,7 +143,8 @@
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1Ds5Rs7KEH/
 - ⏭ уже взята (used, 2026-12-19 21:40): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/p/1981iKQPbf/
-- ✅ чужая страница · 2487 знаков, фото есть · «Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic com…»
+- ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
+- ✅ чужая страница · 4922 знаков, фото есть · «At the bank, I overheard my husband telling the teller two windows away to transfer all our money ou…»
 
 ### IT (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -286,7 +287,8 @@
 - ⏭ уже взята (used, 2026-12-18 11:00): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 22:10): https://www.facebook.com/share/1Dipz4Ef45/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/1MkkYUiNeo/
-- ✅ чужая страница · 2487 знаков, фото есть · «Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic com…»
+- ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
+- ✅ чужая страница · 3194 знаков, фото есть · «I mentioned to my mother-in-law that I had an early flight the next morning before going to bed. Sho…»
 
 ### EN (16 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -429,7 +431,8 @@
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1HHVdgPai6/
 - ⏭ уже взята (used, 2026-12-19 21:40): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/p/1981iKQPbf/
-- ✅ чужая страница · 2487 знаков, фото есть · «Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic com…»
+- ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
+- ✅ чужая страница · 3194 знаков, фото есть · «I mentioned to my mother-in-law that I had an early flight the next morning before going to bed. Sho…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -551,5 +554,6 @@
 - ⏭ уже взята (used, 2026-12-19 19:45): https://www.facebook.com/share/1Ds5Rs7KEH/
 - ⏭ уже взята (used, 2026-12-19 22:10): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/p/1981iKQPbf/
-- ✅ чужая страница · 2487 знаков, фото есть · «Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic com…»
+- ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
+- ✅ чужая страница · 3903 знаков, фото есть · «Just 15 minutes before I was supposed to propose to a wealthy heiress, I found four six-year-old boy…»
 
