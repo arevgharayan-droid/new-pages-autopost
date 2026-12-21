@@ -23716,19 +23716,19 @@
      "pages": {
       "1005151039357476": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1056540504214867": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1123353334205600": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1148197895034656": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1159900437209294": {
        "attempts": 0,
@@ -23736,23 +23736,23 @@
       },
       "1173998629131613": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1218326538024602": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1235065833020810": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1250958421438233": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1299659449898366": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1300785143126297": {
        "attempts": 0,
@@ -23768,7 +23768,7 @@
       },
       "1330594363471272": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1345721248628713": {
        "attempts": 0,
@@ -23776,11 +23776,11 @@
       },
       "1349968994863034": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1359229170603183": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       }
      },
      "title": "Au guichet de la banque, j'ai entendu mon mari ordonner de vider tout notre argent… alors qu'il était censé être en voyage d'affaires",
