@@ -22448,7 +22448,7 @@
      "pages": {
       "1062496713623518": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1103608806180416": {
        "attempts": 0,
@@ -22468,7 +22468,7 @@
       },
       "1136304276242298": {
        "attempts": 0,
-       "status": "new"
+       "status": "failed_final"
       },
       "1146073351919490": {
        "attempts": 0,
