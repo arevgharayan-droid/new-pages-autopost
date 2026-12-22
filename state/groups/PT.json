@@ -21773,7 +21773,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261220-1310-pt.jpg"
    },
    "source_key": "post:61576792898556_122134782056893096",
-   "status": "in_progress",
+   "status": "done_with_errors",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
