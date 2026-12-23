@@ -43,6 +43,7 @@
   "a13186d410a2a619e960": "2026-12-23T20:51:11+00:00",
   "a40f8ceed40839ec5cb8": "2026-12-09T22:45:23+00:00",
   "a61eb11fb2af3501cb2e": "2026-12-13T23:41:57+00:00",
+  "ac8520e8171d5efa0422": "2026-12-23T23:18:11+00:00",
   "ae4cbe2ed4d311c027b4": "2026-12-19T17:48:44+00:00",
   "b316ca1d8b62b2008f7e": "2026-12-10T22:42:32+00:00",
   "ba16d80a2c1516ce104e": "2026-12-12T22:33:36+00:00",
@@ -18663,7 +18664,72 @@
    }
   },
   "2026-12-24 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il mio capo di 78 anni mi portò in un parco e disse: «Da oggi non lavori più per me». Credevo mi stesse licenziando dopo sette anni di lealtà, ma poi mi pose una condizione",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40728,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/981575137_122161487067170576_5454630537920958109_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TI1_otx5mikQ7kNvwHnq67s&_nc_oc=AdrJ6tCSV3XICnN5KOMoLj4WkAdTu8DDSKuZVt7zLc2EDydboFGqYmIMx6qS6CRc5Qg&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=2KF8V7vEuHnbrVCmkoD2Qw&_nc_tpa=Q5bMBQKmh3PIhZcO0xSMIbxZlUsztwJxcK-cH6cmBFJ8IrnLEslATcAIRzYQwh2pb_qwEe4q-xfJq6nKYQ&oh=00_AQUJTR2MDnscJIf_MaVoemDhxOWJ65lpKkU6IexhjtAeCA&oe=6B3244F0",
@@ -18675,7 +18741,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-it.jpg"
    },
    "source_key": "post:61585117295331_122161487085170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20393,7 +20459,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-24 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
