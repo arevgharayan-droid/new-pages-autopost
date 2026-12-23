@@ -38,6 +38,7 @@
   "954c93f5e68b021a1563": "2026-12-20T08:43:57+00:00",
   "97d026f0e8ca53e13a96": "2026-12-15T22:46:15+00:00",
   "a025be36c1611985fced": "2026-12-12T22:21:27+00:00",
+  "a13186d410a2a619e960": "2026-12-23T20:51:11+00:00",
   "a40f8ceed40839ec5cb8": "2026-12-09T22:45:23+00:00",
   "a61eb11fb2af3501cb2e": "2026-12-13T23:41:57+00:00",
   "ae4cbe2ed4d311c027b4": "2026-12-19T17:48:44+00:00",
@@ -18368,7 +18369,72 @@
   },
   "2026-12-24 01:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fingevo di dormire quando mia suocera ha nascosto qualcosa nella mia valigia a mezzanotte: ma ero già un passo avanti",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40683,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T01:20:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/939738608_1754003989451626_3710640276950200937_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1Slqnx3irc8Q7kNvwEWoH93&_nc_oc=AdqIl2phP6WHsMYuTSUEQFS8qyuKkZcMpTgabsN2c3W7HPRWFkvS8acPXyC2Sm3Iasw&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=R98uFqYMxn9srUAITN9vwg&_nc_tpa=Q5bMBQKQFnBp5QqWaraLbeBDdiq29ckvIUWiLJWyLWMMfJOXFH_5P7m_uL0NI1GVKppaVQ196yo2iKJIJw&oh=00_AQXenSSqwxpMQ7JHoU6QKHAr6aLcUkk9U9X1DmSc8x35qA&oe=6B2D6626",
@@ -18380,7 +18446,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-0120-it.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19128,7 +19194,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 01:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",

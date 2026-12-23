@@ -57,6 +57,7 @@
   "e2d40b5907ff2ed47149": "2026-12-18T06:11:31+00:00",
   "e3c1221dbc451dc64f6e": "2026-12-14T23:03:21+00:00",
   "ea92b08e2e46f86c2894": "2026-12-13T23:54:07+00:00",
+  "f21bebfa325733442eb7": "2026-12-23T20:51:12+00:00",
   "f3a0b44ef8ea9e45349a": "2026-12-09T22:40:07+00:00",
   "fbd536038b1570480057": "2026-12-17T20:58:52+00:00",
   "fcd330f1e89429c7057e": "2026-12-09T22:46:08+00:00",
@@ -19308,7 +19309,68 @@
   },
   "2026-12-24 01:20": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Au guichet de la banque, j'ai entendu mon mari ordonner de vider tous nos comptes… alors qu'il était censé être en déplacement",
+     "warnings": []
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-24T01:20:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/931884698_122134795706893096_3815008236583717282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fp2qtEmj5MQQ7kNvwGIMh7j&_nc_oc=AdqyXYJbXe4i3yqhVaunyXce4T5dYua05ugojiLXgQ1FORJ9t1-KO01YFn3D_JU9zAs&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5GqISMg_3DZLd3r-lqkfDg&_nc_tpa=Q5bMBQKmvUDpglRYFQzRS67LpmW6XE7TZBffLoXdcOpg2gJ4QZd9PSu9f7TKsVddZxBfg0b40wyrivJ9dA&oh=00_AQUPFBdCN_oiUH3aHJnj-ZvZU0js8a2HrtncloPyc4VHow&oe=6B2D7A9B",
