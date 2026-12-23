@@ -31,6 +31,7 @@
   "7c930a02e6257506ef34": "2026-12-19T19:20:26+00:00",
   "834a0978b734f5013051": "2026-12-09T22:33:32+00:00",
   "840afddfda139f4e7fd5": "2026-12-13T23:49:41+00:00",
+  "87dbb117d6651e1dcf63": "2026-12-23T23:11:26+00:00",
   "8b2b5bd52c73ac4477b9": "2026-12-10T22:42:33+00:00",
   "8ce86884e577e2d34741": "2026-12-12T11:28:39+00:00",
   "8ec6e11b913e65050184": "2026-12-10T22:49:11+00:00",
@@ -19309,7 +19310,72 @@
    }
   },
   "2026-12-24 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis rentré de Tokyo sans prévenir : ma femme, tout juste opérée, récurait des casseroles pendant que ma famille faisait la fête, et ma fille de trois semaines était reléguée dans la buanderie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40715,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/981122601_1491622783098589_1992638170930654803_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5ZGCpAj3ylYQ7kNvwEUoxno&_nc_oc=Ado8VXBesB0YTJ7UuN2-ZUzQmPXcNLjjWoc0Ma9O4A0fsbb6_BXneftpVZbSDc1rYnc&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=fH2EhZWdRvdBLHD435xbPg&_nc_tpa=Q5bMBQIa8JxESMCzdnmECtOiocyBqSRjep4Vt9D67x0uph8IMFyQ9Btx23_MTjwX7FQ11soRM04b44Gq5w&oh=00_AQXMm-GJMe-1vue6yONIh1lXxW-KGIifRPosi12aBLaj1g&oe=6B32315D",
@@ -19321,7 +19387,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1492029536391247",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20558,7 +20624,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-24 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1487310270284428": {
    "fingerprint": "96e060f9665b170374d7",

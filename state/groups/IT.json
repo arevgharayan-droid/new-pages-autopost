@@ -18371,7 +18371,23 @@
   "2026-12-24 15:00": {
    "langs": {},
    "slot_iso": "2026-12-24T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/981436168_1491614709766063_3542376319789741856_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BKT4DzlF_PkQ7kNvwHiZ41O&_nc_oc=Adoa_QjTljCj8BPOGqV7-yZasEYuw1TC8hx0j69nZGNd7JbBVeXS2Yh9FHmUOUQuNCA&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=wYAcgglBTbj2TCSm9BNBTg&_nc_tpa=Q5bMBQJMofRkHE-HkPhH3VLj7Pks1A7gGvTqIZ4MABxunOgtQUGjcXvl3KKfKJpsw1qFB-Mms_5jtG3wtQ&oh=00_AQVoy_yfbi_VijLL2AMYxB9E0aCYSyy88ctIplRg2sq4bQ&oe=6B321001",
+    "link": "https://www.facebook.com/share/1GzPd9UCj4/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "After my wife passed away, I was left to raise our six children by myself. On Christmas Eve, I went into the neighborhood grocery store with only $28 to buy enough food for all seven of us. So when a cashier handed us a whole shopping cart full of groceries under the name of a \"special promotion,\" I thought it was a gift from God. But when I got home, I discovered that what was tucked inside the final grocery bag wasn't a receipt. It was a handwritten message containing a phone number and an unusual request.\n\nI had to take all five of my younger children grocery shopping on Christmas Eve because, since my wife died, there was no one else I could leave them with.\n\nI had only $28 available to prepare Christmas dinner for our family. Somehow, a cashier ended up giving us an entire cart of groceries. But it was the unexpected discovery at the bottom of the very last shopping bag that made me immediately reach for my phone...\n\nMy wife, Rachel, and I had always imagined building a large, loving family together. Sadly, she suffered serious complications after delivering our twins, Nora and Caleb.\n\nEven as her condition worsened, she would gently hold their tiny hands and tell them, \"I'd make the same choice and have these babies all over again.\"\n\nAnd I would choose them too, sweetheart. Every single time.\n\nWhat I hadn't anticipated was that losing her would also mean losing most of the people I considered friends.\n\nWe had moved far away from our families years before, settling in a suburb outside of Raleigh. Suddenly, when one of the children fell ill or I couldn't get home from work on time, there was nobody I could turn to for help.\n\nFor a while, I carried a lot of resentment. But I spent plenty of time praying, and eventually, I managed to put that bitterness behind me. My children needed whatever strength and love I still had to give.\n\nThen the day I had been dreading finally arrived. Our first Christmas without their mother.\n\nMy paycheck had been held up, and once I'd paid our babysitter, Chloe, I was left with just $28.\n\nMy oldest daughter, Grace, had to work that evening, so I brought the other five—Jacob, Hazel, Sam, and the twins—along to the store.\n\nAll around us, shoppers were pushing carts piled high with groceries. I was doing the opposite. I'd pick something up, look at the price tag, and then reluctantly put it back.\n\nEventually, even the security guard began keeping an eye on me.\n\nBy the time the store was about to close, my children and I were the only customers still there. An elderly woman who wasn't wearing a name tag approached us and opened another checkout lane.\n\n\"Your wife must be so happy to have you bringing all these little ones along to do her shopping!\"\n\n\"Our mommy lives in heaven,\" little Sam replied.\n\nThe woman suddenly stopped scanning our items.\n\nShe looked down at the small collection of groceries we'd managed to choose.\n\n\"Stay right here for me, sweetheart.\"\n\nA little while later, she came back pushing a cart overflowing with food.\n\n\"You're our special Christmas customer this year. All of these groceries are yours to take home. I just need to get a photograph of you with your children.\"\n\nI could barely hold back my tears. We posed for the picture, thanked her repeatedly, and headed home.\n\nThe children were happily tasting chocolates they'd never had before, while I silently thanked God for answering a prayer I hadn't even managed to put into words.\n\nThen, at the very bottom of the last grocery bag, I noticed something I initially assumed was the receipt.\n\nBut it wasn't printed.\n\nSomeone had written a message by hand.\n\n\"FOR RACHEL'S CHILDREN. Please call me tonight.\"\n\nBeneath the words was a phone number.\n\nI hadn't even mentioned my wife's name to anyone.\n\nI picked up my phone and dialed the number.\n\nPart 2 is already in the first comment 😉 Type “CALL” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40714,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1500-it.jpg"
+   },
+   "source_key": "post:100067526447776_1492775402983327",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-24 18:00": {
    "langs": {},
@@ -19486,6 +19502,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-20 02:20",
    "status": "used"
+  },
+  "post:100067526447776_1492775402983327": {
+   "fingerprint": "042d5a5eabecad1b1d2f",
+   "link": "https://www.facebook.com/share/1GzPd9UCj4/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-24 15:00",
+   "status": "reserved"
   },
   "post:100070164069260_1483923023956486": {
    "fingerprint": "f6a55080161250fa906b",
