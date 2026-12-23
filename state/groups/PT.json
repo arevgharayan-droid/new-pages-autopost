@@ -25,6 +25,7 @@
   "126a12ec34ffeb39ff62": "2026-12-20T08:44:03+00:00",
   "1314ef597b8fa3afba14": "2026-12-15T22:38:11+00:00",
   "13e59e5f80750badaaad": "2026-12-19T17:48:47+00:00",
+  "16001a5aa6c820c6c25d": "2026-12-23T23:38:13+00:00",
   "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
   "18c3b4c95150cb83aa6c": "2026-12-19T11:25:50+00:00",
   "1be4de439a9fba4650c9": "2026-12-10T22:42:47+00:00",
@@ -18292,9 +18293,16 @@
      "skipped": "нет подключённых страниц"
     },
     "ES": {
+     "backend": "subscription",
      "gen_attempts": 2,
-     "gen_error": "ES: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido gana 25.000 dólares al mes y se los da todos a su madre: \"Puedo tener cien esposas, pero solo una madre\". Esa noche le serví ramen, sin que él supiera de quién era el ático",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40750,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18347,6 +18355,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939705442_1758245549027470_7558673048979986869_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YPgYh40bnP8Q7kNvwGKg2LK&_nc_oc=AdpYzj_bgRZYEJojmXUH0gwbPT7v318grEL6iMxSDDWmWU55jwQ14k7M-S0vwL3sgTU&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=k3qV5051P2t4yQcBA6Ta2Q&_nc_tpa=Q5bMBQIARSVeb1yiS0-owh4YzPuNdz7cF7nihIE6YaXWD0UBuaQH0bW799bDnQcDLF3g-5dNSSwxHby6mQ&oh=00_AQWj0P08G8uZ6eZLG_ZA_ZPyArYCf4ElvoonpaSNM2NI7g&oe=6B323D2E",
@@ -18358,7 +18367,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1200-pt.jpg"
    },
    "source_key": "post:100045261260562_1758245619027463",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19987,7 +19996,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",
