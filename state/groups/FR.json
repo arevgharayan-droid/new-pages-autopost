@@ -25,6 +25,7 @@
   "5330566e832908287de1": "2026-12-12T11:08:41+00:00",
   "5ceee76ade4c06ddb6f4": "2026-12-12T22:40:00+00:00",
   "5e5c13b53f631a68dde5": "2026-12-17T06:09:41+00:00",
+  "61397460ed16bc6c0779": "2026-12-23T23:05:17+00:00",
   "6caec2c8a8d80e739ebf": "2026-12-15T20:56:22+00:00",
   "7a816b211a349737beaa": "2026-12-17T06:32:32+00:00",
   "7c930a02e6257506ef34": "2026-12-19T19:20:26+00:00",
@@ -19034,7 +19035,72 @@
    }
   },
   "2026-12-24 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Quand j'ai annoncé ma grossesse à ma belle-mère, elle est devenue livide et a murmuré : « Oh non. Il ne t'a jamais rien dit ?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40701,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939739906_1758472415671450_4043722085314094787_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CgUzou9urzEQ7kNvwE6lP5P&_nc_oc=AdqZDVDCemCrZEen-OIYO_M4SCH5YhKCHAWZZ71EgR14FYTq4DbL6klqpZ5I6nu7mYs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=M6pulHyCgmyEYuvzEPZvoA&_nc_tpa=Q5bMBQJJMhnyDLFQp5JGe0BWsaFXZ84qAPaJHT1FRJd0r-M4DcSYelsBIjiMhjM71gN3cIqH-aJBE3bfIg&oh=00_AQXw2W9RXWWqykXja-6ORJ1rELHACrQqnNQGzro7la-w5Q&oe=6B323F80",
@@ -19046,7 +19112,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1758472475671444",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19808,7 +19874,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
