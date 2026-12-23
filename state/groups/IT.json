@@ -18940,7 +18940,23 @@
   "2026-12-25 00:00": {
    "langs": {},
    "slot_iso": "2026-12-25T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/938690758_122161367499170576_1611844514847541167_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UVFJ4GsExdEQ7kNvwG_MaLc&_nc_oc=AdrXMkgCB88q1axr7ZRzvdzOIpqSX7lPZBgF4QQVN2y7bfJilcGh-oeCCgPLdKEgNbQ&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ZB1JjDcFjQJL2cW4baMf3g&_nc_tpa=Q5bMBQLAX1urUUoWKxE3jYsvYBLJ1slBCu-FbduTl6hzMwphT6v_V2CB_kLV8L911sQlmNSl4E3QDsOs9g&oh=00_AQXxIXY65uYCd0F7FRC9f_OyZ1HiHPsvdxBqedC_6c21zQ&oe=6B321303",
+    "link": "https://www.facebook.com/share/1Cgbm2vvqn/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "Every woman my widowed father dated disappeared by morning. After the sixth time, I asked my best friend to date him and discover what was happening.\nMy father, Elias, lost my mother twelve years earlier.\nFor years, he refused to date.\nThen everything changed.\nHe joined dating apps and met women.\nBut NONE OF THEM stayed.\nAt first, I assumed they were incompatible.\nThen I noticed a pattern.\nEvery date went perfectly.\nThey planned to meet again.\nBy morning, the woman was gone.\nNo calls.\nNo messages.\nNo explanation.\nElias was heartbroken each time.\n“I don’t understand,” he whispered.\n“They all seemed happy.”\nAfter the sixth woman vanished, I could not ignore it.\nSomething was wrong.\nSo I asked my best friend, Maren, for a favor.\n“Go on one date with him.”\nShe laughed.\n“You cannot be serious.”\n“I am.”\nReluctantly, she agreed.\nTheir date at Bellmere Café went perfectly.\nMaren called afterward.\n“Your dad is WONDERFUL,” she said. “I cannot believe nobody gave him a chance.”\nThe next morning, she disappeared too.\nNo answer.\nStraight to voicemail.\nBy evening, one message arrived.\n“Please don’t contact me.”\nThat did not sound like Maren.\nI drove to her apartment on Briarwick Lane.\nHer car was outside.\nThe lights were on.\nNobody answered.\nThe next afternoon, she called.\nHer voice shook.\n“I cannot explain this over the phone.”\n“When can we meet?”\n“Tomorrow morning.”\nI barely slept.\nThe next day, I caught her outside her office.\n“What happened?” I demanded. “What did my father do?”\nMaren unlocked her phone.\nThen she showed me the message every woman received after dating Elias—and the sender’s name revealed my father had never known the truth. (I know everyone’s desperate to know what the messages said… so if you want full story, leave a “YES” below!)",
+    "wp_media_id": 40737,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-it.jpg"
+   },
+   "source_key": "post:61585117295331_122161367517170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20640,6 +20656,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-18 16:00",
    "status": "used"
+  },
+  "post:61585117295331_122161367517170576": {
+   "fingerprint": "cf9782d53089a0e9412f",
+   "link": "https://www.facebook.com/share/1Cgbm2vvqn/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-25 00:00",
+   "status": "reserved"
   },
   "post:61585117295331_122161487085170576": {
    "fingerprint": "93ca146f1441cbee28d3",

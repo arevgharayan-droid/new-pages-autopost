@@ -14,6 +14,7 @@
   "2570798837c1b7879d19": "2026-12-15T22:16:22+00:00",
   "276415121ae6f7bf0e67": "2026-12-23T23:18:08+00:00",
   "2bfe739f7444a1a133dd": "2026-12-15T22:38:45+00:00",
+  "2d6e42e49ddbe4d40f32": "2026-12-23T23:24:43+00:00",
   "30c8a60553e84525f28e": "2026-12-17T06:17:46+00:00",
   "31f085dbe283ab6444c3": "2026-12-19T21:59:12+00:00",
   "3fb921915d33a512d69d": "2026-12-17T06:00:56+00:00",
@@ -19861,7 +19862,72 @@
    }
   },
   "2026-12-24 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pour mon ex, j'étais une assistée. Le jour de son mariage avec ma sœur, il a coupé mes 75 000 $ mensuels devant 300 invités, sans savoir ce que contenait l'article 9",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40738,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/980681151_122161466637170576_1799146876140554664_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XQK1oAOYZycQ7kNvwGhePR7&_nc_oc=Adq-GcNgtgmdVNcOnBwipmE5wl6p4ufvUOGPUgN7g0d8Azmcj7rHOjDOX_0h00x3dtI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jXzW218iHkqsUByL6pO8rQ&_nc_tpa=Q5bMBQJTpXlGK6qc23Q8dcbbwXQnjO3E-gkC0c1FHXJ-r7Sf1E1aR7mbSB92uUknGIg-Vd-lf4tQbsQfKw&oh=00_AQVWv1vlUTy2T0yjKgW1Wq6p_PGwFCjdZu3LIH5NB3FYhQ&oe=6B32443C",
@@ -19873,7 +19939,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-fr.jpg"
    },
    "source_key": "post:61585117295331_122161466667170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21604,7 +21670,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-24 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
