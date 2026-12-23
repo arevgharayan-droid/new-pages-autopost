@@ -19336,7 +19336,10 @@
      "generated": true,
      "pages": {},
      "title": "Au guichet de la banque, j'ai entendu mon mari ordonner de vider tous nos comptes… alors qu'il était censé être en déplacement",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40684,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -19371,6 +19374,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-24T01:20:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/931884698_122134795706893096_3815008236583717282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Fp2qtEmj5MQQ7kNvwGIMh7j&_nc_oc=AdqyXYJbXe4i3yqhVaunyXce4T5dYua05ugojiLXgQ1FORJ9t1-KO01YFn3D_JU9zAs&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5GqISMg_3DZLd3r-lqkfDg&_nc_tpa=Q5bMBQKmvUDpglRYFQzRS67LpmW6XE7TZBffLoXdcOpg2gJ4QZd9PSu9f7TKsVddZxBfg0b40wyrivJ9dA&oh=00_AQUPFBdCN_oiUH3aHJnj-ZvZU0js8a2HrtncloPyc4VHow&oe=6B2D7A9B",
@@ -19382,7 +19386,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-0120-fr.jpg"
    },
    "source_key": "post:61576792898556_122134795790893096",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20871,7 +20875,7 @@
    "origin": "manual",
    "page_id": "61576792898556",
    "slot": "2026-12-24 01:20",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122155128687043653": {
    "fingerprint": "99df7ae771906cd80e80",
