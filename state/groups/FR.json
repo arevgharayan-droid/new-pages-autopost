@@ -52,6 +52,7 @@
   "c3ebf2bd7e0b70ed60f9": "2026-12-20T08:44:28+00:00",
   "c6086ac074b81693202e": "2026-12-12T22:29:38+00:00",
   "c740168df3b54bf04494": "2026-12-09T22:27:21+00:00",
+  "cac8517ea34fd9f3a95f": "2026-12-23T23:31:22+00:00",
   "cbd98c3b6c419ac9a0c5": "2026-12-14T22:36:21+00:00",
   "cc94494cce4467d64cb2": "2026-12-10T22:56:06+00:00",
   "d0cbf97deccc7151fb88": "2026-12-18T06:36:43+00:00",
@@ -20136,7 +20137,72 @@
    }
   },
   "2026-12-25 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'ai saboté les préservatifs de ma femme par jalousie, mais à l'hôpital, l'homme au costume gris m'a fait comprendre que quelque chose clochait",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40747,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/981277158_122161351425170576_8520594466524315782_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GgiskIlTMpIQ7kNvwEn5Xg7&_nc_oc=AdrAFeaxqY9fhFs07tiyj5X2DVUzqENG3ZkEq8JN8-VJLn_Vlj2Ku0X9D9_zdf_CBxQ&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=ADqbNqUEAAAA&_nc_gid=72A0YitvAkXMdIMPrS56_g&_nc_tpa=Q5bMBQKwxjcegZaT5TII_UfKPDVaz-yXA52OzYWI5P0el9gK6k6OsIU1G4KhcsOFpPFG8nVPVzP_6eEnvA&oh=00_AQWxx37PXxRXoz0Jk-fjuIxOa7KMypvhhcAN4veeEQ3E7g&oe=6B323A72",
@@ -20148,7 +20214,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-fr.jpg"
    },
    "source_key": "post:61585117295331_122161351455170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21874,7 +21940,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-25 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122161466667170576": {
    "fingerprint": "9dbae0c2e7955efc7780",
