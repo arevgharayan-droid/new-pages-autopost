@@ -36,6 +36,7 @@
   "91f4d7fa7f7741fde59e": "2026-12-18T06:05:03+00:00",
   "92ee4946e82c515614ff": "2026-12-12T11:08:33+00:00",
   "954c93f5e68b021a1563": "2026-12-20T08:43:57+00:00",
+  "9614ac3dd16dda582d98": "2026-12-23T23:05:19+00:00",
   "97d026f0e8ca53e13a96": "2026-12-15T22:46:15+00:00",
   "a025be36c1611985fced": "2026-12-12T22:21:27+00:00",
   "a13186d410a2a619e960": "2026-12-23T20:51:11+00:00",
@@ -18094,7 +18095,72 @@
    }
   },
   "2026-12-24 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ho sposato il mio migliore amico e credevo di avere una vita perfetta, ma quando ho dato a sua madre la notizia della gravidanza è impallidita: «Oh no. Non ti ha mai detto niente?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40702,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939739906_1758472415671450_4043722085314094787_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CgUzou9urzEQ7kNvwE6lP5P&_nc_oc=AdqZDVDCemCrZEen-OIYO_M4SCH5YhKCHAWZZ71EgR14FYTq4DbL6klqpZ5I6nu7mYs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-mXQMFNhFbfTI7dTlk1GyA&_nc_tpa=Q5bMBQL1kYmsIiPKi8vUcqWgrdtG6XXff2-EifvR1RnnxxAKEq5SrV4L1jGvDgb1DsGALCKlZ_T8p2mziQ&oh=00_AQWmM_dqdyItTLPKriF2vsmjPDJqhn9RUjJCL73eNrb1ug&oe=6B323F80",
@@ -18106,7 +18172,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1758472475671444",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18887,7 +18953,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
