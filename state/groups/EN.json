@@ -1950,7 +1950,7 @@
   "1332465683280302_122130348693419554": "2026-12-19T17:52:45+00:00",
   "1332465683280302_122130360237419554": "2026-12-19T19:53:25+00:00",
   "1332465683280302_122130374229419554": "2026-12-19T21:59:12+00:00",
-  "1332465683280302_122130933975419554": "2026-12-23T20:51:13+00:00"
+  "1332465683280302_122130933975419554": "2026-12-23T21:33:32+00:00"
  },
  "slots": {
   "2026-12-10 04:00": {
@@ -17861,21 +17861,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122148693861384397_1473087657790329",
        "error": null,
        "last_attempt": "2026-12-24T00:54:59+04:00",
        "mode": "schedule",
        "photo_id": "122148693807384397",
        "post_id": "1305129636009664_122148693861384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130933975419554_2305778486656678",
        "error": null,
        "last_attempt": "2026-12-24T00:51:09+04:00",
        "mode": "schedule",
        "photo_id": "122130933915419554",
        "post_id": "1332465683280302_122130933975419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Mother-in-Law Crept Into My Room at Midnight and Hid Something in My Carry-On, But She Never Saw the Camera Watching Her",
@@ -17938,7 +17942,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-0120-en.jpg"
    },
    "source_key": "post:100045261260562_1754004222784936",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
