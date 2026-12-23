@@ -79,6 +79,7 @@
   "44ed5658b87776ab72f5": "2026-12-19T21:59:13+00:00",
   "45b996297d1c0e655919": "2026-12-12T11:15:37+00:00",
   "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
+  "486ec44bd906c80c1ef4": "2026-12-23T23:24:46+00:00",
   "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "4b7252fe2b864ed6680c": "2026-12-12T11:08:45+00:00",
@@ -112,6 +113,7 @@
   "629f6af4437a5be055c0": "2026-12-19T19:20:37+00:00",
   "648ecaf002040b6fba70": "2026-12-14T22:48:06+00:00",
   "656cbf1fc4b9ea615edc": "2026-12-18T06:17:15+00:00",
+  "65c146afbe2d2df3ebb8": "2026-12-23T23:24:46+00:00",
   "665536fb8b35eb770597": "2026-12-14T22:48:06+00:00",
   "66dd6fbd4b2f121e9b12": "2026-12-15T22:32:59+00:00",
   "681f05fc7f8006b9ea02": "2026-12-17T20:59:03+00:00",
@@ -123,6 +125,7 @@
   "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
   "6fffc93283440c824fd1": "2026-12-14T00:05:14+00:00",
   "71ebba38c93aa10786c6": "2026-12-12T11:15:37+00:00",
+  "74075fa7834d6637dd4d": "2026-12-23T23:24:46+00:00",
   "7408bf21bf934b694fef": "2026-12-10T22:42:47+00:00",
   "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
   "7605983e577cba1fba21": "2026-12-23T23:06:53+00:00",
@@ -190,6 +193,7 @@
   "b88f9e13b1ac3554ee67": "2026-12-12T11:22:03+00:00",
   "b8a23750096bb62680ef": "2026-12-15T22:32:59+00:00",
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
+  "bcb503089bcb60799969": "2026-12-23T23:24:46+00:00",
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
   "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
@@ -19142,7 +19146,93 @@
    }
   },
   "2026-12-25 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fünf Jahre lang rührte sie die Karte ihres Ex-Mannes nicht an – doch als sie mit 65 das Geld abheben wollte, wurde die Bankangestellte blass",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40740,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Con 65 años fue al banco a retirar los 3.000 dólares que su exmarido le dejó tras 37 años de matrimonio, y la cajera se puso pálida al ver la cuenta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40742,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na 37 jaar huwelijk gaf hij haar 3.000 dollar. Vijf jaar later liep ze de bank binnen en kreeg een envelop met haar naam erop",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40739,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Aos 65 anos, fui sacar os 3 mil dólares que meu ex-marido me deu após 37 anos de casamento, mas a gerente apareceu com um envelope lacrado com o meu nome",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40741,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/938276984_122161130853170576_4347506492077319404_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=J9_4NVDHOBcQ7kNvwFB6fP5&_nc_oc=AdqUfSy8hvDa1o1ZCNjGMTuAKZCqJgJriv1GGVPJJVly4nGTxLo32QgnQGPLB9Jo52A&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WbskgUvaOuXtoWYMfDoVSw&_nc_tpa=Q5bMBQIuLOTAE4FMDJJrgNLLuNVs0Hlf8OaR30qDoQdtkmZ9UOraSm9uNsXbujf-Unw47ZUQfhTzaa-Xqw&oh=00_AQVqMaxUOSPHSZIuOsRfw1dUSVhY8DFGFGAqDeTe6zEcMw&oe=6B322563",
@@ -19154,7 +19244,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-pt.jpg"
    },
    "source_key": "post:61585117295331_122161130871170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20597,7 +20687,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-25 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122161382583170576": {
    "fingerprint": "8a1aa29b7b3155586ccf",
