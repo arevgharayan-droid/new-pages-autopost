@@ -59,6 +59,7 @@
   "ecde0b4a07e98302eb7f": "2026-12-15T22:16:36+00:00",
   "eda80859c4287a247e78": "2026-12-19T11:19:37+00:00",
   "f3ac42884e605590b9ff": "2026-12-17T06:09:20+00:00",
+  "f415c913f540cad8def4": "2026-12-23T23:25:08+00:00",
   "f57ea590669b084c7439": "2026-12-18T06:24:41+00:00",
   "fa97cb1285562ae7250e": "2026-12-17T06:37:09+00:00",
   "fe870bcb077e53eb4ea9": "2026-12-18T06:11:43+00:00"
@@ -18938,7 +18939,72 @@
    }
   },
   "2026-12-25 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ogni donna che frequentava mio padre spariva all'alba, finché non ho scoperto chi mandava quel messaggio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40743,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/938690758_122161367499170576_1611844514847541167_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UVFJ4GsExdEQ7kNvwG_MaLc&_nc_oc=AdrXMkgCB88q1axr7ZRzvdzOIpqSX7lPZBgF4QQVN2y7bfJilcGh-oeCCgPLdKEgNbQ&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=ZB1JjDcFjQJL2cW4baMf3g&_nc_tpa=Q5bMBQLAX1urUUoWKxE3jYsvYBLJ1slBCu-FbduTl6hzMwphT6v_V2CB_kLV8L911sQlmNSl4E3QDsOs9g&oh=00_AQXxIXY65uYCd0F7FRC9f_OyZ1HiHPsvdxBqedC_6c21zQ&oe=6B321303",
@@ -18950,7 +19016,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-it.jpg"
    },
    "source_key": "post:61585117295331_122161367517170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20663,7 +20729,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-25 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122161487085170576": {
    "fingerprint": "93ca146f1441cbee28d3",
