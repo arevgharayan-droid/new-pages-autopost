@@ -18228,7 +18228,23 @@
   "2026-12-24 12:00": {
    "langs": {},
    "slot_iso": "2026-12-24T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939705442_1758245549027470_7558673048979986869_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YPgYh40bnP8Q7kNvwGKg2LK&_nc_oc=AdpYzj_bgRZYEJojmXUH0gwbPT7v318grEL6iMxSDDWmWU55jwQ14k7M-S0vwL3sgTU&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=k3qV5051P2t4yQcBA6Ta2Q&_nc_tpa=Q5bMBQIARSVeb1yiS0-owh4YzPuNdz7cF7nihIE6YaXWD0UBuaQH0bW799bDnQcDLF3g-5dNSSwxHby6mQ&oh=00_AQWj0P08G8uZ6eZLG_ZA_ZPyArYCf4ElvoonpaSNM2NI7g&oe=6B323D2E",
+    "link": "https://www.facebook.com/share/19NeJeZ3YQ/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My husband makes $25,000 a month but hands every dollar to his mother: “I can have 100 wives, but only one mother.” That evening, I served four bowls of ramen. He had no idea who actually owned the penthouse…!!!\n\nJulian struck our custom walnut dining table with his palm, sending hot, artificially yellow ramen broth splashing over the rims of the pristine porcelain bowls.\n\n“I give my entire paycheck to my mother!” he roared, his tailored Tom Ford suit tightening as he erupted in theatrical anger. “I’m a man of business. Mom is the elder. She knows how to manage household expenses and invest securely for our future! Are we really going to sit here and nickel-and-dime each other over some groceries?”\n\nEleanor, carrying a dozen luxury shopping bags from Fifth Avenue boutiques, raised her chin smugly. “Exactly. The wealth my son generates is safe in my hands. If you, as a wife, cannot boost his career, the absolute least you can do is not attempt to turn him against his own fl:esh and bl:ood.”\n\nI stared at the man who'd once promised to treat me like royalty, my prominent baby bump stretching beneath my oversized grey sweatshirt. He was nothing but an entitled mama’s boy, happily forcing his pregnant wife to finance their extravagant Manhattan lifestyle with her dwindling savings.\n\n“Shut your mouth!” Julian shouted, his dark eyes revealing a cruelty I'd never seen before. “I will say this exactly once. There are plenty of women in this world. If it’s not this wife, I’ll easily get another. I can have a hundred wives, but I only get one mother. If you cannot live with how things are done under my roof, pack your bags and get the hell out.”\n\nI can have a hundred wives, but I only get one mother.\n\nThose arrogant words finally destroyed my remaining illusions. I shed no tears. Rising slowly, I looked him straight in the eyes and revealed a truth neither of them had ever imagined.\n\n“You’re right,” I whispered. “You only have one mother. But listen to me very carefully, Julian. Your precious mother hasn’t been investing a single dime for our future. She has been wiring the bulk of your twenty-five grand a month directly to your deadbeat brother in Ohio to build him a sprawling mansion.”\n\nJulian's expression faltered. Eleanor gasped involuntarily.\n\n“And this penthouse?” I continued, moving closer until he stepped backward. “Every single bit of it was bought with the money of the wife you just called a parasite. Starting tomorrow morning, whoever wants to eat in this house pays for it.”\n\nJulian blinked repeatedly, struggling to comprehend my words. “What… what kind of insane garbage are you spewing? I am paying the mortgage on this place!”\n\nEleanor's designer handbag fell from her grasp, landing heavily on the hardwood floor. Both looked terrified but desperately clung to their illusions. Neither knew who I truly was beneath the appearance of a stay-at-home wife.\n\nAnd neither had any idea whose name actually appeared on the deed to this five-million-dollar penthouse...\n\nThe full story continues in the comments below 👇",
+    "wp_media_id": 40699,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1200-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1758245619027463",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-24 15:00": {
    "langs": {},
@@ -18910,6 +18926,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:45",
    "status": "used"
+  },
+  "post:100045261260562_1758245619027463": {
+   "fingerprint": "533cd2d7cb737dd79616",
+   "link": "https://www.facebook.com/share/19NeJeZ3YQ/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-24 12:00",
+   "status": "reserved"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",

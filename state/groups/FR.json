@@ -19036,7 +19036,23 @@
   "2026-12-24 12:00": {
    "langs": {},
    "slot_iso": "2026-12-24T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939739906_1758472415671450_4043722085314094787_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=CgUzou9urzEQ7kNvwE6lP5P&_nc_oc=AdqZDVDCemCrZEen-OIYO_M4SCH5YhKCHAWZZ71EgR14FYTq4DbL6klqpZ5I6nu7mYs&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=M6pulHyCgmyEYuvzEPZvoA&_nc_tpa=Q5bMBQJJMhnyDLFQp5JGe0BWsaFXZ84qAPaJHT1FRJd0r-M4DcSYelsBIjiMhjM71gN3cIqH-aJBE3bfIg&oh=00_AQXw2W9RXWWqykXja-6ORJ1rELHACrQqnNQGzro7la-w5Q&oe=6B323F80",
+    "link": "https://www.facebook.com/share/1AkrYvb4jS/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"I married my best friend and believed we had the perfect life — but when I announced my pregnancy to his mother, her face turned pale, and she asked, \"\"Oh no. He never told you anything?\"\"\n\nI was raised by adoptive parents, and although I'm grateful for everything they did, I never truly felt loved.\n\nI won't explain everything, but as an adult, I often wondered why they'd adopted me at all.\n\nA kind boy named Miles lived next door and was always there for me.\n\nHe and his mother, Eileen, gave me more affection than I'd ever imagined receiving.\n\nMiles and I were inseparable, remaining best friends for years.\n\nBy high school, we'd realized we were in love.\n\nEverything seemed to fall naturally into place.\n\nEileen was delighted about our relationship. And my happiness with Miles was beyond words.\n\nMiles has dwarfism, but that never mattered to me.\n\nWe married after graduating from college.\n\nMy parents didn't even attend our wedding. They scoffed, saying I'd disappointed them enough and that marrying Miles was an enormous embarrassment to them.\n\nBut I'd always trusted my heart and followed what felt right.\n\nSeveral years later, I became pregnant.\n\nI could already imagine Miles's expression when he heard the news.\n\nGod, I was overjoyed.\n\nI wanted to surprise him by gathering the entire family for a celebration.\n\nThat morning, I visited Eileen to ask for her help arranging everything.\n\nMiles, of course, knew nothing. I'd simply told him I was heading to work.\n\nI entered Eileen's house with an enormous smile.\n\n\"\"Eileen, I have something to tell you!\"\"\n\nShe smiled back.\n\n\"\"What is it, honey?\"\"\n\nStill beaming, I announced,\n\n\"\"You're going to be a grandma!\"\"\n\nEileen's smile vanished. Her voice trembled as she asked,\n\n\"\"You're... pregnant?\"\"\n\n\"\"Yes!\"\" I laughed. \"\"Aren't you happy?\"\"\n\nI'd expected an embrace. Instead, her face drained of color.\n\nShe slowly sank into a chair.\n\n\"\"Oh my God...\"\"\n\nMy smile disappeared.\n\n\"\"Eileen? Are you okay?\"\"\n\nShe stared at me silently for several seconds before suddenly exclaiming,\n\n\"\"Oh no. He never told you anything? Tell me he doesn't know about the baby yet!\"\"\n\nA cold sensation swept through my chest.\n\n\"\"No, he doesn't know yet. I wanted to surprise him. That's why I came over. I wanted to ask you to help me.\"\"\n\nEileen seized my hand.\n\n\"\"He swore this wouldn't happen, and I believed him. I shouldn't have. My God, what has he done? There's something you don't know about him.\"\"\"",
+    "wp_media_id": 40698,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1200-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1758472475671444",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-24 15:00": {
    "langs": {},
@@ -19785,6 +19801,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-19 19:45",
    "status": "used"
+  },
+  "post:100045261260562_1758472475671444": {
+   "fingerprint": "8ba4416a1c47f44b1337",
+   "link": "https://www.facebook.com/share/1AkrYvb4jS/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-24 12:00",
+   "status": "reserved"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
