@@ -37,6 +37,7 @@
   "1de02f1642d767763aed": "2026-12-17T06:10:39+00:00",
   "1f03af091b98a193f8c2": "2026-12-17T06:37:27+00:00",
   "1f1dcc5a3c73014d7c4b": "2026-12-12T11:09:32+00:00",
+  "1f226bc28e6534f4fee9": "2026-12-23T23:12:28+00:00",
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
   "1fa9f35f234c63a1907f": "2026-12-23T23:06:07+00:00",
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
@@ -58,6 +59,7 @@
   "324e1ed1fe8bc77f2aaa": "2026-12-15T22:22:54+00:00",
   "34b33ac41eabf3eb832e": "2026-12-09T22:38:20+00:00",
   "3535f95e3bf8396cd16c": "2026-12-10T22:54:25+00:00",
+  "3552e8d81e9097c2ea2d": "2026-12-23T23:12:28+00:00",
   "35d6a0eab4067ee4f9fa": "2026-12-09T22:44:40+00:00",
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3bc4d7ee02319cc1e92f": "2026-12-13T23:56:27+00:00",
@@ -94,6 +96,7 @@
   "5a0e2da1e1dca8f3a30f": "2026-12-09T22:38:20+00:00",
   "5a4faf4c7951da99f2d5": "2026-12-09T22:32:46+00:00",
   "5a544ee73d78cd83b70d": "2026-12-23T20:51:17+00:00",
+  "5a7bbf5e0b513e142a31": "2026-12-23T23:12:28+00:00",
   "5b258118fe4fa25852d8": "2026-12-18T06:22:43+00:00",
   "5b5929881525c90dc925": "2026-12-09T22:26:52+00:00",
   "5c382ea5a0c3764285a7": "2026-12-14T22:36:25+00:00",
@@ -150,6 +153,7 @@
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
   "982310e7846c2dff2431": "2026-12-18T06:05:08+00:00",
+  "997288109285d7a1010a": "2026-12-23T23:12:28+00:00",
   "9a3bb9862b7dc755e8db": "2026-12-12T22:20:47+00:00",
   "9b5319e9a0c1b24c6132": "2026-12-14T00:05:14+00:00",
   "9bdecd47b86f1219045d": "2026-12-17T06:10:39+00:00",
@@ -18598,9 +18602,117 @@
    }
   },
   "2026-12-24 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er ließ mich in der Schwangerschaft allein leiden, weil ich seinen Maybach nicht verschmutzen sollte – doch was seine Geliebte im Krankenhaus mit mir vorhatte, ahnte ich nicht",
+     "warnings": [
+      "длина текста FB 784 слов (исходник 952, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40719,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido me dejó sola con las náuseas del embarazo por su coche de lujo y se rió cuando mencioné el divorcio, pero lo que Megan me hizo en el hospital fue peor",
+     "warnings": [
+      "длина текста FB 804 слов (исходник 952, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40721,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man liet me misselijk en zwanger achter bij een tolhuisje, omdat ik zijn dure auto vies had gemaakt. Toen hij lachend zei dat ik maar moest scheiden, deed ik dat",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40718,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido me abandonou grávida num pedágio por causa do carro de luxo, e quando vi quem ele cuidava no hospital, tomei a decisão mais difícil da minha vida",
+     "warnings": [
+      "длина текста FB 798 слов (исходник 952, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40720,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/939740567_1490113999916134_7797864951834569963_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TSZzWCmzBmgQ7kNvwH0qBzQ&_nc_oc=Adrcwb6psLq9Z8dXrPjYmU-D3SPMysbU5-AovJLEykMtmBfL8qGuoIYKnqKZnFHQiqs&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=ADqbNqUEAAAA&_nc_gid=i9XR6fwX1QHw4JFkB75FZw&_nc_tpa=Q5bMBQJAaMSYYs7D7QkBsFPkg_6UJpqC1r99cNjlQkXJSGIQyaiKKTeenI7BA2URYZx8vmZwN_jZXwrokA&oh=00_AQVUANhMz61jEM_nduoSVLSmKbeg4Bzd2luiHUCekVE8Tw&oe=6B321FBC",
+    "link": "https://www.facebook.com/share/19AXVv8RZm/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My Husband Forced Me to Endure Pregnancy Nausea Alone Because He Didn't Want Me Making a Mess in His Expensive Car. “If You Want a Divorce, Go Ahead,” He Said With a Laugh. I Didn't Argue Again. While He Enjoyed a Concert With My Best Friend, I Was Signing Documents at the Hospital…\n\nPART 1\n\n“If you're going to throw up every time you get into my car, then you might as well forget that you're my wife. From now on, you're on your own when it comes to your prenatal appointments.”\n\nMy husband abandoned me at a toll booth on the New Jersey Turnpike when I was eight weeks pregnant.\n\nAll because my nausea had gotten the better of me, and I had thrown up on the seats of his brand-new Mercedes-Maybach.\n\nOwen was a doctor with an almost obsessive fixation on cleanliness. Throughout the five years we had dated and the five years we had been married, I had always done my best to respect his habits and peculiarities.\n\nThat afternoon, I drove back to Minneapolis, pulling over several times because I was so dizzy I could barely keep going.\n\nOnce I arrived, I spent three hours cleaning the car.\n\nBut when Owen came home, he barely glanced at my work.\n\n“Don't ever get in my car again. Today it was the car. Tomorrow, you'll end up making a mess all over me.”\n\nI stared at him for several seconds.\n\n“Then there's no point in continuing this pregnancy either. Let's get a divorce.”\n\nHe burst out laughing.\n\n“Go ahead, Nora. Let's see if you actually have the guts to do it.”\n\nThat night, I accidentally overheard a video call between him and Megan, my best friend since college.\n\n“Aren't you worried Nora might actually go through with what she said?” she asked.\n\n“Please. She's spent ten years convincing herself to forgive me for everything. By tomorrow, she'll be looking for ways to make it up to me.”\n\nI quietly stepped away from the door.\n\nThree days later, I went to the private hospital where Owen worked for some medical tests. There, I found Megan lying on an examination bed while my husband gently brushed her hair back into place.\n\nA nurse explained that Megan had been brought in during the early hours of the morning after feeling unwell from drinking too much.\n\n“Dr. Callahan stayed with her all night. He even helped clean her up and change her clothes.”\n\nI felt something inside me finally shatter.\n\nSo Owen was perfectly capable of taking care of someone who wasn't feeling well. He simply didn't want to do it for me.\n\nThat morning, I made my final decision.\n\nI arranged to receive care at another medical facility and, after receiving professional counseling, decided to terminate my pregnancy.\n\nI remained under observation for three days because of a complication that required further monitoring. Owen didn't call me once.\n\nWhile I lay in the hospital, Megan was posting pictures of the two of them at a concert in Nashville.\n\nFive years earlier, my husband had refused to celebrate our wedding because he couldn't stand crowds. Now he was appearing in photos with his arms around her, surrounded by thousands of concertgoers.\n\nOn the day I was discharged, I ran into them at the hospital, where I had gone to submit some medical documents.\n\n“Nora!” Megan exclaimed. “Owen got us some amazing seats for the concert. Since we know you don't like crowded places, we decided to go together. You don't mind, do you?”\n\n“No.”\n\nOwen frowned.\n\n“Being married to me doesn't mean you can follow me all the way to my workplace. Have some self-respect.”\n\nI showed him my medical discharge papers.\n\n“I've just been hospitalized. The world doesn't revolve around you.”\n\n“Were you sick?”\n\n“I'm feeling better now. Thanks for asking.”\n\nI returned home and found concert tickets, glowing wristbands, and streamers scattered across the table. Thinking they were trash, I threw them away.\n\nWhen Owen came home, he was furious.\n\n“You had no right to touch my things!”\n\nHe put on a pair of gloves and carefully retrieved every concert souvenir from the trash can.\n\nThen he appeared in our bedroom carrying a box of pineapple pastries.\n\n“Megan and I made these especially for you. You should be thanking her instead of acting like a jealous child.”\n\nI stared at the box.\n\n“Owen, I'm allergic to pineapple.”\n\nHis smile vanished.\n\n“Well, you don't have to make a big deal out of everything.”\n\nThe following day, I asked him to drive me to the hospital so I could continue my treatment.\n\nHe handed me a face mask and a plastic bag.\n\n“Don't even think about eating or getting sick inside my car.”\n\nI accepted them without arguing.\n\nHowever, Owen took a thirty-minute detour to pick up Megan. He personally opened the car door for her and let her eat breakfast inside.\n\nThen he took a sip directly from her drink.\n\n“Nora, I hope you aren't getting jealous,” my friend said with a smile.\n\n“Don't worry. I couldn't care less about any of that anymore.”\n\nNeither of them imagined that this would be the last time we would share a car ride as though we were still friends.\n\nAnd they had even less idea what Megan was about to do to me inside the hospital itself.\n\nPart 2 is already in the first comment 😉 Type “ENJOY” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40717,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1800-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1490114106582790",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-24 21:00": {
    "langs": {},
@@ -19663,6 +19775,14 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-20 02:20",
+   "status": "used"
+  },
+  "post:100067526447776_1490114106582790": {
+   "fingerprint": "0c448a282ef0175b48a5",
+   "link": "https://www.facebook.com/share/19AXVv8RZm/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-24 18:00",
    "status": "used"
   },
   "post:100067526447776_1491931639734370": {
