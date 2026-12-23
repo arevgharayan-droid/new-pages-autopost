@@ -2103,7 +2103,7 @@
   "1359229170603183_122139859989478092": "2026-12-19T17:53:24+00:00",
   "1359229170603183_122139883827478092": "2026-12-19T19:53:48+00:00",
   "1359229170603183_122139904605478092": "2026-12-19T22:00:38+00:00",
-  "1359229170603183_122140882527478092": "2026-12-23T20:52:41+00:00"
+  "1359229170603183_122140882527478092": "2026-12-23T21:33:58+00:00"
  },
  "slots": {
   "2026-12-10 12:00": {
@@ -18952,21 +18952,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122144834781427489_2951318155242975",
        "error": null,
        "last_attempt": "2026-12-24T00:54:53+04:00",
        "mode": "schedule",
        "photo_id": "122144834727427489",
        "post_id": "1349968994863034_122144834781427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140882527478092_2794680964295993",
        "error": null,
        "last_attempt": "2026-12-24T00:52:37+04:00",
        "mode": "schedule",
        "photo_id": "122140882467478092",
        "post_id": "1359229170603183_122140882527478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Au guichet de la banque, j'ai entendu mon mari ordonner de vider tous nos comptes… alors qu'il était censé être en déplacement",
@@ -19021,7 +19025,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-0120-fr.jpg"
    },
    "source_key": "post:61576792898556_122134795790893096",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
