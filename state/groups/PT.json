@@ -18875,7 +18875,23 @@
   "2026-12-24 21:00": {
    "langs": {},
    "slot_iso": "2026-12-24T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/980707883_122161382553170576_2595869356987453884_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Nae80nIRdssQ7kNvwGNEZz3&_nc_oc=AdqNG7zQ3iicXRSwYF850ue4tU0-9q6HP6hlY_2kWQ_sRRFj-r5_7IiGdbHSSAv00lE&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=t4oKJIpRaT4TwY4zEOJyjw&_nc_tpa=Q5bMBQKlnQdkCXt5PS6GV_08onsgORTsGmugzCVqHasMTx-UpW5LurG1gL-AikRkRa5HfBOOHSiJMQ1ZHg&oh=00_AQWcfZrIj3QExG4pZSb-TFIXmOo9yhJvaz4mw2ONIYQc5g&oe=6B3242B1",
+    "link": "https://www.facebook.com/share/1GG4tve6eD/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "During my ultrasound, I caught the doctor exchanging a strange look with my husband. I thought it was nothing until the next morning, when she called me and said, “Your baby is perfectly healthy, but there's something you need to know. Come to my clinic alone today. And whatever you do, don't tell your husband...”\n\nPART 1\n\nFor fifteen long years, I had watched one pregnancy test after another come back negative. Every disappointment felt like another piece of my dream slipping away.\n\nThen, when I had almost given up hope, it finally happened.\n\nI was twelve weeks pregnant.\n\nI cried tears of happiness, overwhelmed by the thought that after fifteen years of waiting, I was finally going to become a mother.\n\nDuring the ultrasound, I lay on the examination table while the doctor moved the transducer across my stomach. Suddenly, a tiny arm appeared on the screen, moving gently inside the womb.\n\nI couldn't contain my excitement. I reached for my husband's hand and squeezed it.\n\n“Vaughan, look! Can you see that? After all these years, we're finally going to have a baby!”\n\nBut instead of squeezing my hand back, he remained strangely tense. His palm was sweaty, and his fingers felt stiff.\n\nHe wasn't even looking at the screen.\n\nHe was staring directly at Dr. Sterling.\n\nAnd she was looking right back at him with an expression I couldn't understand. There was something cold and suspicious in her eyes, as if the two of them knew something I didn't.\n\nI tried to ignore it.\n\nWhen we left the clinic, I expected Vaughan to hug me and celebrate with me. Instead, he barely glanced at me.\n\n“They haven't confirmed anything yet. Don't get too excited.”\n\nHis words hurt, but I told myself he was probably just nervous about becoming a father.\n\nDuring my lunch break, I did something I hadn't allowed myself to do in years. I started looking at expensive baby strollers and imagining what our little one's room would look like.\n\nThat evening, I prepared his favorite prime rib, brought out our special china, and poured two glasses of sparkling cider.\n\nI was so excited that I couldn't stop talking about turning his home office into a nursery.\n\nBut suddenly, Vaughan slammed his fork against the plate.\n\n“Lorraine, can you stop getting carried away?” he snapped. “The baby isn't even due for another seven months! I don't come home after a long day of work just to listen to you talk about cribs and baby expenses!”\n\nI stared at him, completely speechless.\n\nFor fifteen years, I had dreamed of hearing that we were going to have a child. Yet now that it had finally happened, my husband seemed more annoyed than happy.\n\nSomething about his behavior felt terribly wrong.\n\nBut the real shock came the following morning.\n\nI was sitting at my desk when the office phone rang.\n\n“Lorraine? This is Dr. Nadine Sterling.”\n\nMy heart immediately started racing.\n\n“Doctor, is something wrong? Did you find something abnormal with the baby?”\n\n“Your ultrasound results are excellent. Your baby is developing normally, and there are no signs of any medical problems.”\n\nI let out a breath of relief.\n\nBut her next words made my stomach drop.\n\n“There's something else I need to discuss with you. It has nothing to do with your baby's development. I need you to come to my clinic at 1:30 this afternoon. Please come alone, and don't tell your husband about this appointment.”\n\nMy face went pale.\n\n“Why? Doctor, what's going on?”\n\n“I don't want to discuss this over the phone. I'll explain everything when you get here.”\n\nThen she hung up.\n\nI sat motionless at my desk, staring at the phone.\n\nFor the first time since discovering I was pregnant, I felt terrified that something was happening behind my back.\n\nPart 2 is already in the first comment 😉 Type “YES” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40726,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-pt.jpg"
+   },
+   "source_key": "post:61585117295331_122161382583170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 00:00": {
    "langs": {},
@@ -20310,6 +20326,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-18 16:00",
    "status": "used"
+  },
+  "post:61585117295331_122161382583170576": {
+   "fingerprint": "8a1aa29b7b3155586ccf",
+   "link": "https://www.facebook.com/share/1GG4tve6eD/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-24 21:00",
+   "status": "reserved"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",

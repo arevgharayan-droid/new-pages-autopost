@@ -12,6 +12,7 @@
   "230c24b1d733b81409f4": "2026-12-19T15:24:40+00:00",
   "24f9cb62e4db273e8328": "2026-12-14T00:02:08+00:00",
   "2570798837c1b7879d19": "2026-12-15T22:16:22+00:00",
+  "276415121ae6f7bf0e67": "2026-12-23T23:18:08+00:00",
   "2bfe739f7444a1a133dd": "2026-12-15T22:38:45+00:00",
   "30c8a60553e84525f28e": "2026-12-17T06:17:46+00:00",
   "31f085dbe283ab6444c3": "2026-12-19T21:59:12+00:00",
@@ -19584,7 +19585,74 @@
    }
   },
   "2026-12-24 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Trois ans après mon divorce, j'ai vu mon ex se vanter de ses fiançailles avec celle qui m'avait fait perdre notre bébé : alors j'ai décidé de racheter son entreprise",
+     "warnings": [
+      "длина статьи 992 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40727,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/938902212_1490318389895695_3875042996166992442_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ttTDHhlE4hcQ7kNvwElTfHh&_nc_oc=AdrOIN6P5QocluM_wr1hU2ts3RMaduYVb75EhY0sowysZYr92slE4B85mqjmb_9mzFw&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8bRaRg35U4PXuKI_P7fvQw&_nc_tpa=Q5bMBQKFsvCMjIm-3ElyJ5B8levDi1rRhVsBhfppHcjS4zKthZrqPGnEs2mc5JIYbs-BgmeGX0UNiVMQPg&oh=00_AQX_U6WcW43YUUcBif6yFqBt9T32vdpL4gkDVG1qAGJUpQ&oe=6B3230D6",
@@ -19596,7 +19664,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1491036479823886",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20828,7 +20896,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-24 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1492029536391247": {
    "fingerprint": "54b0e34940251b4108e9",
