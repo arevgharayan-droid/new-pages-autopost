@@ -73,6 +73,7 @@
   "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
   "42cab27af64947adbb89": "2026-12-17T06:37:27+00:00",
   "42ef4ec1bec39a21139c": "2026-12-18T06:33:32+00:00",
+  "43ecc0a9606f2bc59772": "2026-12-23T23:18:40+00:00",
   "4478cdaedb77fb64ab92": "2026-12-12T11:15:37+00:00",
   "44dac9c415392667a61a": "2026-12-14T22:54:58+00:00",
   "44ed5658b87776ab72f5": "2026-12-19T21:59:13+00:00",
@@ -152,6 +153,7 @@
   "94bc45387b24064616dc": "2026-12-18T21:09:14+00:00",
   "9534e263cf5e22141d31": "2026-12-09T22:32:46+00:00",
   "974927f66e618f4d409c": "2026-12-12T11:09:32+00:00",
+  "97ba0cb6937b4e9874de": "2026-12-23T23:18:40+00:00",
   "982310e7846c2dff2431": "2026-12-18T06:05:08+00:00",
   "997288109285d7a1010a": "2026-12-23T23:12:28+00:00",
   "9a3bb9862b7dc755e8db": "2026-12-12T22:20:47+00:00",
@@ -202,6 +204,7 @@
   "cab49323ebae1f8cd5c4": "2026-12-18T06:22:43+00:00",
   "cad532b5d8e79b47b760": "2026-12-10T23:05:41+00:00",
   "cc4432c789795d96b6fa": "2026-12-12T11:28:06+00:00",
+  "cc4e688bdc132c053c87": "2026-12-23T23:18:40+00:00",
   "cf3977f8c69c7c7dcc08": "2026-12-12T11:08:45+00:00",
   "cf9f56bc70a55422138d": "2026-12-19T11:25:50+00:00",
   "d00158ff6fdd6ccab759": "2026-12-15T22:16:40+00:00",
@@ -217,6 +220,7 @@
   "d8ab6d824c7009ad5af8": "2026-12-12T11:09:32+00:00",
   "d8b60fd55625e5df8978": "2026-12-17T06:22:44+00:00",
   "da22da1b416b1a94853d": "2026-12-20T08:44:03+00:00",
+  "da556f92ef68fa8c719c": "2026-12-23T23:18:40+00:00",
   "da5f830f88acac903bdd": "2026-12-17T06:10:39+00:00",
   "da68d7d9106bd2153fde": "2026-12-12T22:13:27+00:00",
   "db8f0e66ddb9bdd72d74": "2026-12-13T23:51:51+00:00",
@@ -18873,7 +18877,93 @@
    }
   },
   "2026-12-24 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Beim Ultraschall tauschte die Ärztin einen seltsamen Blick mit meinem Mann – am nächsten Morgen rief sie an: „Kommen Sie allein. Und sagen Sie ihm nichts.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40730,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vi a la doctora intercambiar una mirada extraña con mi esposo durante la ecografía, y a la mañana siguiente me llamó: \"Ven sola y no se lo digas a él",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40732,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tijdens de echo wisselde de dokter een vreemde blik met mijn man. De volgende ochtend belde ze: \"Kom alleen, en vertel het je man niet",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40729,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante a ultrassom, vi o olhar estranho entre o médico e meu marido. No dia seguinte, ela me ligou: \"Venha sozinha e não conte a ele",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40731,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/980707883_122161382553170576_2595869356987453884_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Nae80nIRdssQ7kNvwGNEZz3&_nc_oc=AdqNG7zQ3iicXRSwYF850ue4tU0-9q6HP6hlY_2kWQ_sRRFj-r5_7IiGdbHSSAv00lE&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=t4oKJIpRaT4TwY4zEOJyjw&_nc_tpa=Q5bMBQKlnQdkCXt5PS6GV_08onsgORTsGmugzCVqHasMTx-UpW5LurG1gL-AikRkRa5HfBOOHSiJMQ1ZHg&oh=00_AQWcfZrIj3QExG4pZSb-TFIXmOo9yhJvaz4mw2ONIYQc5g&oe=6B3242B1",
@@ -18885,7 +18975,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-pt.jpg"
    },
    "source_key": "post:61585117295331_122161382583170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20333,7 +20423,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-24 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
