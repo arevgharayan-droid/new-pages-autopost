@@ -7,6 +7,7 @@
   "10f42f1929f64a045b46": "2026-12-10T23:09:13+00:00",
   "11a3e62ddb785666a990": "2026-12-14T00:11:27+00:00",
   "1a471eb420f8874b82b0": "2026-12-19T15:24:26+00:00",
+  "2317d16f1ae82a924000": "2026-12-23T23:11:38+00:00",
   "25412b0b67616c137c7a": "2026-12-17T06:27:20+00:00",
   "256f48cea5daf594067f": "2026-12-17T06:21:08+00:00",
   "28ab5429edade302822a": "2026-12-19T11:26:14+00:00",
@@ -18369,7 +18370,72 @@
    }
   },
   "2026-12-24 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ero rimasto vedovo con sei figli e solo 28 dollari in tasca la Vigilia di Natale, ma quando ho trovato il biglietto nell'ultima busta della spesa ho capito che qualcuno conosceva il nome di mia moglie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40716,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-24T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/981436168_1491614709766063_3542376319789741856_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BKT4DzlF_PkQ7kNvwHiZ41O&_nc_oc=Adoa_QjTljCj8BPOGqV7-yZasEYuw1TC8hx0j69nZGNd7JbBVeXS2Yh9FHmUOUQuNCA&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=wYAcgglBTbj2TCSm9BNBTg&_nc_tpa=Q5bMBQJMofRkHE-HkPhH3VLj7Pks1A7gGvTqIZ4MABxunOgtQUGjcXvl3KKfKJpsw1qFB-Mms_5jtG3wtQ&oh=00_AQVoy_yfbi_VijLL2AMYxB9E0aCYSyy88ctIplRg2sq4bQ&oe=6B321001",
@@ -18381,7 +18447,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1500-it.jpg"
    },
    "source_key": "post:100067526447776_1492775402983327",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19509,7 +19575,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-24 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1483923023956486": {
    "fingerprint": "f6a55080161250fa906b",
