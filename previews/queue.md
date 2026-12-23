@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 1
+### FR (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -144,9 +144,14 @@
 - ⏭ уже взята (used, 2026-12-19 21:40): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/p/1981iKQPbf/
 - ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
-- ✅ чужая страница · 4922 знаков, фото есть · «At the bank, I overheard my husband telling the teller two windows away to transfer all our money ou…»
+- ⏭ уже взята (used, 2026-12-24 01:20): https://www.facebook.com/share/1AN7Kj7b44/
+- ✅ чужая страница · 2444 знаков, фото есть · «"I married my best friend and believed we had the perfect life — but when I announced my pregnancy t…»
+- ✅ чужая страница · 5276 знаков, фото есть · «I Returned From Tokyo Without War:ning and Found My Wife, Who Had Just Undergone Surgery, Scrubbing …»
+- ✅ чужая страница · 5454 знаков, фото есть · «I Returned Three Years After My Divorce and Discovered That My Ex-Husband Was Bragging About the Wom…»
+- ✅ чужая страница · 4296 знаков, фото есть · «For eleven years after our divorce, my ex-husband sent me $75,000 every month—and I never touched a …»
+- ✅ чужая страница · 4868 знаков, фото есть · «Last night, I injected ghost pepper extract into the opened c0ndoms I found in my wife's car. The ne…»
 
-### IT (17 стр.) — ждут публикации: 1
+### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -288,9 +293,14 @@
 - ⏭ уже взята (used, 2026-12-19 22:10): https://www.facebook.com/share/1Dipz4Ef45/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/1MkkYUiNeo/
 - ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
-- ✅ чужая страница · 3194 знаков, фото есть · «I mentioned to my mother-in-law that I had an early flight the next morning before going to bed. Sho…»
+- ⏭ уже взята (used, 2026-12-24 01:20): https://www.facebook.com/share/18P89Mu6Fd/
+- ✅ чужая страница · 2444 знаков, фото есть · «"I married my best friend and believed we had the perfect life — but when I announced my pregnancy t…»
+- ✅ чужая страница · 3925 знаков, фото есть · «After my wife passed away, I was left to raise our six children by myself. On Christmas Eve, I went …»
+- ✅ чужая страница · 5293 знаков, фото есть · «I Came Home Because I Had Forgotten My Laptop. Before Opening the Door, I Heard My 14-Year-Old Son S…»
+- ✅ чужая страница · 3583 знаков, фото есть · «“My 78-Year-Old Boss Took Me to a Park and Said, ‘As of Today, You No Longer Work for Me.’ I Froze, …»
+- ✅ чужая страница · 1768 знаков, фото есть · «Every woman my widowed father dated disappeared by morning. After the sixth time, I asked my best fr…»
 
-### EN (16 стр.) — ждут публикации: 1
+### EN (16 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -432,9 +442,14 @@
 - ⏭ уже взята (used, 2026-12-19 21:40): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/p/1981iKQPbf/
 - ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
-- ✅ чужая страница · 3194 знаков, фото есть · «I mentioned to my mother-in-law that I had an early flight the next morning before going to bed. Sho…»
+- ⏭ уже взята (used, 2026-12-24 01:20): https://www.facebook.com/share/18P89Mu6Fd/
+- ✅ чужая страница · 3618 знаков, фото есть · «"Although my husband died while he was with his mistress, my mother-in-law shamelessly brought that …»
+- ✅ чужая страница · 5276 знаков, фото есть · «I Returned From Tokyo Without War:ning and Found My Wife, Who Had Just Undergone Surgery, Scrubbing …»
+- ✅ чужая страница · 4625 знаков, фото есть · «Eight weeks pregnant, I overheard the man I loved say, “She's just a passing distraction.” I put awa…»
+- ✅ чужая страница · 3821 знаков, фото есть · «During my ultrasound, I caught the doctor exchanging a strange look with my husband. I thought it wa…»
+- ✅ чужая страница · 4836 знаков, фото есть · «While I was holding my three-year-old daughter, my husband's friend pulled my chair out from under m…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -555,5 +570,10 @@
 - ⏭ уже взята (used, 2026-12-19 22:10): https://www.facebook.com/share/p/19dG94ujvv/
 - ⏭ уже взята (used, 2026-12-19 23:40): https://www.facebook.com/share/p/1981iKQPbf/
 - ⏭ уже взята (used, 2026-12-20 02:20): https://www.facebook.com/share/1AFGPoav48/
-- ✅ чужая страница · 3903 знаков, фото есть · «Just 15 minutes before I was supposed to propose to a wealthy heiress, I found four six-year-old boy…»
+- ⏭ уже взята (used, 2026-12-24 01:20): https://www.facebook.com/share/1FjTC2Fd6r/
+- ✅ чужая страница · 3061 знаков, фото есть · «My husband makes $25,000 a month but hands every dollar to his mother: “I can have 100 wives, but on…»
+- ✅ чужая страница · 5704 знаков, фото есть · «Eight months pregnant with twins, I discovered that my husband was giving his mother his entire $9,5…»
+- ✅ чужая страница · 5186 знаков, фото есть · «My Husband Forced Me to Endure Pregnancy Nausea Alone Because He Didn't Want Me Making a Mess in His…»
+- ✅ чужая страница · 3821 знаков, фото есть · «During my ultrasound, I caught the doctor exchanging a strange look with my husband. I thought it wa…»
+- ✅ чужая страница · 3902 знаков, фото есть · «At 65, I walked into a bank to withdraw the $3,000 my ex-husband had given me when he abandoned our …»
 
