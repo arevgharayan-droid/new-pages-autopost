@@ -19144,7 +19144,23 @@
   "2026-12-25 00:00": {
    "langs": {},
    "slot_iso": "2026-12-25T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/938276984_122161130853170576_4347506492077319404_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=J9_4NVDHOBcQ7kNvwFB6fP5&_nc_oc=AdqUfSy8hvDa1o1ZCNjGMTuAKZCqJgJriv1GGVPJJVly4nGTxLo32QgnQGPLB9Jo52A&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=WbskgUvaOuXtoWYMfDoVSw&_nc_tpa=Q5bMBQIuLOTAE4FMDJJrgNLLuNVs0Hlf8OaR30qDoQdtkmZ9UOraSm9uNsXbujf-Unw47ZUQfhTzaa-Xqw&oh=00_AQVqMaxUOSPHSZIuOsRfw1dUSVhY8DFGFGAqDeTe6zEcMw&oe=6B322563",
+    "link": "https://www.facebook.com/share/1EsZbTik9F/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "At 65, I walked into a bank to withdraw the $3,000 my ex-husband had given me when he abandoned our 37-year marriage. I hadn't touched a penny in five years, even when I was starving. But when the teller checked the account, her face went pale. “Ma'am, there's something you need to know.” Minutes later, the manager appeared holding a sealed envelope with my full name on it.\nFive years earlier, Gregory had walked out of my life as if nearly four decades together had meant absolutely nothing.\nOutside a Minneapolis courthouse, shortly after our divorce was finalized, he placed a bank card into my shaking hand. “Keep it,” he said coldly. “There's $3,000 on it. It should help you get by.”\nI stared at the man I'd loved, cooked for, taken care of, and raised a family with. He turned around and walked down the courthouse hallway without looking back.\nI refused to allow him to see me cry.\nThat afternoon, I packed my few belongings and moved into a small rented room with water stains across the ceiling. Every winter, freezing air crept through the rattling window, and I slept under two worn-out blankets to keep myself warm.\nI scrubbed strangers' kitchens until the skin on my hands cracked. I watched parked cars outside a pharmacy for a little spare change and gathered empty bottles and cardboard whenever I couldn't afford food.\nSome evenings, dinner consisted of nothing but a cup of hot tea.\nMy children helped whenever possible, but they had mortgages, families, and expenses of their own. Whenever they asked how I was getting along, I forced a smile and softly replied, “I'm doing just fine, sweetheart.”\nBut the truth was, I wasn't fine.\nThrough every sleepless, hungry night and every unpaid bill, Gregory's bank card stayed untouched inside an old wooden box. That $3,000 felt like the value he'd assigned to 37 years of my devotion, sacrifices, and loyalty.\nI'd rather go hungry than allow him to think he'd paid his way out of everything we'd experienced together.\nThen, five years later, my body finally sent me a warning I could no longer ignore.\nI almost collapsed outside my front door. At the clinic, the doctor examined my test results and told me, “You can't keep delaying treatment. Your condition could become much more difficult to manage.”\nThat evening, I opened the wooden box and held Gregory's card under the kitchen lamp. Its edges were worn, and my hands appeared older than I remembered.\nFor the very first time, I thought about spending his money.\nMaybe $3,000 could cover my initial hospital payment, pay for my medications, or buy me enough time to receive proper treatment. Suddenly, my pride seemed far less important than staying alive.\nThe following morning, I slipped on my carefully repaired shoes, grabbed my patched handbag, and walked into the bank.\nEveryone around me seemed comfortable and self-assured. I felt terribly out of place as I approached the counter and gave the young teller my card.\n“I'd like to withdraw all the money,” I said softly.\nShe entered something into her computer, stopped, and tried once more. Her expression shifted so abruptly that my stomach tightened.\n“Ma'am... there isn't $3,000 in this account.”\nA cold sensation spread through my chest. Had Gregory lied to me one last time?\n“Then how much is in there?” I whispered.\nRather than answering, she reached for the telephone. A few moments later, the bank manager approached in a navy suit, holding a sealed envelope with my full name written on it.\nShe looked at me with an expression I couldn't quite understand.\nThen she gently placed the envelope on the counter, and I realized that her hands were shaking too.\nWhatever Gregory had kept hidden from me had been sitting inside this bank for five long years.\nThank you for your kindness and support! ❤️ If you'd like to read the complete story, please comment “YES” below, give us a LIKE, and check what happens next! 👇",
+    "wp_media_id": 40735,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-pt.jpg"
+   },
+   "source_key": "post:61585117295331_122161130871170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -20574,6 +20590,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-18 16:00",
    "status": "used"
+  },
+  "post:61585117295331_122161130871170576": {
+   "fingerprint": "ee7ffb545c2cdbab26ca",
+   "link": "https://www.facebook.com/share/1EsZbTik9F/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-25 00:00",
+   "status": "reserved"
   },
   "post:61585117295331_122161382583170576": {
    "fingerprint": "8a1aa29b7b3155586ccf",
