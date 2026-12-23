@@ -19863,7 +19863,23 @@
   "2026-12-24 21:00": {
    "langs": {},
    "slot_iso": "2026-12-24T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/980681151_122161466637170576_1799146876140554664_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XQK1oAOYZycQ7kNvwGhePR7&_nc_oc=Adq-GcNgtgmdVNcOnBwipmE5wl6p4ufvUOGPUgN7g0d8Azmcj7rHOjDOX_0h00x3dtI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=jXzW218iHkqsUByL6pO8rQ&_nc_tpa=Q5bMBQJTpXlGK6qc23Q8dcbbwXQnjO3E-gkC0c1FHXJ-r7Sf1E1aR7mbSB92uUknGIg-Vd-lf4tQbsQfKw&oh=00_AQVWv1vlUTy2T0yjKgW1Wq6p_PGwFCjdZu3LIH5NB3FYhQ&oe=6B32443C",
+    "link": "https://www.facebook.com/share/154rWNXqe3J/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "For eleven years after our divorce, my ex-husband sent me $75,000 every month—and I never touched a single dollar. But on the day he married my younger sister in front of 300 guests, he sent a lawyer to cancel the payments. Then he grabbed the microphone and laughed, “Your free ride is over. Time to get a real job!” I just smiled. Because that same morning, a letter had arrived at my house. And when I finished reading it, I couldn't stop laughing.\n\nPART 1\n\n“Congratulations, big sister! Welcome to the working world. It's about time you learned to stand on your own two feet!”\n\nMy younger sister, Brielle, announced cheerfully through the gold-plated microphone, interrupting the chamber quartet playing at her lavish wedding on Lookout Mountain.\n\nThree hundred guests, including some of Chattanooga's wealthiest business owners and executives who had flown in from overseas, turned to look toward the back corner of the pavilion.\n\nI was sitting at Table 32, the table nobody wanted. It had been placed between the swinging kitchen doors and a noisy diesel generator. Every time the catering staff walked past, the smell of food and the sound of clattering dishes followed them.\n\nOn the raised platform beside Brielle stood Derek Whitmore—the man I'd married in college and divorced eleven years ago. Now, he was about to become my brother-in-law.\n\nDerek adjusted his jacket, leaned toward the microphone, and flashed the charming smile that had once fooled me into believing he was a decent man.\n\n“Let's make this wedding even more special,” he announced. “For eleven years, I've deposited seventy-five thousand dollars into my ex-wife's account every month. That's right. She hasn't had to earn a single dollar herself.”\n\nA wave of laughter moved through the crowd.\n\n“But starting today, that arrangement is over. I've decided to give my beautiful new wife the best wedding gift possible. Her sister can finally stop depending on me and learn how to make a living.”\n\nThe guests burst into applause. Some exchanged amused looks, while others stared at me with the kind of pity usually reserved for someone who had just lost everything.\n\nMy mother, sitting in the front row in an expensive champagne-colored dress, nodded as if Derek had just delivered a brilliant speech.\n\nThey were all waiting for me to cry, shout, or storm out in humiliation.\n\nInstead, I calmly picked up my glass of cheap sparkling wine, raised it toward the bride and groom, and took a small sip.\n\nThen I smiled.\n\nFor a moment, Brielle's confident expression faltered. She had clearly expected a much more dramatic reaction.\n\nI placed my glass back on the table, stood up, and walked out through the side entrance near the catering staff. Behind me, the music resumed, and the guests returned to celebrating the happy couple.\n\nOutside, in the gravel parking area, Mason Reed was waiting beside my old Honda Civic. He had just finished a twelve-hour shift at the fire station and driven all the way up the mountain because he knew I would need someone there.\n\n“I heard the whole speech,” he said, looking at me with concern. “I doubt anyone inside missed it. Do you want me to go back in and say something?”\n\n“No,” I replied quietly.\n\nHe glanced toward the wedding pavilion. “What about the letter from that Nashville law firm? You said it arrived this morning. Is Derek really trying to cut off your payments?”\n\nI looked back at the enormous mansion glowing against the evening sky.\n\n“He thinks taking away the money will leave me desperate enough to accept whatever he offers.”\n\nMason frowned. “And you aren't worried?”\n\n“Not even a little.”\n\nI reached into my handbag and touched the envelope I'd brought with me.\n\n“There's one thing Derek and his lawyers never bothered to understand. In eleven years, nobody in that family has ever taken the time to read Article Nine of our divorce agreement.”\n\nMason looked confused. “What does it say?”\n\nI turned toward him and gave a small smile.\n\n“Derek thinks the letter he signed this morning will put an end to my financial security. He has no idea that it may have just started the collapse of everything he's built.”\n\nAre you curious about what would happen next? If so, don’t forget to type “GOOD” and press LIKE to let us know, so we’ll update full story for you soon 😉👇",
+    "wp_media_id": 40736,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122161466667170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 00:00": {
    "langs": {},
@@ -21581,6 +21597,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-18 16:00",
    "status": "used"
+  },
+  "post:61585117295331_122161466667170576": {
+   "fingerprint": "9dbae0c2e7955efc7780",
+   "link": "https://www.facebook.com/share/154rWNXqe3J/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-24 21:00",
+   "status": "reserved"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
