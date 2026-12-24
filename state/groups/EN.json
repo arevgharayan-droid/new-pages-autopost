@@ -62,12 +62,10 @@
   "fed5896cf43dac8a2dea": "2026-12-15T22:16:24+00:00"
  },
  "outputs": {
-  "1062496713623518_122136726981339015": "2026-12-10T03:07:56+00:00",
   "1062496713623518_122136727383339015": "2026-12-10T11:07:55+00:00",
   "1062496713623518_122136728061339015": "2026-12-10T14:07:54+00:00",
   "1062496713623518_122136729033339015": "2026-12-10T17:07:47+00:00",
   "1062496713623518_122136729555339015": "2026-12-10T20:07:51+00:00",
-  "1062496713623518_122136732369339015": "2026-12-10T08:07:43+00:00",
   "1062496713623518_122136878919339015": "2026-12-11T08:09:01+00:00",
   "1062496713623518_122136879693339015": "2026-12-11T11:07:54+00:00",
   "1062496713623518_122136880401339015": "2026-12-11T14:07:52+00:00",
@@ -126,7 +124,6 @@
   "1062496713623518_122138609085339015": "2026-12-23T23:18:43+00:00",
   "1062496713623518_122138609577339015": "2026-12-23T23:24:34+00:00",
   "1062496713623518_122138610117339015": "2026-12-23T23:30:00+00:00",
-  "1103608806180416_122142377457374395": "2026-12-10T03:08:03+00:00",
   "1103608806180416_122142377889374395": "2026-12-10T11:08:11+00:00",
   "1103608806180416_122142378495374395": "2026-12-10T14:08:12+00:00",
   "1103608806180416_122142379383374395": "2026-12-10T17:08:04+00:00",
@@ -190,7 +187,6 @@
   "1103608806180416_122144422983374395": "2026-12-23T23:17:21+00:00",
   "1103608806180416_122144423757374395": "2026-12-23T23:22:26+00:00",
   "1103608806180416_122144424555374395": "2026-12-23T23:27:18+00:00",
-  "1115677061637169_122137514811364036": "2026-12-10T03:08:07+00:00",
   "1115677061637169_122137515387364036": "2026-12-10T11:08:33+00:00",
   "1115677061637169_122137516317364036": "2026-12-10T14:08:30+00:00",
   "1115677061637169_122137517019364036": "2026-12-10T17:08:24+00:00",
@@ -254,7 +250,6 @@
   "1115677061637169_122139870723364036": "2026-12-23T23:18:00+00:00",
   "1115677061637169_122139871539364036": "2026-12-23T23:23:34+00:00",
   "1115677061637169_122139872217364036": "2026-12-23T23:28:27+00:00",
-  "1126049690596224_122164356093348009": "2026-12-10T03:08:12+00:00",
   "1126049690596224_122164356831348009": "2026-12-10T11:08:55+00:00",
   "1126049690596224_122164357731348009": "2026-12-10T14:08:54+00:00",
   "1126049690596224_122164358553348009": "2026-12-10T17:08:48+00:00",
@@ -318,7 +313,6 @@
   "1126049690596224_122168072241348009": "2026-12-23T23:18:24+00:00",
   "1126049690596224_122168072889348009": "2026-12-23T23:24:28+00:00",
   "1126049690596224_122168073903348009": "2026-12-23T23:29:36+00:00",
-  "113000141906246_122301160922088860": "2026-12-10T03:08:17+00:00",
   "113000141906246_122301161432088860": "2026-12-10T11:09:17+00:00",
   "113000141906246_122301162212088860": "2026-12-10T14:09:18+00:00",
   "113000141906246_122301162890088860": "2026-12-10T17:09:10+00:00",
@@ -382,7 +376,6 @@
   "113000141906246_122302620050088860": "2026-12-23T23:20:56+00:00",
   "113000141906246_122302620710088860": "2026-12-23T23:25:44+00:00",
   "113000141906246_122302621232088860": "2026-12-23T23:31:14+00:00",
-  "1136304276242298_122148751143383294": "2026-12-10T03:08:24+00:00",
   "1136304276242298_122148751887383294": "2026-12-10T11:09:41+00:00",
   "1136304276242298_122148752823383294": "2026-12-10T14:09:41+00:00",
   "1136304276242298_122148754011383294": "2026-12-10T17:09:33+00:00",
@@ -446,7 +439,6 @@
   "1136304276242298_122151487923383294": "2026-12-23T23:18:59+00:00",
   "1136304276242298_122151489255383294": "2026-12-23T23:24:42+00:00",
   "1136304276242298_122151489933383294": "2026-12-23T23:30:18+00:00",
-  "1146073351919490_122128521573302166": "2026-12-10T03:08:29+00:00",
   "1146073351919490_122128521963302166": "2026-12-10T11:10:02+00:00",
   "1146073351919490_122128522569302166": "2026-12-10T14:10:04+00:00",
   "1146073351919490_122128523289302166": "2026-12-10T17:09:55+00:00",
@@ -510,7 +502,6 @@
   "1146073351919490_122129916171302166": "2026-12-23T23:20:09+00:00",
   "1146073351919490_122129916705302166": "2026-12-23T23:25:03+00:00",
   "1146073351919490_122129922063302166": "2026-12-23T23:31:04+00:00",
-  "1185639434640591_122136813207433990": "2026-12-10T03:08:38+00:00",
   "1185639434640591_122136813897433990": "2026-12-10T11:10:25+00:00",
   "1185639434640591_122136814575433990": "2026-12-10T14:10:27+00:00",
   "1185639434640591_122136815367433990": "2026-12-10T17:10:17+00:00",
@@ -574,7 +565,6 @@
   "1185639434640591_122139322689433990": "2026-12-23T23:20:33+00:00",
   "1185639434640591_122139323355433990": "2026-12-23T23:25:21+00:00",
   "1185639434640591_122139323907433990": "2026-12-23T23:31:09+00:00",
-  "1204255429433483_122156033697355481": "2026-12-10T03:08:44+00:00",
   "1204255429433483_122156035011355481": "2026-12-10T11:10:50+00:00",
   "1204255429433483_122156036133355481": "2026-12-10T14:10:51+00:00",
   "1204255429433483_122156036973355481": "2026-12-10T17:10:40+00:00",
@@ -638,7 +628,6 @@
   "1204255429433483_122159247741355481": "2026-12-23T23:18:12+00:00",
   "1204255429433483_122159248473355481": "2026-12-23T23:24:15+00:00",
   "1204255429433483_122159249127355481": "2026-12-23T23:29:12+00:00",
-  "1205426852659213_122128791729413913": "2026-12-10T03:08:48+00:00",
   "1205426852659213_122128792395413913": "2026-12-10T11:11:11+00:00",
   "1205426852659213_122128793319413913": "2026-12-10T14:11:13+00:00",
   "1205426852659213_122128794195413913": "2026-12-10T17:11:02+00:00",
@@ -702,7 +691,6 @@
   "1205426852659213_122130652845413913": "2026-12-23T23:16:58+00:00",
   "1205426852659213_122130653469413913": "2026-12-23T23:22:04+00:00",
   "1205426852659213_122130654201413913": "2026-12-23T23:26:57+00:00",
-  "1209704262226975_122133382479370067": "2026-12-10T03:08:53+00:00",
   "1209704262226975_122133383037370067": "2026-12-10T11:11:32+00:00",
   "1209704262226975_122133383775370067": "2026-12-10T14:11:36+00:00",
   "1209704262226975_122133384393370067": "2026-12-10T17:11:25+00:00",
@@ -766,7 +754,6 @@
   "1209704262226975_122135460129370067": "2026-12-23T23:18:06+00:00",
   "1209704262226975_122135460933370067": "2026-12-23T23:23:56+00:00",
   "1209704262226975_122135461383370067": "2026-12-23T23:28:50+00:00",
-  "1213920861800041_122149907487359314": "2026-12-10T03:08:59+00:00",
   "1213920861800041_122149907823359314": "2026-12-10T11:11:55+00:00",
   "1213920861800041_122149908495359314": "2026-12-10T14:12:00+00:00",
   "1213920861800041_122149908963359314": "2026-12-10T17:11:48+00:00",
@@ -830,7 +817,6 @@
   "1213920861800041_122152663971359314": "2026-12-23T23:17:56+00:00",
   "1213920861800041_122152664433359314": "2026-12-23T23:23:12+00:00",
   "1213920861800041_122152666815359314": "2026-12-23T23:28:06+00:00",
-  "1214063815112570_122142105909363243": "2026-12-10T03:09:06+00:00",
   "1214063815112570_122142106683363243": "2026-12-10T11:12:18+00:00",
   "1214063815112570_122142107757363243": "2026-12-10T14:12:24+00:00",
   "1214063815112570_122142108759363243": "2026-12-10T17:12:11+00:00",
@@ -1822,7 +1808,6 @@
   "122302619984088860": "2026-12-23T23:20:56+00:00",
   "122302620656088860": "2026-12-23T23:25:44+00:00",
   "122302621178088860": "2026-12-23T23:31:14+00:00",
-  "1230681516788381_122139100425372596": "2026-12-10T03:09:10+00:00",
   "1230681516788381_122139100983372596": "2026-12-10T11:12:40+00:00",
   "1230681516788381_122139101547372596": "2026-12-10T14:12:48+00:00",
   "1230681516788381_122139101991372596": "2026-12-10T17:12:32+00:00",
@@ -1886,7 +1871,6 @@
   "1230681516788381_122141020881372596": "2026-12-23T23:17:44+00:00",
   "1230681516788381_122141021433372596": "2026-12-23T23:22:49+00:00",
   "1230681516788381_122141022219372596": "2026-12-23T23:27:42+00:00",
-  "1305129636009664_122145890271384397": "2026-12-10T03:09:17+00:00",
   "1305129636009664_122145891327384397": "2026-12-10T11:13:04+00:00",
   "1305129636009664_122145892137384397": "2026-12-10T14:13:13+00:00",
   "1305129636009664_122145893085384397": "2026-12-10T17:12:55+00:00",
@@ -1950,7 +1934,6 @@
   "1305129636009664_122148711429384397": "2026-12-23T23:19:22+00:00",
   "1305129636009664_122148712341384397": "2026-12-23T23:24:45+00:00",
   "1305129636009664_122148713367384397": "2026-12-23T23:30:34+00:00",
-  "1332465683280302_122129101263419554": "2026-12-10T03:09:23+00:00",
   "1332465683280302_122129102613419554": "2026-12-10T11:13:21+00:00",
   "1332465683280302_122129108301419554": "2026-12-10T14:13:27+00:00",
   "1332465683280302_122129109081419554": "2026-12-10T17:13:21+00:00",
@@ -2016,535 +1999,6 @@
   "1332465683280302_122130949593419554": "2026-12-23T23:26:34+00:00"
  },
  "slots": {
-  "2026-12-10 07:00": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1062496713623518": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136726981339015_1842981126913585",
-       "error": null,
-       "last_attempt": "2026-12-10T02:30:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122136726951339015",
-       "post_id": "1062496713623518_122136726981339015",
-       "status": "done"
-      },
-      "1103608806180416": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122142377457374395_29628382210124125",
-       "error": null,
-       "last_attempt": "2026-12-10T02:27:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122142377427374395",
-       "post_id": "1103608806180416_122142377457374395",
-       "status": "done"
-      },
-      "1115677061637169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137514811364036_965745193288789",
-       "error": null,
-       "last_attempt": "2026-12-10T02:28:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122137514781364036",
-       "post_id": "1115677061637169_122137514811364036",
-       "status": "done"
-      },
-      "1126049690596224": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122164356093348009_2927620244274581",
-       "error": null,
-       "last_attempt": "2026-12-10T02:30:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122164356063348009",
-       "post_id": "1126049690596224_122164356093348009",
-       "status": "done"
-      },
-      "113000141906246": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122301160922088860_2206737876612962",
-       "error": null,
-       "last_attempt": "2026-12-10T02:32:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122301160892088860",
-       "post_id": "113000141906246_122301160922088860",
-       "status": "done"
-      },
-      "1136304276242298": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122148751143383294_1283643407661005",
-       "error": null,
-       "last_attempt": "2026-12-10T02:30:51+04:00",
-       "mode": "schedule",
-       "photo_id": "122148751113383294",
-       "post_id": "1136304276242298_122148751143383294",
-       "status": "done"
-      },
-      "1146073351919490": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128521573302166_1814336359792402",
-       "error": null,
-       "last_attempt": "2026-12-10T02:32:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122128521543302166",
-       "post_id": "1146073351919490_122128521573302166",
-       "status": "done"
-      },
-      "1185639434640591": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136813207433990_4606996496285416",
-       "error": null,
-       "last_attempt": "2026-12-10T02:32:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122136813171433990",
-       "post_id": "1185639434640591_122136813207433990",
-       "status": "done"
-      },
-      "1204255429433483": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156033697355481_1225944737064003",
-       "error": null,
-       "last_attempt": "2026-12-10T02:29:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122156033661355481",
-       "post_id": "1204255429433483_122156033697355481",
-       "status": "done"
-      },
-      "1205426852659213": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128791729413913_1452865050161433",
-       "error": null,
-       "last_attempt": "2026-12-10T02:27:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122128791699413913",
-       "post_id": "1205426852659213_122128791729413913",
-       "status": "done"
-      },
-      "1209704262226975": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133382479370067_1497951782436735",
-       "error": null,
-       "last_attempt": "2026-12-10T02:29:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122133382443370067",
-       "post_id": "1209704262226975_122133382479370067",
-       "status": "done"
-      },
-      "1213920861800041": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149907487359314_1885227109281596",
-       "error": null,
-       "last_attempt": "2026-12-10T02:28:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122149907457359314",
-       "post_id": "1213920861800041_122149907487359314",
-       "status": "done"
-      },
-      "1214063815112570": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122142105909363243_1786448215786618",
-       "error": null,
-       "last_attempt": "2026-12-10T02:31:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122142105879363243",
-       "post_id": "1214063815112570_122142105909363243",
-       "status": "done"
-      },
-      "1230681516788381": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139100425372596_1155071794160374",
-       "error": null,
-       "last_attempt": "2026-12-10T02:28:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122139100395372596",
-       "post_id": "1230681516788381_122139100425372596",
-       "status": "done"
-      },
-      "1305129636009664": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122145890271384397_1196894442685472",
-       "error": null,
-       "last_attempt": "2026-12-10T02:31:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122145890235384397",
-       "post_id": "1305129636009664_122145890271384397",
-       "status": "done"
-      },
-      "1332465683280302": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129101263419554_1693027112267447",
-       "error": null,
-       "last_attempt": "2026-12-10T02:27:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122129101233419554",
-       "post_id": "1332465683280302_122129101263419554",
-       "status": "done"
-      }
-     },
-     "title": "A Billionaire Fired the Maid Who Finally Got His Triplets to Sleep, Then Learned Who She Had Been Making Two Cups of Coffee For",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39628,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-10T07:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938056895_122147058885234210_7037255548795548254_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qsqop5jMuSgQ7kNvwHeSZk6&_nc_oc=Adoo-xiqzE0wLGpN25j0Thsy0ub66eY62xJbIWluvimjsFq24nUL9jGEsGdd9aCs33E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MrcRFaTalgcZgKTBIIaK7Q&_nc_tpa=Q5bMBQJqaejrPQDOrEFN56enB6wcwR6UYt83hTWNdzJ09mpvjRvz4czc-dLNGTTM4GMhnk1yNhfD1lpIeA&oh=00_AQWCzAHQXkyAn6juSSsFtvFFsinWlbxt0S3sAfcM6pTxRw&oe=6B1F8F66",
-    "link": "https://www.facebook.com/share/1TcZvzUfe1/",
-    "origin": "manual",
-    "page_id": "61587026316282",
-    "text": "À 2 h 46 du matin, un milliardaire découvrit une femme de ménage assise près de ses triplés, qui dormaient paisiblement pour la première fois depuis 17 nuits. Il les réveilla en hurlant et l’humilia devant tout le monde.\n\n« Mes enfants n’ont pas besoin des conseils d’une femme de ménage ! »\n\nLa jeune femme ne répondit rien. Elle laissa son uniforme de rechange derrière elle et quitta les lieux. Mais quelques heures plus tard, sa nounou le força à poser une question au sujet de sa marraine… et il découvrit pour qui cette jeune femme préparait chaque jour deux tasses de café depuis maintenant 16 ans.\n\nPARTIE 1\n\n« Ne touchez plus jamais à mes enfants ! Vous êtes renvoyée ! »\n\nLe cri d’Adrian Voss réveilla les trois bébés, qui, pour la première fois en dix-sept nuits, avaient enfin réussi à dormir tous en même temps.\n\nIl était 2 h 46 du matin, dans le penthouse d’un hôtel de luxe situé dans l’Upper East Side de Manhattan.\n\nAdrian, un homme d’affaires de quarante et un ans propriétaire de six hôtels, venait de découvrir la jeune employée de maison assise à côté des berceaux de ses triplés.\n\nElle avait vingt-quatre ans, portait un uniforme gris et tenait délicatement la minuscule main de Gabe, le plus petit des trois.\n\nElle s’appelait Rosie Callahan.\n\nElle ne travaillait là que depuis deux jours.\n\n« Monsieur, je peux vous expliquer… » murmura-t-elle en se levant immédiatement.\n\n« Vous n’avez aucune autorisation de toucher à mes fils ! Je paie des professionnels pour s’occuper d’eux ! »\n\nRosie baissa les yeux.\n\nLes bébés, Mason, Dylan et Gabe, n’avaient que trois mois.\n\nLeur mère, Ellen, était décédée après l’accouchement à la suite de complications inattendues.\n\nDepuis cette nuit-là, Adrian vivait entouré de spécialistes, de personnel qualifié et d’équipements hors de prix. Pourtant, il osait à peine prendre ses propres enfants dans ses bras.\n\nEn moins d’un mois, il avait déjà engagé cinq nounous.\n\nToutes avaient fini par abandonner, épuisées par les pleurs nocturnes des bébés et les exigences incessantes du milliardaire.\n\nDans la chambre des enfants se trouvaient trois berceaux intelligents, des caméras de surveillance, des capteurs et des jouets importés.\n\nPourtant, aucune machine n’avait réussi à remplacer ce dont ces bébés avaient réellement besoin.\n\nUne présence à leurs côtés.\n\nCette nuit-là, Rosie était entrée dans la chambre pour récupérer quelques serviettes, tandis que l’infirmière de nuit préparait les prochains biberons dans la pièce voisine.\n\nLes trois bébés pleuraient sans parvenir à se calmer.\n\nLa jeune femme s’était lavé les mains, avait vérifié qu’aucun d’eux n’avait besoin d’être changé et, après avoir prévenu l’infirmière, avait demandé la permission de les réconforter.\n\nElle les avait pris dans ses bras l’un après l’autre, tout en leur chantant une vieille berceuse.\n\nLorsqu’ils s’étaient calmés, elle avait installé chacun d’eux sur le dos dans son propre berceau.\n\nPuis elle était restée assise à leurs côtés.\n\n« Je ne leur ai absolument rien donné, monsieur », expliqua-t-elle. « Je leur ai simplement parlé et chanté. Ils avaient besoin de sentir une présence près d’eux. »\n\nCes paroles irritèrent encore davantage Adrian.\n\n« Mes fils n’ont pas besoin des conseils d’une femme de ménage. »\n\n« Je ne voulais pas vous manquer de respect. »\n\n« Alors rassemblez vos affaires et partez. »\n\nRosie jeta un regard aux berceaux avant de répondre.\n\n« Quand Gabe pleure, Mason se réveille généralement aussi. Dylan, lui, se calme lorsqu’on lui parle doucement. Ils sont différents, même s’ils sont nés ensemble. »\n\nAdrian ressentit quelque chose d’insupportable.\n\nCette inconnue semblait mieux connaître ses fils que lui-même.\n\nEt cela fit définitivement exploser sa colère.\n\n« Sortez de chez moi ! »\n\nRosie déposa son uniforme de rechange sur une petite table et partit sans discuter.\n\nAdrian alluma toutes les lumières pour vérifier que tout était à sa place.\n\nMason se mit à pleurer.\n\nPuis ce fut au tour de Dylan.\n\nGabe agita ses petites mains dans tous les sens et poussa un cri aigu.\n\nL’homme essaya de le calmer, mais ses gestes étaient maladroits.\n\nTout en faisant les cent pas dans la pièce, il appela l’infirmière.\n\nSoudain, les pleurs de Gabe s’arrêtèrent.\n\nLe bébé ouvrit la bouche pour essayer de reprendre son souffle, et sa respiration devint irrégulière.\n\n« Gabe ! Mon petit, regarde-moi ! »\n\nL’infirmière accourut immédiatement.\n\nÀ peine eut-elle regardé le bébé qu’elle saisit son téléphone et appela les secours au 911.\n\n« Nous avons besoin d’une assistance médicale d’urgence. Il s’agit d’un nourrisson de trois mois qui présente des difficultés respiratoires. »\n\nAdrian fixait son fils, incapable de comprendre ce qui était en train de se passer.\n\nPuis il entendit une voix dans le couloir.\n\n« Monsieur Voss, qu’est-ce qui arrive au bébé ? »\n\nC’était Rosie.\n\nLa jeune femme qu’il venait d’humilier était revenue.\n\nEt cette nuit-là, Adrian allait découvrir qu’il avait renvoyé la seule personne capable de lui apprendre quelque chose qu’aucune fortune au monde ne pourrait jamais acheter…\n\n(Je sais que vous êtes tous impatients de découvrir la suite ! Si vous souhaitez lire la prochaine partie, laissez un commentaire avec le mot « PAIX » juste en dessous !) 👇👇",
-    "wp_media_id": 39622,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-0700-en.jpg"
-   },
-   "source_key": "post:61587026316282_122147058915234210",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-12-10 12:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1062496713623518": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136732369339015_1470425448538312",
-       "error": null,
-       "last_attempt": "2026-12-10T03:27:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122136732333339015",
-       "post_id": "1062496713623518_122136732369339015",
-       "status": "done"
-      },
-      "1103608806180416": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122142382155374395_2297245594341956",
-       "error": null,
-       "last_attempt": "2026-12-10T03:25:10+04:00",
-       "mode": "schedule",
-       "photo_id": "122142382125374395",
-       "post_id": "1103608806180416_122142382155374395",
-       "status": "done"
-      },
-      "1115677061637169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137521957364036_1176849461393210",
-       "error": null,
-       "last_attempt": "2026-12-10T03:26:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122137521927364036",
-       "post_id": "1115677061637169_122137521957364036",
-       "status": "done"
-      },
-      "1126049690596224": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122164363059348009_1164029529945598",
-       "error": null,
-       "last_attempt": "2026-12-10T03:26:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122164363023348009",
-       "post_id": "1126049690596224_122164363059348009",
-       "status": "done"
-      },
-      "113000141906246": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122301165920088860_2189311911952198",
-       "error": null,
-       "last_attempt": "2026-12-10T03:28:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122301165890088860",
-       "post_id": "113000141906246_122301165920088860",
-       "status": "done"
-      },
-      "1136304276242298": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122148761505383294_1781268783568944",
-       "error": null,
-       "last_attempt": "2026-12-10T03:27:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122148761469383294",
-       "post_id": "1136304276242298_122148761505383294",
-       "status": "done"
-      },
-      "1146073351919490": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128525173302166_1138047582181407",
-       "error": null,
-       "last_attempt": "2026-12-10T03:27:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122128525143302166",
-       "post_id": "1146073351919490_122128525173302166",
-       "status": "done"
-      },
-      "1185639434640591": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136819153433990_1184769657357785",
-       "error": null,
-       "last_attempt": "2026-12-10T03:28:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122136819117433990",
-       "post_id": "1185639434640591_122136819153433990",
-       "status": "done"
-      },
-      "1204255429433483": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156043393355481_1015002748348039",
-       "error": null,
-       "last_attempt": "2026-12-10T03:26:38+04:00",
-       "mode": "schedule",
-       "photo_id": "122156043363355481",
-       "post_id": "1204255429433483_122156043393355481",
-       "status": "done"
-      },
-      "1205426852659213": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128797021413913_1511045237592496",
-       "error": null,
-       "last_attempt": "2026-12-10T03:24:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122128796991413913",
-       "post_id": "1205426852659213_122128797021413913",
-       "status": "done"
-      },
-      "1209704262226975": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133387123370067_2309654183231043",
-       "error": null,
-       "last_attempt": "2026-12-10T03:26:19+04:00",
-       "mode": "schedule",
-       "photo_id": "122133387093370067",
-       "post_id": "1209704262226975_122133387123370067",
-       "status": "done"
-      },
-      "1213920861800041": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122149914531359314_1129893802989114",
-       "error": null,
-       "last_attempt": "2026-12-10T03:25:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122149914501359314",
-       "post_id": "1213920861800041_122149914531359314",
-       "status": "done"
-      },
-      "1214063815112570": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122142112305363243_1857148472280170",
-       "error": null,
-       "last_attempt": "2026-12-10T03:27:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122142112275363243",
-       "post_id": "1214063815112570_122142112305363243",
-       "status": "done"
-      },
-      "1230681516788381": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139104703372596_2298895347624684",
-       "error": null,
-       "last_attempt": "2026-12-10T03:25:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122139104673372596",
-       "post_id": "1230681516788381_122139104703372596",
-       "status": "done"
-      },
-      "1305129636009664": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122145896373384397_1247372191205033",
-       "error": null,
-       "last_attempt": "2026-12-10T03:27:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122145896343384397",
-       "post_id": "1305129636009664_122145896373384397",
-       "status": "done"
-      },
-      "1332465683280302": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129112345419554_4538884086326149",
-       "error": null,
-       "last_attempt": "2026-12-10T03:24:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122129112315419554",
-       "post_id": "1332465683280302_122129112345419554",
-       "status": "done"
-      }
-     },
-     "title": "He Called Me \"Beneath Him\" After I Paid $74,000 for His Law Degree, Then I Handed the Judge a White Envelope",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39674,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-10T12:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937157154_122155434837043653_390667342527209391_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FEZL4sQqQ4sQ7kNvwHT3V3v&_nc_oc=AdockEAwh736rjnbH7NvSzEaoXTe2uqVbElQSiLlFqeKlxDWvZAbwxla57E7QkJSAsM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=tDS7a1ToLGUPkPb18vTxVw&_nc_tpa=Q5bMBQI2GUn4ZC3zv4E7WkvrpKSbEUob-cWq-C3S85pvNnYbkC1Xi7fDUqaxi7ET9lpbvQ08OR5xcXTP9w&oh=00_AQUhgCPUj0GYYlBpElg3o6DObRK1Ek90ZJLbCElF4XPsGw&oe=6B1F8EB6",
-    "link": "https://www.facebook.com/share/1A64tKF9dk/",
-    "origin": "manual",
-    "page_id": "61581309613138",
-    "text": "“You're Beneath Me Now. Our Boys Deserve Better Than A Truck Driver,” My Husband Said The Day He Passed The Bar Exam. For Six Years, I Had Driven Fuel Tankers Through Freezing Nights And Paid $74,000 For His Law School Education. I Brought Home A Celebration Cake. He Handed Me Divorce Papers And Demanded Our House And Custody Of Our Two Sons. His Father Actually Applauded. I Didn't Argue. At Our Court Hearing, I Handed The Judge A White Envelope. He Read One Line, Looked At My Smug Husband, And Laughed Until Tears Ran Down His FaceThe Promise \n\nI Never Thought He Would Forget\nMy name is Marla Whitcomb. For six long years, I worked through the coldest nights in Missouri to help my husband achieve the future he had always wanted.\n\nBefore I became a commercial truck driver, I spent five years serving in the United States Army as a transportation specialist.\n\nAfter completing my military service, I accepted a warehouse position near Columbia, Missouri, where I earned $18 an hour.\n\nIt was during that period of my life that I met Spencer Hensley.\n\nI was twenty-six, and he was twenty-three.\n\nSpencer worked at a university library while completing his undergraduate studies. He was bright, determined, and passionate about his dream of becoming a successful lawyer.\n\nI could listen to him talk about his ambitions for hours.\n\nEighteen months after we met, we exchanged vows in a modest courthouse ceremony. His father, Leonard Hensley, was our only wedding guest.\n\nLeonard ran a title insurance company and had spent decades working as a notary public.\n\nFrom the earliest days of our relationship, he rarely bothered to conceal his dissatisfaction with the woman his son had chosen to marry.\n\nStill, I trusted that Spencer loved me for the person I was, regardless of what his father thought.\n\nThirteen months after our wedding, we welcomed our first son, Wyatt.\n\nAround the same time, Spencer received an acceptance into an evening law program in Jefferson City.\n\nAlthough he had earned a partial scholarship, the remaining tuition and educational expenses were more than we could comfortably afford.\n\nOne evening, I walked into the kitchen and found Spencer sitting at the table with our sleeping baby in his arms.\n\nIn front of him were several student loan documents.\n\nHe looked overwhelmed as he studied the paperwork.\n\n“Marla, we'll spend the rest of our lives trying to pay this money back. Maybe becoming a lawyer just isn't meant to happen.”\n\nI took a seat beside him.\n\n“Don't give up on your dream, Spencer. I'll figure out how to cover the cost of your education.”\n\nHe looked at me, clearly uncertain about how I could possibly keep that promise.\n\n“But how, Marla? We're already struggling to keep up with our regular bills.”\n\n------------------------\n\nTo our dear readers, thank you from the bottom of our hearts for staying with us this far! ❤️ Your time and support mean so much to us. There’s still more to uncover, so if you’re curious to see how it all ends, leave a little “L00k” in the c0mments! 💕👇",
-    "wp_media_id": 39671,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1200-en.jpg"
-   },
-   "source_key": "post:61581309613138_122155435005043653",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-10 15:00": {
    "langs": {
     "AR": {
