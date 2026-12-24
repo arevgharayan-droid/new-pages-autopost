@@ -19272,12 +19272,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140896345478092_1143384348489549",
        "error": null,
        "last_attempt": "2026-12-24T03:31:41+04:00",
        "mode": "schedule",
        "photo_id": "122140896291478092",
        "post_id": "1359229170603183_122140896345478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "J'ai saboté les préservatifs de ma femme par jalousie, mais à l'hôpital, l'homme au costume gris m'a fait comprendre que quelque chose clochait",
@@ -19332,7 +19334,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-fr.jpg"
    },
    "source_key": "post:61585117295331_122161351455170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
