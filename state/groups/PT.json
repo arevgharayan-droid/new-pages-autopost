@@ -243,7 +243,6 @@
   "ff7d90ddbce768696dc7": "2026-12-15T20:52:14+00:00"
  },
  "outputs": {
-  "1024244057448787_122131925223305242": "2026-12-10T08:10:24+00:00",
   "1024244057448787_122131926543305242": "2026-12-10T11:10:20+00:00",
   "1024244057448787_122131927641305242": "2026-12-10T14:10:18+00:00",
   "1024244057448787_122131929123305242": "2026-12-10T20:10:26+00:00",
@@ -307,7 +306,6 @@
   "1024244057448787_122133978111305242": "2026-12-23T23:23:06+00:00",
   "1024244057448787_122133978591305242": "2026-12-23T23:29:02+00:00",
   "1024244057448787_122133979287305242": "2026-12-24T08:10:21+00:00",
-  "1087024577829555_122128936845306568": "2026-12-10T08:12:21+00:00",
   "1087024577829555_122128937649306568": "2026-12-10T11:12:14+00:00",
   "1087024577829555_122128937949306568": "2026-12-10T14:12:12+00:00",
   "1087024577829555_122128938369306568": "2026-12-10T20:12:19+00:00",
@@ -371,8 +369,6 @@
   "1087024577829555_122130176643306568": "2026-12-23T23:23:29+00:00",
   "1087024577829555_122130177171306568": "2026-12-23T23:29:25+00:00",
   "1087024577829555_122130177891306568": "2026-12-24T08:12:18+00:00",
-  "1152263657979221_122127557301422051": "2026-12-10T08:08:09+00:00",
-  "1152263657979221_122127557943422051": "2026-12-10T11:08:07+00:00",
   "1152263657979221_122127559461422051": "2026-12-10T14:08:01+00:00",
   "1152263657979221_122127560355422051": "2026-12-10T20:08:15+00:00",
   "1152263657979221_122127563439422051": "2026-12-10T17:08:10+00:00",
@@ -435,7 +431,6 @@
   "1152263657979221_122129434773422051": "2026-12-23T23:19:52+00:00",
   "1152263657979221_122129435337422051": "2026-12-23T23:25:49+00:00",
   "1152263657979221_122129436225422051": "2026-12-24T08:08:05+00:00",
-  "1171031499435218_122136964041427262": "2026-12-10T08:08:33+00:00",
   "1171031499435218_122136964587427262": "2026-12-10T11:08:28+00:00",
   "1171031499435218_122136965601427262": "2026-12-10T14:08:20+00:00",
   "1171031499435218_122136966465427262": "2026-12-10T20:08:30+00:00",
@@ -499,7 +494,6 @@
   "1171031499435218_122139156561427262": "2026-12-23T23:20:15+00:00",
   "1171031499435218_122139158001427262": "2026-12-23T23:26:07+00:00",
   "1171031499435218_122139158715427262": "2026-12-24T08:08:26+00:00",
-  "1173139019226829_122129506593434484": "2026-12-10T08:08:54+00:00",
   "1173139019226829_122129507019434484": "2026-12-10T11:08:49+00:00",
   "1173139019226829_122129507721434484": "2026-12-10T14:08:42+00:00",
   "1173139019226829_122129508411434484": "2026-12-10T20:08:56+00:00",
@@ -563,7 +557,6 @@
   "1173139019226829_122131654011434484": "2026-12-23T23:21:17+00:00",
   "1173139019226829_122131654833434484": "2026-12-23T23:27:07+00:00",
   "1173139019226829_122131656033434484": "2026-12-24T08:08:47+00:00",
-  "1174850269054562_122133453399429628": "2026-12-10T08:09:17+00:00",
   "1174850269054562_122133454077429628": "2026-12-10T11:09:13+00:00",
   "1174850269054562_122133454659429628": "2026-12-10T14:09:06+00:00",
   "1174850269054562_122133455199429628": "2026-12-10T20:09:15+00:00",
@@ -627,7 +620,6 @@
   "1174850269054562_122135576409429628": "2026-12-23T23:20:38+00:00",
   "1174850269054562_122135576925429628": "2026-12-23T23:26:23+00:00",
   "1174850269054562_122135577891429628": "2026-12-24T08:09:11+00:00",
-  "1177473045460010_122132357079417362": "2026-12-10T08:09:41+00:00",
   "1177473045460010_122132357679417362": "2026-12-10T11:09:35+00:00",
   "1177473045460010_122132358345417362": "2026-12-10T14:09:30+00:00",
   "1177473045460010_122132358915417362": "2026-12-10T20:09:37+00:00",
@@ -1517,7 +1509,6 @@
   "122173264010730181": "2026-12-23T23:23:51+00:00",
   "122173264502730181": "2026-12-23T23:29:48+00:00",
   "122173264922730181": "2026-12-23T23:39:34+00:00",
-  "1235586376308601_122128313463438484": "2026-12-10T08:10:01+00:00",
   "1235586376308601_122128313961438484": "2026-12-10T11:09:58+00:00",
   "1235586376308601_122128314531438484": "2026-12-10T14:09:53+00:00",
   "1235586376308601_122128321545438484": "2026-12-10T20:09:59+00:00",
@@ -1581,7 +1572,6 @@
   "1235586376308601_122130247887438484": "2026-12-23T23:21:01+00:00",
   "1235586376308601_122130248379438484": "2026-12-23T23:26:44+00:00",
   "1235586376308601_122130249093438484": "2026-12-24T08:09:59+00:00",
-  "1244444885420265_122136284139427595": "2026-12-10T11:07:55+00:00",
   "1244444885420265_122136284553427595": "2026-12-10T14:07:53+00:00",
   "1244444885420265_122136285315427595": "2026-12-10T20:07:52+00:00",
   "1244444885420265_122136288927427595": "2026-12-10T17:07:47+00:00",
@@ -1644,7 +1634,6 @@
   "1244444885420265_122138772711427595": "2026-12-23T23:19:05+00:00",
   "1244444885420265_122138773281427595": "2026-12-23T23:25:10+00:00",
   "1244444885420265_122138775153427595": "2026-12-24T08:07:47+00:00",
-  "1302761819594789_122132603763502416": "2026-12-10T08:10:49+00:00",
   "1302761819594789_122132605293502416": "2026-12-10T11:10:45+00:00",
   "1302761819594789_122132605839502416": "2026-12-10T14:10:40+00:00",
   "1302761819594789_122132607387502416": "2026-12-10T20:10:47+00:00",
@@ -1708,7 +1697,6 @@
   "1302761819594789_122136331269502416": "2026-12-23T23:22:42+00:00",
   "1302761819594789_122136332031502416": "2026-12-23T23:28:37+00:00",
   "1302761819594789_122136333273502416": "2026-12-24T08:10:46+00:00",
-  "1415822921604354_122127655899501700": "2026-12-10T08:11:12+00:00",
   "1415822921604354_122127656829501700": "2026-12-10T11:11:05+00:00",
   "1415822921604354_122127657765501700": "2026-12-10T14:11:02+00:00",
   "1415822921604354_122127658737501700": "2026-12-10T20:11:06+00:00",
@@ -1772,7 +1760,6 @@
   "1415822921604354_122131256565501700": "2026-12-23T23:22:20+00:00",
   "1415822921604354_122131257519501700": "2026-12-23T23:28:17+00:00",
   "1415822921604354_122131259133501700": "2026-12-24T08:11:07+00:00",
-  "1419259861265391_122121103923514001": "2026-12-10T08:11:35+00:00",
   "1419259861265391_122121104541514001": "2026-12-10T11:11:27+00:00",
   "1419259861265391_122121105285514001": "2026-12-10T14:11:23+00:00",
   "1419259861265391_122121106263514001": "2026-12-10T20:11:31+00:00",
@@ -1836,7 +1823,6 @@
   "1419259861265391_122124398763514001": "2026-12-23T23:21:34+00:00",
   "1419259861265391_122124399477514001": "2026-12-23T23:27:30+00:00",
   "1419259861265391_122124403059514001": "2026-12-24T08:11:32+00:00",
-  "1493487907172332_122120194257520102": "2026-12-10T08:11:58+00:00",
   "1493487907172332_122120195043520102": "2026-12-10T11:11:49+00:00",
   "1493487907172332_122120196123520102": "2026-12-10T14:11:47+00:00",
   "1493487907172332_122120196957520102": "2026-12-10T20:11:53+00:00",
@@ -1900,7 +1886,6 @@
   "1493487907172332_122123523603520102": "2026-12-23T23:21:57+00:00",
   "1493487907172332_122123524083520102": "2026-12-23T23:27:52+00:00",
   "1493487907172332_122123525265520102": "2026-12-24T08:11:55+00:00",
-  "580671671787911_122172223466730181": "2026-12-10T08:12:45+00:00",
   "580671671787911_122172223772730181": "2026-12-10T11:12:35+00:00",
   "580671671787911_122172224042730181": "2026-12-10T14:12:38+00:00",
   "580671671787911_122172224456730181": "2026-12-10T20:12:43+00:00",
@@ -1966,275 +1951,6 @@
   "580671671787911_122173264988730181": "2026-12-24T08:12:42+00:00"
  },
  "slots": {
-  "2026-12-10 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127557943422051_2217336073001338",
-       "error": null,
-       "last_attempt": "2026-12-10T02:33:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122127557913422051",
-       "post_id": "1152263657979221_122127557943422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136964587427262_1712286296921487",
-       "error": null,
-       "last_attempt": "2026-12-10T02:33:33+04:00",
-       "mode": "schedule",
-       "photo_id": "122136964557427262",
-       "post_id": "1171031499435218_122136964587427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129507019434484_1656104458711741",
-       "error": null,
-       "last_attempt": "2026-12-10T02:34:41+04:00",
-       "mode": "schedule",
-       "photo_id": "122129506989434484",
-       "post_id": "1173139019226829_122129507019434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133454077429628_1472192651711648",
-       "error": null,
-       "last_attempt": "2026-12-10T02:33:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122133454047429628",
-       "post_id": "1174850269054562_122133454077429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132357679417362_1849605976266332",
-       "error": null,
-       "last_attempt": "2026-12-10T02:33:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122132357643417362",
-       "post_id": "1177473045460010_122132357679417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128313961438484_2302432453946587",
-       "error": null,
-       "last_attempt": "2026-12-10T02:34:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122128313931438484",
-       "post_id": "1235586376308601_122128313961438484",
-       "status": "done"
-      }
-     },
-     "title": "Fünf Minuten nach der Scheidung sagte mein Vater: „Ändere sofort alle PINs“ – am Abend platzte die Lüge meines Ex-Mannes",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39634,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128937649306568_1529037009145468",
-       "error": null,
-       "last_attempt": "2026-12-10T02:36:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122128937619306568",
-       "post_id": "1087024577829555_122128937649306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172223772730181_1656403242637815",
-       "error": null,
-       "last_attempt": "2026-12-10T02:37:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122172223742730181",
-       "post_id": "580671671787911_122172223772730181",
-       "status": "done"
-      }
-     },
-     "title": "Mi padre me dijo que cambiara todos mis PIN justo después del divorcio; esa noche mi exmarido gastó 990.000 dólares y descubrí lo que llevaba años ocultándome",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39636,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136284139427595_2493497594516550",
-       "error": null,
-       "last_attempt": "2026-12-10T02:32:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122136284109427595",
-       "post_id": "1244444885420265_122136284139427595",
-       "status": "done"
-      }
-     },
-     "title": "Vijf minuten na de scheiding zei mijn vader: \"Verander al je pincodes, nu meteen.\" Die avond liep de rekening van mijn ex op tot $990.000",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39633,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131926543305242_2752517101866978",
-       "error": null,
-       "last_attempt": "2026-12-10T02:36:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122131926507305242",
-       "post_id": "1024244057448787_122131926543305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132605293502416_1696317081933706",
-       "error": null,
-       "last_attempt": "2026-12-10T02:36:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122132605263502416",
-       "post_id": "1302761819594789_122132605293502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127656829501700_1197640219363515",
-       "error": null,
-       "last_attempt": "2026-12-10T02:35:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122127656799501700",
-       "post_id": "1415822921604354_122127656829501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121104541514001_1196814112921543",
-       "error": null,
-       "last_attempt": "2026-12-10T02:35:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122121104511514001",
-       "post_id": "1419259861265391_122121104541514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120195043520102_1066679479791688",
-       "error": null,
-       "last_attempt": "2026-12-10T02:35:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122120195013520102",
-       "post_id": "1493487907172332_122120195043520102",
-       "status": "done"
-      }
-     },
-     "title": "Cinco minutos após o divórcio, meu pai me mandou trocar todas as senhas dos cartões, e naquela noite meu ex-marido tentou gastar 990 mil dólares nas minhas contas",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39635,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-10T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935781827_122155277439043653_2332392989972221282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LgDKtLcuhI0Q7kNvwESmJRc&_nc_oc=AdpEm0WC2veWboExlwoJCcDOjKTENK3LufgPKPQUtjEbYM-wNFnzgwzVcXSYTsxPc0g&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=pF_qxSIoEfXnGI7zokcBww&_nc_tpa=Q5bMBQLN43pcNUfLrANwFAwPDkF-L1PMBSuQ7Y2CJkyrSEWmA2I_utSZO75jW88uobKtTN23ymznt-ij5w&oh=00_AQVCtO9YckHWiEM1mKSm8Ey0tqHl4q5hN8f-j3b2rgjOkQ&oe=6B1FA78A",
-    "link": "https://www.facebook.com/share/1ALzqS8BRu/",
-    "origin": "manual",
-    "page_id": "61581309613138",
-    "text": "Five Minutes After My Ex-Husband Walked Out Of Divorce Court Looking Like He'd Won Everything, My Father Pulled Me Aside And Said, “Change Every PIN On Your Bank Cards. Remove His Access To Everything. Do It Now.” I Obeyed Without Asking Questions. That Evening, My Ex-Husband And His New Girlfriend Celebrated At An Exclusive Private Club, Confidently Running Up A $990,000 Bill On My Accounts. When Every Payment Was Declined, He Demanded That I Stop Embarrassing Him. Then The Club Manager Called About A $150,000 Sapphire Necklace He Had Purchased Using My Signature Without Permission. My Father Opened A File He Had Been Quietly Preparing For Three Weeks. My Ex-Husband Had No Idea That His Expensive Celebration Had Just Exposed The Very Thing He Had Spent Years Hiding From Me.\nThe Day My Father Told Me to Change My PINs\n\nFive minutes after my marriage officially ended, my father stopped me on the courthouse steps, took my arm, and asked me to do something that seemed remarkably unimportant considering everything I had endured over the previous nine months.\n\n“Natalie, I want you to change the PINs on every bank card you own, and while you're at it, remove Russell's access to every account that belongs to you.”\n\nI looked at him with a mixture of exhaustion and confusion. It was a Friday afternoon in Philadelphia, the December air was cold enough to make my eyes water, and all I wanted was to go somewhere quiet where nobody would ask me to sign another document or explain why my marriage had failed.\n\n“Dad, can't we do that when we get home?”\n\n“No, sweetheart. I need you to do it now.”\n\nThere was something about the seriousness in his expression that persuaded me not to argue. My father, Arthur Bennett, was a retired financial crimes investigator who had spent more than thirty years examining complicated transactions and discovering the things people hoped nobody would ever notice. He was not a man who worried unnecessarily, and he had certainly never interfered in my financial decisions without good reason.\n\nWe walked to a small coffee shop across the street, where I opened my banking applications, changed my security credentials, removed the remaining authorized users, and contacted my private banking representative to make certain that my former husband's access to my personal and corporate cards had been permanently revoked.\n\nMy father waited patiently, stirring his coffee while I worked through the accounts, and when I finally put my phone down, he asked whether I had completed everything.\n\n“Every single one,” I assured him.\n\nHe nodded, looking considerably more relaxed than he had outside the courthouse.\n\n“Good. Now we can go home.”\n\nAt the time, I assumed that he was simply being protective, the way fathers sometimes are when their daughters have been disappointed by someone they once trusted. I had no idea that several hours later, Russell would walk into one of Philadelphia's most exclusive private clubs with another woman on his arm, order nearly a million dollars' worth of luxuries, and discover that the woman whose intelligence he had underestimated for years was no longer available to finance his ambitions.\n\nAnd I certainly didn't know that the evening would uncover a financial arrangement that had begun long before our marriage ended.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
-    "wp_media_id": 39630,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-pt.jpg"
-   },
-   "source_key": "post:61581309613138_122155277517043653",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-10 18:00": {
    "langs": {
     "AR": {
