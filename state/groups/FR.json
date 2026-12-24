@@ -19322,12 +19322,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140894263478092_2911736155869035",
        "error": null,
        "last_attempt": "2026-12-24T03:12:36+04:00",
        "mode": "schedule",
        "photo_id": "122140894197478092",
        "post_id": "1359229170603183_122140894263478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Je suis rentré de Tokyo sans prévenir : ma femme, tout juste opérée, récurait des casseroles pendant que ma famille faisait la fête, et ma fille de trois semaines était reléguée dans la buanderie",
@@ -19382,7 +19384,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1492029536391247",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
