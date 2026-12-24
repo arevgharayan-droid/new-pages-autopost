@@ -19274,12 +19274,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140895721478092_1162730169970471",
        "error": null,
        "last_attempt": "2026-12-24T03:25:58+04:00",
        "mode": "schedule",
        "photo_id": "122140895667478092",
        "post_id": "1359229170603183_122140895721478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Pour mon ex, j'étais une assistée. Le jour de son mariage avec ma sœur, il a coupé mes 75 000 $ mensuels devant 300 invités, sans savoir ce que contenait l'article 9",
@@ -19334,7 +19336,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-fr.jpg"
    },
    "source_key": "post:61585117295331_122161466667170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
