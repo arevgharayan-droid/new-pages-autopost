@@ -1948,7 +1948,7 @@
   "1332465683280302_122130947991419554": "2026-12-24T11:13:58+00:00",
   "1332465683280302_122130948507419554": "2026-12-24T14:13:30+00:00",
   "1332465683280302_122130949143419554": "2026-12-24T17:13:38+00:00",
-  "1332465683280302_122130949593419554": "2026-12-23T23:26:34+00:00"
+  "1332465683280302_122130949593419554": "2026-12-24T20:13:50+00:00"
  },
  "slots": {
   "2026-12-11 00:00": {
@@ -17851,21 +17851,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122148713367384397_1781236820328739",
        "error": null,
        "last_attempt": "2026-12-24T03:30:32+04:00",
        "mode": "schedule",
        "photo_id": "122148713313384397",
        "post_id": "1305129636009664_122148713367384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130949593419554_4277571789207809",
        "error": null,
        "last_attempt": "2026-12-24T03:26:31+04:00",
        "mode": "schedule",
        "photo_id": "122130949539419554",
        "post_id": "1332465683280302_122130949593419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "They Laughed When Her Chair Was Pulled Away, But Her Three-Year-Old Saw What Everyone Else Refused To See",
@@ -17928,7 +17932,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-0000-en.jpg"
    },
    "source_key": "post:61585117295331_122161347003170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

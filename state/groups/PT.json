@@ -244,7 +244,6 @@
  },
  "outputs": {
   "1024244057448787_122131929123305242": "2026-12-10T20:10:26+00:00",
-  "1024244057448787_122131933407305242": "2026-12-10T17:10:23+00:00",
   "1024244057448787_122132040153305242": "2026-12-11T08:11:32+00:00",
   "1024244057448787_122132040531305242": "2026-12-11T11:10:22+00:00",
   "1024244057448787_122132041041305242": "2026-12-11T14:10:23+00:00",
@@ -305,7 +304,6 @@
   "1024244057448787_122133978591305242": "2026-12-24T20:10:58+00:00",
   "1024244057448787_122133979287305242": "2026-12-24T08:10:21+00:00",
   "1087024577829555_122128938369306568": "2026-12-10T20:12:19+00:00",
-  "1087024577829555_122128940379306568": "2026-12-10T17:12:16+00:00",
   "1087024577829555_122129016279306568": "2026-12-11T08:13:29+00:00",
   "1087024577829555_122129016759306568": "2026-12-11T11:12:19+00:00",
   "1087024577829555_122129017131306568": "2026-12-11T14:12:19+00:00",
@@ -365,8 +363,6 @@
   "1087024577829555_122130176643306568": "2026-12-24T17:12:32+00:00",
   "1087024577829555_122130177171306568": "2026-12-24T20:12:52+00:00",
   "1087024577829555_122130177891306568": "2026-12-24T08:12:18+00:00",
-  "1152263657979221_122127560355422051": "2026-12-10T20:08:15+00:00",
-  "1152263657979221_122127563439422051": "2026-12-10T17:08:10+00:00",
   "1152263657979221_122127685653422051": "2026-12-11T08:09:19+00:00",
   "1152263657979221_122127686427422051": "2026-12-11T11:08:10+00:00",
   "1152263657979221_122127687321422051": "2026-12-11T14:08:14+00:00",
@@ -427,7 +423,6 @@
   "1152263657979221_122129435337422051": "2026-12-24T20:08:48+00:00",
   "1152263657979221_122129436225422051": "2026-12-24T08:08:05+00:00",
   "1171031499435218_122136966465427262": "2026-12-10T20:08:30+00:00",
-  "1171031499435218_122136970959427262": "2026-12-10T17:08:31+00:00",
   "1171031499435218_122137133409427262": "2026-12-11T08:09:38+00:00",
   "1171031499435218_122137134063427262": "2026-12-11T11:08:28+00:00",
   "1171031499435218_122137134717427262": "2026-12-11T14:08:35+00:00",
@@ -488,7 +483,6 @@
   "1171031499435218_122139158001427262": "2026-12-24T20:09:06+00:00",
   "1171031499435218_122139158715427262": "2026-12-24T08:08:26+00:00",
   "1173139019226829_122129508411434484": "2026-12-10T20:08:56+00:00",
-  "1173139019226829_122129512623434484": "2026-12-10T17:08:53+00:00",
   "1173139019226829_122129654973434484": "2026-12-11T08:10:01+00:00",
   "1173139019226829_122129655693434484": "2026-12-11T11:08:48+00:00",
   "1173139019226829_122129656179434484": "2026-12-11T14:08:51+00:00",
@@ -549,7 +543,6 @@
   "1173139019226829_122131654833434484": "2026-12-24T20:09:27+00:00",
   "1173139019226829_122131656033434484": "2026-12-24T08:08:47+00:00",
   "1174850269054562_122133455199429628": "2026-12-10T20:09:15+00:00",
-  "1174850269054562_122133458481429628": "2026-12-10T17:09:15+00:00",
   "1174850269054562_122133640581429628": "2026-12-11T08:10:24+00:00",
   "1174850269054562_122133641091429628": "2026-12-11T11:09:11+00:00",
   "1174850269054562_122133641625429628": "2026-12-11T14:09:14+00:00",
@@ -610,7 +603,6 @@
   "1174850269054562_122135576925429628": "2026-12-24T20:09:51+00:00",
   "1174850269054562_122135577891429628": "2026-12-24T08:09:11+00:00",
   "1177473045460010_122132358915417362": "2026-12-10T20:09:37+00:00",
-  "1177473045460010_122132362623417362": "2026-12-10T17:09:39+00:00",
   "1177473045460010_122132575161417362": "2026-12-11T08:10:47+00:00",
   "1177473045460010_122132575779417362": "2026-12-11T11:09:34+00:00",
   "1177473045460010_122132576277417362": "2026-12-11T14:09:36+00:00",
@@ -1497,7 +1489,6 @@
   "122173264502730181": "2026-12-23T23:29:48+00:00",
   "122173264922730181": "2026-12-23T23:39:34+00:00",
   "1235586376308601_122128321545438484": "2026-12-10T20:09:59+00:00",
-  "1235586376308601_122128324113438484": "2026-12-10T17:10:01+00:00",
   "1235586376308601_122128467519438484": "2026-12-11T08:11:10+00:00",
   "1235586376308601_122128467921438484": "2026-12-11T11:09:59+00:00",
   "1235586376308601_122128468305438484": "2026-12-11T14:10:00+00:00",
@@ -1557,7 +1548,6 @@
   "1235586376308601_122130247887438484": "2026-12-24T17:10:13+00:00",
   "1235586376308601_122130248379438484": "2026-12-24T20:10:35+00:00",
   "1235586376308601_122130249093438484": "2026-12-24T08:09:59+00:00",
-  "1244444885420265_122136285315427595": "2026-12-10T20:07:52+00:00",
   "1244444885420265_122136461775427595": "2026-12-11T08:09:01+00:00",
   "1244444885420265_122136462369427595": "2026-12-11T11:07:54+00:00",
   "1244444885420265_122136462987427595": "2026-12-11T14:07:52+00:00",
@@ -1618,7 +1608,6 @@
   "1244444885420265_122138773281427595": "2026-12-24T20:08:25+00:00",
   "1244444885420265_122138775153427595": "2026-12-24T08:07:47+00:00",
   "1302761819594789_122132607387502416": "2026-12-10T20:10:47+00:00",
-  "1302761819594789_122132612613502416": "2026-12-10T17:10:47+00:00",
   "1302761819594789_122132964291502416": "2026-12-11T08:11:56+00:00",
   "1302761819594789_122132965017502416": "2026-12-11T11:10:48+00:00",
   "1302761819594789_122132965809502416": "2026-12-11T14:10:50+00:00",
@@ -1679,7 +1668,6 @@
   "1302761819594789_122136332031502416": "2026-12-24T20:11:23+00:00",
   "1302761819594789_122136333273502416": "2026-12-24T08:10:46+00:00",
   "1415822921604354_122127658737501700": "2026-12-10T20:11:06+00:00",
-  "1415822921604354_122127663441501700": "2026-12-10T17:11:09+00:00",
   "1415822921604354_122127925419501700": "2026-12-11T08:12:17+00:00",
   "1415822921604354_122127926211501700": "2026-12-11T11:11:07+00:00",
   "1415822921604354_122127927129501700": "2026-12-11T14:11:09+00:00",
@@ -1740,7 +1728,6 @@
   "1415822921604354_122131257519501700": "2026-12-24T20:11:44+00:00",
   "1415822921604354_122131259133501700": "2026-12-24T08:11:07+00:00",
   "1419259861265391_122121106263514001": "2026-12-10T20:11:31+00:00",
-  "1419259861265391_122121109755514001": "2026-12-10T17:11:31+00:00",
   "1419259861265391_122121320823514001": "2026-12-11T08:12:41+00:00",
   "1419259861265391_122121322635514001": "2026-12-11T11:11:30+00:00",
   "1419259861265391_122121325311514001": "2026-12-11T14:11:31+00:00",
@@ -1801,7 +1788,6 @@
   "1419259861265391_122124399477514001": "2026-12-24T20:12:06+00:00",
   "1419259861265391_122124403059514001": "2026-12-24T08:11:32+00:00",
   "1493487907172332_122120196957520102": "2026-12-10T20:11:53+00:00",
-  "1493487907172332_122120199765520102": "2026-12-10T17:11:53+00:00",
   "1493487907172332_122120428023520102": "2026-12-11T08:13:05+00:00",
   "1493487907172332_122120428539520102": "2026-12-11T11:11:53+00:00",
   "1493487907172332_122120429019520102": "2026-12-11T14:11:55+00:00",
@@ -1862,7 +1848,6 @@
   "1493487907172332_122123524083520102": "2026-12-24T20:12:29+00:00",
   "1493487907172332_122123525265520102": "2026-12-24T08:11:55+00:00",
   "580671671787911_122172224456730181": "2026-12-10T20:12:43+00:00",
-  "580671671787911_122172226460730181": "2026-12-10T17:12:39+00:00",
   "580671671787911_122172302006730181": "2026-12-11T08:13:50+00:00",
   "580671671787911_122172302720730181": "2026-12-11T11:12:44+00:00",
   "580671671787911_122172303374730181": "2026-12-11T14:12:43+00:00",
@@ -1924,277 +1909,6 @@
   "580671671787911_122173264988730181": "2026-12-24T08:12:42+00:00"
  },
  "slots": {
-  "2026-12-11 00:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127560355422051_1855383438934414",
-       "error": null,
-       "last_attempt": "2026-12-10T02:45:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122127560325422051",
-       "post_id": "1152263657979221_122127560355422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136966465427262_2171065083510230",
-       "error": null,
-       "last_attempt": "2026-12-10T02:45:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122136966435427262",
-       "post_id": "1171031499435218_122136966465427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129508411434484_3287945554930126",
-       "error": null,
-       "last_attempt": "2026-12-10T02:46:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122129508375434484",
-       "post_id": "1173139019226829_122129508411434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133455199429628_2261518664793901",
-       "error": null,
-       "last_attempt": "2026-12-10T02:45:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122133455169429628",
-       "post_id": "1174850269054562_122133455199429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132358915417362_1107656348999732",
-       "error": null,
-       "last_attempt": "2026-12-10T02:45:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122132358879417362",
-       "post_id": "1177473045460010_122132358915417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128321545438484_1155950010514424",
-       "error": null,
-       "last_attempt": "2026-12-10T02:45:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122128321491438484",
-       "post_id": "1235586376308601_122128321545438484",
-       "status": "done"
-      }
-     },
-     "title": "Am Abend vor der Nierenspende belauschte ich meinen Mann und meine Schwester – am nächsten Morgen fragte ich den Arzt nach einem zwölfjährigen Jungen",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39658,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128938369306568_1493095412785827",
-       "error": null,
-       "last_attempt": "2026-12-10T02:48:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122128938339306568",
-       "post_id": "1087024577829555_122128938369306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172224456730181_1014058357932291",
-       "error": null,
-       "last_attempt": "2026-12-10T02:48:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122172224426730181",
-       "post_id": "580671671787911_122172224456730181",
-       "status": "done"
-      }
-     },
-     "title": "La noche antes de donarle un riñón a mi esposo, lo oí prometerle a mi hermana que se divorciaría de mí en cuanto se recuperara",
-     "warnings": [
-      "длина текста FB 1131 слов (исходник 1349, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 39661,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136285315427595_1900208964311989",
-       "error": null,
-       "last_attempt": "2026-12-10T02:44:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122136285285427595",
-       "post_id": "1244444885420265_122136285315427595",
-       "status": "done"
-      }
-     },
-     "title": "De avond voor de niertransplantatie zag ik mijn zus op het bed van mijn man zitten – de volgende ochtend zegde ik alles af",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39657,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131929123305242_3272022889854597",
-       "error": null,
-       "last_attempt": "2026-12-10T02:48:10+04:00",
-       "mode": "schedule",
-       "photo_id": "122131929093305242",
-       "post_id": "1024244057448787_122131929123305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132607387502416_1468354959699165",
-       "error": null,
-       "last_attempt": "2026-12-10T02:47:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122132607357502416",
-       "post_id": "1302761819594789_122132607387502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127658737501700_1930326884801360",
-       "error": null,
-       "last_attempt": "2026-12-10T02:47:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122127658707501700",
-       "post_id": "1415822921604354_122127658737501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121106263514001_893549750513167",
-       "error": null,
-       "last_attempt": "2026-12-10T02:46:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122121106233514001",
-       "post_id": "1419259861265391_122121106263514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120196957520102_1609395657664518",
-       "error": null,
-       "last_attempt": "2026-12-10T02:47:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122120196927520102",
-       "post_id": "1493487907172332_122120196957520102",
-       "status": "done"
-      }
-     },
-     "title": "Na véspera de doar um rim ao marido, ouvi a promessa que ele fez à minha irmã e cancelei tudo por causa de um menino de 12 anos",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39659,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-11T00:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739983_1631148845711842_33189578654803282_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZInKEQbNvRMQ7kNvwETjycd&_nc_oc=AdrEwBvVe3XIcOIiLkIwXJeagHgg48RvYr0hhdqcugmObODKujWNzOSDmUL1jvUzI1M&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GNbOvPdt2vLzcC8zSXT5Aw&_nc_tpa=Q5bMBQJ-5sBlDR7fxsdxWUnTy83jqbKPKELLEcc0Un9mQOvfs991GYyDvzd33c-1KqeWoK6VMzE7AFlyJQ&oh=00_AQUfb_pedqzniHNxdNcPhaND82irZf_H1mZQ-sdof77swQ&oe=6B1F99F9",
-    "link": "https://www.facebook.com/share/p/1CXQDS9Hyt/",
-    "origin": "manual",
-    "page_id": "100064502274900",
-    "text": "The evening before I was scheduled to donate a kidney to my husband, I stopped by his hospital room and found my younger sister sitting on his bed, gently stroking his chest.\n\n“Once I’m healthy again, I’ll file for divorce,” he promised her.\n\nNeither of them noticed me standing outside the door. I quietly walked away without saying a word. The following morning, I canceled the donation and asked my transplant surgeon about a twelve-year-old boy who shared my husband's last name.\n\n# **PART 1**\n\n“Just give me a few months, sweetheart. Once I'm back on my feet, I'll file for divorce.”\n\nI recognized my husband's voice before I reached the doorway of Room 307 at a Chicago hospital.\n\nI had brought him a small overnight bag containing freshly washed pajamas, toiletries, and a pair of comfortable slippers I'd picked up that afternoon.\n\nThrough the partially open door, I saw my younger sister, Diane, sitting on the edge of his hospital bed. Her hand rested on his chest, and Robert was smiling at her in a way I hadn't seen him smile at me in years.\n\n“What if she changes her mind about the surgery?” Diane asked.\n\nRobert chuckled.\n\n“She won't. You know Linda. She thinks being a good wife means putting her husband before everything else.”\n\nMy sister laughed.\n\nI stood there, gripping the handles of the overnight bag.\n\nEleven years of marriage, and apparently, that was what my devotion meant to him.\n\nMy name is Linda Whitmore. I was fifty-one years old and owned a successful school supply distribution company in Oak Brook, Illinois.\n\nThree months earlier, Robert had been diagnosed with end-stage kidney disease. When preliminary testing showed that I might be a suitable donor, I hadn't hesitated to volunteer.\n\nI'd rearranged my work schedule, handed important accounts over to my employees, and canceled several business trips. Between blood tests, medical appointments, and consultations with the transplant team, I'd barely had a moment to myself.\n\nI'd even renovated the downstairs guest bedroom of our Hinsdale home so Robert and I could recover without having to climb the stairs.\n\nThroughout those difficult months, Diane had seemed like the one person I could always count on.\n\nShe was nine years younger than me and married to a man named Michael, who owned several auto repair shops in the western suburbs.\n\nWhenever work kept me away from the hospital, Diane offered to sit with Robert.\n\n“You've got enough on your plate, Linda,” she'd tell me. “Let me take care of him for a while. That's what sisters do.”\n\nI'd been grateful. More than once, I'd told her I didn't know how I would have managed without her.\n\nNow I understood why she had been so eager to help.\n\n“After we sell the house, we could buy something near Sarasota,” Robert continued. “Somewhere close to the beach. Linda will get whatever she's entitled to, and that'll be the end of it.”\n\nI almost stepped into the room when I heard that.\n\nThe house he was discussing so casually had been purchased primarily with money I'd earned and saved long before we met. I'd spent years building my business, working weekends, and living modestly to afford a home like that.\n\nApparently, he and my sister had already started planning how to spend the proceeds.\n\nI backed away from the doorway.\n\nI wasn't ready to face either of them. I certainly wasn't going to stand there and let them watch me fall apart.\n\nAs I headed toward the elevators, I found myself thinking about a little boy I'd met two days earlier near the pediatric nephrology department.\n\nHis name was Benjamin. He was twelve, thin and rather pale, with a spiral notebook tucked under his arm.\n\nWe'd struck up a conversation near the vending machines. He showed me several pencil drawings of horses and told me how much he missed playing soccer with his friends.\n\n“Are you waiting for a kidney, too?” he'd asked.\n\n“No, honey. I'm giving someone one of mine.”\n\nHe looked up at me and smiled.\n\n“That's pretty nice of you. I bet they're really happy.”\n\nBefore I could answer, a nurse appeared and called his full name.\n\n“Benjamin Whitmore-Hayes?”\n\nI'd noticed the surname immediately.\n\nWhitmore was Robert's last name.\n\nThat evening, I'd mentioned the boy to my husband, thinking it was an interesting coincidence.\n\n“Never heard of him,” Robert replied, barely looking up from his phone.\n\nI knew Robert had a son from his first marriage. He'd told me early in our relationship that his ex-wife was vindictive and had made it nearly impossible for him to see the child.\n\nWhenever the subject came up, he became uncomfortable. Eventually, I stopped asking questions.\n\nFor eleven years, I'd accepted his explanation.\n\nStanding in that hospital corridor, I began wondering how much of it had actually been true.\n\nI returned to the room where I was staying overnight before surgery, sat on the edge of the bed, and took out my phone.\n\nI sent Diane a message.\n\n*Are you still at the hospital?*\n\nHer reply came within a minute.\n\n*No, I'm home with Michael. You should get some sleep, sis. Tomorrow's a big day.*\n\nThen I texted Robert.\n\n*Are you alone tonight?*\n\n*Of course, honey. Just lying here thinking about how wonderful our life is going to be after tomorrow. Love you.*\n\nI read his message several times.\n\nThen I took screenshots of both conversations and saved copies somewhere neither of them could access.\n\nI spent the rest of the night awake.\n\nI thought about my marriage, my sister, and all the arrangements I'd made for a surgery that would permanently change my body.\n\nI also thought about Benjamin and the way his face had brightened when he talked about playing soccer again.\n\nBy morning, I knew what I needed to do.\n\nShortly after six, I asked to speak privately with Dr. Ramirez, one of the surgeons overseeing my transplant procedure.\n\nWhen he entered the consultation room, I didn't waste time explaining my decision.\n\n“I want to withdraw my consent for today's surgery.”\n\nHe put down his paperwork.\n\n“That's entirely your right, Mrs. Whitmore. You can withdraw at any point. You don't owe anyone an explanation.”\n\nI nodded.\n\n“I'm certain I don't want to donate my kidney to Robert.”\n\nHe waited, sensing that I had something else to say.\n\n“But there's a twelve-year-old patient in the pediatric nephrology department. His name is Benjamin Whitmore-Hayes. I'd like to know whether I could be evaluated as a potential donor for him instead.”\n\nDr. Ramirez looked surprised.\n\nHe explained that donating to another patient, particularly a child, would require a separate evaluation. There would be additional compatibility testing, consultations with an independent donor team, and careful consideration of the circumstances.\n\nHe couldn't promise that I would be a suitable donor or that the donation would be approved.\n\n“I understand,” I told him. “I'm willing to go through the process.”\n\nI also asked whether a hospital social worker could contact Benjamin's mother and find out if she would be comfortable speaking with me.\n\nThe doctor agreed to pass along my request without disclosing her private information.\n\nAt that point, I thought the worst thing Robert had done was carry on an affair with my sister while waiting for me to give him a kidney.\n\nBut when Benjamin's mother finally agreed to meet me, I discovered something about my husband's past that made me question nearly every conversation we'd had throughout our eleven-year marriage.\n\nAnd the little boy I'd met beside the vending machines was at the center of it all.\n\n**Part 2 is in the first comment. Type “OK” if you'd like to read what Benjamin's mother finally revealed. 👇**",
-    "wp_media_id": 39656,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-0000-pt.jpg"
-   },
-   "source_key": "post:100064502274900_1631396592353734",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-11 12:00": {
    "langs": {
     "AR": {
