@@ -19304,12 +19304,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122140895037478092_2560847324423058",
        "error": null,
        "last_attempt": "2026-12-24T03:19:14+04:00",
        "mode": "schedule",
        "photo_id": "122140894983478092",
        "post_id": "1359229170603183_122140895037478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Trois ans après mon divorce, j'ai vu mon ex se vanter de ses fiançailles avec celle qui m'avait fait perdre notre bébé : alors j'ai décidé de racheter son entreprise",
@@ -19366,7 +19368,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1491036479823886",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
