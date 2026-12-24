@@ -64,7 +64,6 @@
   "fea80a269fd467eeb3ea": "2026-12-12T11:15:16+00:00"
  },
  "outputs": {
-  "1005151039357476_122117618690633559": "2026-12-10T11:07:54+00:00",
   "1005151039357476_122117619020633559": "2026-12-10T17:07:46+00:00",
   "1005151039357476_122117619494633559": "2026-12-10T20:07:52+00:00",
   "1005151039357476_122117621132633559": "2026-12-10T14:07:54+00:00",
@@ -128,8 +127,6 @@
   "1005151039357476_122118383066633559": "2026-12-23T23:20:49+00:00",
   "1005151039357476_122118383516633559": "2026-12-23T23:27:24+00:00",
   "1005151039357476_122118383810633559": "2026-12-23T23:32:06+00:00",
-  "1056540504214867_122116108736358526": "2026-12-10T08:07:51+00:00",
-  "1056540504214867_122116109126358526": "2026-12-10T11:08:01+00:00",
   "1056540504214867_122116109528358526": "2026-12-10T17:07:58+00:00",
   "1056540504214867_122116109792358526": "2026-12-10T20:08:20+00:00",
   "1056540504214867_122116111244358526": "2026-12-10T14:08:17+00:00",
@@ -193,7 +190,6 @@
   "1056540504214867_122116932110358526": "2026-12-23T23:19:40+00:00",
   "1056540504214867_122116932782358526": "2026-12-23T23:26:17+00:00",
   "1056540504214867_122116933406358526": "2026-12-23T23:31:49+00:00",
-  "1123353334205600_122153130879386335": "2026-12-10T08:08:09+00:00",
   "1123353334205600_122153131845386335": "2026-12-10T11:08:20+00:00",
   "1123353334205600_122153133099386335": "2026-12-10T17:08:19+00:00",
   "1123353334205600_122153136891386335": "2026-12-10T20:08:36+00:00",
@@ -258,7 +254,6 @@
   "1123353334205600_122156075535386335": "2026-12-23T23:21:11+00:00",
   "1123353334205600_122156076921386335": "2026-12-23T23:27:47+00:00",
   "1123353334205600_122156077629386335": "2026-12-23T23:32:12+00:00",
-  "1148197895034656_122106182492574430": "2026-12-10T08:08:25+00:00",
   "1148197895034656_122106182810574430": "2026-12-10T11:08:43+00:00",
   "1148197895034656_122106183104574430": "2026-12-10T17:08:42+00:00",
   "1148197895034656_122106183458574430": "2026-12-10T20:08:57+00:00",
@@ -323,7 +318,6 @@
   "1148197895034656_122106624212574430": "2026-12-23T23:20:03+00:00",
   "1148197895034656_122106624560574430": "2026-12-23T23:26:39+00:00",
   "1148197895034656_122106624872574430": "2026-12-23T23:31:54+00:00",
-  "1159900437209294_122156935041387594": "2026-12-10T08:08:49+00:00",
   "1159900437209294_122156935605387594": "2026-12-10T11:09:07+00:00",
   "1159900437209294_122156936247387594": "2026-12-10T17:09:04+00:00",
   "1159900437209294_122156936853387594": "2026-12-10T20:09:21+00:00",
@@ -388,7 +382,6 @@
   "1159900437209294_122159890719387594": "2026-12-23T23:24:10+00:00",
   "1159900437209294_122159891613387594": "2026-12-23T23:30:40+00:00",
   "1159900437209294_122159892003387594": "2026-12-23T23:32:59+00:00",
-  "1173998629131613_122156686035389703": "2026-12-10T08:09:11+00:00",
   "1173998629131613_122156686935389703": "2026-12-10T11:09:29+00:00",
   "1173998629131613_122156687985389703": "2026-12-10T17:09:26+00:00",
   "1173998629131613_122156689059389703": "2026-12-10T20:09:43+00:00",
@@ -453,7 +446,6 @@
   "1173998629131613_122159504835389703": "2026-12-23T23:18:19+00:00",
   "1173998629131613_122159505525389703": "2026-12-23T23:24:59+00:00",
   "1173998629131613_122159506371389703": "2026-12-23T23:31:28+00:00",
-  "1218326538024602_122128840743368419": "2026-12-10T08:09:33+00:00",
   "1218326538024602_122128841145368419": "2026-12-10T11:09:50+00:00",
   "1218326538024602_122128841757368419": "2026-12-10T17:09:49+00:00",
   "1218326538024602_122128842435368419": "2026-12-10T20:10:05+00:00",
@@ -1538,7 +1530,6 @@
   "122159890665387594": "2026-12-23T23:24:10+00:00",
   "122159891559387594": "2026-12-23T23:30:40+00:00",
   "122159891949387594": "2026-12-23T23:32:59+00:00",
-  "1235065833020810_122141766801395705": "2026-12-10T08:09:55+00:00",
   "1235065833020810_122141767509395705": "2026-12-10T11:10:13+00:00",
   "1235065833020810_122141768091395705": "2026-12-10T17:10:12+00:00",
   "1235065833020810_122141768715395705": "2026-12-10T20:10:28+00:00",
@@ -1603,7 +1594,6 @@
   "1235065833020810_122144420019395705": "2026-12-23T23:20:26+00:00",
   "1235065833020810_122144420643395705": "2026-12-23T23:27:01+00:00",
   "1235065833020810_122144421327395705": "2026-12-23T23:32:02+00:00",
-  "1250958421438233_122133329715429922": "2026-12-10T08:10:18+00:00",
   "1250958421438233_122133330495429922": "2026-12-10T11:10:37+00:00",
   "1250958421438233_122133331041429922": "2026-12-10T17:10:34+00:00",
   "1250958421438233_122133331941429922": "2026-12-10T20:10:49+00:00",
@@ -1668,7 +1658,6 @@
   "1250958421438233_122135461155429922": "2026-12-23T23:21:53+00:00",
   "1250958421438233_122135461839429922": "2026-12-23T23:28:34+00:00",
   "1250958421438233_122135462619429922": "2026-12-23T23:32:24+00:00",
-  "1299659449898366_122131476393456471": "2026-12-10T08:10:41+00:00",
   "1299659449898366_122131477047456471": "2026-12-10T11:10:59+00:00",
   "1299659449898366_122131477695456471": "2026-12-10T17:10:58+00:00",
   "1299659449898366_122131478421456471": "2026-12-10T20:11:13+00:00",
@@ -1733,7 +1722,6 @@
   "1299659449898366_122133768963456471": "2026-12-23T23:18:53+00:00",
   "1299659449898366_122133769785456471": "2026-12-23T23:25:37+00:00",
   "1299659449898366_122133770337456471": "2026-12-23T23:31:37+00:00",
-  "1300785143126297_122125036155512508": "2026-12-10T08:11:05+00:00",
   "1300785143126297_122125036809512508": "2026-12-10T11:11:21+00:00",
   "1300785143126297_122125037961512508": "2026-12-10T17:11:20+00:00",
   "1300785143126297_122125038765512508": "2026-12-10T20:11:37+00:00",
@@ -1798,7 +1786,6 @@
   "1300785143126297_122128582071512508": "2026-12-23T23:23:23+00:00",
   "1300785143126297_122128583001512508": "2026-12-23T23:30:06+00:00",
   "1300785143126297_122128583493512508": "2026-12-23T23:32:47+00:00",
-  "1306882635848098_122134513341496699": "2026-12-10T08:11:28+00:00",
   "1306882635848098_122134514361496699": "2026-12-10T11:11:43+00:00",
   "1306882635848098_122134515597496699": "2026-12-10T17:11:42+00:00",
   "1306882635848098_122134517217496699": "2026-12-10T20:12:00+00:00",
@@ -1863,7 +1850,6 @@
   "1306882635848098_122138588085496699": "2026-12-23T23:22:37+00:00",
   "1306882635848098_122138588883496699": "2026-12-23T23:29:19+00:00",
   "1306882635848098_122138589375496699": "2026-12-23T23:32:35+00:00",
-  "1327992080386870_122131879767402315": "2026-12-10T08:11:51+00:00",
   "1327992080386870_122131880367402315": "2026-12-10T11:12:06+00:00",
   "1327992080386870_122131881345402315": "2026-12-10T17:12:05+00:00",
   "1327992080386870_122131882395402315": "2026-12-10T20:12:23+00:00",
@@ -1928,7 +1914,6 @@
   "1327992080386870_122133938121402315": "2026-12-23T23:23:45+00:00",
   "1327992080386870_122133938877402315": "2026-12-23T23:30:23+00:00",
   "1327992080386870_122133939537402315": "2026-12-23T23:32:54+00:00",
-  "1330594363471272_122130092343483953": "2026-12-10T08:12:14+00:00",
   "1330594363471272_122130093681483953": "2026-12-10T11:12:29+00:00",
   "1330594363471272_122130095331483953": "2026-12-10T17:12:26+00:00",
   "1330594363471272_122130095961483953": "2026-12-10T20:12:46+00:00",
@@ -1993,7 +1978,6 @@
   "1330594363471272_122132760063483953": "2026-12-23T23:22:13+00:00",
   "1330594363471272_122132761053483953": "2026-12-23T23:28:55+00:00",
   "1330594363471272_122132761563483953": "2026-12-23T23:32:29+00:00",
-  "1345721248628713_122129106117508316": "2026-12-10T08:12:39+00:00",
   "1345721248628713_122129107077508316": "2026-12-10T11:12:51+00:00",
   "1345721248628713_122129107701508316": "2026-12-10T17:12:48+00:00",
   "1345721248628713_122129108373508316": "2026-12-10T20:13:08+00:00",
@@ -2058,7 +2042,6 @@
   "1345721248628713_122134093467508316": "2026-12-23T23:22:59+00:00",
   "1345721248628713_122134094061508316": "2026-12-23T23:29:41+00:00",
   "1345721248628713_122134094619508316": "2026-12-23T23:32:41+00:00",
-  "1349968994863034_122141000439427489": "2026-12-10T08:13:01+00:00",
   "1349968994863034_122141001393427489": "2026-12-10T11:13:16+00:00",
   "1349968994863034_122141001987427489": "2026-12-10T17:13:15+00:00",
   "1349968994863034_122141003187427489": "2026-12-10T20:13:27+00:00",
@@ -2123,7 +2106,6 @@
   "1349968994863034_122144875077427489": "2026-12-23T23:21:28+00:00",
   "1349968994863034_122144875809427489": "2026-12-23T23:28:11+00:00",
   "1349968994863034_122144876277427489": "2026-12-23T23:32:18+00:00",
-  "1359229170603183_122136250647478092": "2026-12-10T08:13:24+00:00",
   "1359229170603183_122136251187478092": "2026-12-10T11:13:31+00:00",
   "1359229170603183_122136252369478092": "2026-12-10T17:13:31+00:00",
   "1359229170603183_122136253635478092": "2026-12-10T20:13:43+00:00",
@@ -2190,281 +2172,6 @@
   "1359229170603183_122140896345478092": "2026-12-23T23:31:44+00:00"
  },
  "slots": {
-  "2026-12-10 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117618690633559_2043472823010914",
-       "error": null,
-       "last_attempt": "2026-12-10T02:36:28+04:00",
-       "mode": "schedule",
-       "photo_id": "122117618660633559",
-       "post_id": "1005151039357476_122117618690633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116109126358526_1502406218489007",
-       "error": null,
-       "last_attempt": "2026-12-10T02:35:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122116109096358526",
-       "post_id": "1056540504214867_122116109126358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122153131845386335_1009535235085281",
-       "error": null,
-       "last_attempt": "2026-12-10T02:36:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122153131815386335",
-       "post_id": "1123353334205600_122153131845386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122106182810574430_1739125244273683",
-       "error": null,
-       "last_attempt": "2026-12-10T02:35:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122106182780574430",
-       "post_id": "1148197895034656_122106182810574430",
-       "status": "done"
-      },
-      "1159900437209294": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156935605387594_2247287786222447",
-       "error": null,
-       "last_attempt": "2026-12-10T02:39:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122156935575387594",
-       "post_id": "1159900437209294_122156935605387594",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156686935389703_1944467133243087",
-       "error": null,
-       "last_attempt": "2026-12-10T02:33:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122156686905389703",
-       "post_id": "1173998629131613_122156686935389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128841145368419_1149628307683630",
-       "error": null,
-       "last_attempt": "2026-12-10T02:34:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122128841109368419",
-       "post_id": "1218326538024602_122128841145368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141767509395705_1180036691068364",
-       "error": null,
-       "last_attempt": "2026-12-10T02:36:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122141767479395705",
-       "post_id": "1235065833020810_122141767509395705",
-       "status": "done"
-      },
-      "1250958421438233": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133330495429922_1986907422286962",
-       "error": null,
-       "last_attempt": "2026-12-10T02:37:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122133330465429922",
-       "post_id": "1250958421438233_122133330495429922",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131477047456471_2939735893072646",
-       "error": null,
-       "last_attempt": "2026-12-10T02:34:35+04:00",
-       "mode": "schedule",
-       "photo_id": "122131477017456471",
-       "post_id": "1299659449898366_122131477047456471",
-       "status": "done"
-      },
-      "1300785143126297": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125036809512508_1852873082701059",
-       "error": null,
-       "last_attempt": "2026-12-10T02:38:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122125036779512508",
-       "post_id": "1300785143126297_122125036809512508",
-       "status": "done"
-      },
-      "1306882635848098": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134514361496699_2646358929182590",
-       "error": null,
-       "last_attempt": "2026-12-10T02:38:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122134514331496699",
-       "post_id": "1306882635848098_122134514361496699",
-       "status": "done"
-      },
-      "1327992080386870": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131880367402315_1709377014227839",
-       "error": null,
-       "last_attempt": "2026-12-10T02:39:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122131880337402315",
-       "post_id": "1327992080386870_122131880367402315",
-       "status": "done"
-      },
-      "1330594363471272": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130093681483953_1434380782100184",
-       "error": null,
-       "last_attempt": "2026-12-10T02:37:56+04:00",
-       "mode": "schedule",
-       "photo_id": "122130093645483953",
-       "post_id": "1330594363471272_122130093681483953",
-       "status": "done"
-      },
-      "1345721248628713": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129107077508316_1188606467472734",
-       "error": null,
-       "last_attempt": "2026-12-10T02:38:30+04:00",
-       "mode": "schedule",
-       "photo_id": "122129107047508316",
-       "post_id": "1345721248628713_122129107077508316",
-       "status": "done"
-      },
-      "1349968994863034": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141001393427489_2662171700952031",
-       "error": null,
-       "last_attempt": "2026-12-10T02:37:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122141001363427489",
-       "post_id": "1349968994863034_122141001393427489",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136251187478092_1665024708439236",
-       "error": null,
-       "last_attempt": "2026-12-10T02:34:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122136251157478092",
-       "post_id": "1359229170603183_122136251187478092",
-       "status": "done"
-      }
-     },
-     "title": "Elle a arraché mon fils de 10 ans de son lit d'hôpital en pleine convalescence, mais le lendemain, un nom au-dessus de l'entrée du pavillon a fait taire ma famille",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39640,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-10T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936037509_122155278741043653_1654769901967161167_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=v89Vwlh9KpsQ7kNvwHEOz82&_nc_oc=AdpEXoQMxkRpRyK8y9MwJEiz7q9XoW8mmVGWwzDYjSaEYf-JWndfZchC88CTspo9iBg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Xtv_WMe9f9w2uj_V-iTAEA&_nc_tpa=Q5bMBQI122xW1oM4RtM4ZaD_ER9k02mkkyfiNu3SmodKPVs_IzXW76gCWfTZo-iX2SGi5fnebv4E8pW3ew&oh=00_AQUGmLDhrPJeDAAHLowN2onkK4PPbusdxnMwruH-A9XpLA&oe=6B1F99D3",
-    "link": "https://www.facebook.com/share/1CZEskzwn3/",
-    "origin": "manual",
-    "page_id": "61581309613138",
-    "text": "My 10-Year-Old Son Was Recovering From Emergency Surgery When My Mother Pulled Him Out Of His Hospital Bed, Put Her Hands On Him, And Told Him To Stop Acting Like A Baby. The Charge Nurse Rushed In And Called Security. At 9 A.M. The Next Morning, My Parents And Brother Arrived, Threatening To Get Me Fired Unless I Withdrew My Report. I Let Them Finish, Then Placed Two Sets Of Legal Documents On The Table — Just As The Hospital Chairman Stepped Forward And Directed Their Attention To The Name Above The Pediatric Pavilion Entrance.\nThe Kind of Strength That Matters\n\n“Get out of that bed right now, young man. You're ten years old, and it's about time you stopped behaving like a helpless little baby!”\n\nI recognized my mother's voice before I reached the doorway of Room 326 at Meadowbrook Regional Medical Center in Lancaster, Pennsylvania, but nothing could have prepared me for what I saw when I stepped inside.\n\nMy ten-year-old son, Oliver, who had undergone emergency abdominal surgery less than two days earlier, was curled up on the hospital floor, holding his little hands protectively over his surgical dressing while tears streamed down his pale cheeks. Standing above him was my sixty-seven-year-old mother, Lorraine Bennett, wearing the same neatly pressed lavender cardigan she usually wore to Sunday church services.\n\n“Grandma, please. The doctor said I'm not supposed to get up by myself. It really hurts,” Oliver pleaded.\n\nRather than comforting him, my mother accused him of exaggerating his discomfort, and when she raised her hand again, I hurried forward and stopped her.\n\n“Don't you dare put your hands on my son again!” I cried, positioning myself between them.\n\nAt almost the same moment, Patricia Dawson, the senior charge nurse responsible for the pediatric surgical unit, rushed into the room, activated the emergency assistance button, and knelt beside Oliver.\n\n“Ma'am, step away from this child immediately. I've worked in pediatric nursing for twenty-three years, and I have never seen anything that justifies treating a recovering child this way. Hospital security is on its way.”\n\nMy mother looked offended rather than concerned, as though we had interrupted an ordinary lesson in table manners.\n\n“This is a private family matter. I'm his grandmother, and I have every right to teach him some discipline.”\n\nPatricia looked up from Oliver's surgical dressing, her expression becoming increasingly serious.\n\n“Being his grandmother does not give you the right to disregard his medical restrictions. He is our patient, and we have a responsibility to protect him.”\n\nAs additional nurses arrived and carefully attended to my son, I noticed something beneath the cushion of the visitor's chair that made my stomach tighten.\n\nIt was Oliver's emergency call button, disconnected from the wall and deliberately placed beyond his reach.\n\nMy mother had spent years convincing me that her behavior was simply an expression of traditional family values, but standing in that hospital room, watching strangers provide the compassion my own child should have received from his grandmother, I finally understood how terribly wrong I had been.\n\nWhat Lorraine did not know was that her supposedly struggling daughter was the founder and chief executive of a successful healthcare technology company, that my private foundation had contributed $4 million toward the construction of this pediatric facility, and that an investment company under my ownership held the outstanding loans on both my parents' home and my younger brother's failing business.\n\nUntil that morning, I had kept those matters separate from our family relationships.\n\nThat separation was about to end.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
-    "wp_media_id": 39638,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261210-1500-fr.jpg"
-   },
-   "source_key": "post:61581309613138_122155278939043653",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-10 18:00": {
    "langs": {
     "AR": {
