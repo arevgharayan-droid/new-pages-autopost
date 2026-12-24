@@ -1948,7 +1948,7 @@
   "1332465683280302_122130947091419554": "2026-12-24T08:13:26+00:00",
   "1332465683280302_122130947991419554": "2026-12-24T11:13:58+00:00",
   "1332465683280302_122130948507419554": "2026-12-24T14:13:30+00:00",
-  "1332465683280302_122130949143419554": "2026-12-23T23:21:41+00:00",
+  "1332465683280302_122130949143419554": "2026-12-24T17:13:38+00:00",
   "1332465683280302_122130949593419554": "2026-12-23T23:26:34+00:00"
  },
  "slots": {
@@ -17852,21 +17852,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122148712341384397_1490562846524621",
        "error": null,
        "last_attempt": "2026-12-24T03:24:44+04:00",
        "mode": "schedule",
        "photo_id": "122148712287384397",
        "post_id": "1305129636009664_122148712341384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122130949143419554_1505261058461889",
        "error": null,
        "last_attempt": "2026-12-24T03:21:38+04:00",
        "mode": "schedule",
        "photo_id": "122130949083419554",
        "post_id": "1332465683280302_122130949143419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "The Doctor Said My Baby Was Perfectly Healthy, But Then She Told Me to Come Alone and Never Tell My Husband",
@@ -17929,7 +17933,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261224-2100-en.jpg"
    },
    "source_key": "post:61585117295331_122161382583170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
