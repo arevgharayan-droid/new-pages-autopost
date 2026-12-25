@@ -45,6 +45,7 @@
   "b6495b458d848e38da76": "2026-12-17T06:23:54+00:00",
   "c06e182d6d84f8684521": "2026-12-13T23:41:41+00:00",
   "c14bdf712f64a92f09b5": "2026-12-18T21:09:03+00:00",
+  "c232aa2a464f4eae522e": "2026-12-25T05:58:18+00:00",
   "c3ebf2bd7e0b70ed60f9": "2026-12-20T08:44:28+00:00",
   "c6086ac074b81693202e": "2026-12-12T22:29:38+00:00",
   "cac8517ea34fd9f3a95f": "2026-12-23T23:31:22+00:00",
@@ -19798,9 +19799,16 @@
      "skipped": "нет подключённых страниц"
     },
     "FR": {
+     "backend": "subscription",
      "gen_attempts": 1,
-     "gen_error": "FR: не удалось получить корректный текст за 3 попытки: заголовок пустой или длиннее 200 символов",
-     "pages": {}
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pour nos trois ans de mariage, il a publié notre divorce signé en promettant de partir à dix likes : j'ai été la première à aimer, et il a vite cessé de rire",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40836,
+     "wp_status": "future"
     },
     "IT": {
      "pages": {},
@@ -19835,6 +19843,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/967510231_1491617789765755_1082032842966462630_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6-0HPgScc-YQ7kNvwG1cmH8&_nc_oc=Adq42jjM2FaKYC6wmJQBowDda5r2pHIJDO4vMJ33pGX6qDMZ6ny2cfrlW-3NSToN8Cs&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=nlfTou4dstZ-EkRFoSURLA&_nc_tpa=Q5bMBQIx_QJCNFWgXUOt-DfkBdAU5uoMNc1QDObw-vG2Gwvq5YNfVc3Dovz9ThyjLjhzF9kQ9MpcKfaiNA&oh=00_AQU4Kf_MaCxkokxb6fkqhJEEaqLEc7r9eSXS0nxpTXUD9Q&oe=6B33C81E",
@@ -19846,7 +19855,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-2100-fr.jpg"
    },
    "source_key": "post:100067526447776_1492877942973073",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21133,7 +21142,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-25 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1487310270284428": {
    "fingerprint": "96e060f9665b170374d7",
