@@ -18404,7 +18404,23 @@
   "2026-12-25 15:00": {
    "langs": {},
    "slot_iso": "2026-12-25T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939768228_1759151945603497_9175037477051614648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VzcxVcK5qxwQ7kNvwH4iQsi&_nc_oc=Ado-TIFEqgq4IGwuNb0f7QsC76KzthTEInZk4KJfROC2jM0ftGlHm9d1-ZDJ481_ZIo&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=-rnCu-Ya542mIUC86xUiAw&_nc_tpa=Q5bMBQKofJvgSTp62DH5Gt9v6N3EKti78iw4GblHupXLpuyQB0DQDJ3V9-emCqPviGkZfuiO_lLMHGEVNA&oh=00_AQX5UQXQWvlJ00ZpHTqsE3slBCWX112ctR3-oqhy-eXH7w&oe=6B33CFDE",
+    "link": "https://www.facebook.com/share/1JfSqExixS/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I cared for my 85-year-old neighbor after she promised me her inheritance. But when she di:ed, her will left me nothing. The following morning, her lawyer arrived at my door carrying a dented lunchbox and said, “Actually, she left you ONE THING.”\n\nI grew up without a family of my own. My mother abandoned me as a baby, and my father spent most of my life behind bars. Foster homes taught me to distrust promises, keep my belongings packed, and never expect anyone to stay.\n\nAfter aging out of the system, I settled in a small town with affordable rent, taking whatever jobs I could find. That's where Mrs. Rhode noticed me.\n\nShe was 85, outspoken, and impossible to overlook.\n\n“Son, if you want to earn decent money, come help me,” she said one afternoon. “We’ll agree on a price.”\n\nOver bitter tea, she explained her situation. She was dying. She had nobody dependable, no close relatives, and no friends who visited anymore. If I cared for her—handling groceries, medication, transportation, and repairs—I'd inherit everything she owned.\n\n“Deal,” I said.\n\nSo I began helping her. I bought groceries, replaced light bulbs, cleared gutters, drove her to appointments, and organized her medication into weekly pillboxes. She criticized everything, from how I walked and parked to how I styled my hair.\n\nOne winter afternoon, she pressed a pair of ugly green knitted socks into my hands.\n\n“For you,” she said. “So your feet don’t freeze.”\n\nI pretended they meant nothing.\n\nBut they did.\n\nWe talked almost every evening. She shared memories of her life, and gradually, I revealed parts of mine. For the first time in twenty years, I felt someone genuinely cared whether I returned home safely.\n\nThen one morning, I found her in her favorite armchair. An old game show was still playing on television. Her untouched tea had grown cold.\n\nMrs. Rhode had passed away in her sleep.\n\nDuring the will reading, I waited to hear my name.\n\nBut her house went to charity. Her savings went to the church. Her jewelry went to a niece who hadn't visited in years.\n\nI received nothing.\n\nNot a dollar. Not a letter. Not even those ugly socks officially.\n\nI returned home feeling like a complete fool and slept through most of the following day.\n\nThen came a knock.\n\nI opened the door to find Mrs. Rhode’s lawyer holding a battered metal lunchbox.\n\n“Mrs. Rhode left additional instructions,” he said. “Actually, she left you one thing.”\n\nInside lay a simple key and an envelope bearing my name in her trembling handwriting.\n\nThe opening line read:\n\n“James, you’re probably angry because you think I left you nothing. But believe me—what I prepared for you will change your life.”\n\nMy legs gave way before I could read the second line.\n\nFull story in 1st comment ⬇️",
+    "wp_media_id": 40798,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1759152068936818",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 18:00": {
    "langs": {},
@@ -19109,6 +19125,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1759152068936818": {
+   "fingerprint": "4a1df2725e3ad0b30b3b",
+   "link": "https://www.facebook.com/share/1JfSqExixS/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1759569018895123": {
    "fingerprint": "50af18e19f678de7b200",
