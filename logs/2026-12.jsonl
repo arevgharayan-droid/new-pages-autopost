@@ -16952,3 +16952,5 @@
 {"slot": "2026-12-26 15:00", "lang": "EN", "page": "1332465683280302", "action": "fb_schedule", "photo_id": "122131217073419554", "post_id": "1332465683280302_122131217103419554", "t": "2026-12-25T22:44:06+00:00", "group": "EN"}
 {"slot": "2026-12-26 15:00", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": ["длина статьи 956 слов"], "t": "2026-12-25T22:44:07+00:00", "group": "FR"}
 {"slot": "2026-12-26 15:00", "lang": "FR", "action": "wp_post", "id": 40890, "status": "future", "t": "2026-12-25T22:44:08+00:00", "group": "FR"}
+{"slot": "2026-12-26 15:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-25T22:44:11+00:00", "group": "IT"}
+{"slot": "2026-12-26 15:00", "lang": "IT", "action": "wp_post", "id": 40891, "status": "future", "t": "2026-12-25T22:44:12+00:00", "group": "IT"}

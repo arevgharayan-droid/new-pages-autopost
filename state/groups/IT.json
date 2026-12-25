@@ -26,6 +26,7 @@
   "623b10e31c7bd9384efb": "2026-12-14T22:55:50+00:00",
   "624f88950ad9daf69cc2": "2026-12-15T22:34:57+00:00",
   "644f80e4c9513556bcb5": "2026-12-12T22:13:18+00:00",
+  "6718193b1f08e5a295ff": "2026-12-25T22:44:11+00:00",
   "7caf9e5ff1d21245c7ea": "2026-12-25T22:37:34+00:00",
   "8344ee96b3d3fbe18978": "2026-12-12T22:29:36+00:00",
   "8daed6b844e658e3e713": "2026-12-15T22:38:54+00:00",
@@ -18403,7 +18404,72 @@
    }
   },
   "2026-12-26 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A 80 anni il mio ventre era gonfio: i medici hanno trovato un vecchio file legato a mio marito, e mio figlio è sbiancato",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40891,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939740803_122161816083170576_4926633657898402713_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4rGxPTTH3yoQ7kNvwEJxgW_&_nc_oc=AdpRbzSEtAz9bIXmjpIDfjIsjE0Hmq3TClvpP1scWaH-1nFrg0bgYvdF0ww1879Cwyk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dldPsMD6VZ_9-9Q8544BMg&_nc_tpa=Q5bMBQL00y2q4hpEr2HLVJOKTOKdIShx3wSyk4zRrV4_EfBGhUDo2wTKPCfDE6mwvj79Rr9Bt_nCsGX2cA&oh=00_AQXQUuvAB5HDTfQZLkyKVJ-s-wiUvdA_DPYDezBdePQeew&oe=6B34A929",
@@ -18415,7 +18481,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122161816101170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20247,7 +20313,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-26 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
