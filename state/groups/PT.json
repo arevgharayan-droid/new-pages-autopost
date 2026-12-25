@@ -10,6 +10,7 @@
   "068e99fbc496de9b33f5": "2026-12-15T22:28:58+00:00",
   "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
   "07c46733f77b35825f2b": "2026-12-18T06:28:01+00:00",
+  "082b4de1a185c75db3b5": "2026-12-25T05:48:04+00:00",
   "0abfd3a0b0fbc3b14bb1": "2026-12-18T06:17:15+00:00",
   "0bda6b27dc555e4ad157": "2026-12-18T21:09:14+00:00",
   "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
@@ -25,6 +26,7 @@
   "13e59e5f80750badaaad": "2026-12-19T17:48:47+00:00",
   "16001a5aa6c820c6c25d": "2026-12-23T23:38:13+00:00",
   "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
+  "17d44d008a25b3b844f2": "2026-12-25T05:48:04+00:00",
   "18c3b4c95150cb83aa6c": "2026-12-19T11:25:50+00:00",
   "1c298a2e65caf19c3402": "2026-12-14T23:08:19+00:00",
   "1cb23305ca7ae04caabb": "2026-12-17T06:01:03+00:00",
@@ -165,12 +167,14 @@
   "ad0919cd80e03bf1c005": "2026-12-17T20:59:03+00:00",
   "adc797277e544014ea2d": "2026-12-19T11:19:45+00:00",
   "afe37382aa4be9bd0ac5": "2026-12-19T15:24:40+00:00",
+  "b071320feeba2edd17c0": "2026-12-25T05:48:04+00:00",
   "b2d038f2c53825ff1466": "2026-12-14T00:05:14+00:00",
   "b3931d686c27f022ba4e": "2026-12-25T05:42:23+00:00",
   "b7ac281fbabfe93db2c7": "2026-12-13T23:41:50+00:00",
   "b80c2f09bb9c4964a5f4": "2026-12-14T22:49:10+00:00",
   "b88f9e13b1ac3554ee67": "2026-12-12T11:22:03+00:00",
   "b8a23750096bb62680ef": "2026-12-15T22:32:59+00:00",
+  "bbe07b09459cbb76f602": "2026-12-25T05:48:04+00:00",
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
   "bcb503089bcb60799969": "2026-12-23T23:24:46+00:00",
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
@@ -18940,7 +18944,93 @@
    }
   },
   "2026-12-25 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er ließ seine Frau mit fünf schwarzen Neugeborenen im Krankenhaus zurück – 30 Jahre später kam seine verschwiegene Wahrheit ans Licht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40822,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "La abandonó en 1995 con sus cinco bebés recién nacidos, y 30 años después un encuentro inesperado destapó la verdad que él ocultó toda su vida",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40824,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hij liet zijn vrouw in 1995 alleen achter met vijf pasgeboren kinderen, maar dertig jaar later kwam de waarheid die hij verborgen hield aan het licht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40821,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele abandonou a esposa e os quíntuplos recém-nascidos em 1995, mas 30 anos depois um encontro inesperado revelou a verdade que escondeu por décadas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40823,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/977370990_122161719675170576_1909964546939071595_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zBnpwACtDa8Q7kNvwHN_fB7&_nc_oc=AdrgRhZyXPZHh7aye4AlxgYoccs5yDg0bof-n7JFkAKA5KmU44daPZdtPgB-Owwl6Nc&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dye5fpV24T6CtUs1hj3NkA&_nc_tpa=Q5bMBQJY8YLcdFbZYpA-2Tiy5nWb2N2mV2TVE3bnGe7lUJIzKnRNtc9_FoeasaPnlLMDPjeVC3ZiZ6u9Mw&oh=00_AQV1xNQJvVAWIvlvifdpFn0icw6BflBm5Qkw6zRCaAMPbg&oe=6B33F014",
@@ -18952,7 +19042,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-2100-pt.jpg"
    },
    "source_key": "post:61585117295331_122161719705170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20460,7 +20550,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-25 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
