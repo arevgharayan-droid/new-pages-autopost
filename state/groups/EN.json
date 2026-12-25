@@ -37,6 +37,7 @@
   "9b51edad5320e2a2432b": "2026-12-23T20:51:04+00:00",
   "9ef4c7202121ea9abf8e": "2026-12-13T23:56:26+00:00",
   "a8e65c1185667b1341ec": "2026-12-15T22:54:12+00:00",
+  "b52fb723bcaf4ca8467f": "2026-12-25T05:42:24+00:00",
   "bf5ef28f897e51687018": "2026-12-20T08:46:12+00:00",
   "bf754f9b820f59b55ca8": "2026-12-15T22:57:19+00:00",
   "bf7c0359fd0588ba1ff1": "2026-12-13T23:47:33+00:00",
@@ -18089,7 +18090,70 @@
    }
   },
   "2026-12-25 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "A Baggage Handler Comforted Three Abandoned Children at the Airport, and Their Billionaire Father Asked a Question That Changed Her Life",
+     "warnings": [
+      "длина статьи 954 слов"
+     ]
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-25T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939742474_1492694532991414_418491048852142278_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=q8jTuvHIHfYQ7kNvwFNxwf3&_nc_oc=AdqhfN2AWOnPTwPc1R26XhtGC9qdWh_tSs4GhUNk98Uh5jLv9PJCEDIOoiT1rd-pfsE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FiY8-Gpsby43dOg8B1ljdw&_nc_tpa=Q5bMBQKnm4BvMzzkABmTSlZ2xOkPAt07RTjlCUtNCr5RT8LEGVZPB_P6o695pVWMzMc3pAp_IdvHjDUG4Q&oh=00_AQX8nza42OTKkK2RrRLSEqUF1s9aq6kBFbsvPjEV_i8tXw&oe=6B33DAD9",

@@ -18556,7 +18556,23 @@
   "2026-12-25 18:00": {
    "langs": {},
    "slot_iso": "2026-12-25T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/982480934_1759050232280335_5515300824986332248_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lsu05D0eij0Q7kNvwG-ztOH&_nc_oc=Ado1-BWdQOsF558tDwBz5jF4T7l30BuBDNaHxXWpABSoawbSc84fTG6ekOq84x-YLhg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=U2wnETJdoLws06r6mXICcg&_nc_tpa=Q5bMBQLSwXxlO9SHomg03qyY68YvrGNf7xQE9nX-1md8e2lByC4xGYayLDSsHKmXzemmNQ4Cpdpmck9jUA&oh=00_AQXtdNve50rGRqHRjnENJUUyjEv3ridTOA3NEF1GQzp0HQ&oe=6B33E18C",
+    "link": "https://www.facebook.com/share/1E8dTLVrqR/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I concealed a recording device in my daughter’s hair after her teacher began making cruel remarks to her — hours later, what I heard left me in tears and rushing to her school.\n\nFour months ago, I laid my wife, Bonnie, to rest after watching her fight a devastating illness for nearly three years.\n\nDuring her final days, when Bonnie could hardly sit upright, she spent her evenings with me and our 12-year-old daughter, Nellie.\n\n\"You have to take care of Nellie, honey. You’re her daddy,\" she told me.\n\nThose were her final words.\n\nGod, I miss her terribly.\n\nSince Bonnie’s passing, Nellie and I have looked after each other.\n\nShe prepares my sandwiches for work while I braid her hair.\n\nBut three weeks ago, Nellie began returning from school with puffy eyes and tear-streaked cheeks.\n\nFor days, she refused to explain what was bothering her.\n\nThen, during dinner one evening, she asked me something completely unexpected.\n\n\"Daddy, could you please get me transferred to another class?\" she begged.\n\n\"What’s wrong, sweetheart?\"\n\n\"It’s Miss Callahan. She says awful things to me whenever we’re alone.\"\n\n\"What kind of things, honey?\"\n\nNellie dropped her gaze, moving the peas around her plate.\n\n\"Yesterday, I told her I couldn’t concentrate because I missed Mom. She said, ‘It’s been four months, Nellie. How much longer are you planning to use your dead mother as an excuse?’\"\n\n\"She said what?!\"\n\n\"And today, she said if Mommy could see what a crybaby I’ve become, she’d be ashamed of me.\"\n\nHer chin started trembling.\n\nI wrapped my arms around her, struggling to hold back my own tears.\n\nMiss Callahan appeared to be a wonderful young woman. She'd joined Nellie’s school just five days after Bonnie died, and everyone seemed to adore her.\n\nWhen I phoned her that evening, she sounded genuinely shocked and denied making such remarks.\n\nI decided to uncover the truth myself.\n\nThe following morning, as I braided Nellie’s hair, I concealed a tiny recording device inside her large pink hair bow.\n\n\"This will help me keep you safe, sweetheart,\" I told her, smiling reassuringly.\n\nI refused to let anyone hurt my daughter or dishonor my late wife’s memory.\n\nAfter watching Nellie get on the school bus, I drove to work and slipped in an earbud to listen.\n\nCoincidentally, Nellie’s first lesson that morning was with Miss Callahan.",
+    "wp_media_id": 40810,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-it.jpg"
+   },
+   "source_key": "post:100045261260562_1759050322280326",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 21:00": {
    "langs": {},
@@ -19342,6 +19358,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1759050322280326": {
+   "fingerprint": "9de4b8557ab55c669762",
+   "link": "https://www.facebook.com/share/1E8dTLVrqR/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 18:00",
+   "status": "reserved"
   },
   "post:100045261260562_1759523182233040": {
    "fingerprint": "c56af042b51191846395",
