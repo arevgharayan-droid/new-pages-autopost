@@ -18281,7 +18281,23 @@
   "2026-12-25 15:00": {
    "langs": {},
    "slot_iso": "2026-12-25T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741203_1759523128899712_2685300428670873887_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-JxNCbVin5gQ7kNvwEdCq-f&_nc_oc=AdoWbiTuQF9iULZPgXzOcHVx50H7AGj-1UsdhIzpJgeFQ152UdBp8xg8G0HjUYcsfDc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gQISY1AvnyZaeZz25v9lVA&_nc_tpa=Q5bMBQIeJI9Cyh72ON6QMZxPI72s-690zuZkKAUAQ9zGrSDT9nvN909BOnoreeAxrjJvOI-XmF_IY327CQ&oh=00_AQWYQj6AhCJoF8tEZ9tb2fKSRP3QeFpaTzIl8l2YEh0XPw&oe=6B33C6CB",
+    "link": "https://www.facebook.com/share/1HoJfjWh3w/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"A woman sent her shopping cart crashing into my car in a supermarket parking lot, scratching it — but when she came back the following day, her face went pale at the sight of what I'd arranged for her.\n\nA few days before Christmas, I visited the supermarket to pick up groceries and some presents for my grandchildren.\n\nI'd finished shopping and was sitting in my car, about to leave, when I spotted a young woman loading groceries into her shiny new luxury car nearby.\n\nOnce she'd finished loading her bags, rather than returning her shopping cart to the designated area, she pushed it away with all her strength.\n\nThe cart rolled across the parking lot and slammed directly into my car.\n\nHearing a loud bang, I jumped out and found one long scratch surrounded by several smaller ones.\n\nI immediately rushed toward the woman.\n\n\"\"Ma'am! What are you doing? Your shopping cart damaged my car!\"\"\n\nShe looked at the scratches and rolled her eyes.\n\n\"\"Oh, relax, Grandpa. It's just an old car. A few more scratches aren't going to make any difference.\"\"\n\nHer arrogance left me speechless.\n\nMy late wife had loved that car, and since her passing, I'd treasured it and kept it in excellent condition.\n\nThe woman casually scrolled through her phone. She didn't even look up, acting as though I didn't exist.\n\nI struggled to remain courteous.\n\n\"\"Excuse me? What difference does it make how old my car is? You scratched it with a cart you shoved away instead of returning it to the cart corral. Please, you need to pay for the repairs!\"\"\n\nShe laughed in my face.\n\n\"\"Maybe you should park somewhere else if you're so worried about your precious car. Some of us have places to be!\"\"\n\nBefore I could respond, she climbed into her car and drove off.\n\nI was too stunned to even catch her license plate number.\n\nBut I wasn't going to ignore what had happened.\n\nI returned to the supermarket, explained everything to the manager, and requested access to the security footage.\n\nHe agreed and played the recording for me.\n\nI captured the incident on my phone, including a clear view of her license plate.\n\nI nearly called the police, but another idea occurred to me.\n\nI made a phone call.\n\nThe next morning, I returned to the same supermarket parking lot.\n\nI knew she'd come back because, as you've probably guessed, I'd arranged for it.\n\nShe stepped out of her car with a smile and walked straight into the store.\n\nAn announcement over the loudspeaker directed her to a checkout counter, explaining that she'd left something behind the previous day and the staff wished to return it.\n\nThe woman walked over to the register.\n\nShe addressed the cashier impatiently,\n\n\"\"Well? What did you call me over here for? Hurry up!\"\"\n\nThat's when I stepped forward.\n\nShe laughed and exclaimed,\n\n\"\"Oh, Grandpa, are you stalking me now? You know you're not my type, right?\"\"\n\nI ignored her remarks. Instead, the person I'd contacted the previous day emerged from behind me.\n\nThe color instantly drained from her face.\n\nShe covered her mouth with both hands.\n\nThen she screamed,\n\n\"\"No! How could you do this to me?! All this because of your stupid old clunker?!\"\"\"",
+    "wp_media_id": 40799,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-it.jpg"
+   },
+   "source_key": "post:100045261260562_1759523182233040",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 18:00": {
    "langs": {},
@@ -19072,6 +19088,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1759523182233040": {
+   "fingerprint": "c56af042b51191846395",
+   "link": "https://www.facebook.com/share/1HoJfjWh3w/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1760219818830043": {
    "fingerprint": "7bb0713b36ba50950dc3",
