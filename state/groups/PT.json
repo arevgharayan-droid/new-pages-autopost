@@ -18673,7 +18673,23 @@
   "2026-12-25 18:00": {
    "langs": {},
    "slot_iso": "2026-12-25T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939720202_1492692539658280_4224502852003691097_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hr5bzA-GD74Q7kNvwEvrlsb&_nc_oc=Adr4Mq-yjlUwIOW03SUku2MPe9t8Mdzjrt_5r30_tgQ7gZn-n3YZr_XHbwCWfHX_ack&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=X1hZZPkaD6WYPqJGcRe5nA&_nc_tpa=Q5bMBQL7VG9jjXIF_aNVLaPxCpNRLUinUYNCWdzCBO3XvFL3Wpqr38rNPdp1D95zMf7zb7NXynug9Arbyw&oh=00_AQVf6SodO591oqdW7QymyzEO4uiUFcCN2a_0zvaqUralxg&oe=6B33F0A3",
+    "link": "https://www.facebook.com/share/1D2mu4FkYL/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "Fifteen minutes after I left my son's wedding, I saw him run out of the reception hall in a panic, shouting, \"Mom, what did you do?!\" I was still sitting at the bus stop across the street. His wife had just served me a plate of leftovers, and he had laughed and said, \"Be grateful you were even invited.\" I left without causing a scene or giving a single order...\n\n\"Since you didn't pay a single dime toward this wedding, you'll eat whatever everyone else left behind!\"\n\nMy daughter-in-law placed a plate of leftovers in front of me. It contained a half-eaten chicken bone, cold rice, a piece of stale bread, and a wilted lettuce leaf.\n\nOne hundred and ten guests were watching me.\n\nThe worst part wasn't what she had done. It was hearing my own son burst out laughing and tell me:\n\n\"Be grateful you were even invited, Mom.\"\n\nMy name is Dolores Bennett. I'm 65 years old, and I've spent four decades preparing food for weddings, graduations, and anniversary parties in Nashville.\n\nI've catered banquets for wealthy families, business owners, and government officials. I've seen reception halls decorated with thousands of flowers and cakes that cost more than I earned in several months.\n\nBut I had never attended a wedding as a guest.\n\nI was always on the other side of the kitchen door, wearing my apron and suffering from aching feet.\n\nThat's why, when Connor, my only son, announced that he was getting married, I bought myself a pale sage dress on a twelve-payment plan. I had my hair done and bought a pair of new shoes that pinched my feet but made me feel incredibly elegant.\n\nI wanted to look beautiful on the most important day of his life.\n\nConnor was 32 years old, an engineer, and worked for a construction company. I had raised him alone ever since his father abandoned us when the boy was barely beginning to walk.\n\nHis fiancée, Sabrina, was 29 and worked as a luxury event planner.\n\nI had only met her four times.\n\nShe always found some excuse not to come and visit me.\n\nDuring the ceremony, something caught my attention. The white roses in Sabrina's bouquet were tied together with a piece of old fabric. In one corner, there was a tiny yellow daisy embroidered into it.\n\nThe moment I recognized that embroidery, my heart nearly stopped.\n\nBut I kept quiet.\n\nAfter the ceremony, a waiter escorted me to a table tucked away in a corner beside the service entrance.\n\n\"Excuse me, young man, could there have been a mistake? I'm the groom's mother.\"\n\nThe young man checked his list.\n\n\"Your name is listed here, ma'am. This is your assigned seat.\"\n\nI searched for Connor with my eyes. As soon as he caught my gaze, he turned his face away.\n\nI sat down without complaining.\n\nAt the head table was Gloria, Sabrina's godmother and the owner of a prestigious event company. She watched me while whispering something into the bride's ear.\n\nThe two of them laughed.\n\nWhen dinner service began, the waiters served everyone except me.\n\nThen Sabrina appeared carrying that plate of scraps.\n\nShe set it down in front of me and said those words that made me lower my head in shame.\n\nA few guests let out nervous giggles.\n\nConnor laughed louder than anyone else.\n\nI looked at his hands. They were the same hands I used to hold between mine whenever he was a child and afraid of the dark.\n\nI could barely recognize the man sitting in front of me.\n\nWithout saying a word, I folded my napkin, picked up my purse, and stood up.\n\nAs I passed the kitchen, I saw twenty-two women wearing white aprons watching me from the doorway.\n\nAt the front stood Brenda, 68 years old, who had known my son since the day he was born.\n\nHer eyes were red.\n\nShe gave me a small nod.\n\nI walked out of the reception hall and sat down at a bus stop.\n\nFifteen minutes later, the music suddenly stopped.\n\nThe doors to the hall flew open.\n\nConnor came running out, pale and with his tie undone.\n\n\"Mom! What did you do? What did you do to them?!\"\n\nBehind him came the twenty-two cooks, walking together as they removed their hairnets.\n\nAnd when Sabrina stormed out, demanding an explanation, she saw the tiny yellow daisies embroidered on their aprons.\n\nSuddenly, she stopped shouting.\n\nShe stared at those flowers as if she had just recognized something impossible.\n\nShe still had no idea that she was about to discover who the woman she had just humiliated really was.\n\nPart 2 is already in the first comment 😉 Type “WEDDING” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40808,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1493794652881402",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 21:00": {
    "langs": {},
@@ -19789,6 +19805,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-24 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1493794652881402": {
+   "fingerprint": "b28e8ce575d4a283924e",
+   "link": "https://www.facebook.com/share/1D2mu4FkYL/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-25 18:00",
+   "status": "reserved"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
