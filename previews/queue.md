@@ -150,11 +150,15 @@
 - ⏭ уже взята (used, 2026-12-24 18:00): https://www.facebook.com/share/1cSM2gLSR3/
 - ⏭ уже взята (used, 2026-12-24 21:00): https://www.facebook.com/share/154rWNXqe3J/
 - ⏭ уже взята (used, 2026-12-25 00:00): https://www.facebook.com/share/1Abcfh5RBg/
-- ✅ чужая страница · 2383 знаков, фото есть · «My 16-year-old son regularly brought his classmate home for sleepovers — but when my son was hospita…»
-- ✅ чужая страница · 2278 знаков, фото есть · «"Within days of my stage four cancer diagnosis, my son stopped talking to me completely — I assumed …»
-- ✅ чужая страница · 2328 знаков, фото есть · «I concealed a recording device in my daughter’s hair after her teacher began making cruel remarks to…»
-- ✅ чужая страница · 4182 знаков, фото есть · «On Our Wedding Anniversary, My Husband Posted a Signed Divorce Agreement and Wrote, "If This Gets Te…»
-- ✅ чужая страница · 2487 знаков, фото есть · «Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic com…»
+- ⏭ уже взята (used, 2026-12-25 12:00): https://www.facebook.com/share/1Ka8hVEFfw/
+- ⏭ уже взята (used, 2026-12-25 15:00): https://www.facebook.com/share/1HMUvRM3Kx/
+- ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1E8dTLVrqR/
+- ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1ALFTpqYSJ/
+- ✅ чужая страница · 1540 знаков, фото есть · «Il migliore amico del mio unico figlio si presentò al suo funerale indossando un abito femminile dai…»
+- ✅ чужая страница · 5496 знаков, фото есть · «I flew home 5 days early for Christmas. My 84-year-old father was sleeping on the living room couch.…»
+- ✅ чужая страница · 5020 знаков, фото есть · «My Husband Secretly Bought His Female Assistant A Multimillion-Dollar Mansion Just Four Weeks After …»
+- ✅ чужая страница · 3408 знаков, фото есть · «My Husband Ignored 30 of My Calls While His Mother Was Taking Her Last Breaths — Because He Was Vaca…»
+- ✅ чужая страница · 5877 знаков, фото есть · «Спустя тринадцать лет после развода я неожиданно встретила бывшего мужа на интеллектуальном конкурсе…»
 
 ### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -304,11 +308,16 @@
 - ⏭ уже взята (used, 2026-12-24 18:00): https://www.facebook.com/share/1A3Mnf1Tnp/
 - ⏭ уже взята (used, 2026-12-24 21:00): https://www.facebook.com/share/1C749qDXp1/
 - ⏭ уже взята (used, 2026-12-25 00:00): https://www.facebook.com/share/1Cgbm2vvqn/
-- ✅ чужая страница · 2383 знаков, фото есть · «My 16-year-old son regularly brought his classmate home for sleepovers — but when my son was hospita…»
-- ✅ чужая страница · 3131 знаков, фото есть · «"A woman sent her shopping cart crashing into my car in a supermarket parking lot, scratching it — b…»
-- ✅ чужая страница · 2328 знаков, фото есть · «I concealed a recording device in my daughter’s hair after her teacher began making cruel remarks to…»
-- ✅ чужая страница · 1625 знаков, фото есть · «My loudmouth brother-in-law dumped a beer on my head and knocked out my husband for calling me weak,…»
-- ✅ чужая страница · 3899 знаков, фото есть · «A deputy pulled my 71-year-old mother over on County Road 6, made her stand beside the car in ninety…»
+- ⏭ уже взята (used, 2026-12-25 12:00): https://www.facebook.com/share/1Ka8hVEFfw/
+- ⏭ уже взята (used, 2026-12-25 15:00): https://www.facebook.com/share/1HoJfjWh3w/
+- ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1E8dTLVrqR/
+- ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1ASpCSf7iP/
+- ⏭ уже взята (used, 2026-12-26 00:00): https://www.facebook.com/share/1Cv9Kok6Aj/
+- ✅ чужая страница · 1936 знаков, фото есть · ««Se quel senzatetto sarà ancora qui domani, ti conviene cercarti un altro lavoro», mi minacciò il di…»
+- ✅ чужая страница · 4564 знаков, фото есть · «At 80, my belly had grown so large that my family insisted I see a doctor. During the examination, d…»
+- ✅ чужая страница · 2205 знаков, фото есть · «"My 10-Year-Old Son Grabbed My Wrist Before My Flight and Whispered, ""Mom, Please Don't Go."" I Can…»
+- ✅ чужая страница · 3132 знаков, фото есть · «At 78, I Was Facing 20 Years in Prison After Raising Three Ab:and:0:ned Little Girls as My Own. The …»
+- ✅ чужая страница · 2562 знаков, фото есть · «Богатый мужчина случайно заглянул на кухню и увидел свою дочь у меня на плечах. От неожиданности он …»
 
 ### EN (16 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -458,11 +467,15 @@
 - ⏭ уже взята (used, 2026-12-24 18:00): https://www.facebook.com/share/1CPG8zEFvD/
 - ⏭ уже взята (used, 2026-12-24 21:00): https://www.facebook.com/share/1GG4tve6eD/
 - ⏭ уже взята (used, 2026-12-25 00:00): https://www.facebook.com/share/1NnZGBgrP9/
-- ✅ чужая страница · 8680 знаков, фото есть · «I discovered my widowed daughter-in-law at JFK Airport, holding my sleeping grandson, with three wor…»
-- ✅ чужая страница · 8782 знаков, фото есть · «My sister waited until I was in the shower at 4:40 a.m., used a secret duplicate key to enter my hom…»
-- ✅ чужая страница · 5438 знаков, фото есть · «“They told me for years that no man would ever want to be with me.” One morning, while I was working…»
-- ✅ чужая страница · 3750 знаков, фото есть · «In 1995, he walked out on his wife and their five newborn Black babies and left her with nothing. Fo…»
-- ✅ чужая страница · 2487 знаков, фото есть · «Thirteen years after our divorce, I ran into my ex-husband and his mistress's son at an academic com…»
+- ⏭ уже взята (used, 2026-12-25 12:00): https://www.facebook.com/share/1MhY2wN9MJ/
+- ⏭ уже взята (used, 2026-12-25 15:00): https://www.facebook.com/share/1MsbCusgJS/
+- ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1EVzAjSBRk/
+- ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1EDs5M3FRx/
+- ✅ чужая страница · 1859 знаков, фото есть · «Mio figlio di 16 anni invitava spesso un compagno di classe a dormire da noi. Ma quando, pochi giorn…»
+- ✅ чужая страница · 5496 знаков, фото есть · «I flew home 5 days early for Christmas. My 84-year-old father was sleeping on the living room couch.…»
+- ✅ чужая страница · 4719 знаков, фото есть · «On Christmas Eve, My Mother-In-Law Put Her Hands On My 2-Year-Old Daughter While My Husband Sat At T…»
+- ✅ чужая страница · 7090 знаков, фото есть · «An 8-year-old girl chased a billionaire to his tower to return his $30,000 watch, but the wish she m…»
+- ✅ чужая страница · 3829 знаков, фото есть · «Когда я собралась уйти от мужа, он ударил ногой по моему чемодану и заявил, что не позволит мне забр…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -591,9 +604,14 @@
 - ⏭ уже взята (used, 2026-12-24 18:00): https://www.facebook.com/share/19AXVv8RZm/
 - ⏭ уже взята (used, 2026-12-24 21:00): https://www.facebook.com/share/1GG4tve6eD/
 - ⏭ уже взята (used, 2026-12-25 00:00): https://www.facebook.com/share/1EsZbTik9F/
-- ✅ чужая страница · 3558 знаков, фото есть · «"While I was undergoing emergency surgery at a military hospital, my husband casually left our five-…»
-- ✅ чужая страница · 2745 знаков, фото есть · «I cared for my 85-year-old neighbor after she promised me her inheritance. But when she di:ed, her w…»
-- ✅ чужая страница · 4473 знаков, фото есть · «Fifteen minutes after I left my son's wedding, I saw him run out of the reception hall in a panic, s…»
-- ✅ чужая страница · 3750 знаков, фото есть · «In 1995, he walked out on his wife and their five newborn Black babies and left her with nothing. Fo…»
-- ✅ чужая страница · 3310 знаков, фото есть · «“He Can Keep Wearing His Glasses. I'll Put The Money Back,” My Husband Said After Spending The $5,80…»
+- ⏭ уже взята (used, 2026-12-25 12:00): https://www.facebook.com/share/1FWFJGNyLK/
+- ⏭ уже взята (used, 2026-12-25 15:00): https://www.facebook.com/share/1JfSqExixS/
+- ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1D2mu4FkYL/
+- ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1EDs5M3FRx/
+- ⏭ уже взята (used, 2026-12-26 00:00): https://www.facebook.com/share/19pecWicmw/
+- ✅ чужая страница · 1936 знаков, фото есть · ««Se quel senzatetto sarà ancora qui domani, ti conviene cercarti un altro lavoro», mi minacciò il di…»
+- ✅ чужая страница · 2187 знаков, фото есть · «After having four daughters, my husband finally welcomed the son he'd always wanted — but the moment…»
+- ✅ чужая страница · 3202 знаков, фото есть · «"I was eight years old when I dropped to my knees in the middle of a crowded store and begged for ba…»
+- ✅ чужая страница · 5877 знаков, фото есть · «Спустя тринадцать лет после развода я неожиданно встретила бывшего мужа на интеллектуальном конкурсе…»
+- ✅ чужая страница · 4447 знаков, фото есть · «Я помогал дочери нарезать курицу, когда управляющая дорогого ресторана подошла к нашему столику и вы…»
 
