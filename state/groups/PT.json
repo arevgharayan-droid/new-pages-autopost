@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
+  "001ae78bbbf022c3b5a7": "2026-12-25T05:30:13+00:00",
   "0111856c075771ac0263": "2026-12-17T06:01:03+00:00",
   "01a483f31f763fb74224": "2026-12-14T23:08:19+00:00",
   "03796a5be3e82246dabe": "2026-12-18T06:33:32+00:00",
@@ -13,6 +14,7 @@
   "0bda6b27dc555e4ad157": "2026-12-18T21:09:14+00:00",
   "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
   "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
+  "0cf73c34370d5260bf06": "2026-12-25T05:30:13+00:00",
   "0f17494b4d17f87e9c57": "2026-12-15T22:38:11+00:00",
   "0f330fd04862f24a102d": "2026-12-19T17:48:47+00:00",
   "0f72306a03676de963ff": "2026-12-19T17:48:47+00:00",
@@ -84,6 +86,7 @@
   "5b258118fe4fa25852d8": "2026-12-18T06:22:43+00:00",
   "5c382ea5a0c3764285a7": "2026-12-14T22:36:25+00:00",
   "5d1c527069a1be74fbcf": "2026-12-12T22:13:27+00:00",
+  "5d27e9cf912d2bd238b9": "2026-12-25T05:30:13+00:00",
   "5f9d76644ddebefcdca1": "2026-12-18T06:05:08+00:00",
   "61395eb0a999afde66de": "2026-12-13T23:56:27+00:00",
   "614bc08f40c94cd27d9a": "2026-12-17T20:59:03+00:00",
@@ -211,6 +214,7 @@
   "efbe7cbbb17d7d9f1492": "2026-12-19T19:20:37+00:00",
   "f042397ae959ae60234d": "2026-12-12T22:25:23+00:00",
   "f07ccf8c2a09d2db3b45": "2026-12-18T06:11:21+00:00",
+  "f138a5289c661d853813": "2026-12-25T05:30:13+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
   "f19d5022930928a0c403": "2026-12-12T11:09:32+00:00",
   "f42655b147146a0ddac8": "2026-12-20T08:44:03+00:00",
@@ -18133,7 +18137,93 @@
    }
   },
   "2026-12-25 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Während ich im Militärkrankenhaus um mein Leben kämpfte, ließ mein Mann unseren fünf Wochen alten Sohn bei einer Nachbarin zurück – für eine Junggesellenparty",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40794,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mientras me operaban de urgencia en un hospital militar, mi marido dejó a nuestro bebé de cinco semanas con una vecina para no perderse una despedida de soltero",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40796,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Terwijl ik een noodoperatie onderging, liet mijn man onze vijf weken oude zoon bij een buurvrouw achter voor een vrijgezellenfeest",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40793,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Enquanto eu lutava pela vida numa sala de cirurgia, meu marido deixou nosso bebê de cinco semanas com uma vizinha e embarcou para uma despedida de solteiro",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40795,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741855_1759568982228460_8401797678336532911_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SwqBU_ZR-jwQ7kNvwFbHeno&_nc_oc=AdqIE4ivSP4UZ9Sadit60hqa1h_loxQ_BSsx7ijzDeXNS1ApqT7TNqk6nb0-a6JFYT8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bvUX-x8lvsoivfRYYkHi6w&_nc_tpa=Q5bMBQJDJ30RDkZNmfkQJhGbU-9UvECi1i4jb7XjayDvrkFdTLyZzpwS2xVVhpBHJbFqfkXD2MWmMZM0qw&oh=00_AQUJd74Y5Q02VuOZg7U-jQO82PI6BkfbLdaSIWlfDz4d6A&oe=6B33BF48",
@@ -18145,7 +18235,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1200-pt.jpg"
    },
    "source_key": "post:100045261260562_1759569018895123",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18868,7 +18958,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",
