@@ -14,6 +14,7 @@
   "41154bb0b83f90f04f37": "2026-12-12T22:13:15+00:00",
   "4eff9dfd8b2b7cb05811": "2026-12-17T06:16:09+00:00",
   "519b8495191275f87d71": "2026-12-25T05:29:53+00:00",
+  "52a3a6564e5609ef0020": "2026-12-25T05:48:13+00:00",
   "5482a46ed350dc1b3b36": "2026-12-12T11:29:40+00:00",
   "5666f6c6a91e4e7447f1": "2026-12-23T23:05:12+00:00",
   "5884d5b0eaff42f4ff11": "2026-12-19T11:19:32+00:00",
@@ -18355,7 +18356,72 @@
    }
   },
   "2026-12-25 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Abandoned His Wife and Their Five Newborn Babies in 1995, But 30 Years Later a Secret He Hid Came Out",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40825,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/977370990_122161719675170576_1909964546939071595_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zBnpwACtDa8Q7kNvwHN_fB7&_nc_oc=AdrgRhZyXPZHh7aye4AlxgYoccs5yDg0bof-n7JFkAKA5KmU44daPZdtPgB-Owwl6Nc&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=j52XfI67vDnvM7cT9hEfwQ&_nc_tpa=Q5bMBQIiI1YLzLGtfFZMJ8hbtOeEF0LP7hCRO8kiuBESuqu4cPpro11k02CawUKz6RxmvqRfYAbuxWWz7Q&oh=00_AQUytnKawBuvyGPZxt8FSdGXijk-yiVARYOO8_yBP8WZaQ&oe=6B33F014",
@@ -18367,7 +18433,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-2100-en.jpg"
    },
    "source_key": "post:61585117295331_122161719705170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20079,7 +20145,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-25 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587026316282_122144338389234210": {
    "fingerprint": "1dafd134ebfd64f49e35",
