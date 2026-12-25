@@ -18705,7 +18705,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi nuera me sirvió las sobras delante de 110 invitados y mi hijo se rio, pero 15 minutos después salió corriendo de su boda gritando: «¡Mamá, qué hiciste!",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40815,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18736,7 +18739,10 @@
      "generated": true,
      "pages": {},
      "title": "Minha nora serviu restos de comida na frente de 110 convidados e meu filho riu, mas quinze minutos depois ele saiu correndo do salão, em pânico",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40814,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -18755,6 +18761,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939720202_1492692539658280_4224502852003691097_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hr5bzA-GD74Q7kNvwEvrlsb&_nc_oc=Adr4Mq-yjlUwIOW03SUku2MPe9t8Mdzjrt_5r30_tgQ7gZn-n3YZr_XHbwCWfHX_ack&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=X1hZZPkaD6WYPqJGcRe5nA&_nc_tpa=Q5bMBQL7VG9jjXIF_aNVLaPxCpNRLUinUYNCWdzCBO3XvFL3Wpqr38rNPdp1D95zMf7zb7NXynug9Arbyw&oh=00_AQVf6SodO591oqdW7QymyzEO4uiUFcCN2a_0zvaqUralxg&oe=6B33F0A3",
@@ -18766,7 +18773,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-pt.jpg"
    },
    "source_key": "post:100067526447776_1493794652881402",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19895,7 +19902,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-25 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
