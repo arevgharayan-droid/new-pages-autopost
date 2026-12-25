@@ -18369,12 +18369,13 @@
       "522563040946534": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122197826714740204_1189332556880321",
        "error": null,
        "last_attempt": "2026-12-25T09:48:40+04:00",
        "mode": "schedule",
        "photo_id": "122197826660740204",
        "post_id": "522563040946534_122197826714740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ho nascosto un registratore nel fiocco di mia figlia dopo che la maestra le disse parole crudeli: ciò che ho sentito poche ore dopo mi ha fatto piangere e correre a scuola",
@@ -18425,7 +18426,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-it.jpg"
    },
    "source_key": "post:100045261260562_1759050322280326",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
