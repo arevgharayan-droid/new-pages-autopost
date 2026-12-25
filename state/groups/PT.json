@@ -38,6 +38,7 @@
   "219c9101ad7902e5e81f": "2026-12-17T06:22:44+00:00",
   "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
+  "21e7ff580f3c744f27ca": "2026-12-25T05:36:16+00:00",
   "22241bc91655c5bdfc1e": "2026-12-13T23:47:54+00:00",
   "22fb7b9a5eae29b81374": "2026-12-15T22:46:07+00:00",
   "2641abb278ad6ddd9576": "2026-12-14T22:42:21+00:00",
@@ -123,6 +124,7 @@
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
   "8c754e6b444d74bff7ee": "2026-12-18T06:17:15+00:00",
+  "8ea171509971f2631f92": "2026-12-25T05:36:16+00:00",
   "8f3450bc4cbf2af1d786": "2026-12-12T11:22:03+00:00",
   "8fb87bacf11c0969d773": "2026-12-23T20:51:17+00:00",
   "931f663b315c4dee57a9": "2026-12-12T22:19:51+00:00",
@@ -153,6 +155,7 @@
   "a40a03fc438d0c60eb61": "2026-12-14T22:42:21+00:00",
   "a6939800793dfeba57cc": "2026-12-19T17:48:47+00:00",
   "a8200ce29544805e08e1": "2026-12-23T20:51:17+00:00",
+  "a8636f9b701aef5fb54d": "2026-12-25T05:36:16+00:00",
   "a95713f13dacd06b5120": "2026-12-12T22:20:47+00:00",
   "aa10752c8735b6f8817b": "2026-12-15T22:22:54+00:00",
   "aaa83988a666584256ed": "2026-12-23T23:06:07+00:00",
@@ -183,6 +186,7 @@
   "cf9f56bc70a55422138d": "2026-12-19T11:25:50+00:00",
   "d00158ff6fdd6ccab759": "2026-12-15T22:16:40+00:00",
   "d180ef2e3d863df98325": "2026-12-15T22:28:58+00:00",
+  "d1a9958992764ed86cf0": "2026-12-25T05:36:16+00:00",
   "d3d1df243f5e6b46b4a1": "2026-12-14T22:48:06+00:00",
   "d487cbf39d3c2f9eb746": "2026-12-18T06:05:08+00:00",
   "d50f0cc48382df368bed": "2026-12-15T22:16:40+00:00",
@@ -18402,7 +18406,93 @@
    }
   },
   "2026-12-25 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich pflegte meine 85-jährige Nachbarin für ihr Erbe – doch im Testament stand mein Name nicht. Am nächsten Morgen klopfte ihr Anwalt mit einer verbeulten Brotdose an",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40802,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cuidé de mi vecina de 85 años a cambio de su herencia, pero el testamento me dejó sin nada; al día siguiente, su abogado llegó con una lonchera abollada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40804,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik verzorgde mijn 85-jarige buurvrouw voor haar erfenis, maar haar testament liet me met lege handen achter, tot de notaris de volgende ochtend aanbelde met een deukige broodtrommel",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40801,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Cuidei da vizinha de 85 anos por uma promessa de herança, mas o testamento não me deixou nada — até o advogado bater à minha porta com uma marmita amassada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40803,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939768228_1759151945603497_9175037477051614648_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VzcxVcK5qxwQ7kNvwH4iQsi&_nc_oc=Ado-TIFEqgq4IGwuNb0f7QsC76KzthTEInZk4KJfROC2jM0ftGlHm9d1-ZDJ481_ZIo&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=-rnCu-Ya542mIUC86xUiAw&_nc_tpa=Q5bMBQKofJvgSTp62DH5Gt9v6N3EKti78iw4GblHupXLpuyQB0DQDJ3V9-emCqPviGkZfuiO_lLMHGEVNA&oh=00_AQX5UQXQWvlJ00ZpHTqsE3slBCWX112ctR3-oqhy-eXH7w&oe=6B33CFDE",
@@ -18414,7 +18504,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-pt.jpg"
    },
    "source_key": "post:100045261260562_1759152068936818",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19132,7 +19222,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759569018895123": {
    "fingerprint": "50af18e19f678de7b200",

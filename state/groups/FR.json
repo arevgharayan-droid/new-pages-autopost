@@ -19224,7 +19224,23 @@
   "2026-12-25 15:00": {
    "langs": {},
    "slot_iso": "2026-12-25T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939738975_1759449848907040_1275533672495190232_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fZO6M8mXsHgQ7kNvwFR8O1e&_nc_oc=AdqOX5fF5m4R0iHwBRsr7bZvbN1PZfLyUWjKymnEwjepF8N3WHFtRIHqREirRDUqEEU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wa6tWKZZlm-a0653tfWE6Q&_nc_tpa=Q5bMBQIutY5rrL0Pdcm3LLAQak_dG8mZaomAVMqFGIh7xykiBE_WL6-1s68w3HKtTH0vofMRxl4BrqNbKQ&oh=00_AQXuadiPN8SRY4fe6SxPZMAYYlV9OCUpQVHypSS0wyV6tw&oe=6B33D766",
+    "link": "https://www.facebook.com/share/1HMUvRM3Kx/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"Within days of my stage four cancer diagnosis, my son stopped talking to me completely — I assumed it was his way of coping. But on Christmas Eve, he came downstairs with his phone recording, held my hands, and said, \"\"I'm scared to tell you this.\"\"\n\nMy son stopped speaking to me two weeks before Christmas.\n\nI'd received my diagnosis in late November. Stage four. They told me how much time I had left. I won't write the number here, but it isn't much.\n\nMy husband was beside me when we heard the news. On the drive home, he insisted everything would be fine, we'd seek a second opinion, and people survived this.\n\nHe remained composed until we got home.\n\nThat night, I heard him sobbing in the bathroom with the fan running.\n\nNeither of us knew how to break the news to Daniel. He's seventeen. We waited two days before sitting him down and telling him together.\n\nHe seemed to accept it. He nodded, said okay, asked one question about treatment, and went upstairs.\n\nHe's barely spoken to me since.\n\nNot his father — just me. Around his dad, he acts normally. They discuss the car and watch games together.\n\nWith me, it's brief answers before he disappears.\n\nHe stopped joining us for dinner. He no longer came to say goodnight, something he'd done since he was four.\n\nI'd walk past his bedroom, hear him inside, and stand there with my hand raised, unable to knock.\n\nInitially, I thought he was being cruel. My time was limited, and this was how he'd chosen to spend it.\n\nThen I forced myself to see things differently. I love that boy more than anything. Perhaps he was preparing himself for life without me. Maybe he was doing something I couldn't do for him.\n\nThat's what I kept telling myself every night for two weeks.\n\nOn Christmas Eve, our house was crowded. My sister, my mother, his cousins. Ham roasting in the oven, everyone busy in the kitchen.\n\nThen Daniel came downstairs.\n\nHe asked everyone to gather around the table — all of them, immediately, please.\n\nMy sister glanced at me. I shrugged, equally confused.\n\nHe pulled out the chair beside him. \"\"Mom. Sit here.\"\"\n\nThen he leaned his phone against the water jug, and I realized he was recording.\n\n\"\"I'm scared to tell you this. But I'm more scared I'll run out of time.\"\" — He gently grasped both my hands.\"",
+    "wp_media_id": 40800,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1759449925573699",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 18:00": {
    "langs": {},
@@ -19996,6 +20012,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1759449925573699": {
+   "fingerprint": "cb588abd99c8c77f0a08",
+   "link": "https://www.facebook.com/share/1HMUvRM3Kx/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1760219818830043": {
    "fingerprint": "7bb0713b36ba50950dc3",

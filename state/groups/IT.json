@@ -21,6 +21,7 @@
   "4eb37c413baca284f6d2": "2026-12-15T22:34:26+00:00",
   "51a1a12c8a1181431e78": "2026-12-12T11:15:02+00:00",
   "55a35844b489f0d3c6a2": "2026-12-15T22:23:07+00:00",
+  "5ec9da2a53bf1bc4dde7": "2026-12-25T05:36:20+00:00",
   "623b10e31c7bd9384efb": "2026-12-14T22:55:50+00:00",
   "624f88950ad9daf69cc2": "2026-12-15T22:34:57+00:00",
   "644f80e4c9513556bcb5": "2026-12-12T22:13:18+00:00",
@@ -18279,7 +18280,68 @@
    }
   },
   "2026-12-25 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi ha rovinato l'auto con il carrello e mi ha dato del nonno rimbambito, ma il giorno dopo, quando ha visto chi l'aspettava alla cassa, è rimasta senza colore",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741203_1759523128899712_2685300428670873887_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-JxNCbVin5gQ7kNvwEdCq-f&_nc_oc=AdoWbiTuQF9iULZPgXzOcHVx50H7AGj-1UsdhIzpJgeFQ152UdBp8xg8G0HjUYcsfDc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gQISY1AvnyZaeZz25v9lVA&_nc_tpa=Q5bMBQIeJI9Cyh72ON6QMZxPI72s-690zuZkKAUAQ9zGrSDT9nvN909BOnoreeAxrjJvOI-XmF_IY327CQ&oh=00_AQWYQj6AhCJoF8tEZ9tb2fKSRP3QeFpaTzIl8l2YEh0XPw&oe=6B33C6CB",
