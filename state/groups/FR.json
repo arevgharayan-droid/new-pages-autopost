@@ -19291,12 +19291,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141153181478092_1821129712333376",
        "error": null,
        "last_attempt": "2026-12-25T09:38:05+04:00",
        "mode": "schedule",
        "photo_id": "122141153145478092",
        "post_id": "1359229170603183_122141153181478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Après l'annonce de mon cancer, mon fils de 17 ans a cessé de me parler, jusqu'au soir de Noël où il a posé son téléphone sur la table et m'a pris les mains",
@@ -19353,7 +19355,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-fr.jpg"
    },
    "source_key": "post:100045261260562_1759449925573699",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
