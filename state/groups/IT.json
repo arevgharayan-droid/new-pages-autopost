@@ -18831,7 +18831,23 @@
   "2026-12-25 21:00": {
    "langs": {},
    "slot_iso": "2026-12-25T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/923358145_1492646356329565_3584183163650971183_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lW2mL-SDp2UQ7kNvwGJjYCn&_nc_oc=AdrWC7cClme-6cxD1Bzd4aD7hJhVoNk-n5VVuHeTlquATA95uun4BEBF9SZDH53CT5Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QPKqUK-RE80T_TdAfQThEg&_nc_tpa=Q5bMBQKh5oEqM0z5HIllxRslzwC77myqfjlnmin5ElKfhmitWMZqiHVskiPLmVBxNAEd8cpdxrYWNYLeDQ&oh=00_AQUPGkKroS_rtGwgraEbPNrjEXQGry_a4l_iDETtViexBw&oe=6B33DD7B",
+    "link": "https://www.facebook.com/share/1ASpCSf7iP/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My loudmouth brother-in-law dumped a beer on my head and knocked out my husband for calling me weak, then grabbed my wrist and refused to let go even after his wife saw my undefeated MMA highlight reel on her phone.\n\nAt a hot July family barbecue in Ohio, my brother-in-law, Travis, loved bullying my gentle husband, Sam, and mocking me as a weak little florist. To everyone there, I was just Nora Miller, the quiet owner of a flower shop in a yellow sundress. \n\nNone of them knew I used to be Nora Carter, an undefeated 14-0 world bantamweight champion known as The Tempest.\n\n“You married a porcelain doll. One strong breeze would blow her into the pool,” Travis laughed.\n\n“That is enough, Travis. Nora does not need to prove anything to you,” Sam shot back.\n\n“Let us see if the little princess melts in the rain!” Travis sneered, then poured an entire can of cold beer over my head while the whole family laughed.\n\nMy quiet husband snapped and shoved him. Travis answered by knocking Sam straight into the lawn chairs with a bloody lip.\n\n“Sam!” I cried out, rushing to help him.\n\nBefore I could take a step, Travis clamped his huge hand around my wrist and twisted it brutally upward.\n\n“Sit your little ass down, sweetheart,” Travis hissed. “Or you are going to sleep right next to him.”\n\nI did not wince. Sam had stood up to a giant for me, and in that moment, the quiet florist stepped aside. The Tempest took over.\n\nNEXT PART and the FULL ENDING are coming. Type ‘GOOD’ and press ‘LIKE’ so we can post full story. Your [LIKE] helps these honest stories reach the people who need them most. Thank you for the support. ⬇️💬",
+    "wp_media_id": 40826,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-2100-it.jpg"
+   },
+   "source_key": "post:100067526447776_1492646589662875",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-26 00:00": {
    "langs": {},
@@ -19988,6 +20004,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-24 18:00",
    "status": "used"
+  },
+  "post:100067526447776_1492646589662875": {
+   "fingerprint": "a74db99a4d55c5d2e557",
+   "link": "https://www.facebook.com/share/1ASpCSf7iP/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-25 21:00",
+   "status": "reserved"
   },
   "post:100067526447776_1492775402983327": {
    "fingerprint": "042d5a5eabecad1b1d2f",
