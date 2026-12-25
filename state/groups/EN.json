@@ -17845,7 +17845,10 @@
      "generated": true,
      "pages": {},
      "title": "My Sister Sneaked Into My Home While I Showered, Left Her Kids on My Couch, and Flew to Cabo on the Morning of My Biggest Career Moment",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40805,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -17888,6 +17891,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/967998946_1759068838945141_6027676198082469940_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mq31kyvQoEAQ7kNvwHuU_5c&_nc_oc=AdpD_FMLmT-dTHW7o0jepchK1_mgMr5WlOlVKEOPZNMRFPEW_ghqO_MEuQxf66akNtQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=No3Eaq1118UH__ZLdkquPw&_nc_tpa=Q5bMBQImegPpg7ZCwF1X-OX3qLkqkByGY90A0AIX8y6LF4RIASuUYWlAMEYdZCh9A66WXqYoH_UNWaJNCA&oh=00_AQUDyJFda9SpUnJ8YRH5H5rvWAe9CxUGWONv498ndwKO7A&oe=6B33EDDF",
@@ -17899,7 +17903,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-en.jpg"
    },
    "source_key": "post:100045261260562_1759069128945112",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18701,7 +18705,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759786235540068": {
    "fingerprint": "f525bb80a5b25fada2a4",

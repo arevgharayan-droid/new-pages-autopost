@@ -18311,7 +18311,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi ha rovinato l'auto con il carrello e mi ha dato del nonno rimbambito, ma il giorno dopo, quando ha visto chi l'aspettava alla cassa, è rimasta senza colore",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40806,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -18342,6 +18345,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741203_1759523128899712_2685300428670873887_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-JxNCbVin5gQ7kNvwEdCq-f&_nc_oc=AdoWbiTuQF9iULZPgXzOcHVx50H7AGj-1UsdhIzpJgeFQ152UdBp8xg8G0HjUYcsfDc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gQISY1AvnyZaeZz25v9lVA&_nc_tpa=Q5bMBQIeJI9Cyh72ON6QMZxPI72s-690zuZkKAUAQ9zGrSDT9nvN909BOnoreeAxrjJvOI-XmF_IY327CQ&oh=00_AQWYQj6AhCJoF8tEZ9tb2fKSRP3QeFpaTzIl8l2YEh0XPw&oe=6B33C6CB",
@@ -18353,7 +18357,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1759523182233040",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19157,7 +19161,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1760219818830043": {
    "fingerprint": "7bb0713b36ba50950dc3",
