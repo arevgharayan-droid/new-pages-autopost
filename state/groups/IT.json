@@ -12,6 +12,7 @@
   "28ab5429edade302822a": "2026-12-19T11:26:14+00:00",
   "2b65aadee82916d191f0": "2026-12-12T22:37:05+00:00",
   "340eb65d7b674e2c3678": "2026-12-18T06:36:47+00:00",
+  "37bff11fa95c9fa4ea19": "2026-12-25T22:51:24+00:00",
   "37d6382c1b6bcc7084df": "2026-12-17T06:15:40+00:00",
   "39a03d62dbdae461bec4": "2026-12-15T20:52:06+00:00",
   "3d46b0a5662a08d6099a": "2026-12-18T21:09:14+00:00",
@@ -18678,7 +18679,72 @@
    }
   },
   "2026-12-26 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio figlio di 10 anni mi ha afferrato il polso prima del volo: «Mamma, non andare». Ho sostituito i miei 42.000 dollari con soldi finti, e le telecamere di casa mi hanno gelato il sangue",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40902,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/923948356_122139740876734825_5648616025777033967_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dkLUgM_JEiIQ7kNvwHvu7od&_nc_oc=Adp2-EUDZhHfFEg505PAZFORa1X64aFwOpitxrbH3fS-K7n2C3hgxKE0r-4mJeWhbcE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yJU42CmtgBhHtLA-VZJSEw&_nc_tpa=Q5bMBQJyy7zKd7yJCXJ0nb1t3l7AGRAA3fRXZZBHLf0Jf2RroKJeYn52zIC9h1s2G3ZerfM9gB6cx_SuzQ&oh=00_AQWdjq4ybaZQxTFS6WIiP-szdQWzhUd9Z1p2vRWKUV0v9Q&oe=6B34D355",
@@ -18690,7 +18756,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1800-it.jpg"
    },
    "source_key": "post:61572044756992_122139741062734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20093,7 +20159,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-26 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
