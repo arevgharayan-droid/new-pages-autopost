@@ -19275,12 +19275,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141154369478092_1746876443517189",
        "error": null,
        "last_attempt": "2026-12-25T09:44:22+04:00",
        "mode": "schedule",
        "photo_id": "122141154315478092",
        "post_id": "1359229170603183_122141154369478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "J'ai caché un micro dans le nœud de cheveux de ma fille après les paroles cruelles de son institutrice : ce que j'ai entendu quelques heures plus tard m'a fait fondre en larmes",
@@ -19337,7 +19339,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-fr.jpg"
    },
    "source_key": "post:100045261260562_1759050322280326",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
