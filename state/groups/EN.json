@@ -17674,7 +17674,10 @@
      "title": "I Flew Home Early for Christmas and Found My 84-Year-Old Father Sleeping on the Couch, Locked Out of His Own Bedroom",
      "warnings": [
       "длина статьи 975 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40889,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -17717,6 +17720,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-26T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/981176524_1711034434023918_7864792652497628682_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=e6Tm1URcnG0Q7kNvwG29PFx&_nc_oc=AdqeBPdO3LCG8FhevNUbf4f0ih5CUXMnVsWUcLWpxuLI_mgm59cmQyalQOwpwJWii_U&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CeIwv5ZyijO12wiG7yBl0Q&_nc_tpa=Q5bMBQIzSFLTv5kLksoQceX0S5whke00AS2mslz9oKwi7Dmi8TYcTKZOduVASIx9KQH82LV0GghurFAHHA&oh=00_AQWEWowURZ8qWRUeZlulHCxppRpX6D3H4t2TyJMtD_41gg&oe=6B34CA52",
@@ -17728,7 +17732,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1500-en.jpg"
    },
    "source_key": "post:100053521322779_1711035020690526",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18566,7 +18570,7 @@
    "origin": "manual",
    "page_id": "100053521322779",
    "slot": "2026-12-26 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
