@@ -8,6 +8,7 @@
   "0e07bc7b40da14ce1db1": "2026-12-19T11:26:25+00:00",
   "11388659168b896d40cc": "2026-12-12T22:33:50+00:00",
   "1143b305cc606cefa088": "2026-12-12T11:52:15+00:00",
+  "13b1e1275c249cbaa9ad": "2026-12-25T05:36:35+00:00",
   "14e279dacc049557995a": "2026-12-25T05:30:08+00:00",
   "1c633b287c4ece597c5f": "2026-12-19T17:15:10+00:00",
   "230c24b1d733b81409f4": "2026-12-19T15:24:40+00:00",
@@ -19222,7 +19223,74 @@
    }
   },
   "2026-12-25 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Après l'annonce de mon cancer, mon fils de 17 ans a cessé de me parler, jusqu'au soir de Noël où il a posé son téléphone sur la table et m'a pris les mains",
+     "warnings": [
+      "длина текста FB 492 слов (исходник 421, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40807,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939738975_1759449848907040_1275533672495190232_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fZO6M8mXsHgQ7kNvwFR8O1e&_nc_oc=AdqOX5fF5m4R0iHwBRsr7bZvbN1PZfLyUWjKymnEwjepF8N3WHFtRIHqREirRDUqEEU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wa6tWKZZlm-a0653tfWE6Q&_nc_tpa=Q5bMBQIutY5rrL0Pdcm3LLAQak_dG8mZaomAVMqFGIh7xykiBE_WL6-1s68w3HKtTH0vofMRxl4BrqNbKQ&oh=00_AQXuadiPN8SRY4fe6SxPZMAYYlV9OCUpQVHypSS0wyV6tw&oe=6B33D766",
@@ -19234,7 +19302,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-fr.jpg"
    },
    "source_key": "post:100045261260562_1759449925573699",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20019,7 +20087,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1760219818830043": {
    "fingerprint": "7bb0713b36ba50950dc3",
