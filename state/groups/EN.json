@@ -18111,7 +18111,10 @@
      "title": "A Baggage Handler Comforted Three Abandoned Children at the Airport, and Their Billionaire Father Asked a Question That Changed Her Life",
      "warnings": [
       "длина статьи 954 слов"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40812,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -18154,6 +18157,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939742474_1492694532991414_418491048852142278_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=q8jTuvHIHfYQ7kNvwFNxwf3&_nc_oc=AdqhfN2AWOnPTwPc1R26XhtGC9qdWh_tSs4GhUNk98Uh5jLv9PJCEDIOoiT1rd-pfsE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FiY8-Gpsby43dOg8B1ljdw&_nc_tpa=Q5bMBQKnm4BvMzzkABmTSlZ2xOkPAt07RTjlCUtNCr5RT8LEGVZPB_P6o695pVWMzMc3pAp_IdvHjDUG4Q&oh=00_AQX8nza42OTKkK2RrRLSEqUF1s9aq6kBFbsvPjEV_i8tXw&oe=6B33DAD9",
@@ -18165,7 +18169,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-en.jpg"
    },
    "source_key": "post:100067526447776_1494009399526594",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19378,7 +19382,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-25 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1486499343698854": {
    "fingerprint": "ae99fd409862273a14d9",
