@@ -11,6 +11,7 @@
   "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
   "07c46733f77b35825f2b": "2026-12-18T06:28:01+00:00",
   "082b4de1a185c75db3b5": "2026-12-25T05:48:04+00:00",
+  "08b05082a4ae046b8ad4": "2026-12-25T22:37:40+00:00",
   "0abfd3a0b0fbc3b14bb1": "2026-12-18T06:17:15+00:00",
   "0bda6b27dc555e4ad157": "2026-12-18T21:09:14+00:00",
   "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
@@ -60,6 +61,7 @@
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
   "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
   "3fb2bf61627a4c798b12": "2026-12-19T15:24:40+00:00",
+  "403b3b00c33a4e8b5878": "2026-12-25T22:37:40+00:00",
   "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
   "42cab27af64947adbb89": "2026-12-17T06:37:27+00:00",
@@ -189,6 +191,7 @@
   "c8058a7f82e94df3cd17": "2026-12-14T22:54:58+00:00",
   "c9bba1322d3657146d70": "2026-12-15T22:37:18+00:00",
   "c9e9dd62916ac1951618": "2026-12-25T05:52:39+00:00",
+  "ca80a2fdc53bfbfb8b21": "2026-12-25T22:37:40+00:00",
   "cab49323ebae1f8cd5c4": "2026-12-18T06:22:43+00:00",
   "cc4432c789795d96b6fa": "2026-12-12T11:28:06+00:00",
   "cc4e688bdc132c053c87": "2026-12-23T23:18:40+00:00",
@@ -219,6 +222,7 @@
   "e735ea5e2ff4206a422d": "2026-12-12T11:28:06+00:00",
   "e983bc94bfb86b2820b7": "2026-12-23T23:06:53+00:00",
   "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
+  "ea5995355ea5888860af": "2026-12-25T22:37:40+00:00",
   "ea813f695ea4de621f79": "2026-12-19T19:20:37+00:00",
   "ea852d972c9a15dabbec": "2026-12-12T22:20:47+00:00",
   "eba071ad761d643ce5c4": "2026-12-18T06:28:01+00:00",
@@ -18249,7 +18253,93 @@
    }
   },
   "2026-12-26 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als der Direktor drohte, sie zu entlassen, half sie dem Obdachlosen trotzdem – was am Montag vor dem Krankenhaus vorfuhr, ließ ihn erbleichen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40878,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi jefe me amenazó con despedirme si ese hombre sin hogar seguía allí al día siguiente, pero lo que ocurrió después me dejó sin palabras",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40880,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn baas dreigde me te ontslaan als de dakloze man de volgende dag nog in het ziekenhuis lag, maar wat die man daarna deed, had ik nooit verwacht",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40877,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ameacei de demissão por ajudar um sem-abrigo na lama, mas quando ele voltou, o diretor ficou pálido",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40879,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/981436024_122129147246692190_630833861027459693_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=iVBKNfFKJWcQ7kNvwGLqn8k&_nc_oc=AdqqVFW8kNu9XtMDw0R9PecC3tE7puQNBwFDumjOyFDAbWJNeN-qXOCefDirKYe8inM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=31PDQyJ5JPohtsS3OjtwZQ&_nc_tpa=Q5bMBQKRfXbTFQHwYXLLvDn87wcm1SKvP1FDmgiQkWTAtq1mg2Ikw0SsWtElMkHw_5NEYOSkDnXv3QxTDg&oh=00_AQWMlXvGTDzmqJSdWQtdSb7jOlCSybmPYePXhCsB-YVGJw&oe=6B34CA63",
@@ -18261,7 +18351,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1200-pt.jpg"
    },
    "source_key": "post:61570765718572_122129147306692190",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19524,7 +19614,7 @@
    "origin": "manual",
    "page_id": "61570765718572",
    "slot": "2026-12-26 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",
