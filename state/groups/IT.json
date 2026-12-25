@@ -18680,7 +18680,23 @@
   "2026-12-26 18:00": {
    "langs": {},
    "slot_iso": "2026-12-26T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/923948356_122139740876734825_5648616025777033967_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dkLUgM_JEiIQ7kNvwHvu7od&_nc_oc=Adp2-EUDZhHfFEg505PAZFORa1X64aFwOpitxrbH3fS-K7n2C3hgxKE0r-4mJeWhbcE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yJU42CmtgBhHtLA-VZJSEw&_nc_tpa=Q5bMBQJyy7zKd7yJCXJ0nb1t3l7AGRAA3fRXZZBHLf0Jf2RroKJeYn52zIC9h1s2G3ZerfM9gB6cx_SuzQ&oh=00_AQWdjq4ybaZQxTFS6WIiP-szdQWzhUd9Z1p2vRWKUV0v9Q&oe=6B34D355",
+    "link": "https://www.facebook.com/share/1WWefuHcYz/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"My 10-Year-Old Son Grabbed My Wrist Before My Flight and Whispered, \"\"Mom, Please Don't Go.\"\" I Cancelled My Trip, Swapped My $42,000 Emergency Fund for Prop Money, and What I Saw on My Home Cameras Hours Later Made My Bl00d Run Cold\n\nPart 1\n\n\"\"Mom, please don't get on that plane. If you go, something terrible is going to happen!\"\"\n\nHenry, my ten-year-old son, suddenly grabbed my wrist. Across the kitchen, my husband, Grant, was carelessly enjoying his morning coffee.\n\n\"\"What's wrong, sweetheart? It's just a three-day conference.\"\"\n\nHenry pulled me aside and whispered:\n\n\"\"Every time you leave, Dad brings a woman to the house. He takes the envelopes of money out of your gray box and puts them in her purse.\"\"\n\nI froze. That was the $42,000 in my emergency fund, saved over five years.\n\n\"\"Please don't tell Dad! He said he'd send me somewhere nobody could ever find me!\"\"\n\nI hugged Henry tightly, calmed him down, and pretended to go on with my trip.\n\nGrant left for a \"\"morning meeting\"\" at 8:30. I drove Henry to my sister Cora's house. On the way back, I stopped at a party supply store and bought stacks of prop money, the kind used for movies and school plays. At home, I moved the real cash from the gray box in my closet to my purse and filled the envelopes with fake bundles. I put everything back exactly where I'd found it, down to the angle of the lid.\n\nThen I drove to Cora's and watched my house through the security cameras on my phone.\n\nAt 11:42 a.m., a silver Mercedes pulled into the driveway. Grant greeted a blonde woman with a passionate kiss.\n\nThen I heard her ask:\n\n\"\"Did you leave the deeds to the properties and the land titles in the safe?\"\"\n\nGrant smiled with confidence.\n\n\"\"Everything's exactly where we planned. If we get those deeds, by tonight we'll wipe out her entire existence.\"\"\n\nMy blood ran cold.\n\nMy husband wasn't just having an affair. He was planning something far more terrifying, something that could cost me my life.\n\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'FLY' comment below and give us a \"\"Like \"\" to get full story ) 👇\"",
+    "wp_media_id": 40900,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1800-it.jpg"
+   },
+   "source_key": "post:61572044756992_122139741062734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-26 21:00": {
    "langs": {},
@@ -20070,6 +20086,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-18 23:00",
    "status": "used"
+  },
+  "post:61572044756992_122139741062734825": {
+   "fingerprint": "7fd79168e2c40a9dbc06",
+   "link": "https://www.facebook.com/share/1WWefuHcYz/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-26 18:00",
+   "status": "reserved"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
