@@ -18251,7 +18251,23 @@
   "2026-12-26 12:00": {
    "langs": {},
    "slot_iso": "2026-12-26T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/981436024_122129147246692190_630833861027459693_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=iVBKNfFKJWcQ7kNvwGLqn8k&_nc_oc=AdqqVFW8kNu9XtMDw0R9PecC3tE7puQNBwFDumjOyFDAbWJNeN-qXOCefDirKYe8inM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=31PDQyJ5JPohtsS3OjtwZQ&_nc_tpa=Q5bMBQKRfXbTFQHwYXLLvDn87wcm1SKvP1FDmgiQkWTAtq1mg2Ikw0SsWtElMkHw_5NEYOSkDnXv3QxTDg&oh=00_AQWMlXvGTDzmqJSdWQtdSb7jOlCSybmPYePXhCsB-YVGJw&oe=6B34CA63",
+    "link": "https://www.facebook.com/share/19cSaRh6pj/",
+    "origin": "manual",
+    "page_id": "61570765718572",
+    "text": "«Se quel senzatetto sarà ancora qui domani, ti conviene cercarti un altro lavoro», mi minacciò il direttore. Pensai a mia madre e alle bollette che pagavamo con il mio stipendio. Non piansi e non discussi. Rimasi ad assisterlo. Quando scomparve, pensai di aver commesso il più grande errore della mia vita… Finché non tornò con il pigiama lavato, una lettera e una proposta inaspettata.\n\nNora Bennett, un'infermiera di 29 anni, aveva appena terminato un turno di dodici ore quando trovò un uomo disteso nel fango vicino all'ingresso dell'ospedale.\n\nEra ferito, infreddolito e senza documenti.\n\nIl direttore, Martin Alvarez, si oppose immediatamente al suo ricovero.\n\n«Questo non è un rifugio per senzatetto. Se lo fai entrare, domani potresti perdere il lavoro.»\n\n«Allora domani parleremo delle mie dimissioni. Ma stanotte non lo lascerò morire di freddo.»\n\nAlla fine, il direttore cedette.\n\n«Una sola notte. E sarà sotto la tua responsabilità.»\n\nNora gli medicò le ferite, gli procurò dei vestiti puliti e lo aiutò a mangiare del brodo caldo.\n\n«Come ti chiami?» le domandò l'uomo.\n\n«Nora.»\n\nLui ripeté lentamente il suo nome, come se volesse imprimerlo nella memoria.\n\nAlle quattro del mattino, Nora tornò nella stanza e trovò il letto vuoto.\n\nAnche il pigiama, il maglione e i calzini erano spariti.\n\n«Ecco la tua ricompensa! Hai rischiato il lavoro per un ladro», commentò sarcasticamente il direttore.\n\nMa sotto il cuscino Nora trovò un biglietto.\n\n«Grazie per avermi trattato come un essere umano. Tornerò e ti spiegherò tutto.»\n\nIl lunedì successivo, due SUV neri e un'elegante automobile si fermarono davanti all'ospedale.\n\nNe scese un uomo alto, vestito impeccabilmente.\n\nNora impiegò qualche secondo a riconoscerlo. Quando notò la piccola ferita sul suo labbro, rimase senza parole.\n\nEra lo sconosciuto che aveva trovato nel fango.\n\nE quando il direttore sentì pronunciare il suo nome, impallidì…\n\nContinua nel primo commento 👇",
+    "wp_media_id": 40873,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1200-pt.jpg"
+   },
+   "source_key": "post:61570765718572_122129147306692190",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-26 15:00": {
    "langs": {},
@@ -19501,6 +19517,14 @@
    "page_id": "61567567164291",
    "slot": "2026-12-19 23:40",
    "status": "used"
+  },
+  "post:61570765718572_122129147306692190": {
+   "fingerprint": "1d37af6ee79479c04769",
+   "link": "https://www.facebook.com/share/19cSaRh6pj/",
+   "origin": "manual",
+   "page_id": "61570765718572",
+   "slot": "2026-12-26 12:00",
+   "status": "reserved"
   },
   "post:61571823878133_122187204614727462": {
    "fingerprint": "3a12f51a18151b7f59d5",

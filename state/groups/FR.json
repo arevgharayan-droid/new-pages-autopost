@@ -41,6 +41,7 @@
   "a02a84d0ba9271f98a41": "2026-12-17T06:29:08+00:00",
   "a1d25694398a53f3458c": "2026-12-19T11:19:44+00:00",
   "aeb14698f1248627ec95": "2026-12-12T22:13:14+00:00",
+  "b0266e96952d9b025ccc": "2026-12-25T22:37:32+00:00",
   "b0d7e2b793d1e5b633a3": "2026-12-18T06:17:57+00:00",
   "b6495b458d848e38da76": "2026-12-17T06:23:54+00:00",
   "c06e182d6d84f8684521": "2026-12-13T23:41:41+00:00",
@@ -18771,9 +18772,88 @@
    "status": "cancelled"
   },
   "2026-12-26 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le meilleur ami de mon fils est arrivé à son enterrement en robe colorée, puis il a pris le micro et révélé le secret qu'il gardait",
+     "warnings": [
+      "длина текста FB 293 слов (исходник 244, цель ±10%)"
+     ]
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-26T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/975463893_122129137064692190_6426674348488877850_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=eB7P1IxEKLUQ7kNvwE2UaYw&_nc_oc=AdrZluSRqlSx_hueI_0abbH-lh8YjeR4rob8TFlFiIRKQNTN2LiM3T5Q5UfAFtpQ1_Q&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=NqYTq6RHmYHy7hwo5D9EEQ&_nc_tpa=Q5bMBQKDCjuPwFm5CzI8Ui0LSabrhG3WFrUc8iuCDpIBNBSdNDMbhJKKoX6RZjVDXMFrsKPvCL_JZuQ5iQ&oh=00_AQX7B4aFKsollg2LhBxHlfaRttAcU5NbD9732rj_1IH0Uw&oe=6B34BC67",
+    "link": "https://www.facebook.com/share/1DyXQ1i48H/",
+    "origin": "manual",
+    "page_id": "61570765718572",
+    "text": "Il migliore amico del mio unico figlio si presentò al suo funerale indossando un abito femminile dai colori vivaci. Mio marito stava per mandarlo via, ma il ragazzo si diresse verso il microfono e dichiarò: «Avevo promesso di non dirlo a nessuno. Ma non posso più mantenere questo segreto.»\n\nMio figlio Owen aveva soltanto 20 anni quando morì in seguito a un incidente stradale.\n\nPer sei mesi, io e mio marito lo avevamo visto lottare per la vita. I suoi cereali preferiti erano ancora nella dispensa. Non avevo il coraggio di buttarli.\n\nDurante il funerale, continuavo a guardare verso l'ingresso.\n\n«Dov'è Micah?» sussurrai.\n\nMicah era il migliore amico di Owen fin dalle elementari. Erano praticamente fratelli. Veniva così spesso a casa nostra che apparecchiavo sempre anche per lui.\n\nDopo l'incidente, aveva fatto visita a Owen quasi ogni giorno, trascorrendo ore accanto al suo letto e stringendogli la mano.\n\nEppure, dalla morte di mio figlio, non aveva più risposto alle nostre telefonate.\n\n«Non capisco. Voleva così bene a Owen», mormorai.\n\n«Allora dovrebbe essere qui», rispose mio marito.\n\nIn quel preciso istante, le porte della cappella si spalancarono.\n\nEra Micah.\n\nIndossava un vestito dai colori sgargianti, completamente diverso dagli abiti scuri degli altri presenti.\n\nMio marito si alzò indignato, ma prima che potesse intervenire, Micah raggiunse il microfono.\n\nCon gli occhi pieni di lacrime, guardò la fotografia di Owen.\n\n«Perdonami, amico mio. Ma oggi tutti devono conoscere la verità…»\n\nContinua nel primo commento 👇",
+    "wp_media_id": 40870,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1200-fr.jpg"
+   },
+   "source_key": "post:61570765718572_122129137142692190",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-26 15:00": {
    "langs": {},
@@ -20218,6 +20298,14 @@
    "page_id": "61567567164291",
    "slot": "2026-12-19 23:40",
    "status": "used"
+  },
+  "post:61570765718572_122129137142692190": {
+   "fingerprint": "35382a9a8278a3c383b8",
+   "link": "https://www.facebook.com/share/1DyXQ1i48H/",
+   "origin": "manual",
+   "page_id": "61570765718572",
+   "slot": "2026-12-26 12:00",
+   "status": "reserved"
   },
   "post:61572040865912_122136757316734695": {
    "fingerprint": "169875f1c8e2d49d4ded",
