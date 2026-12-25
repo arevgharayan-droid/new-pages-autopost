@@ -18942,7 +18942,23 @@
   "2026-12-25 21:00": {
    "langs": {},
    "slot_iso": "2026-12-25T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/977370990_122161719675170576_1909964546939071595_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zBnpwACtDa8Q7kNvwHN_fB7&_nc_oc=AdrgRhZyXPZHh7aye4AlxgYoccs5yDg0bof-n7JFkAKA5KmU44daPZdtPgB-Owwl6Nc&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dye5fpV24T6CtUs1hj3NkA&_nc_tpa=Q5bMBQJY8YLcdFbZYpA-2Tiy5nWb2N2mV2TVE3bnGe7lUJIzKnRNtc9_FoeasaPnlLMDPjeVC3ZiZ6u9Mw&oh=00_AQV1xNQJvVAWIvlvifdpFn0icw6BflBm5Qkw6zRCaAMPbg&oe=6B33F014",
+    "link": "https://www.facebook.com/share/1EDs5M3FRx/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "In 1995, he walked out on his wife and their five newborn Black babies and left her with nothing. For 30 years she worked herself to the bone to give those children a better life, while he went on like they never existed. But the day he finally came face to face with the family he left behind, one truth came out that he had kept hidden for decades.\n\nPART 1\n\nThe maternity ward was full of the cries of five newborn babies. After hours of pain and exhaustion, the young mother finally held her quintuplets. Tears ran down her cheeks as she looked at their tiny faces. She had dreamed about this moment for months. She was the mother of five beautiful children.\n\nBut her happiness didn't last.\n\nStanding by the hospital bed, her husband stared at the babies like he couldn't believe his eyes. His face went pale and his hands started to shake.\n\n\"They're... Black?\" he whispered.\n\nShe looked up at him, confused and worn out.\n\n\"Yes. They're our babies. They're your children,\" she said softly.\n\nHe backed away from the crib like he couldn't stand to look at them.\n\n\"No! You cheated on me! There's no way these are mine!\"\n\nShe tried to explain, but he wouldn't listen. He never asked to hold even one of them. He grabbed his jacket, walked to the door, and left that hospital without looking back.\n\nShe sat frozen on the bed, holding five tiny lives that needed her more than ever. She thought she was starting a family with the man she loved. Instead she was alone with five newborns and nobody to help.\n\nTo him, his money, his reputation, and what people thought of him mattered more than the woman he promised to love and the children he had just abandoned. He would rather run than face the truth.\n\nThat night, while the babies slept beside her, she kissed each little forehead.\n\n\"Don't be scared, my loves,\" she whispered through her tears. \"Your father walked away, but I never will. I don't care what anybody says. You are my children, and I'll spend my whole life protecting you.\"\n\nAnd she kept that promise.\n\nThe years that followed were hard in ways she could never have imagined. Some nights she went to bed hungry so her children could eat. When rent was due, she picked up extra shifts. When one of them got sick, she stayed up all night, even with work the next morning.\n\nShe cleaned office buildings at night, did laundry for other families, and sewed clothes in the early hours to earn a little more. Every dollar went to food, school supplies, clothes, and a roof over their heads.\n\nMoney wasn't her only trouble.\n\nSome neighbors whispered behind her back. Strangers stared at her children in public. Some landlords wouldn't rent to a single mother with five Black children. Even people who barely knew her felt free to judge her family.\n\nStill, she never let those cruel words make her children feel unwanted.\n\nShe taught them to be proud of who they were, to work hard, and to never let anyone make them feel small. Whenever they asked why their father wasn't around, she told them they were loved and they had each other.\n\nLittle by little, the five of them grew up. They went to school, faced their own struggles, and learned what their mother had given up for them.\n\nThirty years went by.\n\nThose babies left behind in a hospital were grown now, with lives and families of their own. Their mother had spent three decades protecting them, but she never forgot the man who walked out that day.\n\nShe thought the past would stay buried forever.\n\nUntil one chance meeting brought it all back.\n\nAnd when the truth finally came out, the man who abandoned his five children was about to learn something he never could have imagined.\n\nPart 2 is waiting for you in the first comment 😉 Type \"OK\" and hit LIKE if you want to read how this ends",
+    "wp_media_id": 40819,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-2100-pt.jpg"
+   },
+   "source_key": "post:61585117295331_122161719705170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-26 00:00": {
    "langs": {},
@@ -20437,6 +20453,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-24 21:00",
    "status": "used"
+  },
+  "post:61585117295331_122161719705170576": {
+   "fingerprint": "5e6a5b946c2c097d1b3c",
+   "link": "https://www.facebook.com/share/1EDs5M3FRx/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-25 21:00",
+   "status": "reserved"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
