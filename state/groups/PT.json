@@ -243,7 +243,6 @@
   "ff7d90ddbce768696dc7": "2026-12-15T20:52:14+00:00"
  },
  "outputs": {
-  "1024244057448787_122132040153305242": "2026-12-11T08:11:32+00:00",
   "1024244057448787_122132040531305242": "2026-12-11T11:10:22+00:00",
   "1024244057448787_122132041041305242": "2026-12-11T14:10:23+00:00",
   "1024244057448787_122132041581305242": "2026-12-12T01:30:09+00:00",
@@ -307,7 +306,6 @@
   "1024244057448787_122134087053305242": "2026-12-25T05:46:35+00:00",
   "1024244057448787_122134087563305242": "2026-12-25T05:51:36+00:00",
   "1024244057448787_122134087785305242": "2026-12-25T05:54:10+00:00",
-  "1087024577829555_122129016279306568": "2026-12-11T08:13:29+00:00",
   "1087024577829555_122129016759306568": "2026-12-11T11:12:19+00:00",
   "1087024577829555_122129017131306568": "2026-12-11T14:12:19+00:00",
   "1087024577829555_122129017767306568": "2026-12-12T01:32:04+00:00",
@@ -371,8 +369,6 @@
   "1087024577829555_122130280485306568": "2026-12-25T05:46:58+00:00",
   "1087024577829555_122130280887306568": "2026-12-25T05:51:52+00:00",
   "1087024577829555_122130281205306568": "2026-12-25T05:54:22+00:00",
-  "1152263657979221_122127685653422051": "2026-12-11T08:09:19+00:00",
-  "1152263657979221_122127686427422051": "2026-12-11T11:08:10+00:00",
   "1152263657979221_122127687321422051": "2026-12-11T14:08:14+00:00",
   "1152263657979221_122127687927422051": "2026-12-12T01:27:54+00:00",
   "1152263657979221_122127688503422051": "2026-12-12T01:33:14+00:00",
@@ -435,7 +431,6 @@
   "1152263657979221_122129615637422051": "2026-12-25T05:43:05+00:00",
   "1152263657979221_122129616009422051": "2026-12-25T05:49:07+00:00",
   "1152263657979221_122129616399422051": "2026-12-25T05:53:14+00:00",
-  "1171031499435218_122137133409427262": "2026-12-11T08:09:38+00:00",
   "1171031499435218_122137134063427262": "2026-12-11T11:08:28+00:00",
   "1171031499435218_122137134717427262": "2026-12-11T14:08:35+00:00",
   "1171031499435218_122137135227427262": "2026-12-12T01:28:15+00:00",
@@ -499,7 +494,6 @@
   "1171031499435218_122139346053427262": "2026-12-25T05:43:29+00:00",
   "1171031499435218_122139346629427262": "2026-12-25T05:49:20+00:00",
   "1171031499435218_122139347205427262": "2026-12-25T05:53:25+00:00",
-  "1173139019226829_122129654973434484": "2026-12-11T08:10:01+00:00",
   "1173139019226829_122129655693434484": "2026-12-11T11:08:48+00:00",
   "1173139019226829_122129656179434484": "2026-12-11T14:08:51+00:00",
   "1173139019226829_122129656947434484": "2026-12-12T01:28:38+00:00",
@@ -563,7 +557,6 @@
   "1173139019226829_122131844529434484": "2026-12-25T05:44:38+00:00",
   "1173139019226829_122131845009434484": "2026-12-25T05:50:09+00:00",
   "1173139019226829_122131845285434484": "2026-12-25T05:53:41+00:00",
-  "1174850269054562_122133640581429628": "2026-12-11T08:10:24+00:00",
   "1174850269054562_122133641091429628": "2026-12-11T11:09:11+00:00",
   "1174850269054562_122133641625429628": "2026-12-11T14:09:14+00:00",
   "1174850269054562_122133642621429628": "2026-12-12T01:28:59+00:00",
@@ -627,7 +620,6 @@
   "1174850269054562_122135747007429628": "2026-12-25T05:43:51+00:00",
   "1174850269054562_122135747541429628": "2026-12-25T05:49:36+00:00",
   "1174850269054562_122135747835429628": "2026-12-25T05:53:30+00:00",
-  "1177473045460010_122132575161417362": "2026-12-11T08:10:47+00:00",
   "1177473045460010_122132575779417362": "2026-12-11T11:09:34+00:00",
   "1177473045460010_122132576277417362": "2026-12-11T14:09:36+00:00",
   "1177473045460010_122132576637417362": "2026-12-12T01:29:21+00:00",
@@ -1517,7 +1509,6 @@
   "122173349882730181": "2026-12-25T05:47:21+00:00",
   "122173350338730181": "2026-12-25T05:52:10+00:00",
   "122173350596730181": "2026-12-25T05:54:33+00:00",
-  "1235586376308601_122128467519438484": "2026-12-11T08:11:10+00:00",
   "1235586376308601_122128467921438484": "2026-12-11T11:09:59+00:00",
   "1235586376308601_122128468305438484": "2026-12-11T14:10:00+00:00",
   "1235586376308601_122128468917438484": "2026-12-12T01:29:44+00:00",
@@ -1581,8 +1572,6 @@
   "1235586376308601_122130407889438484": "2026-12-25T05:44:13+00:00",
   "1235586376308601_122130408519438484": "2026-12-25T05:49:53+00:00",
   "1235586376308601_122130408735438484": "2026-12-25T05:53:35+00:00",
-  "1244444885420265_122136461775427595": "2026-12-11T08:09:01+00:00",
-  "1244444885420265_122136462369427595": "2026-12-11T11:07:54+00:00",
   "1244444885420265_122136462987427595": "2026-12-11T14:07:52+00:00",
   "1244444885420265_122136463617427595": "2026-12-12T01:27:31+00:00",
   "1244444885420265_122136464277427595": "2026-12-12T01:32:49+00:00",
@@ -1645,7 +1634,6 @@
   "1244444885420265_122138989551427595": "2026-12-25T05:42:35+00:00",
   "1244444885420265_122138990091427595": "2026-12-25T05:48:24+00:00",
   "1244444885420265_122138990349427595": "2026-12-25T05:52:53+00:00",
-  "1302761819594789_122132964291502416": "2026-12-11T08:11:56+00:00",
   "1302761819594789_122132965017502416": "2026-12-11T11:10:48+00:00",
   "1302761819594789_122132965809502416": "2026-12-11T14:10:50+00:00",
   "1302761819594789_122132966625502416": "2026-12-12T01:30:30+00:00",
@@ -1709,7 +1697,6 @@
   "1302761819594789_122136619797502416": "2026-12-25T05:46:12+00:00",
   "1302761819594789_122136621015502416": "2026-12-25T05:51:18+00:00",
   "1302761819594789_122136621441502416": "2026-12-25T05:54:04+00:00",
-  "1415822921604354_122127925419501700": "2026-12-11T08:12:17+00:00",
   "1415822921604354_122127926211501700": "2026-12-11T11:11:07+00:00",
   "1415822921604354_122127927129501700": "2026-12-11T14:11:09+00:00",
   "1415822921604354_122127927897501700": "2026-12-12T01:30:53+00:00",
@@ -1773,7 +1760,6 @@
   "1415822921604354_122131556151501700": "2026-12-25T05:45:49+00:00",
   "1415822921604354_122131557105501700": "2026-12-25T05:51:01+00:00",
   "1415822921604354_122131557591501700": "2026-12-25T05:53:58+00:00",
-  "1419259861265391_122121320823514001": "2026-12-11T08:12:41+00:00",
   "1419259861265391_122121322635514001": "2026-12-11T11:11:30+00:00",
   "1419259861265391_122121325311514001": "2026-12-11T14:11:31+00:00",
   "1419259861265391_122121328179514001": "2026-12-12T01:31:16+00:00",
@@ -1837,7 +1823,6 @@
   "1419259861265391_122124681999514001": "2026-12-25T05:45:00+00:00",
   "1419259861265391_122124682695514001": "2026-12-25T05:50:26+00:00",
   "1419259861265391_122124683175514001": "2026-12-25T05:53:46+00:00",
-  "1493487907172332_122120428023520102": "2026-12-11T08:13:05+00:00",
   "1493487907172332_122120428539520102": "2026-12-11T11:11:53+00:00",
   "1493487907172332_122120429019520102": "2026-12-11T14:11:55+00:00",
   "1493487907172332_122120429379520102": "2026-12-12T01:31:37+00:00",
@@ -1901,7 +1886,6 @@
   "1493487907172332_122123910753520102": "2026-12-25T05:45:25+00:00",
   "1493487907172332_122123914149520102": "2026-12-25T05:50:44+00:00",
   "1493487907172332_122123914563520102": "2026-12-25T05:53:52+00:00",
-  "580671671787911_122172302006730181": "2026-12-11T08:13:50+00:00",
   "580671671787911_122172302720730181": "2026-12-11T11:12:44+00:00",
   "580671671787911_122172303374730181": "2026-12-11T14:12:43+00:00",
   "580671671787911_122172303800730181": "2026-12-12T01:32:27+00:00",
@@ -1967,275 +1951,6 @@
   "580671671787911_122173350650730181": "2026-12-25T05:54:33+00:00"
  },
  "slots": {
-  "2026-12-11 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127686427422051_1836885280905332",
-       "error": null,
-       "last_attempt": "2026-12-11T02:49:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122127686397422051",
-       "post_id": "1152263657979221_122127686427422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137134063427262_1009586245557868",
-       "error": null,
-       "last_attempt": "2026-12-11T02:49:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122137134033427262",
-       "post_id": "1171031499435218_122137134063427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129655693434484_1132645232973697",
-       "error": null,
-       "last_attempt": "2026-12-11T02:51:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122129655663434484",
-       "post_id": "1173139019226829_122129655693434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133641091429628_1204621772000393",
-       "error": null,
-       "last_attempt": "2026-12-11T02:50:20+04:00",
-       "mode": "schedule",
-       "photo_id": "122133641061429628",
-       "post_id": "1174850269054562_122133641091429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132575779417362_1646375530621252",
-       "error": null,
-       "last_attempt": "2026-12-11T02:49:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122132575743417362",
-       "post_id": "1177473045460010_122132575779417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128467921438484_2841592424387438",
-       "error": null,
-       "last_attempt": "2026-12-11T02:50:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122128467885438484",
-       "post_id": "1235586376308601_122128467921438484",
-       "status": "done"
-      }
-     },
-     "title": "Ich kam früher nach Hause und fand ein dreijähriges Mädchen, das mein Hemd wusch – dann summte sie das Lied meiner verstorbenen Mutter",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39729,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129016759306568_1844798526467490",
-       "error": null,
-       "last_attempt": "2026-12-11T02:53:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122129016729306568",
-       "post_id": "1087024577829555_122129016759306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172302720730181_2245536063009270",
-       "error": null,
-       "last_attempt": "2026-12-11T02:53:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122172302690730181",
-       "post_id": "580671671787911_122172302720730181",
-       "status": "done"
-      }
-     },
-     "title": "Volví a casa antes de tiempo y encontré a una niña de 3 años lavando mi camisa: lo que tarareó reveló el secreto que me ocultaron durante 27 años",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39731,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136462369427595_1421815661023510",
-       "error": null,
-       "last_attempt": "2026-12-11T02:49:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122136462339427595",
-       "post_id": "1244444885420265_122136462369427595",
-       "status": "done"
-      }
-     },
-     "title": "Ik kwam eerder thuis en zag een meisje van 3 mijn overhemd wassen. Wat ze daarna zei, bracht de waarheid over de dood van mijn moeder aan het licht",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39728,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132040531305242_2119538645397221",
-       "error": null,
-       "last_attempt": "2026-12-11T02:52:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122132040501305242",
-       "post_id": "1024244057448787_122132040531305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132965017502416_1472784591020576",
-       "error": null,
-       "last_attempt": "2026-12-11T02:52:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122132964975502416",
-       "post_id": "1302761819594789_122132965017502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122127926211501700_2177450859536721",
-       "error": null,
-       "last_attempt": "2026-12-11T02:52:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122127926181501700",
-       "post_id": "1415822921604354_122127926211501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121322635514001_1527145269283507",
-       "error": null,
-       "last_attempt": "2026-12-11T02:51:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122121322557514001",
-       "post_id": "1419259861265391_122121322635514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120428539520102_1715005873543325",
-       "error": null,
-       "last_attempt": "2026-12-11T02:51:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122120428509520102",
-       "post_id": "1493487907172332_122120428539520102",
-       "status": "done"
-      }
-     },
-     "title": "Voltei Para Casa Mais Cedo e Encontrei a Filha de 3 Anos da Minha Empregada Lavando Minha Camisa — Então Ela Cantarolou a Música da Minha Mãe Morta e Disse Algo Que Nenhum Estranho Poderia Saber",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39730,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-11T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932577565_1476090271318507_7270529171699354689_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=U74XKJ6eS-EQ7kNvwGUoi_U&_nc_oc=AdrXl96-szeuhnEAwyTuWk2GXIDgojyH464Ez9cmHemiYi6fvWKRs2OWXe0RPzmkG5o&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=j-ItRR2nq3L2Co97WmvjxQ&_nc_tpa=Q5bMBQKN5XuHva43_svMZj3iI4oOdgzvvMF8A9Sc5-Kn0_2CvFhV_0prfmRHSDzgSITssE8NslClCP56_Q&oh=00_AQUZShRRoqVimzSbbXCpVRyGgqCDfuLI9cwBHa9SQVlBiQ&oe=6B20FDD4",
-    "link": "https://www.facebook.com/share/1A8FWXBTJG/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "I Came Home Early and Found a 3-Year-Old Girl Washing My Shirt. “Mommy Is Sick, but We Can't Afford to Lose Her Job,” She Told Me. I Was About to Take Her Back to Her Mother When She Began Humming the Song My Mother Used to Sing Before She D:ie:d 27 Years Ago. Then the Little Girl Said Something No Stranger Could Possibly Know.\n\nMy name is Gabriel Mercer. I'm 38 years old, and I run one of the largest family-owned construction companies in Nashville.\n\nFor years, people had told me I was just like my father: cold, controlling, and nearly impossible to surprise.\n\nUntil that afternoon.\n\nI returned to my home in Brentwood almost four hours earlier than expected because a meeting had been canceled. The moment I walked inside, I heard water running in the laundry area.\n\nThen I heard a child's voice humming.\n\nI froze.\n\nI knew that melody.\n\nMy mother used to sing it to me when I was little, before she died when I was eleven.\n\nI followed the sound and found Ruby, the three-year-old daughter of Hannah, my housekeeper, standing on a stool in front of the laundry sink.\n\nShe was barefoot.\n\nThe front of her pink dress was soaked, and her little hands were red from scrubbing one of my white shirts so hard.\n\n“Ruby?”\n\nThe little girl jumped. The stool shifted, and I managed to catch her before she fell.\n\nShe stared at me in terror.\n\n“I'm sorry, Mr. Gabriel. Mommy is sick. I'm working.”\n\nI felt something tighten inside my chest.\n\n“Working?”\n\nShe held up the shirt, which was stained with coffee.\n\n“Mommy cried last night. She said if she doesn't come in, we won't have enough money for the house.”\n\nHannah had a fixed salary. No one was going to fire her for missing a single day.\n\nBut Ruby couldn't possibly know that.\n\nAs far as she was concerned, her mother was sick, and the whole world could fall apart if that stain didn't come out.\n\nI knelt in front of her.\n\nThen she started humming again.\n\nThe same song.\n\nThe song my mother, Camille Mercer, used to sing while gently stroking my hair.\n\n“Who taught you that?”\n\nRuby smiled.\n\n“My mommy.”\n\n“And who taught it to her?”\n\nThe little girl shrugged.\n\nThen she touched my cheek.\n\n“Don't be sad, Mr. Gabriel. My mommy says crying washes the ugly feelings away.”\n\nI hadn't even realized my eyes were wet.\n\nTwenty-seven years earlier, I had watched my mother leave my bedroom after singing that melody to me.\n\nShe never came back.\n\nMy father told me she had died that night in an attack involving people who wanted to harm our family.\n\nI grew up hating enemies I had never even seen.\n\nRuby lifted my shirt again.\n\n“Did I do a good job?”\n\n“Perfect.”\n\nIt was a lie. The stain looked even worse.\n\nShe smiled proudly.\n\nThen she said:\n\n“My mommy sings that song when she dreams about your mommy.”\n\nI stared at her.\n\n“What did you just say?”\n\nRuby pointed toward the small apartment at the back of the property, where Hannah lived with her.\n\n“Mommy knew the lady in your picture.”\n\nA chill ran through me.\n\nThere was only one large photograph of my mother in my library.\n\n“How did she know her?”\n\nRuby lowered her voice, as though she were sharing something she wasn't supposed to tell.\n\n“Mommy says my grandma was here when your mommy went to heaven.”\n\nI immediately took Ruby to Hannah.\n\nI found her lying on the sofa, feverish, pale, and wrapped in a blanket.\n\nWhen she saw her daughter's wet dress, she tried to sit up.\n\n“Mr. Gabriel, I'm sorry. I didn't know you had come home.”\n\n“That doesn't matter.”\n\nI called a doctor and arranged for someone to look after Ruby.\n\nThen I sat down across from Hannah.\n\n“Your daughter knows a song my mother used to sing to me.”\n\nHannah's face lost all its color.\n\nShe didn't even try to pretend otherwise.\n\n“Yes.”\n\n“I want to know why.”\n\nIt took her several seconds to answer.\n\n“My last name before I got married wasn't Foster.”\n\n“What was it?”\n\n“Alvarez.”\n\nI knew that surname.\n\nTeresa Alvarez had worked at my parents' house.\n\nShe disappeared immediately after my mother's death.\n\nEveryone said she had returned to Arizona.\n\n“Teresa was your mother.”\n\nHannah nodded.\n\n“I was four years old when it happened.”\n\nI leaned toward her.\n\n“Were you in this house that night?”\n\n“Yes.”\n\nThe room seemed to shrink around me.\n\nHannah took a slow breath.\n\nShe remembered the rain.\n\nAn argument.\n\nHer mother hiding her in a pantry and ordering her to stay quiet.\n\nShe remembered my mother crying.\n\nAnd a man's voice.\n\n“Do you know who it was?”\n\n“I didn't see him.”\n\n“Did you hear any names?”\n\nHannah closed her eyes.\n\n“Yes.”\n\n“Which one?”\n\nWhen she answered, I felt something inside me break.\n\n“Garrett.”\n\nMy uncle.\n\nMy father's younger brother.\n\nThe man who, after my mother's death, had accompanied me to every birthday, graduation, and anniversary.\n\nThe man who had spent 27 years telling me that Camille Mercer had died because of our family's enemies.\n\nPart 2 is already in the first comment 😉 Type “ENJOY” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 39724,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1500-pt.jpg"
-   },
-   "source_key": "post:100067526447776_1477561047838096",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-11 18:00": {
    "langs": {
     "AR": {
