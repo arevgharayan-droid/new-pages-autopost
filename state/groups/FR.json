@@ -19288,12 +19288,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141151657478092_3802388019912492",
        "error": null,
        "last_attempt": "2026-12-25T09:31:34+04:00",
        "mode": "schedule",
        "photo_id": "122141151627478092",
        "post_id": "1359229170603183_122141151657478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon fils de 16 ans était à l'hôpital juste avant Noël, et son meilleur ami m'a demandé si je ne savais vraiment pas pourquoi il était chez nous",
@@ -19351,7 +19353,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1200-fr.jpg"
    },
    "source_key": "post:100045261260562_1760219818830043",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
