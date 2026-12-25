@@ -1916,7 +1916,7 @@
   "1332465683280302_122131111005419554": "2026-12-25T08:13:40+00:00",
   "1332465683280302_122131111839419554": "2026-12-25T11:13:47+00:00",
   "1332465683280302_122131113147419554": "2026-12-25T14:13:44+00:00",
-  "1332465683280302_122131113759419554": "2026-12-25T05:48:37+00:00"
+  "1332465683280302_122131113759419554": "2026-12-25T17:13:35+00:00"
  },
  "slots": {
   "2026-12-11 21:00": {
@@ -17821,21 +17821,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122148994137384397_1705759161021453",
        "error": null,
        "last_attempt": "2026-12-25T09:51:39+04:00",
        "mode": "schedule",
        "photo_id": "122148994077384397",
        "post_id": "1305129636009664_122148994137384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131113759419554_1480988900873710",
        "error": null,
        "last_attempt": "2026-12-25T09:48:34+04:00",
        "mode": "schedule",
        "photo_id": "122131113705419554",
        "post_id": "1332465683280302_122131113759419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Abandoned His Wife and Their Five Newborn Babies in 1995, But 30 Years Later a Secret He Hid Came Out",
@@ -17898,7 +17902,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-2100-en.jpg"
    },
    "source_key": "post:61585117295331_122161719705170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
