@@ -17,6 +17,7 @@
   "3d46b0a5662a08d6099a": "2026-12-18T21:09:14+00:00",
   "3e1abda3f9c50de04d9a": "2026-12-12T11:21:30+00:00",
   "425f0d651d4b7e3235a8": "2026-12-17T06:00:57+00:00",
+  "45370ee592a9bca5b032": "2026-12-25T05:42:42+00:00",
   "46183d84fa30b3bacd61": "2026-12-14T22:43:18+00:00",
   "4eb37c413baca284f6d2": "2026-12-15T22:34:26+00:00",
   "51a1a12c8a1181431e78": "2026-12-12T11:15:02+00:00",
@@ -18554,7 +18555,72 @@
    }
   },
   "2026-12-25 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ho nascosto un registratore nel fiocco di mia figlia dopo che la maestra le disse parole crudeli: ciò che ho sentito poche ore dopo mi ha fatto piangere e correre a scuola",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40817,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-25T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/982480934_1759050232280335_5515300824986332248_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lsu05D0eij0Q7kNvwG-ztOH&_nc_oc=Ado1-BWdQOsF558tDwBz5jF4T7l30BuBDNaHxXWpABSoawbSc84fTG6ekOq84x-YLhg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=U2wnETJdoLws06r6mXICcg&_nc_tpa=Q5bMBQLSwXxlO9SHomg03qyY68YvrGNf7xQE9nX-1md8e2lByC4xGYayLDSsHKmXzemmNQ4Cpdpmck9jUA&oh=00_AQXtdNve50rGRqHRjnENJUUyjEv3ridTOA3NEF1GQzp0HQ&oe=6B33E18C",
@@ -18566,7 +18632,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1800-it.jpg"
    },
    "source_key": "post:100045261260562_1759050322280326",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19365,7 +19431,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1759523182233040": {
    "fingerprint": "c56af042b51191846395",
