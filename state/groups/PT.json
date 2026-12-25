@@ -25,6 +25,7 @@
   "126a12ec34ffeb39ff62": "2026-12-20T08:44:03+00:00",
   "1314ef597b8fa3afba14": "2026-12-15T22:38:11+00:00",
   "13e59e5f80750badaaad": "2026-12-19T17:48:47+00:00",
+  "148cdee61ce6469a9744": "2026-12-25T22:43:49+00:00",
   "16001a5aa6c820c6c25d": "2026-12-23T23:38:13+00:00",
   "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
   "17d44d008a25b3b844f2": "2026-12-25T05:48:04+00:00",
@@ -77,6 +78,7 @@
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "4b7252fe2b864ed6680c": "2026-12-12T11:08:45+00:00",
   "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
+  "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
   "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
@@ -126,6 +128,7 @@
   "78ebaec6b106d91909f3": "2026-12-15T22:28:58+00:00",
   "78ef69e9a84556768e51": "2026-12-18T06:22:43+00:00",
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
+  "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
   "867298daac6fa707a8c4": "2026-12-12T11:28:06+00:00",
   "86944151ba6a4fd9c22d": "2026-12-17T06:22:44+00:00",
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
@@ -184,6 +187,7 @@
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
   "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c0371d74c8a60872e0cb": "2026-12-12T11:08:45+00:00",
+  "c09506f4e981ca8dfdca": "2026-12-25T22:43:49+00:00",
   "c1933e4859fccba481c2": "2026-12-17T06:06:59+00:00",
   "c4347caf0dc10624142b": "2026-12-15T22:28:58+00:00",
   "c48d26893631f9b1c645": "2026-12-15T22:16:40+00:00",
@@ -18518,7 +18522,93 @@
    }
   },
   "2026-12-26 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Nach vier Töchtern kam endlich der ersehnte Sohn – doch als Aaron ihn in den Armen hielt, sagte er etwas, das mir den Atem raubte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40886,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tras cuatro hijas, mi esposo por fin tuvo el hijo que tanto soñaba, pero lo que dijo al tenerlo en brazos me dejó helada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40888,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na vier dochters kreeg hij eindelijk de zoon waarvan hij altijd had gedroomd, maar toen hij zijn pasgeboren jongen vasthield, zei hij iets wat mijn maag deed omdraaien",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40885,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Depois de quatro filhas, ele finalmente teve o filho dos sonhos, mas ao segurar o recém-nascido disse algo que gelou o meu coração",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40887,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-26T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936171264_1705965107864184_3429911089409921198_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YqhL59FT-kMQ7kNvwGa8v1D&_nc_oc=Adrvz_N8MVB13u2tfYRC6PFyg3AaiBXGmVrPrkYAPuxByM_4qdn_FyUcZCKRWjnZu9U&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=3wFBVlkSDTFEKnH41tOGbQ&_nc_tpa=Q5bMBQLdkneSF6QsVrOYlh6yM5zlCvEd3vp34kwn6Iqmkkr7Q70DW_E95NvYm8Yta3gGST2kpWsgh5dyBQ&oh=00_AQVluMzHFw3rlIASu0GFGS8VATgUOq0-P9c-qKqg_M7XpA&oe=6B34A871",
@@ -18530,7 +18620,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1500-pt.jpg"
    },
    "source_key": "post:100053521322779_1705965254530836",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19284,7 +19374,7 @@
    "origin": "manual",
    "page_id": "100053521322779",
    "slot": "2026-12-26 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",

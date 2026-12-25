@@ -53,6 +53,7 @@
   "ee085b5f75f5e078bd8e": "2026-12-15T22:52:08+00:00",
   "f42b0a4718bf827a2bdc": "2026-12-17T06:21:31+00:00",
   "f6f10d1960b8e332df76": "2026-12-12T11:19:59+00:00",
+  "f708ab75c51b824a76fa": "2026-12-25T22:43:53+00:00",
   "f83ce5b84b5f66cf3380": "2026-12-18T06:11:27+00:00",
   "fafaa4d601d59d6bdd94": "2026-12-23T23:21:19+00:00",
   "fb057b86a07304b6277c": "2026-12-12T11:08:37+00:00",
@@ -17652,7 +17653,70 @@
    }
   },
   "2026-12-26 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Flew Home Early for Christmas and Found My 84-Year-Old Father Sleeping on the Couch, Locked Out of His Own Bedroom",
+     "warnings": [
+      "длина статьи 975 слов"
+     ]
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-26T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/981176524_1711034434023918_7864792652497628682_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=e6Tm1URcnG0Q7kNvwG29PFx&_nc_oc=AdqeBPdO3LCG8FhevNUbf4f0ih5CUXMnVsWUcLWpxuLI_mgm59cmQyalQOwpwJWii_U&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=CeIwv5ZyijO12wiG7yBl0Q&_nc_tpa=Q5bMBQIzSFLTv5kLksoQceX0S5whke00AS2mslz9oKwi7Dmi8TYcTKZOduVASIx9KQH82LV0GghurFAHHA&oh=00_AQWEWowURZ8qWRUeZlulHCxppRpX6D3H4t2TyJMtD_41gg&oe=6B34CA52",
