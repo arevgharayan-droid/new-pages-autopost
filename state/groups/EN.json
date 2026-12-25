@@ -17581,7 +17581,10 @@
      "generated": true,
      "pages": {},
      "title": "He Found His Widowed Daughter-in-Law Alone at JFK With Her Sleeping Son and Three Worn Suitcases, and What He Did Next Shocked His Sister",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40791,
+     "wp_status": "future"
     },
     "ES": {
      "pages": {},
@@ -17624,6 +17627,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-25T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741986_1759785968873428_3988839323585373263_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6_nQqvb6ehUQ7kNvwFYHUkO&_nc_oc=AdqjKgeMVE7MV-fydKgO-SUdVWYa2O9QzFV-oB0IayLAf4s4BPFgU1cYlAuLWY8x5fQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dOBFEczKpSQvgcFzCtwgOQ&_nc_tpa=Q5bMBQJomI0Ul-mc5K2awEAvhRAiD3AOLHVk6_2LNSQGmU8WWml_i3H2WNQBpSThPmhpZ3JTeJHq9hT3oA&oh=00_AQXx20wMeyW0IUyPicxH-99UBAoZvESWabusITW9lRzXIA&oe=6B33CFC1",
@@ -17635,7 +17639,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1200-en.jpg"
    },
    "source_key": "post:100045261260562_1759786235540068",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18442,7 +18446,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100054362119467_1679554003866654": {
    "fingerprint": "93191b2befc2a57fd473",
