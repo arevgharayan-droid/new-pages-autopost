@@ -18135,7 +18135,23 @@
   "2026-12-25 12:00": {
    "langs": {},
    "slot_iso": "2026-12-25T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741855_1759568982228460_8401797678336532911_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SwqBU_ZR-jwQ7kNvwFbHeno&_nc_oc=AdqIE4ivSP4UZ9Sadit60hqa1h_loxQ_BSsx7ijzDeXNS1ApqT7TNqk6nb0-a6JFYT8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bvUX-x8lvsoivfRYYkHi6w&_nc_tpa=Q5bMBQJDJ30RDkZNmfkQJhGbU-9UvECi1i4jb7XjayDvrkFdTLyZzpwS2xVVhpBHJbFqfkXD2MWmMZM0qw&oh=00_AQUJd74Y5Q02VuOZg7U-jQO82PI6BkfbLdaSIWlfDz4d6A&oe=6B33BF48",
+    "link": "https://www.facebook.com/share/1FWFJGNyLK/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"While I was undergoing emergency surgery at a military hospital, my husband casually left our five-week-old son with a neighbor so he wouldn’t miss his brother’s bachelor party. When he learned how serious my condition was, he showed no concern whatsoever and snapped at me over the phone, “You’re a soldier! You should be able to handle this!” After surviving the surgery and regaining consciousness, I made an immediate decision to cancel the $5,000 in monthly military benefits he had been misusing for the past two years. Shortly afterward, my first sergeant appeared in my hospital room carrying an urgent audit report that would expose a shocking fraud my own husband had meticulously concealed...\n\nAt 4:30 on a Saturday morning, I lay strapped to an emergency room gurney at Gómez Ulla Central Defense Hospital in Madrid, convulsing with a scorching fever of nearly 104°F as excruciating pain tore through my lower abdomen.\n\nThe surgeon on duty slapped my medical chart, his voice filled with urgency. “You have a rapidly progressing infection from your C-section that’s spreading throughout your abdominal lining, Major Herrera. If we don’t get you into the operating room within the hour, you’ll go into septic shock before dawn... and you won’t survive.”\n\nMy knuckles white with agony, I pressed the phone against my ear with a trembling hand. On the other end of the line, I heard the sharp metallic sound of a suitcase being zipped shut.\n\n“Bruno,” I groaned, my broken voice as rough as gravel. “Are you listening to me? I’m dying... They’re taking me in for emergency surgery. I need you to come here right now. I need you to hold Mateo.”\n\nAn impatient, irritated sigh came through the receiver.\n\n“Oh, please, Lorena, don’t start. My flight to Ibiza leaves at seven sharp. Marcos’s bachelor party has been planned for six months. I’m his best man... I’m not letting him down now.”\n\n“Bruno... our son is only five weeks old!” Tears burned down my feverish cheeks. “I can barely breathe from the pain. Who’s going to feed him? Who’s going to stay with him?”\n\n“I’ve already taken care of it,” he snapped with utter contempt. “I left him across the street with Mrs. Rosa. She’s raised three children and knows what she’s doing. You’re making a huge scene over a routine complication.”\n\nThe ceiling above me began to spin.\n\n“Rosa Álvarez? You left our five-week-old newborn with a neighbor you’ve barely spoken to twice in three years?”\n\nA heavy, almost deathly silence followed. When he spoke again, his words were dripping with sickening coldness.\n\n“You’re the soldier, Lorena. Figure it out yourself.”\n\nThe line went dead.\n\nThe nurse beside me froze, gripping my wrist so tightly that her fingers turned white. For six long years, as an Army logistics officer, I had bailed him out of every financial disaster, transferred five thousand euros into his account every month, and granted him unrestricted power of attorney. Yet as I stood on the brink of death, I was nothing more to him and his mother than “the soldier”—a disposable pawn responsible for financing their luxurious lifestyle.\n\nThe anesthesiologist placed the mask over my face. “Ten... Nine... Eight...”\n\nAs the anesthesia dragged me into darkness, an icy clarity, sharp as a diamond, ignited within me. My last conscious thought wasn’t a desperate prayer to survive.\n\nIt was a silent promise to myself. If I made it out of that operating room alive, I would hold Bruno and his entire family accountable for their actions and take back every privilege they had taken for granted...\"",
+    "wp_media_id": 40788,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1200-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1759569018895123",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 15:00": {
    "langs": {},
@@ -18845,6 +18861,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1759569018895123": {
+   "fingerprint": "50af18e19f678de7b200",
+   "link": "https://www.facebook.com/share/1FWFJGNyLK/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 12:00",
+   "status": "reserved"
   },
   "post:100054362119467_1675049130983808": {
    "fingerprint": "cdead60760bba82cf59f",

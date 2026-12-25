@@ -18946,7 +18946,23 @@
   "2026-12-25 12:00": {
    "langs": {},
    "slot_iso": "2026-12-25T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939741038_1760219482163410_3563507216296203400_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IJtAfe6vWywQ7kNvwFz9E8B&_nc_oc=AdqsDifb-ValguZ0tBiy45hSkpcq4vjvh-SnTPhonKbJSgESEzbuFgbh37DTv-H-CSY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=_GJQKV8nvu1vu6oAHt0TOw&_nc_tpa=Q5bMBQLvsQ0um3mp72892GWuojh-DMcFvxO9dS6-E6-sDtS_cMzfw722l3SJnzF2hS7jP3nmaQIRtTvQAg&oh=00_AQVgMFHrq4l5iScEm8MmM1lc2PRRnep5o2X9KBGDRtbgMg&oe=6B33DB76",
+    "link": "https://www.facebook.com/share/1Ka8hVEFfw/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My 16-year-old son regularly brought his classmate home for sleepovers — but when my son was hospitalized shortly before Christmas, the boy asked, \"You really don’t know why I’m here?\"\n\n\"Mom, Miles is staying over again tonight. Is that okay?\"\n\nRecently, I'd been hearing those words almost every evening.\n\nI'd raised my son, Owen, by myself. My husband left before Owen was born.\n\nOwen grew up to be a thoughtful, compassionate boy.\n\nSo when he began bringing his best friend, Miles, home from school two months earlier, I thought nothing of it.\n\nIt started with dinner.\n\nThen came the sleepovers.\n\nBefore long, Miles had his own toothbrush in our bathroom.\n\n\"Miles, aren't your parents worried about you?\"\n\nHe froze with his plate in his hands.\n\n\"It's okay, ma'am.\"\n\nLater, I took Owen aside.\n\n\"Honey, where's his family? Why is he here every night?\"\n\n\"Mom, they treat him terribly at home. Sometimes he has nowhere to go. Please don't make him leave.\"\n\nI watched Miles quietly doing the dishes and asked no further questions.\n\nHe was a lovely boy. He helped carry groceries, repaired small things around the house, and thanked me after every meal.\n\nBut shortly before Christmas, everything changed.\n\nOwen's school called me.\n\n\"Your son was in an accident. They're taking him to the hospital.\"\n\nI hardly remember driving there.\n\nOnly Owen's white sneakers beside his hospital bed and the doctor's words: \"He hasn't regained consciousness yet.\"\n\nI cried as I held his hand.\n\nLate that evening, I returned home to collect some documents and fresh clothes.\n\nThe kitchen light was still on.\n\nMiles was sitting at the table, his jacket still on. The spare key Owen had given him lay before him.\n\n\"Miles... sweetheart, I can't have anyone staying here right now. Owen's in the hospital. You really should go home.\"\n\n\"I know. But I'm not going anywhere.\"\n\n\"What are you talking about?\"\n\nHe clutched the table's edge until his knuckles went white.\n\n\"I made Owen a promise. He wanted to tell you himself. We were going to do it at Christmas.\"\n\nMy heart sank.\n\n\"What promise, sweetheart?\"\n\nMiles raised his head, tears gathering in his eyes.\n\n\"So he really never told you why I’m here? Why he keeps bringing me to your house?\"\n\nI shook my head.\n\nHe slowly rose from his chair, his voice shaking.\n\n\"Ma'am... I think you'd better sit down. It's about Owen, but it's not at all what you think.\"",
+    "wp_media_id": 40786,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1200-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1760219818830043",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-25 15:00": {
    "langs": {},
@@ -19723,6 +19739,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-24 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1760219818830043": {
+   "fingerprint": "7bb0713b36ba50950dc3",
+   "link": "https://www.facebook.com/share/1Ka8hVEFfw/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-25 12:00",
+   "status": "reserved"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
