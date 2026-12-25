@@ -18387,12 +18387,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197826360740204_1436302728578207",
        "error": null,
        "last_attempt": "2026-12-25T09:42:09+04:00",
        "mode": "schedule",
        "photo_id": "122197826330740204",
        "post_id": "522563040946534_122197826360740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mi ha rovinato l'auto con il carrello e mi ha dato del nonno rimbambito, ma il giorno dopo, quando ha visto chi l'aspettava alla cassa, è rimasta senza colore",
@@ -18443,7 +18445,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261225-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1759523182233040",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",

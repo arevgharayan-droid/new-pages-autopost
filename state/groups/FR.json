@@ -63,8 +63,6 @@
   "fea80a269fd467eeb3ea": "2026-12-12T11:15:16+00:00"
  },
  "outputs": {
-  "1005151039357476_122117671880633559": "2026-12-11T08:09:00+00:00",
-  "1005151039357476_122117672300633559": "2026-12-11T11:07:55+00:00",
   "1005151039357476_122117672762633559": "2026-12-11T14:07:52+00:00",
   "1005151039357476_122117673014633559": "2026-12-12T01:27:31+00:00",
   "1005151039357476_122117673392633559": "2026-12-12T01:35:29+00:00",
@@ -127,7 +125,6 @@
   "1005151039357476_122118457862633559": "2026-12-25T11:08:12+00:00",
   "1005151039357476_122118458156633559": "2026-12-25T05:46:00+00:00",
   "1005151039357476_122118458660633559": "2026-12-25T05:59:06+00:00",
-  "1056540504214867_122116166600358526": "2026-12-11T08:09:13+00:00",
   "1056540504214867_122116166948358526": "2026-12-11T11:08:20+00:00",
   "1056540504214867_122116167248358526": "2026-12-11T14:08:08+00:00",
   "1056540504214867_122116167722358526": "2026-12-12T01:27:48+00:00",
@@ -191,7 +188,6 @@
   "1056540504214867_122117003546358526": "2026-12-25T11:08:20+00:00",
   "1056540504214867_122117003798358526": "2026-12-25T05:44:49+00:00",
   "1056540504214867_122117004548358526": "2026-12-25T05:58:50+00:00",
-  "1123353334205600_122153379831386335": "2026-12-11T08:09:32+00:00",
   "1123353334205600_122153381103386335": "2026-12-11T11:08:42+00:00",
   "1123353334205600_122153382039386335": "2026-12-11T14:08:26+00:00",
   "1123353334205600_122153383101386335": "2026-12-12T01:28:07+00:00",
@@ -255,7 +251,6 @@
   "1123353334205600_122156343063386335": "2026-12-25T11:08:38+00:00",
   "1123353334205600_122156343783386335": "2026-12-25T05:46:23+00:00",
   "1123353334205600_122156345613386335": "2026-12-25T05:59:13+00:00",
-  "1148197895034656_122106214712574430": "2026-12-11T08:09:55+00:00",
   "1148197895034656_122106215180574430": "2026-12-11T11:09:05+00:00",
   "1148197895034656_122106215432574430": "2026-12-11T14:08:48+00:00",
   "1148197895034656_122106215690574430": "2026-12-12T01:28:34+00:00",
@@ -319,7 +314,6 @@
   "1148197895034656_122106659036574430": "2026-12-25T11:09:00+00:00",
   "1148197895034656_122106659264574430": "2026-12-25T05:45:13+00:00",
   "1148197895034656_122106659510574430": "2026-12-25T05:58:56+00:00",
-  "1159900437209294_122157142977387594": "2026-12-11T08:10:18+00:00",
   "1159900437209294_122157143859387594": "2026-12-11T11:09:29+00:00",
   "1159900437209294_122157144465387594": "2026-12-11T14:09:09+00:00",
   "1159900437209294_122157145257387594": "2026-12-12T01:28:53+00:00",
@@ -383,7 +377,6 @@
   "1159900437209294_122160156861387594": "2026-12-25T11:09:24+00:00",
   "1159900437209294_122160157953387594": "2026-12-25T05:48:56+00:00",
   "1159900437209294_122160159555387594": "2026-12-25T06:00:00+00:00",
-  "1173998629131613_122156911707389703": "2026-12-11T08:10:40+00:00",
   "1173998629131613_122156912559389703": "2026-12-11T11:09:51+00:00",
   "1173998629131613_122156913855389703": "2026-12-11T14:09:31+00:00",
   "1173998629131613_122156914953389703": "2026-12-12T01:29:16+00:00",
@@ -447,7 +440,6 @@
   "1173998629131613_122159735979389703": "2026-12-25T11:09:48+00:00",
   "1173998629131613_122159736837389703": "2026-12-25T05:43:17+00:00",
   "1173998629131613_122159738619389703": "2026-12-25T05:58:26+00:00",
-  "1218326538024602_122128963659368419": "2026-12-11T08:11:04+00:00",
   "1218326538024602_122128964427368419": "2026-12-11T11:10:16+00:00",
   "1218326538024602_122128964943368419": "2026-12-11T14:09:55+00:00",
   "1218326538024602_122128965843368419": "2026-12-12T01:29:38+00:00",
@@ -1514,7 +1506,6 @@
   "122160156819387594": "2026-12-25T05:42:24+00:00",
   "122160157899387594": "2026-12-25T05:48:56+00:00",
   "122160159501387594": "2026-12-25T06:00:00+00:00",
-  "1235065833020810_122141966451395705": "2026-12-11T08:11:25+00:00",
   "1235065833020810_122141967063395705": "2026-12-11T11:10:40+00:00",
   "1235065833020810_122141967933395705": "2026-12-11T14:10:17+00:00",
   "1235065833020810_122141968773395705": "2026-12-12T01:30:00+00:00",
@@ -1578,7 +1569,6 @@
   "1235065833020810_122144628393395705": "2026-12-25T11:10:32+00:00",
   "1235065833020810_122144629113395705": "2026-12-25T05:45:37+00:00",
   "1235065833020810_122144630463395705": "2026-12-25T05:59:00+00:00",
-  "1250958421438233_122133472731429922": "2026-12-11T08:11:50+00:00",
   "1250958421438233_122133473367429922": "2026-12-11T11:11:01+00:00",
   "1250958421438233_122133473949429922": "2026-12-11T14:10:41+00:00",
   "1250958421438233_122133474669429922": "2026-12-12T01:30:23+00:00",
@@ -1642,7 +1632,6 @@
   "1250958421438233_122135705913429922": "2026-12-25T11:10:56+00:00",
   "1250958421438233_122135706675429922": "2026-12-25T05:47:10+00:00",
   "1250958421438233_122135708541429922": "2026-12-25T05:59:23+00:00",
-  "1299659449898366_122131655853456471": "2026-12-11T08:12:12+00:00",
   "1299659449898366_122131656615456471": "2026-12-11T11:11:25+00:00",
   "1299659449898366_122131657581456471": "2026-12-11T14:11:03+00:00",
   "1299659449898366_122131658439456471": "2026-12-12T01:30:47+00:00",
@@ -1706,7 +1695,6 @@
   "1299659449898366_122133965715456471": "2026-12-25T11:11:17+00:00",
   "1299659449898366_122133966291456471": "2026-12-25T05:44:02+00:00",
   "1299659449898366_122133968391456471": "2026-12-25T05:58:39+00:00",
-  "1300785143126297_122125261941512508": "2026-12-11T08:12:35+00:00",
   "1300785143126297_122125262919512508": "2026-12-11T11:11:48+00:00",
   "1300785143126297_122125263645512508": "2026-12-11T14:11:26+00:00",
   "1300785143126297_122125264407512508": "2026-12-12T01:31:09+00:00",
@@ -1770,7 +1758,6 @@
   "1300785143126297_122128911789512508": "2026-12-25T11:11:39+00:00",
   "1300785143126297_122128912617512508": "2026-12-25T05:48:13+00:00",
   "1300785143126297_122128913907512508": "2026-12-25T05:59:47+00:00",
-  "1306882635848098_122134838715496699": "2026-12-11T08:12:58+00:00",
   "1306882635848098_122134839747496699": "2026-12-11T11:12:10+00:00",
   "1306882635848098_122134840737496699": "2026-12-11T14:11:48+00:00",
   "1306882635848098_122134841337496699": "2026-12-12T01:31:31+00:00",
@@ -1834,7 +1821,6 @@
   "1306882635848098_122139018945496699": "2026-12-25T11:12:05+00:00",
   "1306882635848098_122139024447496699": "2026-12-25T05:47:52+00:00",
   "1306882635848098_122139026163496699": "2026-12-25T05:59:37+00:00",
-  "1327992080386870_122132073873402315": "2026-12-11T08:13:23+00:00",
   "1327992080386870_122132074911402315": "2026-12-11T11:12:35+00:00",
   "1327992080386870_122132075541402315": "2026-12-11T14:12:11+00:00",
   "1327992080386870_122132076375402315": "2026-12-12T01:31:56+00:00",
@@ -1898,7 +1884,6 @@
   "1327992080386870_122134111215402315": "2026-12-25T11:12:25+00:00",
   "1327992080386870_122134112415402315": "2026-12-25T05:48:30+00:00",
   "1327992080386870_122134113711402315": "2026-12-25T05:59:53+00:00",
-  "1330594363471272_122130301773483953": "2026-12-11T08:13:44+00:00",
   "1330594363471272_122130302811483953": "2026-12-11T11:12:59+00:00",
   "1330594363471272_122130303849483953": "2026-12-11T14:12:36+00:00",
   "1330594363471272_122130304923483953": "2026-12-12T01:32:20+00:00",
@@ -1962,7 +1947,6 @@
   "1330594363471272_122133035889483953": "2026-12-25T11:12:50+00:00",
   "1330594363471272_122133036849483953": "2026-12-25T05:47:33+00:00",
   "1330594363471272_122133038205483953": "2026-12-25T05:59:29+00:00",
-  "1345721248628713_122129397537508316": "2026-12-11T08:14:07+00:00",
   "1345721248628713_122129398221508316": "2026-12-11T11:13:25+00:00",
   "1345721248628713_122129399187508316": "2026-12-11T14:12:55+00:00",
   "1345721248628713_122129400177508316": "2026-12-12T01:32:42+00:00",
@@ -2026,7 +2010,6 @@
   "1345721248628713_122134484619508316": "2026-12-25T11:13:11+00:00",
   "1345721248628713_122134485837508316": "2026-12-25T05:48:02+00:00",
   "1345721248628713_122134487709508316": "2026-12-25T05:59:41+00:00",
-  "1349968994863034_122141188917427489": "2026-12-11T08:14:35+00:00",
   "1349968994863034_122141190525427489": "2026-12-11T11:13:38+00:00",
   "1349968994863034_122141191425427489": "2026-12-11T14:13:23+00:00",
   "1349968994863034_122141192169427489": "2026-12-12T01:33:07+00:00",
@@ -2090,7 +2073,6 @@
   "1349968994863034_122145140187427489": "2026-12-25T11:13:35+00:00",
   "1349968994863034_122145140907427489": "2026-12-25T05:46:47+00:00",
   "1349968994863034_122145141969427489": "2026-12-25T05:59:18+00:00",
-  "1359229170603183_122136540759478092": "2026-12-11T08:14:49+00:00",
   "1359229170603183_122136541905478092": "2026-12-11T11:13:56+00:00",
   "1359229170603183_122136542841478092": "2026-12-11T14:13:37+00:00",
   "1359229170603183_122136543651478092": "2026-12-12T01:33:28+00:00",
@@ -2156,281 +2138,6 @@
   "1359229170603183_122141155995478092": "2026-12-25T05:58:44+00:00"
  },
  "slots": {
-  "2026-12-11 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1005151039357476": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122117672300633559_1463253405970774",
-       "error": null,
-       "last_attempt": "2026-12-11T02:52:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122117672270633559",
-       "post_id": "1005151039357476_122117672300633559",
-       "status": "done"
-      },
-      "1056540504214867": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122116166948358526_1096826566711964",
-       "error": null,
-       "last_attempt": "2026-12-11T02:50:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122116166918358526",
-       "post_id": "1056540504214867_122116166948358526",
-       "status": "done"
-      },
-      "1123353334205600": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122153381103386335_30004586155898556",
-       "error": null,
-       "last_attempt": "2026-12-11T02:52:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122153381073386335",
-       "post_id": "1123353334205600_122153381103386335",
-       "status": "done"
-      },
-      "1148197895034656": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122106215180574430_1210764648152589",
-       "error": null,
-       "last_attempt": "2026-12-11T02:51:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122106215150574430",
-       "post_id": "1148197895034656_122106215180574430",
-       "status": "done"
-      },
-      "1159900437209294": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122157143859387594_1866058098054534",
-       "error": null,
-       "last_attempt": "2026-12-11T02:55:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122157143829387594",
-       "post_id": "1159900437209294_122157143859387594",
-       "status": "done"
-      },
-      "1173998629131613": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122156912559389703_922571130876520",
-       "error": null,
-       "last_attempt": "2026-12-11T02:49:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122156912529389703",
-       "post_id": "1173998629131613_122156912559389703",
-       "status": "done"
-      },
-      "1218326538024602": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128964427368419_1629491141788008",
-       "error": null,
-       "last_attempt": "2026-12-11T02:49:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122128964391368419",
-       "post_id": "1218326538024602_122128964427368419",
-       "status": "done"
-      },
-      "1235065833020810": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141967063395705_1858816162052067",
-       "error": null,
-       "last_attempt": "2026-12-11T02:51:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122141967033395705",
-       "post_id": "1235065833020810_122141967063395705",
-       "status": "done"
-      },
-      "1250958421438233": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133473367429922_2418376908932182",
-       "error": null,
-       "last_attempt": "2026-12-11T02:53:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122133473337429922",
-       "post_id": "1250958421438233_122133473367429922",
-       "status": "done"
-      },
-      "1299659449898366": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122131656615456471_1943513340143027",
-       "error": null,
-       "last_attempt": "2026-12-11T02:50:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122131656585456471",
-       "post_id": "1299659449898366_122131656615456471",
-       "status": "done"
-      },
-      "1300785143126297": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125262919512508_1177602238075479",
-       "error": null,
-       "last_attempt": "2026-12-11T02:54:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122125262889512508",
-       "post_id": "1300785143126297_122125262919512508",
-       "status": "done"
-      },
-      "1306882635848098": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134839747496699_1816185956131932",
-       "error": null,
-       "last_attempt": "2026-12-11T02:53:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122134839717496699",
-       "post_id": "1306882635848098_122134839747496699",
-       "status": "done"
-      },
-      "1327992080386870": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132074911402315_1728430778883711",
-       "error": null,
-       "last_attempt": "2026-12-11T02:54:42+04:00",
-       "mode": "schedule",
-       "photo_id": "122132074881402315",
-       "post_id": "1327992080386870_122132074911402315",
-       "status": "done"
-      },
-      "1330594363471272": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130302811483953_2113835505934456",
-       "error": null,
-       "last_attempt": "2026-12-11T02:53:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122130302775483953",
-       "post_id": "1330594363471272_122130302811483953",
-       "status": "done"
-      },
-      "1345721248628713": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129398221508316_1163739976514457",
-       "error": null,
-       "last_attempt": "2026-12-11T02:54:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122129398191508316",
-       "post_id": "1345721248628713_122129398221508316",
-       "status": "done"
-      },
-      "1349968994863034": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122141190525427489_921563844313162",
-       "error": null,
-       "last_attempt": "2026-12-11T02:52:48+04:00",
-       "mode": "schedule",
-       "photo_id": "122141190495427489",
-       "post_id": "1349968994863034_122141190525427489",
-       "status": "done"
-      },
-      "1359229170603183": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136541905478092_1415933843745950",
-       "error": null,
-       "last_attempt": "2026-12-11T02:50:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122136541875478092",
-       "post_id": "1359229170603183_122136541905478092",
-       "status": "done"
-      }
-     },
-     "title": "Je me suis effondrée en plein gala à Miami, mon mari m'a rattrapée devant des centaines d'invités… et quand ma manche a glissé, son visage a changé à jamais",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39732,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-11T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/937038650_1477332427860958_213022823505695603_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ulwTDpWLUH8Q7kNvwGeiMMR&_nc_oc=AdpLkYT81pZtkM0Kkp8413MUGM4iK8rTOyrGID2WRjZ0CV5uoegM0Dn43OM-7vfMei0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YtRtFWi-d1yYfPe9JUojJQ&_nc_tpa=Q5bMBQJeqxfjjBglCwLWewIIao_vTctWy5YWM-r-Ya2kdKX16-dkMMdzbRKjcUJVUoN238IGmARhPuxAMw&oh=00_AQVdrx5e1XAJHkKGBiH8a9E_c9nDqjHI2HE1ku6HnrSRdw&oe=6B20F1C5",
-    "link": "https://www.facebook.com/share/1FVeiKCcM2/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "I Collapsed During a Lavish Gala in Miami, and My Husband Caught Me in Front of Hundreds of Guests. When My Dress Sleeve Slipped Down, His Expression Changed Completely. We'd Been Married for Six Months, but That Night He Discovered Why I Always Kept My Arms Covered.\n\n“Madison! Open your eyes! Damn it, look at me!”\n\nMy husband's voice was the last thing I heard before I collapsed in the middle of the ballroom at Miami's Biltmore Estate. A champagne glass shattered against the marble floor. The guests stepped back, the orchestra stopped playing, and Dante Castellano caught me before my head could hit the ground.\n\n“Don't call anyone. Marco, get the car. Now!”\n\nI wanted to tell him I was fine, that I just needed to sit down for a few minutes. But my lips wouldn't move. When Dante tried to lift me, his hand brushed against my ribs, and I let out an involuntary groan. I watched his expression change. The man half the city feared had just discovered that something terrible was happening right before his eyes.\n\nMy name is Madison Bennett. I'm twenty-nine years old, and I'd been married for six months to one of the most powerful and dangerous men in Miami. I hadn't married him for love. My father, Walter Bennett, had lost four million dollars through gambling and underground business deals. When the time came to pay his debts, he offered me as part of an arrangement with Dante Castellano. Since then, I'd been living in a mansion on Star Island, surrounded by security guards, expensive dresses, and a silence that allowed me to hide far too many things.\n\nDante had never laid a hand on me. We barely shared more than a few dinners and brief conversations. He respected my personal space, and I made sure not to attract his attention. However, that night, as he carried me toward the car, I realized that our strange arrangement was about to come to an end. My secret could no longer remain hidden beneath the long sleeves of my dresses.\n\nWhen I partially regained consciousness, I was lying in my bedroom. Dr. Samuel Bell, the Castellano family's trusted physician, was checking my pulse. Dante stood beside the window, while his right-hand man, Marco Conti, waited near the door. I tried to sit up, but a sharp pain forced me to close my eyes.\n\n“Mrs. Castellano, I need to examine your arms,” the doctor said.\n\n“No. Please, I'm fine.”\n\nDante immediately stepped closer.\n\n“Madison, let him do his job.”\n\nThe doctor carefully rolled up one of my sleeves. The bruises were exposed beneath the light of the bedside lamp. Some were recent, while others had been fading for weeks. Dante stood completely still. Then the doctor uncovered the marks on my other arm and examined my ribs. My husband's silence was far more unsettling than any scream could have been.\n\n“She is dehydrated, showing signs of malnutrition, and has injuries dating from different periods,” Bell explained. “I suspect she may have a small fracture in one of her ribs. We need to run further tests. This doesn't look like the result of a simple fall.”\n\n“Who did this to you?” Dante asked.\n\nI looked away. I couldn't answer. Not when my sister's life depended on my keeping my mouth shut.\n\nWhile the doctor arranged to take me for the necessary tests, Marco picked up my gala handbag. As he opened it to look for my identification, he found a small black phone Dante had never seen before. I felt my heart stop.\n\n“Don't touch that!” I screamed.\n\nBut it was too late. The screen lit up with an incoming message. Dante picked up the device and read the words I'd been dreading for months: “Tuesday, two o'clock. Coral Gables. If you disobey me again, Kayla will lose her treatment.”\n\n“Who is Kayla?” he asked.\n\n“My younger sister.”\n\n“And who's been sending you these messages?”\n\nI began to cry. Kayla was sixteen and suffered from an autoimmune disease that had been getting worse rapidly. An experimental treatment was our last hope. The man who controlled her access to the program knew perfectly well that I would do anything to protect her.\n\nDante sat down beside me.\n\n“Listen to me, Madison. I don't care what you've done or what that man has forced you to do. I need to know his name.”\n\nI took a deep breath. For the first time in six months, I wanted to trust someone.\n\n“Brett Sullivan,” I whispered. “My former fiancé.”\n\nMarco raised his head. Dante knew that last name. Sullivan was a prestigious orthopedic surgeon and a member of the medical board at Mercy General Hospital. A man admired by the entire community.\n\nBefore I could explain anything else, the phone vibrated again. This time, a photograph of Kayla asleep in her hospital room appeared on the screen, accompanied by a message.\n\n“I know your husband has discovered the phone. You have until midnight to come alone. Otherwise, your sister will be removed from the program tomorrow.”\n\nDante glanced at the clock. There were exactly forty minutes left until midnight.\n\nAnd then someone knocked on the mansion's front door.\n\nI had believed that staying silent was the only way to keep my sister safe. But that knock at the door changed everything. Dante was about to discover that my former fiancé wasn't the only person responsible for what had happened to me.\n\nPart 2 is already in the first comment 😉 Type “GALA” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 39727,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261211-1500-fr.jpg"
-   },
-   "source_key": "post:100067526447776_1478666447727556",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-11 18:00": {
    "langs": {
     "AR": {
