@@ -1914,7 +1914,7 @@
   "1332465683280302_122131217103419554": "2026-12-26T11:13:31+00:00",
   "1332465683280302_122131217991419554": "2026-12-26T14:13:22+00:00",
   "1332465683280302_122131219191419554": "2026-12-26T17:12:03+00:00",
-  "1332465683280302_122131220139419554": "2026-12-25T23:01:38+00:00"
+  "1332465683280302_122131220139419554": "2026-12-26T20:07:34+00:00"
  },
  "slots": {
   "2026-12-13 00:00": {
@@ -17548,21 +17548,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149176225384397_1640458911456966",
        "error": null,
        "last_attempt": "2026-12-26T03:03:22+04:00",
        "mode": "schedule",
        "photo_id": "122149176165384397",
        "post_id": "1305129636009664_122149176225384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131220139419554_2598218483992766",
        "error": null,
        "last_attempt": "2026-12-26T03:01:34+04:00",
        "mode": "schedule",
        "photo_id": "122131220067419554",
        "post_id": "1332465683280302_122131220139419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Kicked My Suitcase and Told Me to Leave My Clothes Behind, So I Texted My Brother: \"Come Get Me",
@@ -17625,7 +17629,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-0000-en.jpg"
    },
    "source_key": "post:100059505912199_1538217571505092",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
