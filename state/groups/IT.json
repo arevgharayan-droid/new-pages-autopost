@@ -19515,7 +19515,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-27T02:59:21+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Alla Vigilia di Natale mia suocera ha alzato le mani su mia figlia di 2 anni, e mio marito rideva a capotavola: ho tirato via la tovaglia e poi ho chiamato il 911",
      "warnings": [
       "длина текста FB 640 слов (исходник 768, цель ±10%)"
