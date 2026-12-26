@@ -154,11 +154,15 @@
 - ⏭ уже взята (used, 2026-12-25 15:00): https://www.facebook.com/share/1HMUvRM3Kx/
 - ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1E8dTLVrqR/
 - ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1ALFTpqYSJ/
-- ✅ чужая страница · 1540 знаков, фото есть · «Il migliore amico del mio unico figlio si presentò al suo funerale indossando un abito femminile dai…»
-- ✅ чужая страница · 5496 знаков, фото есть · «I flew home 5 days early for Christmas. My 84-year-old father was sleeping on the living room couch.…»
-- ✅ чужая страница · 5020 знаков, фото есть · «My Husband Secretly Bought His Female Assistant A Multimillion-Dollar Mansion Just Four Weeks After …»
-- ✅ чужая страница · 3408 знаков, фото есть · «My Husband Ignored 30 of My Calls While His Mother Was Taking Her Last Breaths — Because He Was Vaca…»
-- ✅ чужая страница · 5877 знаков, фото есть · «Спустя тринадцать лет после развода я неожиданно встретила бывшего мужа на интеллектуальном конкурсе…»
+- ⏭ уже взята (used, 2026-12-26 12:00): https://www.facebook.com/share/1DyXQ1i48H/
+- ⏭ уже взята (used, 2026-12-26 15:00): https://www.facebook.com/share/1FD6ermaLv/
+- ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1Eq3BwcQgx/
+- ⏭ уже взята (used, 2026-12-26 21:00): https://www.facebook.com/share/1JrKZH5qen/
+- ✅ чужая страница · 1794 знаков, фото есть · «"My son invited a poor, elderly man to spend Christmas with our family. But the moment my 73-year-ol…»
+- ✅ чужая страница · 3270 знаков, фото есть · «Everyone around the table screamed during Sunday dinner when my father-in-law tried to attack me for…»
+- ✅ чужая страница · 3888 знаков, фото есть · «My husband's phone accidentally connected to the car's Bluetooth, and I heard my best friend mocking…»
+- ✅ чужая страница · 5534 знаков, фото есть · «Two Days After His Father's Funeral, My Husband Walked Into Our Kitchen With His 26-Year-Old Girlfri…»
+- ✅ чужая страница · 3697 знаков, фото есть · «My husband shut off all my cards while I was at the store trying to buy formula and diapers for our …»
 
 ### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -313,11 +317,16 @@
 - ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1E8dTLVrqR/
 - ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1ASpCSf7iP/
 - ⏭ уже взята (used, 2026-12-26 00:00): https://www.facebook.com/share/1Cv9Kok6Aj/
-- ✅ чужая страница · 1936 знаков, фото есть · ««Se quel senzatetto sarà ancora qui domani, ti conviene cercarti un altro lavoro», mi minacciò il di…»
-- ✅ чужая страница · 4564 знаков, фото есть · «At 80, my belly had grown so large that my family insisted I see a doctor. During the examination, d…»
-- ✅ чужая страница · 2205 знаков, фото есть · «"My 10-Year-Old Son Grabbed My Wrist Before My Flight and Whispered, ""Mom, Please Don't Go."" I Can…»
-- ✅ чужая страница · 3132 знаков, фото есть · «At 78, I Was Facing 20 Years in Prison After Raising Three Ab:and:0:ned Little Girls as My Own. The …»
-- ✅ чужая страница · 2562 знаков, фото есть · «Богатый мужчина случайно заглянул на кухню и увидел свою дочь у меня на плечах. От неожиданности он …»
+- ⏭ уже взята (used, 2026-12-26 12:00): https://www.facebook.com/share/19cSaRh6pj/
+- ⏭ уже взята (used, 2026-12-26 15:00): https://www.facebook.com/share/1AJ39GFJ8G/
+- ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1WWefuHcYz/
+- ⏭ уже взята (used, 2026-12-26 21:00): https://www.facebook.com/share/1JcEyE42p9/
+- ⏭ уже взята (used, 2026-12-27 00:00): https://www.facebook.com/share/14zFSrVMQkW/
+- ✅ чужая страница · 1794 знаков, фото есть · «"My son invited a poor, elderly man to spend Christmas with our family. But the moment my 73-year-ol…»
+- ✅ чужая страница · 2487 знаков, фото есть · «My husband forgot to hang up after yelling at me for asking when he'd be home with our newborn daugh…»
+- ✅ чужая страница · 4427 знаков, фото есть · «My boyfriend blocked me for the thirty-seventh time on the night I received the Best Designer of the…»
+- ✅ чужая страница · 3792 знаков, фото есть · «After Five Years Away From Home, I Returned Without Warning, Determined to Discipline My Daughter fo…»
+- ✅ чужая страница · 4719 знаков, фото есть · «On Christmas Eve, My Mother-In-Law Put Her Hands On My 2-Year-Old Daughter While My Husband Sat At T…»
 
 ### EN (16 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -471,11 +480,16 @@
 - ⏭ уже взята (used, 2026-12-25 15:00): https://www.facebook.com/share/1MsbCusgJS/
 - ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1EVzAjSBRk/
 - ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1EDs5M3FRx/
-- ✅ чужая страница · 1859 знаков, фото есть · «Mio figlio di 16 anni invitava spesso un compagno di classe a dormire da noi. Ma quando, pochi giorn…»
-- ✅ чужая страница · 5496 знаков, фото есть · «I flew home 5 days early for Christmas. My 84-year-old father was sleeping on the living room couch.…»
-- ✅ чужая страница · 4719 знаков, фото есть · «On Christmas Eve, My Mother-In-Law Put Her Hands On My 2-Year-Old Daughter While My Husband Sat At T…»
-- ✅ чужая страница · 7090 знаков, фото есть · «An 8-year-old girl chased a billionaire to his tower to return his $30,000 watch, but the wish she m…»
-- ✅ чужая страница · 3829 знаков, фото есть · «Когда я собралась уйти от мужа, он ударил ногой по моему чемодану и заявил, что не позволит мне забр…»
+- ⏭ уже взята (used, 2026-12-26 12:00): https://www.facebook.com/share/1CrpJzaeng/
+- ⏭ уже взята (used, 2026-12-26 15:00): https://www.facebook.com/share/1FD6ermaLv/
+- ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1L2yck5wjG/
+- ⏭ уже взята (used, 2026-12-26 21:00): https://www.facebook.com/share/14zZxqvNbBi/
+- ⏭ уже взята (used, 2026-12-27 00:00): https://www.facebook.com/share/1AMnVZXGFz/
+- ✅ чужая страница · 6859 знаков, фото есть · «Three Minutes After Our Divorce Became Official, I Left With My Two Daughters. Eight Relatives Gathe…»
+- ✅ чужая страница · 4614 знаков, фото есть · «STAND AT ATTENTION AND SALUTE ME!” My Mom’s Arrogant Fiancé, an Army Major, Yelled While Gripping My…»
+- ✅ чужая страница · 2328 знаков, фото есть · «My Granddaughter Came Home From School With All Her Personal Belongings Packed Into a Black Garbage …»
+- ✅ чужая страница · 5093 знаков, фото есть · «On Christmas Eve, My 4-Year-Old Daughter Whispered, “Mommy, I'm Cold… But Daddy Told Me Not To Tell …»
+- ✅ чужая страница · 2955 знаков, фото есть · «A few hours before my heart surgery, I slipped back home and heard my husband give a toast to thirty…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -609,9 +623,13 @@
 - ⏭ уже взята (used, 2026-12-25 18:00): https://www.facebook.com/share/1D2mu4FkYL/
 - ⏭ уже взята (used, 2026-12-25 21:00): https://www.facebook.com/share/1EDs5M3FRx/
 - ⏭ уже взята (used, 2026-12-26 00:00): https://www.facebook.com/share/19pecWicmw/
-- ✅ чужая страница · 1936 знаков, фото есть · ««Se quel senzatetto sarà ancora qui domani, ti conviene cercarti un altro lavoro», mi minacciò il di…»
-- ✅ чужая страница · 2187 знаков, фото есть · «After having four daughters, my husband finally welcomed the son he'd always wanted — but the moment…»
-- ✅ чужая страница · 3202 знаков, фото есть · «"I was eight years old when I dropped to my knees in the middle of a crowded store and begged for ba…»
-- ✅ чужая страница · 5877 знаков, фото есть · «Спустя тринадцать лет после развода я неожиданно встретила бывшего мужа на интеллектуальном конкурсе…»
-- ✅ чужая страница · 4447 знаков, фото есть · «Я помогал дочери нарезать курицу, когда управляющая дорогого ресторана подошла к нашему столику и вы…»
+- ⏭ уже взята (used, 2026-12-26 12:00): https://www.facebook.com/share/19cSaRh6pj/
+- ⏭ уже взята (used, 2026-12-26 15:00): https://www.facebook.com/share/18qspaK6yo/
+- ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1ATzL3mzy7/
+- ⏭ уже взята (used, 2026-12-27 00:00): https://www.facebook.com/share/1CwCvP2vNa/
+- ✅ чужая страница · 2333 знаков, фото есть · «"I was wrapping Christmas presents around midnight when I overheard my husband telling someone on th…»
+- ✅ чужая страница · 4427 знаков, фото есть · «My boyfriend blocked me for the thirty-seventh time on the night I received the Best Designer of the…»
+- ✅ чужая страница · 5110 знаков, фото есть · «Two Days Before Christmas, My Son’s Daycare Director Called At 10:32 A.M. And Declared, “Your 3-Year…»
+- ✅ чужая страница · 4222 знаков, фото есть · «After 28 Days of Watching My Husband Choose His First Love's Little Boy Over Our Own Son, I Heard My…»
+- ✅ чужая страница · 4158 знаков, фото есть · «I'd been awake for 22 hours when I climbed onto the wrong private jet and fell asleep. It belonged t…»
 
