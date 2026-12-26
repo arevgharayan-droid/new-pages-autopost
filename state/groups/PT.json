@@ -45,6 +45,7 @@
   "212ab1e197e73c452042": "2026-12-12T22:13:27+00:00",
   "219c9101ad7902e5e81f": "2026-12-17T06:22:44+00:00",
   "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
+  "21c5facba8630d02417e": "2026-12-26T22:55:49+00:00",
   "21d80e6fa6145c0425b8": "2026-12-12T22:25:23+00:00",
   "21e7ff580f3c744f27ca": "2026-12-25T05:36:16+00:00",
   "22241bc91655c5bdfc1e": "2026-12-13T23:47:54+00:00",
@@ -64,6 +65,7 @@
   "319dc582a97cdb4d5a55": "2026-12-19T15:24:40+00:00",
   "324e1ed1fe8bc77f2aaa": "2026-12-15T22:22:54+00:00",
   "3552e8d81e9097c2ea2d": "2026-12-23T23:12:28+00:00",
+  "38512fb79b1819899eab": "2026-12-26T22:55:49+00:00",
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3bc4d7ee02319cc1e92f": "2026-12-13T23:56:27+00:00",
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
@@ -97,6 +99,7 @@
   "5611f2e4ffb8095e46d8": "2026-12-18T21:09:14+00:00",
   "561add33e2e899af9673": "2026-12-14T22:42:21+00:00",
   "56b5b24c70b7bd45894a": "2026-12-12T22:19:51+00:00",
+  "57cb391462d2c3b23601": "2026-12-26T22:55:49+00:00",
   "5802a9ed510bff2511f2": "2026-12-15T22:38:11+00:00",
   "5a544ee73d78cd83b70d": "2026-12-23T20:51:17+00:00",
   "5a7bbf5e0b513e142a31": "2026-12-23T23:12:28+00:00",
@@ -187,6 +190,7 @@
   "b071320feeba2edd17c0": "2026-12-25T05:48:04+00:00",
   "b2d038f2c53825ff1466": "2026-12-14T00:05:14+00:00",
   "b3931d686c27f022ba4e": "2026-12-25T05:42:23+00:00",
+  "b5f2bb12c7410c3dfd4e": "2026-12-26T22:55:49+00:00",
   "b7ac281fbabfe93db2c7": "2026-12-13T23:41:50+00:00",
   "b80c2f09bb9c4964a5f4": "2026-12-14T22:49:10+00:00",
   "b8a23750096bb62680ef": "2026-12-15T22:32:59+00:00",
@@ -18990,9 +18994,117 @@
    }
   },
   "2026-12-28 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich wurde gefeuert, weil ich im falschen Privatjet einer Frau das Leben rettete – zwei Tage später stand ein Wagen vor dem Pflegeheim meiner Mutter",
+     "warnings": [
+      "длина текста FB 665 слов (исходник 828, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40994,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me despidieron por salvarle la vida a una anciana en el avión equivocado, pero dos días después un coche negro llegó a la residencia de mi madre",
+     "warnings": [
+      "длина текста FB 651 слов (исходник 828, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40996,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze werd ontslagen omdat ze in het verkeerde privéjet stapte, maar twee dagen later stond er een zwarte auto voor het verzorgingshuis van haar moeder",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40993,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Fui demitida por salvar uma mulher no avião errado, mas dois dias depois um carro preto parou na porta do lar da minha mãe",
+     "warnings": [
+      "длина текста FB 644 слов (исходник 828, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40995,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767449_1649857257174334_2039486003842182317_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=IhqgjB_bHjEQ7kNvwEL2BPU&_nc_oc=AdqCqTJ_Y0VHWTHX1491HwsQwQrgxUf9Eby6DZzedAsZDxKsXL9ymFI4tMlJ9FVEPXQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bYB9-H01zsX7y--0LRdJWw&_nc_tpa=Q5bMBQL_68I9G0x5J_Ls78KFtF7oQiA_khaPfFrEjzEF7inzBPxfghTS8u6ABatSvh7gZvGL1_ZyZ4ujsg&oh=00_AQanmzLpjUD0wO--L39ashGxLflKDW1o4SHEZjhxKQJkGQ&oe=6B360BCC",
+    "link": "https://www.facebook.com/share/1E8E4fHaSW/",
+    "origin": "manual",
+    "page_id": "100064502274900",
+    "text": "I'd been awake for 22 hours when I climbed onto the wrong private jet and fell asleep. It belonged to a millionaire who never smiled. Before anybody could throw me off, his grandmother collapsed, and I ended up doing CPR on the carpet in my socks. By ten that morning my boss had fired me for getting on the wrong plane. Two days later a car with a driver pulled up at my mother's care home, and that same man was sitting inside.\n\nPART 1\n\nI got fired for saving a woman's life on the wrong airplane.\n\nIt was 6:20 in the morning. I had been up for twenty-two hours, and I still had on my blue uniform from the medical transport company. It was close to freezing at that little airport in Duluth.\n\nMy coworker Jenna had texted me. \"White jet, platform 4. Get on and get some sleep. I'll wake you up in Minneapolis.\"\n\nI saw a white jet with the stairs down. I went up, took off my shoes, and was asleep before they shut the door.\n\nAn angry voice woke me.\n\n\"Who let this woman in here?\"\n\nShe was in her thirties, in an ivory coat, and she looked at me like I was something on the carpet.\n\n\"I'm sorry. I'm a transport nurse. I got on the wrong plane.\"\n\n\"We can see that. Your bag smells like a hospital.\"\n\nA tall man turned around at the back of the cabin. Dark suit. Tired eyes. I knew his face from magazines. Gabriel Callahan owned half the resorts in the upper Midwest, and he never smiled in any of the pictures.\n\n\"Camille, that's enough,\" he said.\n\nThat's as far as he got.\n\nThe older lady by the window dropped her teacup and slid out of her seat.\n\nI was on my knees before I had time to think.\n\n\"Ma'am, can you hear me?\"\n\nNothing. I felt for a pulse. There wasn't one.\n\n\"I need the defibrillator. Now.\"\n\n\"Don't touch her,\" Camille said. \"We don't even know who you are.\"\n\n\"I'm the only one here who knows what to do. Get it!\"\n\nGabriel got it. He knelt down next to me while I pushed on that little woman's chest and counted out loud.\n\nWe shocked her once.\n\nHer pulse came back. It was weak, but it was there.\n\n\"Her name is Margaret,\" he told me. His voice was shaking. \"She's my grandmother.\"\n\n\"Then you tell Mrs. Margaret she doesn't have my permission to go yet.\"\n\nThe old lady opened one eye.\n\n\"Bossy,\" she whispered.\n\n\"Yes, ma'am. Very.\"\n\nFor a second he almost smiled.\n\nAn ambulance came for her. I looked at my phone. Eleven missed calls.\n\nMy boss didn't want to hear it.\n\n\"You missed a transport, Nora. Jenna had to go without you.\"\n\n\"I was saving a patient.\"\n\n\"On a plane that wasn't yours. Pack your things.\"\n\nBy ten o'clock I was out of a job. And I was already two months behind at the care home where my mother lives. Her memory is going. I'd been taking every extra shift so she could keep her room.\n\nI went to see her that afternoon. She was watching the snow come down.\n\n\"Are you the new nurse?\" she asked me.\n\n\"Yes, Mom,\" I said. \"I'm the new one.\"\n\nTwo days later a long black car stopped out front. Gabriel was in the back seat.\n\n\"My grandmother wants to hire you for three weeks. We're spending Christmas in the mountains in Montana, and her doctor doesn't want her left alone.\"\n\n\"I can't leave my mother.\"\n\n\"Her room is paid through June.\"\n\nMy face got hot. \"I don't take charity.\"\n\nI told him no twice. Then his grandmother called.\n\n\"Child, you brought me back and never charged me a cent. Let me pay you for your work.\"\n\nSo I went.\n\nThe first night at supper, Mrs. Margaret showed me an old picture. It was Gabriel, laughing, with his arm around a boy of nineteen, both of them covered in snow.\n\n\"My grandson Owen,\" she said. \"He died twelve years ago on a road up here. Gabriel was driving.\"\n\nMy fork slipped out of my hand.\n\nThe boy in the picture was wearing a red beanie.\n\nLater Gabriel stopped in the doorway while I was checking her blood pressure.\n\n\"My grandmother says you hate the snow.\"\n\nI couldn't answer him.\n\nFor twelve years I'd been dreaming about an icy road, a car on its roof, and a boy in a red beanie. He held on to my hand and begged me to pass along a message.\n\nI never knew who it was for.\n\nNow I did.\n\nPart 2 is waiting for you in the first comment 😉 Type \"OK\" and hit LIKE if you want to read how this ends 👇",
+    "wp_media_id": 40992,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-0000-pt.jpg"
+   },
+   "source_key": "post:100064502274900_1649857373840989",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -19929,6 +20041,14 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-17 21:00",
+   "status": "used"
+  },
+  "post:100064502274900_1649857373840989": {
+   "fingerprint": "f1d12db8832faeb478e9",
+   "link": "https://www.facebook.com/share/1E8E4fHaSW/",
+   "origin": "manual",
+   "page_id": "100064502274900",
+   "slot": "2026-12-28 00:00",
    "status": "used"
   },
   "post:100066730531753_1465274115706926": {
