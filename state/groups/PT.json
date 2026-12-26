@@ -72,6 +72,7 @@
   "403b3b00c33a4e8b5878": "2026-12-25T22:37:40+00:00",
   "404e6c76206b3216788b": "2026-12-12T22:19:51+00:00",
   "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
+  "42c3afcf21a06936adcc": "2026-12-26T22:50:48+00:00",
   "42cab27af64947adbb89": "2026-12-17T06:37:27+00:00",
   "42ef4ec1bec39a21139c": "2026-12-18T06:33:32+00:00",
   "43ecc0a9606f2bc59772": "2026-12-23T23:18:40+00:00",
@@ -90,6 +91,7 @@
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
   "555f20908a43225531dc": "2026-12-25T22:49:20+00:00",
+  "55a45a11015fe2cfdab3": "2026-12-26T22:50:48+00:00",
   "55e3dd1ba15cee229f03": "2026-12-26T22:39:30+00:00",
   "55f8a6c988433c2fc625": "2026-12-23T23:06:53+00:00",
   "5611f2e4ffb8095e46d8": "2026-12-18T21:09:14+00:00",
@@ -125,6 +127,7 @@
   "74075fa7834d6637dd4d": "2026-12-23T23:24:46+00:00",
   "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
   "7605983e577cba1fba21": "2026-12-23T23:06:53+00:00",
+  "76b71cb5782e0fda17bb": "2026-12-26T22:50:48+00:00",
   "7739fc3a1ae20d2b63d2": "2026-12-17T06:01:03+00:00",
   "77f73d80b81dbe0de72b": "2026-12-13T23:41:50+00:00",
   "7856d5b17c3e5beb0a9a": "2026-12-13T23:51:51+00:00",
@@ -224,6 +227,7 @@
   "de770312e620dc44d8bd": "2026-12-13T23:56:27+00:00",
   "e06558d0622289358a98": "2026-12-13T23:47:54+00:00",
   "e5317556bc79336c5d1a": "2026-12-12T22:20:47+00:00",
+  "e5375a03d38ce5e427cc": "2026-12-26T22:50:48+00:00",
   "e68af0f23cd67f1bf61c": "2026-12-15T20:52:14+00:00",
   "e983bc94bfb86b2820b7": "2026-12-23T23:06:53+00:00",
   "ea20e1ae24f224f15342": "2026-12-12T22:13:27+00:00",
@@ -18719,9 +18723,113 @@
    }
   },
   "2026-12-27 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als mein siebenjähriger Sohn seinen Vater plötzlich „Sir“ nannte, wusste ich, dass wir nicht länger warten würden",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40983,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Después de 28 días viendo a mi esposo elegir al hijo de su primer amor antes que al nuestro, mi hijo de siete años le dijo: «Está bien, señor. Mamá y yo no lo necesitamos en nuestra foto familiar",
+     "warnings": [
+      "длина текста FB 603 слов (исходник 718, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40985,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mama en ik hebben u niet nodig op onze familiefoto, meneer\": het zevenjarige jongetje dat zijn vader bij de naam \"papa\" niet meer noemde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40982,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Depois de 28 dias vendo meu marido escolher o filho da ex em vez do nosso, ouvi meu filho de 7 anos dizer: \"Tudo bem, senhor. Não precisamos de você na foto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40984,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933398606_122157256881043653_5845267840514363366_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GaqVgmQ5bSMQ7kNvwFESocu&_nc_oc=AdowFBEmrozUpeuPaXxpfuOuXaEg9_c2X4xpfgLkFzonZIUv2-e_GjWYOuBd6S8Y1to&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=11Ar7_j7_ZMfiOFloe8n-Q&_nc_tpa=Q5bMBQKcHEYt0kwj83u_80KdC0SEddZVDOEVYzBll3_-EIqKOQWRih3I7KAO44TqgQwifxa3BX30Xmn1xw&oh=00_AQZ9fzT2DL5UEBl1JYs6x4XppCsKsTwkaunW2ztapkKqjQ&oe=6B360310",
+    "link": "https://www.facebook.com/share/1MmTFubRXu/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "After 28 Days of Watching My Husband Choose His First Love's Little Boy Over Our Own Son, I Heard My Seven-Year-Old Say, “It's Okay, Sir. Mommy and I Don't Need You in Our Family Picture.” That Evening, My Husband Took Our Son's Unopened Birthday Present to Give to the Other Boy. The Next Morning, My Little Boy Asked Me to Take Him to Grandma's. By 3 P.M., My Husband Was Waiting Outside Disney World, Unaware That We Had Already Left Florida. Then an Email From My Attorney Made Him Realize What He Had Signed 29 Days Earlier...\nThe Day My Little Boy Stopped Calling Him Dad\n\n“It's okay, sir. You can go be with your other little boy. Mommy and I can take our picture without you.”\n\nMy seven-year-old son, Mason, spoke those words outside a photography studio in Winter Park, Florida, on a Saturday morning that was supposed to give us something beautiful to remember as a family.\n\nMy husband, Graham Whitaker, stood beside his car, holding his phone against his ear, staring at our son as though he had suddenly become a stranger. As the managing partner of a successful commercial real estate firm, Graham was accustomed to handling difficult conversations, but nothing in his professional experience had prepared him for the quiet disappointment of a little boy who had finally stopped expecting anything from him.\n\nHis former girlfriend, Brooke Sullivan, had called moments earlier, explaining that her five-year-old son, Tyler, was having another difficult morning.\n\n“Graham, could you please come get Tyler? He's been asking for you since breakfast. Some of the children at preschool were talking about their dads yesterday, and he's feeling left out.”\n\nI watched my husband glance at his watch, then at the photography studio, before turning toward me with the familiar expression that had come to represent everything wrong with our marriage.\n\n“Natalie, we can reschedule this, can't we? Tyler's having a hard time. Mason will understand.”\n\nFor twenty-eight days, I had been hearing variations of that same explanation, although the behavior itself had begun long before I started counting.\n\nWhen Mason had a fever, Graham had left our house shortly after midnight because Brooke was feeling overwhelmed. When our son's elementary school held its annual father-and-son breakfast, Graham canceled because Tyler wanted someone to accompany him to a children's museum.\n\nThe most painful discovery had come several weeks earlier, when I found photographs of Graham, Brooke, and Tyler spending an entire weekend at Disney World.\n\nMason had been asking to visit Disney World for nearly a year, particularly because he loved Mickey Mouse and wanted to see Cinderella Castle illuminated at night. Graham had always dismissed the idea, complaining about the crowds, the expense, and the inconvenience of spending an entire weekend surrounded by children.\n\nYet there he was, wearing matching Mickey Mouse shirts with Brooke and Tyler, smiling more warmly than I had seen him smile in months.\n\nBrooke had captioned the photograph:\n\n“Making magical memories with the best daddy a little boy could ask for.”\n\nWhen I confronted Graham, he insisted that I was misunderstanding an innocent friendship and accused me of lacking compassion for a divorced mother raising a young child.\n\nWhat he failed to recognize was that his compassion for another household had gradually become neglect of his own.\n\nI had consulted a family attorney and given myself thirty days to determine whether there was anything left of our marriage worth preserving.\n\nIt was now the twenty-eighth day, and my son had just addressed his father as though he were a man we had encountered on the sidewalk.\n\nGraham eventually drove away, promising to make everything right later, while Mason pressed his face against my coat.\n\n“Mommy, can we please stop waiting for him?”\n\nI knelt beside my little boy, held him against my chest, and realized that the answer I had been avoiding for months had finally become clear.(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Look” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 40981,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-2100-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122157256977043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-28 00:00": {
    "langs": {},
@@ -20199,6 +20307,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-18 18:30",
+   "status": "used"
+  },
+  "post:61581309613138_122157256977043653": {
+   "fingerprint": "5435bde7858b6b5ab4ad",
+   "link": "https://www.facebook.com/share/1MmTFubRXu/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-27 21:00",
    "status": "used"
   },
   "post:61581309613138_122157383787043653": {
