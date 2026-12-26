@@ -1,4 +1,4 @@
 ## Ссылки: что внутри
 
-1. (EN, 6494 знаков) «My parents sued me, claiming I couldn't manage my inheritance. They wanted my bank accounts, my car, even my dog. Their lawyer was smiling... until th…»
-2. (EN, 6497 знаков) «15 years after disowning me, Mom pointed to a folding chair by the kitchen at my sister’s wedding. “You’re just a charity case—eat fast and leave,” sh…»
+1. (EN, 6859 знаков) «Three Minutes After Our Divorce Became Official, I Left With My Two Daughters. Eight Relatives Gathered at the Hospital to Celebrate the Birth of My E…»
+2. (EN, 2955 знаков) «A few hours before my heart surgery, I slipped back home and heard my husband give a toast to thirty people. "By nine o'clock tomorrow she'll be gone,…»
