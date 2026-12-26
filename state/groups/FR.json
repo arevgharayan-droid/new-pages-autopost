@@ -19516,7 +19516,23 @@
   "2026-12-28 00:00": {
    "langs": {},
    "slot_iso": "2026-12-28T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939741514_1649910223835704_3015153588774296165_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5IXEg1xz_o4Q7kNvwHDMNfx&_nc_oc=AdqH5h38vez4Gz2Tnmg4BKiWgu_0OgmX65-JVgj-9LyjyZO1shntj5E5VmHNWeizDK0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=WbENuM-PmO_gPuCvL-jPGg&_nc_tpa=Q5bMBQJV2EL46f96XPxOnkMrT0AcNY2seHeC6MBnMnCmw1AmuFb2uEMYjvCf_5Q6uFYPgDErWSAkaz4y_Q&oh=00_AQamqQ5XXCsP07lrLzb00tUHebayg8R6tso0S2FJxAqWwg&oe=6B360AB4",
+    "link": "https://www.facebook.com/share/1AMWXyMotm/",
+    "origin": "manual",
+    "page_id": "100064502274900",
+    "text": "My husband shut off all my cards while I was at the store trying to buy formula and diapers for our 8-month-old. I called him from the checkout, and he laughed. \"Maybe now you'll learn.\" I didn't argue. I left the groceries on the belt, took my baby out to the car, and called the man who used to handle my father's money. He got very quiet. \"Claire,\" he said, \"does your husband know who's behind his bank loan?\"\n\nPART 1\n\n\"Figure it out yourself, Claire. I'm not your ATM.\"\n\nThat's what he said to me, with people standing in line behind me.\n\nI had one can of special formula, some baby food, and a box of diapers. It came to $140. Hazel was sitting in the cart, chewing on her fist.\n\nThe girl at the register ran the card again. Declined. I gave her another one. Declined.\n\n\"Brett, she needs this kind. The regular formula makes her sick. You know that.\"\n\n\"Then quit spending so much.\"\n\n\"I'm buying food for your daughter.\"\n\n\"That's not my problem.\"\n\nWe'd been married six years. We had a big house in Naperville. He ran his family's construction company, and he had just traded in his truck for a brand-new one.\n\nAnd I couldn't buy a box of diapers.\n\nIt didn't happen all at once. First he wanted to see the grocery receipts. Then he asked why diapers cost so much. He called it \"keeping an eye on things.\"\n\nI had stopped working because Hazel had stomach trouble and needed a lot of doctor visits. We decided that together. After a while he talked about it like I'd quit to sit on the couch.\n\nMy father saw it before I did.\n\n\"Honey,\" he told me once, \"paying the bills doesn't give a man the right to say what you're worth.\"\n\nI told him he was making too much of it.\n\nThen my mother-in-law got on the phone.\n\n\"It's about time somebody set some limits with you,\" Brenda said. \"I raised three children without crying over every dollar.\"\n\n\"The doctor told us to use this formula.\"\n\n\"Then find another doctor.\"\n\nI heard Brett laughing behind her.\n\n\"From now on, everything goes through me,\" he said.\n\n\"You shut off the emergency card, too?\"\n\n\"All of them.\"\n\n\"What if Hazel gets sick?\"\n\n\"Send me the bill, and I'll decide.\"\n\nHe hung up.\n\nHazel looked up at me and smiled with her two little teeth.\n\nI told the girl at the register I was sorry, and I walked out.\n\nI got the baby buckled in and sat behind the wheel. I didn't cry. What bothered me wasn't being embarrassed. It was that he had planned it. He waited until I was standing in front of strangers.\n\nI looked through my phone for a number I hadn't called in almost a year. Walter Jennings took care of my father's money for more than twenty years.\n\nDad had been gone eleven months. I knew he left me something. I hadn't been able to look at it.\n\n\"Claire? Is everything all right?\"\n\n\"No,\" I said, and I told him.\n\nHe didn't talk for a moment.\n\n\"Your father was afraid of this,\" he said. \"I can open your accounts today. But there's something you should know first. You know that twelve-million-dollar credit line your husband's company runs on?\"\n\n\"I've heard about it.\"\n\n\"He's never asked who's behind it.\"\n\nI sat up straight.\n\n\"Who?\"\n\n\"Your father's trust, Claire. That means you.\"\n\nI looked back at the store. My daughter's diapers were still sitting in there.\n\n\"If I open your accounts,\" Walter said, \"the rules say we have to look over that loan. Every page of it.\"\n\n\"Then look,\" I said. \"I'm not after revenge. I just want to know what's going on.\"\n\n\"There's one more thing. Three weeks ago, Brett asked the bank for more money.\"\n\nI thought about that shiny new truck.\n\nAnd I started to wonder what my husband was so scared of.\n\nPart 2 is waiting for you in the first comment 😉 Type \"OK\" and hit LIKE if you want to read how this ends 👇",
+    "wp_media_id": 40997,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-0000-fr.jpg"
+   },
+   "source_key": "post:100064502274900_1649910403835686",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20529,6 +20545,14 @@
    "page_id": "100064502274900",
    "slot": "2026-12-17 21:00",
    "status": "used"
+  },
+  "post:100064502274900_1649910403835686": {
+   "fingerprint": "093f829759dc6f4b4eff",
+   "link": "https://www.facebook.com/share/1AMWXyMotm/",
+   "origin": "manual",
+   "page_id": "100064502274900",
+   "slot": "2026-12-28 00:00",
+   "status": "reserved"
   },
   "post:100066730531753_1470671921833812": {
    "fingerprint": "37a81253eee63e619db0",
