@@ -48,6 +48,7 @@
   "c232aa2a464f4eae522e": "2026-12-25T05:58:18+00:00",
   "c3ebf2bd7e0b70ed60f9": "2026-12-20T08:44:28+00:00",
   "c6086ac074b81693202e": "2026-12-12T22:29:38+00:00",
+  "ca2a6d7657e9863d5e36": "2026-12-26T22:33:21+00:00",
   "cac8517ea34fd9f3a95f": "2026-12-23T23:31:22+00:00",
   "cbd98c3b6c419ac9a0c5": "2026-12-14T22:36:21+00:00",
   "d0cbf97deccc7151fb88": "2026-12-18T06:36:43+00:00",
@@ -18412,9 +18413,92 @@
    "status": "cancelled"
   },
   "2026-12-27 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mon fils a invité un vieil homme aveugle à passer Noël chez nous, mais en voyant le tatouage sur son bras, ma mère a hurlé et s'est jetée dans ses bras",
+     "warnings": [
+      "длина текста FB 364 слов (исходник 307, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 40952,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767200_1761827112002647_5906706016422399476_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=64oaZyhUn-gQ7kNvwEAdEZ0&_nc_oc=AdpXqs3dvpc_iufbmXjzFoAjWkq1M-pts-d-E1fd-dvO2HfUShDa2xxWNOQKJlswUDE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vO2iEIx4dep5Vi93S_O-PA&_nc_tpa=Q5bMBQJDdWcoai1k3Cp7OHW3YHmiUsZLhPf3ZFw5W94kYDWIV27awtlxRHMo3PEXYpcjbd32JL0dYDjRIA&oh=00_AQYWzqHtTfArHrPnLpzcavqmE0d0eqyVXH11FNR16AiNDQ&oe=6B362465",
+    "link": "https://www.facebook.com/share/1UoCAjhvbf/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My son invited a poor, elderly man to spend Christmas with our family. But the moment my 73-year-old mother noticed the tattoo on his arm, she screamed and rushed into his embrace.\n\nI've raised my 13-year-old son alone ever since his father abandoned us years ago. We live with my mother, and despite our financial struggles, we've created a happy little family.\n\nMy son is remarkably mature for his age. He's wandered around our neighborhood independently since childhood, earning pocket money by washing neighbors' cars, mowing lawns, and helping carry groceries.\n\nOn Christmas Eve, Mom went shopping for a few things while I prepared dinner.\n\nUnexpectedly, my son came home accompanied by an elderly man carrying a white cane.\n\n\"\"Mom, this is George. He has nobody to spend Christmas with. Can he stay?\"\"\n\nThe man appeared to be over 70, dressed in an old coat and battered shoes.\n\n\"\"Of course!\"\" I replied.\n\nWhile drinking tea, George told us he'd been blind since birth and lived entirely alone. He'd met my son at the park, where he frequently fed pigeons.\n\nWe welcomed him and started preparing the Christmas table together.\n\nRoughly an hour later, my mother came home.\n\nAs soon as she spotted George, she froze.\n\n\"\"Your face looks strangely familiar,\"\" she whispered.\n\nGeorge smiled courteously, but Mom couldn't take her eyes off him. As we continued preparing dinner, I sensed something was troubling her.\n\nThen George accidentally spilled his glass of water, drenching his sweater.\n\n\"\"Oh, goodness! Let me take this off,\"\" he said.\n\nWhen he removed his sweater, a faded tattoo became visible on his forearm.\n\nMy mother suddenly screamed.\n\n\"\"Oh my God! It can't be!\"\"\n\nShe hurried toward George, embraced him tightly, and broke down in tears.\n\n\"\"Mom?! What's going on?!\"\" I shouted.\"",
+    "wp_media_id": 40950,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1200-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1761827175335974",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 15:00": {
    "langs": {},
@@ -19254,6 +19338,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-25 12:00",
+   "status": "used"
+  },
+  "post:100045261260562_1761827175335974": {
+   "fingerprint": "985e1643c6ec049753a3",
+   "link": "https://www.facebook.com/share/1UoCAjhvbf/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-27 12:00",
    "status": "used"
   },
   "post:100053521322779_1687262506401111": {

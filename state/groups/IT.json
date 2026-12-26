@@ -18385,7 +18385,23 @@
   "2026-12-27 12:00": {
    "langs": {},
    "slot_iso": "2026-12-27T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767200_1761827112002647_5906706016422399476_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=64oaZyhUn-gQ7kNvwEAdEZ0&_nc_oc=AdpXqs3dvpc_iufbmXjzFoAjWkq1M-pts-d-E1fd-dvO2HfUShDa2xxWNOQKJlswUDE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=dpOAsYsCBomzfmMF1BF5EQ&_nc_tpa=Q5bMBQKK8PSvuRa5CEMZtLahDgL8ifLb9BdRxWptepa-YXgCjIpUmlnHKHmGdeOcKUB8O3KehPAPhJS_1A&oh=00_AQZI7h6Knv5_SkLn9JBEmeNOHOIInZhFYa9AfjVXkDQWHg&oe=6B362465",
+    "link": "https://www.facebook.com/share/1UoCAjhvbf/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My son invited a poor, elderly man to spend Christmas with our family. But the moment my 73-year-old mother noticed the tattoo on his arm, she screamed and rushed into his embrace.\n\nI've raised my 13-year-old son alone ever since his father abandoned us years ago. We live with my mother, and despite our financial struggles, we've created a happy little family.\n\nMy son is remarkably mature for his age. He's wandered around our neighborhood independently since childhood, earning pocket money by washing neighbors' cars, mowing lawns, and helping carry groceries.\n\nOn Christmas Eve, Mom went shopping for a few things while I prepared dinner.\n\nUnexpectedly, my son came home accompanied by an elderly man carrying a white cane.\n\n\"\"Mom, this is George. He has nobody to spend Christmas with. Can he stay?\"\"\n\nThe man appeared to be over 70, dressed in an old coat and battered shoes.\n\n\"\"Of course!\"\" I replied.\n\nWhile drinking tea, George told us he'd been blind since birth and lived entirely alone. He'd met my son at the park, where he frequently fed pigeons.\n\nWe welcomed him and started preparing the Christmas table together.\n\nRoughly an hour later, my mother came home.\n\nAs soon as she spotted George, she froze.\n\n\"\"Your face looks strangely familiar,\"\" she whispered.\n\nGeorge smiled courteously, but Mom couldn't take her eyes off him. As we continued preparing dinner, I sensed something was troubling her.\n\nThen George accidentally spilled his glass of water, drenching his sweater.\n\n\"\"Oh, goodness! Let me take this off,\"\" he said.\n\nWhen he removed his sweater, a faded tattoo became visible on his forearm.\n\nMy mother suddenly screamed.\n\n\"\"Oh my God! It can't be!\"\"\n\nShe hurried toward George, embraced him tightly, and broke down in tears.\n\n\"\"Mom?! What's going on?!\"\" I shouted.\"",
+    "wp_media_id": 40948,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1200-it.jpg"
+   },
+   "source_key": "post:100045261260562_1761827175335974",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 15:00": {
    "langs": {},
@@ -19245,6 +19261,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-25 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1761827175335974": {
+   "fingerprint": "985e1643c6ec049753a3",
+   "link": "https://www.facebook.com/share/1UoCAjhvbf/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-27 12:00",
+   "status": "reserved"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",

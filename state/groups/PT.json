@@ -17912,7 +17912,23 @@
   "2026-12-27 12:00": {
    "langs": {},
    "slot_iso": "2026-12-27T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939767123_1761699122015446_476202993667287765_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8nexEiNQn4QQ7kNvwF3jIo4&_nc_oc=Ado7C2ykyD2151-fUZfYNyKYvrDNwGunJ610Ho3XW7d7o8fdG82HHG52D63HAm9TbME&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=fVB2iCb3GbTDyWocdTFwpw&_nc_tpa=Q5bMBQIv-W0rGcYnkobpwPU1nzQjzr_a8wRzBJommgR4X9WAJYgXNWNNIAWHqhNoYH7oM6rs438_d4zosQ&oh=00_AQZpamZNcxiJm0AlHQqHSpikhQKAum-PnXcy2qCs_X8yuw&oe=6B3627DA",
+    "link": "https://www.facebook.com/share/1QTaXzqfjN/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"I was wrapping Christmas presents around midnight when I overheard my husband telling someone on the phone, \"\"I'm only staying with her until the holidays are over\"\" — so I planned a Christmas surprise he would never forget.\n\nHave you ever spent weeks anticipating something, only to watch everything fall apart?\n\nI've always adored Christmas, especially the simple pleasures of decorating our home, wrapping gifts, and watching my loved ones smile.\n\nMorgan and I had been married for nine years, and I genuinely believed we were happy. But in the weeks before Christmas, he'd grown distant, constantly occupied with work and barely spending time with me.\n\nI assumed we were going through a difficult period. I hoped Christmas would help us reconnect and rediscover our happiness.\n\nI'd even purchased the beautiful watch he'd wanted for ages. I couldn't wait to see his reaction.\n\nIt was nearly midnight, and I was wrapping gifts in the living room when I heard Morgan speaking upstairs.\n\nI initially assumed it was business, but who makes work calls at midnight?\n\nSo I did something completely unlike me. I slipped upstairs and listened outside our bedroom door.\n\nNothing could have prepared me for what I heard.\n\n\"\"Relax. She doesn't suspect anything,\"\" Morgan said.\n\nMy heart sank.\n\n\"\"Look, I'm not walking away empty-handed. I'm only staying with her until the holidays are over.\"\"\n\nThen he laughed softly.\n\n\"\"You know how generous she gets at Christmas. Why would I leave before that?\"\"\n\nI could hardly breathe.\n\nNine years of marriage, and this was what I meant to him? Someone he could manipulate into buying a few more presents before walking away?\n\nI rushed downstairs before he discovered me.\n\nWhen Morgan came downstairs minutes later, he kissed my forehead and said he loved me, as usual.\n\nSomehow, I managed to return his smile, despite feeling like my entire world had collapsed.\n\nThen he went to bed as though nothing had happened, unaware that he'd shattered my heart.\n\nMeanwhile, I remained downstairs, staring at the gifts beneath our Christmas tree, utterly devastated.\n\nBut somewhere between my heartbreak and anger, a plan began taking shape.\n\nMorgan obviously had his own Christmas plans. Perhaps it was time to reconsider mine.\n\nBecause I was about to give him a Christmas surprise he would remember forever.\"",
+    "wp_media_id": 40949,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1200-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1761699175348774",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 15:00": {
    "langs": {},
@@ -18678,6 +18694,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-25 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1761699175348774": {
+   "fingerprint": "e649df8a7c09f0e8d84d",
+   "link": "https://www.facebook.com/share/1QTaXzqfjN/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-27 12:00",
+   "status": "reserved"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",
