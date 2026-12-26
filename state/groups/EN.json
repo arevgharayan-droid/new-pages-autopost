@@ -17876,7 +17876,23 @@
   "2026-12-27 18:00": {
    "langs": {},
    "slot_iso": "2026-12-27T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939721584_122157413757043653_2878879313648300970_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1UEi3xsnL4gQ7kNvwEhlF8k&_nc_oc=AdoCkjYAXkj39WEJnAxK4APeo7p6JAuIBiYTeE7Nu9LzAR59noP7wmrv-46eObdXhoM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Hzn5-jiFBLmO8Ghi5peaqw&_nc_tpa=Q5bMBQKiINGHovd1ciXgXscZKiBWRG1iATNBUqfYJb5jpaYRGgobFWx750Q5n0OxBx0txjZQJe8m12_Glw&oh=00_AQaF4a4LiEyFDKY8Lh_QuGlK2sVYfz2Wh2l7Utup-ylHzQ&oe=6B36217C",
+    "link": "https://www.facebook.com/share/1JJr1QEkLw/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My Granddaughter Came Home From School With All Her Personal Belongings Packed Into a Black Garbage Bag. She Sobbed, “Grandma, My Teacher Made Me Give My Clothes to Another Girl Because She Needed Them More Than I Did.” The Next Morning, I Went Straight to Her School — And What I Discovered Left Me Speechless.\n\nChapter One: Everything She Owned in a Garbage Bag\nThe first indication that something terrible had happened to my granddaughter was the absence of her cheerful voice when the school bus stopped outside my house that Thursday afternoon.\nI was preparing chicken noodle soup in my kitchen in Sacramento, California, when I heard something dragging across the wooden boards of my front porch. Through the window, I caught sight of nine-year-old Lily standing beside the door, wearing an enormous gray sweatshirt that I had never seen before.\nHer beautiful blonde hair was tangled around her shoulders, her cheeks were stained with tears, and a black garbage bag rested beside her sneakers.\nWhen I opened the door, she looked up at me with an expression that immediately made my heart ache.\n“Grandma, would you still let me live here if somebody else needed my bedroom more than I did?”\nI knelt beside her, momentarily forgetting about the soup simmering on the stove, and wrapped my arms around her trembling little body.\n“Sweetheart, this is your home, and nobody is going to take your bedroom away from you.”\nInstead of relaxing, Lily began crying so desperately that I could barely understand anything she was trying to say. I brought her inside, settled her on the living room sofa, and retrieved the garbage bag she had abandoned beside the entrance.\nInside were her school notebooks, pencil case, unfinished science project, reading assignments, and the framed photograph she normally kept on her classroom desk. Beneath everything lay her cardboard nameplate, which had been carelessly torn along one corner.\nThat morning, Lily had left the house wearing embroidered jeans and a beautiful pink cardigan decorated with pearl buttons, which I had purchased for her ninth birthday.\n“Honey, what happened to the clothes you were wearing when you left for school this morning?” I asked carefully.\n-------------\n📍 Part 2 + Full Ending is already waiting in the first comment. Type 'TO' and you'll see the FULL Story👇👇",
+    "wp_media_id": 40975,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1800-en.jpg"
+   },
+   "source_key": "post:61581309613138_122157413937043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 21:00": {
    "langs": {},
@@ -19540,6 +19556,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-26 18:00",
    "status": "used"
+  },
+  "post:61581309613138_122157413937043653": {
+   "fingerprint": "a599de668fc3506d280f",
+   "link": "https://www.facebook.com/share/1JJr1QEkLw/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-27 18:00",
+   "status": "reserved"
   },
   "post:61585117295331_122157800631170576": {
    "fingerprint": "4547f0744c45d4f2bd7d",
