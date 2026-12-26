@@ -19017,12 +19017,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197905086740204_1823028075421141",
        "error": null,
        "last_attempt": "2026-12-26T02:57:14+04:00",
        "mode": "schedule",
        "photo_id": "122197905032740204",
        "post_id": "522563040946534_122197905086740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio figlio di 10 anni mi ha afferrato il polso prima del volo: «Mamma, non andare». Ho sostituito i miei 42.000 dollari con soldi finti, e le telecamere di casa mi hanno gelato il sangue",
@@ -19073,7 +19075,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1800-it.jpg"
    },
    "source_key": "post:61572044756992_122139741062734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
