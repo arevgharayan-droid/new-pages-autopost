@@ -40,6 +40,7 @@
   "9b51edad5320e2a2432b": "2026-12-23T20:51:04+00:00",
   "9ef4c7202121ea9abf8e": "2026-12-13T23:56:26+00:00",
   "9fd601a8da357db22268": "2026-12-25T22:55:56+00:00",
+  "a83ae6a3258201b0d1b1": "2026-12-26T22:52:12+00:00",
   "a8e65c1185667b1341ec": "2026-12-15T22:54:12+00:00",
   "b52fb723bcaf4ca8467f": "2026-12-25T05:42:24+00:00",
   "bf5ef28f897e51687018": "2026-12-20T08:46:12+00:00",
@@ -18140,7 +18141,72 @@
    }
   },
   "2026-12-27 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "On Christmas Eve, My 4-Year-Old Whispered, \"Mommy, I'm Cold… But Daddy Said Not to Tell You\" — What I Found Under Her Pajamas Changed Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40989,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/940669952_122157384693043653_5707564088581810686_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=AwfYooDqoRsQ7kNvwHAEUK6&_nc_oc=Adp-_bnwfDGW1M8O84MhcWbuTyhAXOC0GEzfSHyB2Q3_F2y4u4f08MNCJzyR8vKoFB8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2zE_BR1KDbpkqok8yQBnvg&_nc_tpa=Q5bMBQKTF3mGafNdSlVJD-Spdu8QPttrp3MjTy9AqK0DcQz5hLYv8ZJbUtu00qjgxWacjQiKhXtWpUVD8g&oh=00_AQYXnQKHwH8uBLB1PJJW1-DQuoswyNrSSDBgPUoP1Ngklg&oe=6B361C6C",
@@ -18152,7 +18218,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-2100-en.jpg"
    },
    "source_key": "post:61581309613138_122157384753043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19824,7 +19890,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-27 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61581309613138_122157413937043653": {
    "fingerprint": "a599de668fc3506d280f",
