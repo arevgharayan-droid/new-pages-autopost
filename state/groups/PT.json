@@ -18181,7 +18181,23 @@
   "2026-12-27 15:00": {
    "langs": {},
    "slot_iso": "2026-12-27T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740783_1494769479450586_8797206540727851013_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5mzJW8vtClcQ7kNvwEWYhyE&_nc_oc=AdonT2RSdqKHk78LKjng66Gs73qvqDVQwioou9FI2-7ixWmOaDlzmVIekwWMbtVlCII&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dNJbHJbG-NcN2iYtdiF5xA&_nc_tpa=Q5bMBQKH3ZgleI36b7EusRc2sSEp4D_0-8MNc4ue6Y3bRmX1iE3swLlXXUDGVgCUmLanGmXP1QInXbHUAQ&oh=00_AQbxD5SkRTUzDjzMjb8FhTulxn-qsjZtMjfsqWWp8skEXA&oe=6B3630AC",
+    "link": "https://www.facebook.com/share/1Cw42TBWSH/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My boyfriend blocked me for the thirty-seventh time on the night I received the Best Designer of the Year award. According to his rules, I had three days to beg him to come back. But this time, I respected his decision to end things, and by the time he wanted me back, it was already too late.\n\nThe night I received the Best Designer of the Year award, my boyfriend blocked me for the thirty-seventh time.\n\nI was wearing a red dress he had personally chosen, assuring me that in that color, I looked like the most beautiful woman in the world.\n\nI stepped off the stage holding my trophy, excited to share my happiness with him. However, when I checked my phone, I discovered that he had blocked me again.\n\nA little while later, I received a message from an unknown number.\n\n“Three days without communication means the relationship is over. You already know the rules.”\n\nOf course I knew them.\n\nDuring the two years I'd been dating Connor Walsh, this had been his favorite way of punishing me.\n\nOn the first day, I'd get angry. On the second, I'd start worrying. By the third, I'd end up begging him to forgive me, even when I hadn't done anything wrong.\n\nThis time, my offense had been failing to reply to his messages immediately while preparing my acceptance speech.\n\nMy name is Brooke Dawson. I was twenty-seven years old and had just received the greatest professional recognition of my career, yet my first instinct had been to figure out how to stop my boyfriend from being angry with me.\n\n“Congratulations, Ms. Dawson.”\n\nI turned around.\n\nIt was Ryan Carter, our company's new design director. He was wearing a dark suit and holding two glasses of champagne.\n\n“Your work deserves this recognition.”\n\n“Thank you so much.”\n\n“Couldn't your boyfriend make it tonight?”\n\n“He had other commitments.”\n\nRyan didn't ask any more questions. We talked about design, and for the first time that evening, someone seemed genuinely interested in my happiness.\n\nWhen I returned to my apartment, I opened my wardrobe.\n\nAlmost all my clothes were beige, white, or pale pink. Connor said women who dressed too boldly were unpleasant.\n\nI'd also given up painting because he considered my hobbies a waste of time.\n\nI sat on my bed and waited for his message.\n\nBut that night, I realized I was tired of waiting.\n\nThe next morning, I went to work without constantly checking my phone. My coworker and friend, Megan Foster, looked at me in surprise.\n\n“Brooke, you seem different. So much more relaxed.”\n\nI smiled.\n\n“Maybe I've finally learned to love myself a little.”\n\nConnor's friends started calling me.\n\n“He's been drinking too much. You know what he's like. You just need to apologize.”\n\n“If he wants to talk to me, he can do it in person.”\n\n“You've changed, Brooke.”\n\n“Yes. I have.”\n\nThe third day arrived.\n\nConnor called me more than ten times while I was discussing a new project with Ryan.\n\nI didn't answer.\n\nThen his messages started coming in.\n\n“Why haven't you apologized yet?”\n\n“Are you trying to get my attention?”\n\n“Is there another man?”\n\nAt five in the afternoon, he showed up outside my company's building beside his luxury car.\n\nIn the past, I would have run straight to him.\n\nThis time, I left through another exit.\n\nI went home, made myself a cup of tea, and watched the sunset from my balcony.\n\nWhen the seventy-two hours were finally up, I sent him a single message.\n\n“Connor, according to your own rules, our relationship is over. Thank you for these two years. Don't contact me again.”\n\nThen I blocked him.\n\nTwenty minutes later, someone began pounding desperately on my apartment door.\n\nIt was Connor.\n\n“Brooke! Open the door right now! I never gave you permission to break up with me!”\n\nI was about to tell him to leave when I received a call from Megan.\n\n“Brooke, I need you to look at some photos from the awards ceremony. I just found out where Connor was while you were receiving your trophy.”\n\nI opened the pictures.\n\nIn the first one, my boyfriend was sitting in an exclusive restaurant, embracing a beautiful blonde woman.\n\nIn the second, she was wearing the necklace Connor had promised to give me for our anniversary.\n\nBut it was the third photo that left me completely frozen.\n\nConnor was holding a small velvet box in front of the woman.\n\nAnd she was holding out her left hand.\n\nPart 2 is already in the first comment 😉 Type “BOX” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 40959,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1500-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1495497699377764",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-27 18:00": {
    "langs": {},
@@ -19374,6 +19390,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-25 18:00",
    "status": "used"
+  },
+  "post:100067526447776_1495497699377764": {
+   "fingerprint": "428a3a6cdb1dd3e1f779",
+   "link": "https://www.facebook.com/share/1Cw42TBWSH/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-27 15:00",
+   "status": "reserved"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
