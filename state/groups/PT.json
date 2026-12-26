@@ -31,6 +31,7 @@
   "17d44d008a25b3b844f2": "2026-12-25T05:48:04+00:00",
   "18c3b4c95150cb83aa6c": "2026-12-19T11:25:50+00:00",
   "1a43f685da7928646082": "2026-12-25T22:54:26+00:00",
+  "1b6618a094dbb533d157": "2026-12-26T22:33:28+00:00",
   "1c298a2e65caf19c3402": "2026-12-14T23:08:19+00:00",
   "1cb23305ca7ae04caabb": "2026-12-17T06:01:03+00:00",
   "1de02f1642d767763aed": "2026-12-17T06:10:39+00:00",
@@ -55,6 +56,7 @@
   "2d6184ab42242e3206c6": "2026-12-25T05:52:39+00:00",
   "2e6a24b9601b94aa34d7": "2026-12-18T06:33:32+00:00",
   "2f02d6108efb28dd8a72": "2026-12-13T23:41:50+00:00",
+  "2f5617cb6e651fe95f83": "2026-12-26T22:33:28+00:00",
   "319dc582a97cdb4d5a55": "2026-12-19T15:24:40+00:00",
   "324e1ed1fe8bc77f2aaa": "2026-12-15T22:22:54+00:00",
   "3552e8d81e9097c2ea2d": "2026-12-23T23:12:28+00:00",
@@ -77,6 +79,7 @@
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
   "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
+  "4ec2ffc0044c0a568122": "2026-12-26T22:33:28+00:00",
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
   "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
@@ -192,6 +195,7 @@
   "c9e9dd62916ac1951618": "2026-12-25T05:52:39+00:00",
   "ca80a2fdc53bfbfb8b21": "2026-12-25T22:37:40+00:00",
   "cab49323ebae1f8cd5c4": "2026-12-18T06:22:43+00:00",
+  "cbde9e0fa7df4068c48e": "2026-12-26T22:33:28+00:00",
   "cc4e688bdc132c053c87": "2026-12-23T23:18:40+00:00",
   "cf9f56bc70a55422138d": "2026-12-19T11:25:50+00:00",
   "d00158ff6fdd6ccab759": "2026-12-15T22:16:40+00:00",
@@ -17910,7 +17914,93 @@
    }
   },
   "2026-12-27 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Um Mitternacht belauschte sie ihren Mann am Telefon: „Ich bleibe nur bis nach den Feiertagen bei ihr“ – da plante sie eine Weihnachtsüberraschung, die er nie vergessen würde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40955,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Escuché a mi marido decir por teléfono \"solo me quedo con ella hasta que pasen las fiestas\", así que le preparé una sorpresa de Navidad que jamás olvidará",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40957,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Om middernacht hoorde ik mijn man aan de telefoon zeggen dat hij maar tot na de feestdagen bij me bleef, dus bereidde ik een kerstsurprise voor die hij nooit zou vergeten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40954,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ouvi meu marido ao telefone à meia-noite dizendo que só ficaria comigo até o fim do Natal, e então preparei uma surpresa que ele jamais esquecerá",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40956,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939767123_1761699122015446_476202993667287765_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=8nexEiNQn4QQ7kNvwF3jIo4&_nc_oc=Ado7C2ykyD2151-fUZfYNyKYvrDNwGunJ610Ho3XW7d7o8fdG82HHG52D63HAm9TbME&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=fVB2iCb3GbTDyWocdTFwpw&_nc_tpa=Q5bMBQIv-W0rGcYnkobpwPU1nzQjzr_a8wRzBJommgR4X9WAJYgXNWNNIAWHqhNoYH7oM6rs438_d4zosQ&oh=00_AQZpamZNcxiJm0AlHQqHSpikhQKAum-PnXcy2qCs_X8yuw&oe=6B3627DA",
@@ -17922,7 +18012,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1200-pt.jpg"
    },
    "source_key": "post:100045261260562_1761699175348774",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18701,7 +18791,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-27 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",

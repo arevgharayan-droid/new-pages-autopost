@@ -18413,7 +18413,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-27T02:33:31+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Mio figlio ha portato a casa per Natale un anziano povero e cieco, ma quando mia madre ha visto il tatuaggio sul suo braccio ha urlato ed è corsa ad abbracciarlo",
      "warnings": [],
      "wp_error": null,
