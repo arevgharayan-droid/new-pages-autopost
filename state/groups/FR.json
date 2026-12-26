@@ -56,6 +56,7 @@
   "d1b0d7d3af51d1fcc972": "2026-12-14T22:49:30+00:00",
   "d743dddbcc61b8028b79": "2026-12-15T22:34:49+00:00",
   "d950e176db3011b3aa7b": "2026-12-12T22:21:23+00:00",
+  "de65ee9f2dfcde286935": "2026-12-26T22:52:46+00:00",
   "e2d40b5907ff2ed47149": "2026-12-18T06:11:31+00:00",
   "e3c1221dbc451dc64f6e": "2026-12-14T23:03:21+00:00",
   "ea92b08e2e46f86c2894": "2026-12-13T23:54:07+00:00",
@@ -19239,7 +19240,72 @@
    }
   },
   "2026-12-27 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Deux jours après l'enterrement de son père, mon mari est entré dans notre cuisine avec sa maîtresse de 26 ans et m'a lancé : « Je vais hériter de 4 millions, vous vous débrouillerez, ta fille et toi",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40990,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740587_122157296133043653_8179589841247541975_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BFbU0VGZaPAQ7kNvwFCP7Wb&_nc_oc=AdrAAE7aAEOeqFaVnyPMSns7jN_jHJoQf6cZTvIGJHPjfbimY-HbZkq1l7U2qpvBjsI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=xs7IwZK9n3ZNIn5NMQW1Cg&_nc_tpa=Q5bMBQLI4z-KibtaD3MI8NNU1ntz1KDK_crX4J_XHYvmu1s_DkR7tP84QwluU8isoaW-zPzMVToJe6JHbg&oh=00_AQY8utFEmZxIOsEcJmoqu0IWQIe-xstC_MeFSd0cuJPlzQ&oe=6B35FBAE",
@@ -19251,7 +19317,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122157296187043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21026,7 +21092,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-27 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
