@@ -2049,7 +2049,7 @@
   "522563040946534_122197904246740204": "2026-12-26T08:13:35+00:00",
   "522563040946534_122197904540740204": "2026-12-26T11:13:42+00:00",
   "522563040946534_122197905086740204": "2026-12-26T14:13:34+00:00",
-  "522563040946534_122197905470740204": "2026-12-25T23:02:39+00:00",
+  "522563040946534_122197905470740204": "2026-12-26T17:12:25+00:00",
   "522563040946534_122197905794740204": "2026-12-25T23:05:21+00:00"
  },
  "slots": {
@@ -18328,21 +18328,24 @@
       "1429453570242845": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122130788367497242_1486930259575472",
        "error": null,
        "last_attempt": "2026-12-26T03:00:59+04:00",
        "mode": "schedule",
        "photo_id": "122130788313497242",
        "post_id": "1429453570242845_122130788367497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197905470740204_1183371224543036",
        "error": null,
        "last_attempt": "2026-12-26T03:02:37+04:00",
        "mode": "schedule",
        "photo_id": "122197905416740204",
        "post_id": "522563040946534_122197905470740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "A 78 anni rischiavo vent'anni di carcere per la fortuna di un altro, ma quando tre donne hanno varcato la porta del tribunale, l'uomo che mi accusava ha smesso di sorridere",
@@ -18393,7 +18396,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-2100-it.jpg"
    },
    "source_key": "post:100054362119467_1689983276157060",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
