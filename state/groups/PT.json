@@ -18213,7 +18213,10 @@
      "generated": true,
      "pages": {},
      "title": "Me bloqueó por trigésima séptima vez la noche de mi premio, pero esta vez no rogué: acepté que todo había terminado",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40965,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18246,7 +18249,10 @@
      "title": "Ele me bloqueou pela 37ª vez na noite em que ganhei o prêmio de Melhor Designer do Ano, mas desta vez eu aceitei o fim",
      "warnings": [
       "длина текста FB 679 слов (исходник 801, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 40964,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -18265,6 +18271,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-27T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740783_1494769479450586_8797206540727851013_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5mzJW8vtClcQ7kNvwEWYhyE&_nc_oc=AdonT2RSdqKHk78LKjng66Gs73qvqDVQwioou9FI2-7ixWmOaDlzmVIekwWMbtVlCII&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dNJbHJbG-NcN2iYtdiF5xA&_nc_tpa=Q5bMBQKH3ZgleI36b7EusRc2sSEp4D_0-8MNc4ue6Y3bRmX1iE3swLlXXUDGVgCUmLanGmXP1QInXbHUAQ&oh=00_AQbxD5SkRTUzDjzMjb8FhTulxn-qsjZtMjfsqWWp8skEXA&oe=6B3630AC",
@@ -18276,7 +18283,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1500-pt.jpg"
    },
    "source_key": "post:100067526447776_1495497699377764",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19482,7 +19489,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-27 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
