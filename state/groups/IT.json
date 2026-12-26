@@ -18477,12 +18477,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197904246740204_2685909548536662",
        "error": null,
        "last_attempt": "2026-12-26T02:43:34+04:00",
        "mode": "schedule",
        "photo_id": "122197904216740204",
        "post_id": "522563040946534_122197904246740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il direttore minacciò di licenziarla se avesse aiutato quel senzatetto, ma lunedì due SUV neri si fermarono davanti all'ospedale",
@@ -18533,7 +18535,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1200-it.jpg"
    },
    "source_key": "post:61570765718572_122129147306692190",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
