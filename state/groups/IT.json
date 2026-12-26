@@ -18688,7 +18688,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1278654352005636": {
+       "attempts": 1,
+       "last_attempt": "2026-12-27T02:40:01+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Ha scoperto per caso il tradimento del marito e, sei giorni dopo, ha preparato un brindisi che nessuno a quel tavolo dimenticherà",
      "warnings": [
       "длина текста FB 334 слов (исходник 439, цель ±10%)"
