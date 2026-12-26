@@ -32,6 +32,7 @@
   "6caec2c8a8d80e739ebf": "2026-12-15T20:56:22+00:00",
   "7a816b211a349737beaa": "2026-12-17T06:32:32+00:00",
   "7c930a02e6257506ef34": "2026-12-19T19:20:26+00:00",
+  "7fdd01c834d5501acd99": "2026-12-26T22:46:32+00:00",
   "840afddfda139f4e7fd5": "2026-12-13T23:49:41+00:00",
   "87dbb117d6651e1dcf63": "2026-12-23T23:11:26+00:00",
   "8bac3d027c8e8c6fd6f5": "2026-12-25T22:57:09+00:00",
@@ -18964,7 +18965,72 @@
    }
   },
   "2026-12-27 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le Bluetooth de la voiture a révélé leur trahison : ma meilleure amie se moquait de moi, et ce n'était que le début",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40980,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939742133_1493743259553208_3826434818259347862_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PMWCPeuqAW8Q7kNvwGlBKo3&_nc_oc=AdrT0dLXyoVVN9WfUf8WYfB6IeUHZq1znHCT7U7vUcGK2GPsCP5jr4mehl2qgO4iqiU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=n_Tfj5WfcZ_PDuCjKFhRJg&_nc_tpa=Q5bMBQKpKaNOuFguEOyvQQFCsb-5VBBUHd_bRRw1ChJsN1f4GxrQr5wg8zK9xneyYJuQbiDDRhbkv70IXw&oh=00_AQZsd2jLAqU2nK7-gAAQmNGo7NjH8yo2xz47hTq3spGqQg&oe=6B3608CE",
@@ -18976,7 +19042,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1495105142750353",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20340,7 +20406,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-27 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1496287815965419": {
    "fingerprint": "ced55fe1722f74c4a9e3",
