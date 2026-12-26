@@ -19212,7 +19212,23 @@
   "2026-12-27 21:00": {
    "langs": {},
    "slot_iso": "2026-12-27T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939739373_122157412341043653_3956427557210283332_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=no9bdWv4zfoQ7kNvwEIXyzs&_nc_oc=AdpRyB_MiUhy8pSC4bzutAd81-OBbOP4Yuc7-lW2XXd93fXElF85kNGUgLsBJKudKPQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QTo0d6F3CWK0VABOo87Aew&_nc_tpa=Q5bMBQIPJ48fLw-xFi0r6DPapnGxT4-AI77odwo8Jv6Fn4zt4wNmFDz_btiuyq-UQAF5fF3JpW-vF2IEpA&oh=00_AQZaK9G-XMu1UrZCpcXd0sRJ0ADQuZ-ebDDC0MxiqGnw1Q&oe=6B361C12",
+    "link": "https://www.facebook.com/share/1RhmGWJNTz/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "After Five Years Away From Home, I Returned Without Warning, Determined to Discipline My Daughter for Allegedly Squandering $1,800 and Becoming a Troublemaker. But When I Arrived at Her School, I Found Her Wearing Worn-Out Shoes and Saving Half a Bread Roll for Her Next Meal. I Had Sent My Mother Over $120,000. What Had She Done With All That Money?\n\nThe Phone Call That Brought Me Home\nThe telephone call that changed everything arrived while I was sitting alone inside my Atlanta office, reviewing construction schedules after an exhausting fourteen-hour workday.\nMy mother rarely contacted me during business hours unless she had another complaint about my twelve-year-old daughter, and that afternoon was apparently no exception.\n“Your daughter has wasted the entire eighteen hundred dollars you sent for her school laptop, Nathan. Now she's spending her afternoons with some troublesome boy instead of concentrating on her education, and I'm tired of dealing with her behavior.”\nI removed my reading glasses and leaned backward, struggling to comprehend how a seventh-grade student could have spent such a substantial amount of money without her grandmother noticing.\nMy name is Nathan Caldwell, and for the previous five years, I had been managing industrial development projects in Atlanta, Georgia, while my daughter, Amelia, lived with my mother, Margaret, in Charlotte, North Carolina.\nMy wife, Rebecca, had died following a devastating illness that left our family buried beneath medical expenses. When an opportunity arose to manage several major industrial projects outside Charlotte, I accepted the position because it offered the financial stability our circumstances desperately required.\nAmelia had been seven years old when I moved away, and leaving her with my mother had seemed like the most responsible decision available to me.\nMargaret had promised that my daughter would receive everything she needed while I concentrated on rebuilding our finances. I established regular monthly transfers covering food, clothing, school expenses, transportation, medical insurance, and additional educational support.\nThroughout those five years, I had never missed a single payment.\nNevertheless, my mother constantly complained about Amelia's increasingly demanding behavior, claiming that she insisted upon expensive clothing, refused to complete household responsibilities, and deliberately exploited my absence.\nWhenever I questioned whether Amelia genuinely behaved that way, Margaret reminded me that raising a child alone was considerably more difficult than providing financial support from another city.\nI had accepted her explanations because I believed that my mother genuinely loved her granddaughter.\nThat afternoon, however, hearing her accusations about the missing laptop money filled me with an unfamiliar sense of frustration.\n“I'll speak to Amelia personally, Mom, because spending that amount of money without permission is something we need to address immediately.”\nMargaret sighed impatiently, insisting that another telephone conversation would accomplish nothing.\n“If you expect me to continue looking after your daughter, Nathan, you'd better start taking her problems seriously before she's completely beyond my control.”\nAfter ending the conversation, I canceled my remaining appointments and booked a flight to Charlotte.\nI deliberately chose not to inform my mother that I was coming home.\nAt the time, I believed I was returning to discipline a daughter who had become irresponsible during my absence. I had no idea that within twenty-four hours, I would discover how thoroughly my own mother had manipulated both of us.\n--------\n(I know you're all very curious about the next part, so if you want to read more, please leave a \"TO\" comment below!) 👇👇",
+    "wp_media_id": 40987,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-2100-it.jpg"
+   },
+   "source_key": "post:61581309613138_122157412509043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-28 00:00": {
    "langs": {},
@@ -20809,6 +20825,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-18 21:00",
    "status": "used"
+  },
+  "post:61581309613138_122157412509043653": {
+   "fingerprint": "83406124bd89690bcb51",
+   "link": "https://www.facebook.com/share/1RhmGWJNTz/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-27 21:00",
+   "status": "reserved"
   },
   "post:61585117295331_122156698821170576": {
    "fingerprint": "1a389d12196041246354",
