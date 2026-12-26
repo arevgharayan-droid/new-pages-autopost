@@ -33,6 +33,7 @@
   "9106fd7b2ca0b8403892": "2026-12-12T22:39:37+00:00",
   "92bba9d9c9c358fe7b15": "2026-12-15T22:22:46+00:00",
   "92d2c59bbb14bba7da0c": "2026-12-14T22:57:58+00:00",
+  "92fc0f8b746cd0ad19f2": "2026-12-26T22:46:18+00:00",
   "93ef0fba54990b5f1f96": "2026-12-25T05:36:20+00:00",
   "952e996b1849a733fa2b": "2026-12-17T06:10:10+00:00",
   "963ec1d9860193aff8b5": "2026-12-25T23:01:21+00:00",
@@ -17874,7 +17875,74 @@
    }
   },
   "2026-12-27 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Granddaughter Came Home With Everything She Owned in a Garbage Bag, Sobbing That Her Teacher Made Her Give Her Clothes Away — What I Found at School Left Me Speechless",
+     "warnings": [
+      "длина статьи 1048 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 40979,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-27T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939721584_122157413757043653_2878879313648300970_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=1UEi3xsnL4gQ7kNvwEhlF8k&_nc_oc=AdoCkjYAXkj39WEJnAxK4APeo7p6JAuIBiYTeE7Nu9LzAR59noP7wmrv-46eObdXhoM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Hzn5-jiFBLmO8Ghi5peaqw&_nc_tpa=Q5bMBQKiINGHovd1ciXgXscZKiBWRG1iATNBUqfYJb5jpaYRGgobFWx750Q5n0OxBx0txjZQJe8m12_Glw&oh=00_AQaF4a4LiEyFDKY8Lh_QuGlK2sVYfz2Wh2l7Utup-ylHzQ&oe=6B36217C",
@@ -17886,7 +17954,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1800-en.jpg"
    },
    "source_key": "post:61581309613138_122157413937043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19563,7 +19631,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-27 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157800631170576": {
    "fingerprint": "4547f0744c45d4f2bd7d",
