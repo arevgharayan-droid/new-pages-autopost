@@ -18747,12 +18747,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122197904540740204_1153211977516596",
        "error": null,
        "last_attempt": "2026-12-26T02:50:11+04:00",
        "mode": "schedule",
        "photo_id": "122197904510740204",
        "post_id": "522563040946534_122197904540740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "A 80 anni il mio ventre era gonfio: i medici hanno trovato un vecchio file legato a mio marito, e mio figlio è sbiancato",
@@ -18803,7 +18805,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1500-it.jpg"
    },
    "source_key": "post:61585117295331_122161816101170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
