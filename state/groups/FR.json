@@ -19081,12 +19081,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141324223478092_1191502060031611",
        "error": null,
        "last_attempt": "2026-12-26T02:38:42+04:00",
        "mode": "schedule",
        "photo_id": "122141324193478092",
        "post_id": "1359229170603183_122141324223478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Le meilleur ami de mon fils est arrivé à son enterrement en robe colorée, puis il a pris le micro et révélé le secret qu'il gardait",
@@ -19143,7 +19145,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261226-1200-fr.jpg"
    },
    "source_key": "post:61570765718572_122129137142692190",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
