@@ -81,10 +81,12 @@
   "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
   "4ec2ffc0044c0a568122": "2026-12-26T22:33:28+00:00",
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
+  "50b05939c3cb98b0dc3f": "2026-12-26T22:39:30+00:00",
   "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
   "555f20908a43225531dc": "2026-12-25T22:49:20+00:00",
+  "55e3dd1ba15cee229f03": "2026-12-26T22:39:30+00:00",
   "55f8a6c988433c2fc625": "2026-12-23T23:06:53+00:00",
   "5611f2e4ffb8095e46d8": "2026-12-18T21:09:14+00:00",
   "561add33e2e899af9673": "2026-12-14T22:42:21+00:00",
@@ -167,6 +169,7 @@
   "a8200ce29544805e08e1": "2026-12-23T20:51:17+00:00",
   "a8636f9b701aef5fb54d": "2026-12-25T05:36:16+00:00",
   "a95713f13dacd06b5120": "2026-12-12T22:20:47+00:00",
+  "a9b5a66938bbc536bc21": "2026-12-26T22:39:30+00:00",
   "aa10752c8735b6f8817b": "2026-12-15T22:22:54+00:00",
   "aaa83988a666584256ed": "2026-12-23T23:06:07+00:00",
   "acc9e006d9c7e64bf06e": "2026-12-14T22:49:10+00:00",
@@ -234,6 +237,7 @@
   "f07ccf8c2a09d2db3b45": "2026-12-18T06:11:21+00:00",
   "f138a5289c661d853813": "2026-12-25T05:30:13+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
+  "f157d94ffa4cd04c26ba": "2026-12-26T22:39:30+00:00",
   "f42655b147146a0ddac8": "2026-12-20T08:44:03+00:00",
   "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
   "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
@@ -18179,7 +18183,88 @@
    }
   },
   "2026-12-27 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er blockierte mich zum 37. Mal, während ich als Designerin des Jahres ausgezeichnet wurde – doch diesmal ließ ich ihn gehen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40963,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me bloqueó por trigésima séptima vez la noche de mi premio, pero esta vez no rogué: acepté que todo había terminado",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hij blokkeerde me voor de 37e keer op de avond van mijn grootste triomf, maar dit keer smeekte ik niet om terug te mogen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 40962,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele me bloqueou pela 37ª vez na noite em que ganhei o prêmio de Melhor Designer do Ano, mas desta vez eu aceitei o fim",
+     "warnings": [
+      "длина текста FB 679 слов (исходник 801, цель ±10%)"
+     ]
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-27T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939740783_1494769479450586_8797206540727851013_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5mzJW8vtClcQ7kNvwEWYhyE&_nc_oc=AdonT2RSdqKHk78LKjng66Gs73qvqDVQwioou9FI2-7ixWmOaDlzmVIekwWMbtVlCII&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=dNJbHJbG-NcN2iYtdiF5xA&_nc_tpa=Q5bMBQKH3ZgleI36b7EusRc2sSEp4D_0-8MNc4ue6Y3bRmX1iE3swLlXXUDGVgCUmLanGmXP1QInXbHUAQ&oh=00_AQbxD5SkRTUzDjzMjb8FhTulxn-qsjZtMjfsqWWp8skEXA&oe=6B3630AC",
