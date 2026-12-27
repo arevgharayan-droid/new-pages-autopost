@@ -82,6 +82,7 @@
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "49890f96ce39c51c4bfe": "2026-12-27T22:04:19+00:00",
   "49ed5b535fc5c568f0a6": "2026-12-27T21:58:14+00:00",
+  "4bf0f577e08d94201579": "2026-12-27T22:10:18+00:00",
   "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
   "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
   "4ec2ffc0044c0a568122": "2026-12-26T22:33:28+00:00",
@@ -122,6 +123,7 @@
   "6cc42360dd1331309efc": "2026-12-15T22:22:54+00:00",
   "6ce26d74ce313319655f": "2026-12-27T21:58:14+00:00",
   "6e17dd1fe8df55fd6893": "2026-12-14T22:36:25+00:00",
+  "6e6e7496d711d46608fb": "2026-12-27T22:10:18+00:00",
   "6eec1775dbd1578e0e84": "2026-12-17T06:37:27+00:00",
   "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
   "6fffc93283440c824fd1": "2026-12-14T00:05:14+00:00",
@@ -153,6 +155,7 @@
   "962b772700a230bc8ad7": "2026-12-25T22:54:26+00:00",
   "97ba0cb6937b4e9874de": "2026-12-23T23:18:40+00:00",
   "982310e7846c2dff2431": "2026-12-18T06:05:08+00:00",
+  "987b670b38a092aea7a1": "2026-12-27T22:10:18+00:00",
   "997288109285d7a1010a": "2026-12-23T23:12:28+00:00",
   "9b5319e9a0c1b24c6132": "2026-12-14T00:05:14+00:00",
   "9bdecd47b86f1219045d": "2026-12-17T06:10:39+00:00",
@@ -169,6 +172,7 @@
   "a27455fcd80113033d70": "2026-12-23T20:51:17+00:00",
   "a2f7d26d616c01ba7679": "2026-12-15T22:32:59+00:00",
   "a40a03fc438d0c60eb61": "2026-12-14T22:42:21+00:00",
+  "a68b4f0f283bb24ba78f": "2026-12-27T22:10:18+00:00",
   "a6939800793dfeba57cc": "2026-12-19T17:48:47+00:00",
   "a8200ce29544805e08e1": "2026-12-23T20:51:17+00:00",
   "a8636f9b701aef5fb54d": "2026-12-25T05:36:16+00:00",
@@ -18752,7 +18756,93 @@
    }
   },
   "2026-12-28 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich warf das Hausmädchen um 2:46 Uhr raus, weil sie meine Drillinge beruhigt hatte – Stunden später enthüllte eine Frage das Geheimnis hinter ihren zwei Tassen Kaffee",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41064,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Despedí a la joven empleada por tocar a mis trillizos a las 2:46 de la madrugada, pero minutos después regresó corriendo y su secreto lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41066,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik joeg de jonge huishoudster weg omdat ze mijn drieling troostte, maar uren later onthulde één vraag over haar peettante het hartverscheurende geheim achter twee koppen koffie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41063,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Expulsei a faxineira por acalmar meus trigêmeos às 2h46 da manhã, mas minutos depois ela voltou correndo e revelou um segredo que mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41065,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930207454_122140006760734825_6955607145416096600_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sYqr9Kdr8IEQ7kNvwFqB4ds&_nc_oc=AdoLHSG0SS8PDjd0WHJF_VIZh8u70-nLxobLv6AlaimPodhAXwj-2EDumlE3HUttCQA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vKrrYMJ23KCHCI4vXX3wJg&_nc_tpa=Q5bMBQJRDobvphv2VTdAZSmGICbPiGdr9uK6vox8dCUEw8vsVxIco_5BNZwK_TxBlJcqgmguK3_zgxxpxA&oh=00_AQa9RlH4Gz_7sd5fQQT8cUZBRiL6hGUpDDi9SudVRL5LeA&oe=6B374D29",
@@ -18764,7 +18854,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-pt.jpg"
    },
    "source_key": "post:61572044756992_122140007018734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20185,7 +20275,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61576792898556_122132885702893096": {
    "fingerprint": "aea429beafadefe97978",
