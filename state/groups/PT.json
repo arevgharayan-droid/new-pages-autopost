@@ -19292,7 +19292,23 @@
   "2026-12-29 00:00": {
    "langs": {},
    "slot_iso": "2026-12-29T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939740921_1761921318659893_3414270591483296308_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dGHNz29b9QEQ7kNvwFqJkoe&_nc_oc=AdqU34-VKdgARcFUm6-UZXC8p_1KSLEl0AybRIjpuN9A8_lekwJez1RZKj1JC784Muc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=f9cd5UzRXg535BlnJFwTsw&_nc_tpa=Q5bMBQKgjS5Eeu_lZp97u6DQYJvmmQtjN6L4tmchhThz2-Hy7rAKCWHAxRBpLDy98lZHjGeEogWndJ2rCQ&oh=00_AQanaTaQww9aeONsmtlJ4cDipb-mYMhQmRx5QbT01TfJeg&oe=6B3761A3",
+    "link": "https://www.facebook.com/share/1FPkcSUV7V/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I turned to my husband. “One more word from your mother about my salary, and I’ll make her regret it. My money is NOT her property!” He laughed smugly. “In this family, you don’t get to make the rules.” The following morning, my mother-in-law demanded my bank card in front of everyone. I smiled, handed her a sealed envelope instead, and watched the color drain from her face. But my revenge had barely begun…\n\nMy mother-in-law demanded possession of my bank card over breakfast, unaware that the paperwork in my handbag could dismantle her family's entire financial empire.\n\nMy husband smiled as she extended her hand across the table, convinced I would comply.\n\n“Hand it over, Emily,” Margaret Whitmore ordered. “A married woman shouldn't manage her own finances.”\n\nTwelve relatives sat silently around the dining table in their luxurious Connecticut mansion.\n\nI glanced at my husband, Andrew.\n\n“Are you seriously allowing this?”\n\nHe sighed impatiently.\n\n“Mom knows what's best for this family. Stop being selfish.”\n\nFor eighteen months, I'd endured Margaret's endless insults, unreasonable demands, and intrusion into my private life.\n\nShe criticized my clothes, monitored my expenses, and grew furious whenever I sent money to my elderly father.\n\nTo her, marrying Andrew meant surrendering my independence.\n\nThe previous evening, I'd finally confronted him.\n\n“One more word from your mother about my salary, and there will be consequences.”\n\nHe'd laughed directly in my face.\n\n“In this family, you don't get to make the rules.”\n\nNow Margaret tapped her manicured fingers impatiently against the table.\n\n“Your card, Emily.”\n\nI smiled and calmly handed her a sealed envelope instead.\n\n“What is this?”\n\n“Something you should read privately.”\n\nNaturally, she ignored my advice.\n\nShe tore open the envelope and removed the documents.\n\nWithin seconds, her face went pale.\n\n“Where did you get these?”\n\nAndrew snatched the paperwork from her hands.\n\nThe financial statements revealed $86,000 in unauthorized withdrawals from our joint household account.\n\nEvery withdrawal was linked to Margaret's personal expenses, including designer handbags, extravagant vacations, and unpaid gambling debts.\n\n“That's family money!” Margaret snapped.\n\n“Most of it came from my salary.”\n\nAndrew slammed the paperwork down.\n\n“You investigated my mother?”\n\n“I investigated missing money.”\n\nMargaret sprang to her feet.\n\n“You ungrateful little nobody! Without my son, you'd have absolutely nothing!”\n\nSeveral relatives nodded approvingly.\n\nI quietly picked up my handbag.\n\n“Then you shouldn't have any difficulty surviving without me.”\n\nAndrew grabbed my wrist.\n\n“Sit down. You're embarrassing us.”\n\nI freed my arm.\n\n“No, Andrew. You're embarrassing yourself.”\n\nAs I approached the front door, Margaret yelled after me.\n\n“Remember whose roof you're living under!”\n\nI nearly laughed.\n\nNeither Margaret nor Andrew knew that six months earlier, a private investment firm had rescued their struggling construction company from financial ruin.\n\nThey didn't know who controlled that firm.\n\nAnd they certainly had no idea who had purchased the mortgage on their extravagant mansion.\n\nTo them, I was merely a quiet financial consultant earning a decent salary.\n\nThey'd never cared enough to find out how much I actually made.\n\nOnce outside, I phoned my attorney.\n\n“Rachel, they've crossed the line.”\n\n“Are you ready?”\n\nI glanced back at Andrew standing behind the mansion's massive windows.\n\n“Yes. Begin the divorce preparations.”\n\n“And the company?”\n\n“Start with an independent audit.”\n\n**To be continued in C0mments 👇**",
+    "wp_media_id": 41082,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1761921461993212",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -20066,6 +20082,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-27 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1761921461993212": {
+   "fingerprint": "d759f04776bbd5e291a7",
+   "link": "https://www.facebook.com/share/1FPkcSUV7V/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 00:00",
+   "status": "reserved"
   },
   "post:100045261260562_1762891111896247": {
    "fingerprint": "be5fcc0740539de2c531",
