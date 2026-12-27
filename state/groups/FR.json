@@ -18702,12 +18702,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141552919478092_1819378315840726",
        "error": null,
        "last_attempt": "2026-12-27T02:41:33+04:00",
        "mode": "schedule",
        "photo_id": "122141552865478092",
        "post_id": "1359229170603183_122141552919478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Le lendemain de mon mariage, mon beau-père a sorti sa ceinture pour me « dresser »… il a fini sur le canapé en deux secondes",
@@ -18762,7 +18764,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1496287815965419",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
