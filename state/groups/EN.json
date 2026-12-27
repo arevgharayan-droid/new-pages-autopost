@@ -1945,7 +1945,7 @@
   "1332465683280302_122131219191419554": "2026-12-26T17:12:03+00:00",
   "1332465683280302_122131220139419554": "2026-12-26T20:07:34+00:00",
   "1332465683280302_122131347087419554": "2026-12-27T08:13:29+00:00",
-  "1332465683280302_122131347951419554": "2026-12-26T22:40:14+00:00",
+  "1332465683280302_122131347951419554": "2026-12-27T11:13:25+00:00",
   "1332465683280302_122131348743419554": "2026-12-26T22:46:37+00:00",
   "1332465683280302_122131349421419554": "2026-12-26T22:52:25+00:00"
  },
@@ -17581,21 +17581,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149440267384397_1698636692000722",
        "error": null,
        "last_attempt": "2026-12-27T02:44:15+04:00",
        "mode": "schedule",
        "photo_id": "122149440207384397",
        "post_id": "1305129636009664_122149440267384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131347951419554_3168685080142134",
        "error": null,
        "last_attempt": "2026-12-27T02:40:11+04:00",
        "mode": "schedule",
        "photo_id": "122131347897419554",
        "post_id": "1332465683280302_122131347951419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Gripped My Arm at My Mom's Engagement Party and Ordered Me to Salute Him, Until His Base Commander Walked In and Called Me by a Rank No One Expected",
@@ -17660,7 +17664,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1500-en.jpg"
    },
    "source_key": "post:61585117295331_122161826301170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
