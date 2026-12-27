@@ -18650,6 +18650,7 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
        "error": null,
        "last_attempt": "2026-12-27T02:54:13+04:00",
        "mode": "schedule",
