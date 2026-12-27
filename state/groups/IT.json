@@ -25,6 +25,7 @@
   "61ef03192b984edf8138": "2026-12-27T22:04:33+00:00",
   "623b10e31c7bd9384efb": "2026-12-14T22:55:50+00:00",
   "624f88950ad9daf69cc2": "2026-12-15T22:34:57+00:00",
+  "66fc56c9d56402c5f007": "2026-12-27T22:17:36+00:00",
   "6718193b1f08e5a295ff": "2026-12-25T22:44:11+00:00",
   "7caf9e5ff1d21245c7ea": "2026-12-25T22:37:34+00:00",
   "8daed6b844e658e3e713": "2026-12-15T22:38:54+00:00",
@@ -19214,7 +19215,72 @@
    }
   },
   "2026-12-28 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dieci anni dopo avermi buttato fuori incinta di due gemelli, in TV disse di non avere figli: così io e loro siamo entrati al suo gala",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41080,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/981527030_122140036328734825_2968057899486736870_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=O06Vu5iPAJYQ7kNvwHWv4z7&_nc_oc=Adp5eYwY5nBPA1INWREsiSUpswRpAn67tqHhn7eyvg2K3YK7bLGKa2e6EkYZ8wnZccg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=v2nsZBmMeb_UYdJ_A-6Sgg&_nc_tpa=Q5bMBQLqaSu4HInzNag5tTCpqsiV0YYAXdX1xAtJeSRteCWrB7jS15QoEqHBx9gvyGIusbkvvP_ROxsJ6A&oh=00_AQbBFtHpuWVypv_6joyNoIPn9VKOl2bz8Dl9QHcSJWlY4g&oe=6B374EBD",
@@ -19226,7 +19292,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-2100-it.jpg"
    },
    "source_key": "post:61572044756992_122140036406734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20720,7 +20786,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-28 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",

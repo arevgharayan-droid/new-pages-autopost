@@ -19240,7 +19240,23 @@
   "2026-12-28 21:00": {
    "langs": {},
    "slot_iso": "2026-12-28T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939739966_1714937256676355_2961001019804217155_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kBrqPst8XFsQ7kNvwHRa8DO&_nc_oc=AdowcanK_d1lkDf7pmJF0PlasjTmOFkmgh_3SYSkizygEvFNJ4qApmi24QrGerQ61aM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hnN5UQcuwiK-I24ZCMD9SA&_nc_tpa=Q5bMBQLwb_dTN4d5iXvKwKVn36aluAoJK2Bq31HmsTe_JK42LODQgzN_4OEtde2-NVS7qPFfLP74YQROrQ&oh=00_AQZKyg-JeblXSD-626aeh8OwwNQWjp2I-A61n6iorBDHcg&oe=6B377645",
+    "link": "https://www.facebook.com/share/1A7UEvSv3z/",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "I Found My Daughter Crying Beside A Dumpster After A Birthday Party\n\nI brought my daughter to her best friend's birthday celebration at a mansion. Just 20 minutes later, I discovered her standing beside a dumpster, holding tightly to the present we'd bought together.\n\nMy eight-year-old daughter, Kayla, had been eagerly waiting for her best friend Charlotte's birthday party for days.\n\nThe invitation arrived inside a thick cream-colored envelope decorated with gold lettering. Charlotte's parents were wealthy, but the two girls had never appeared to care about the differences between their families.\n\n\"Mommy, can we get Charlotte something really special?\"\n\nUsually, I would've happily taken her shopping without hesitation. But every extra dollar we had was going toward medical bills for her five-year-old brother, Ben, who urgently needed surgery to save his eyesight.\n\nKayla understood how worried I was.\n\nWe purchased a $12 teddy bear. During the following two weeks, Kayla carefully made a little purple dress for it, embroidered Charlotte's initial onto it, and created three matching friendship bracelets—one for herself, one for Charlotte, and one for the teddy bear. Purple was Charlotte's favorite color.\n\n\"She's going to love it, Mommy. Nobody else will have one like it!\"\n\nOn Saturday, we drove up the snow-covered driveway leading to Charlotte's parents' mansion.\n\nInside, I saw enormous balloon arches, a three-layer birthday cake, and a gift table overflowing with expensive toys.\n\nCharlotte's mother, Victoria, looked at Kayla's small gift bag.\n\n\"Oh. How sweet,\" she said with a tight smile.\n\nI kissed Kayla goodbye before returning to my car for a scheduled phone call with our insurance company regarding Ben's surgery.\n\nTwenty minutes later, I was still on the phone, struggling to hold back my tears as I listened to another explanation about why the surgery hadn't been approved.\n\nThat's when I noticed a familiar pink dress near the detached garage.\n\nIt was Kayla.\n\nShe stood beside a large green dumpster, holding her gift bag tightly. She wasn't even wearing her coat.\n\nI ended the call and hurried toward her.\n\nHer cheeks were bright red from the cold, and tears streamed down her face.\n\n\"Honey, what happened? Why aren't you at the party?\"\n\nHer little chin began to shake.\n\n\"Charlotte's mommy threw it in the trash. She said this is where presents from people like us belong.\" She held the bag tighter. \"So I took it back.\"\n\nMy heart sank.\n\nI wrapped my coat around her, preparing to take her home, when I heard someone quietly sniffle behind the dumpster.\n\nI walked around it and froze.\n\nSitting in the snow, still wearing her beautiful birthday dress, was Charlotte.\n\nShe was searching through her purse.\n\nWhen she noticed me, she quickly stood up and nervously glanced toward the mansion.\n\n\"Please don't tell my mommy what I'm about to give you.\"\n\nThen she extended both hands.\n\nThe instant I saw what she was holding, all the color drained from my face.\n\npart 2 👇👇",
+    "wp_media_id": 41079,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-2100-fr.jpg"
+   },
+   "source_key": "post:100044802900629_1718988062937941",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 00:00": {
    "langs": {},
@@ -19942,6 +19958,14 @@
    "page_id": "100044802900629",
    "slot": "2026-12-05 00:00",
    "status": "used"
+  },
+  "post:100044802900629_1718988062937941": {
+   "fingerprint": "ea8550c7e1bdc8e529bb",
+   "link": "https://www.facebook.com/share/1A7UEvSv3z/",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2026-12-28 21:00",
+   "status": "reserved"
   },
   "post:100045261260562_1730125208506171": {
    "fingerprint": "a018fd5abc9cf3282fcc",
