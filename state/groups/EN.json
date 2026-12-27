@@ -9,6 +9,7 @@
   "1d1f1fd45e4fc46ebb98": "2026-12-23T23:10:38+00:00",
   "1ff00f0f201e85c9d925": "2026-12-19T21:59:05+00:00",
   "28d96dae2312efa03569": "2026-12-14T23:03:21+00:00",
+  "2e4d11c165b8888721b1": "2026-12-27T22:28:42+00:00",
   "2fbad40e94e43c38b80e": "2026-12-18T06:05:07+00:00",
   "309f29e1cff2a0c84a77": "2026-12-17T20:58:51+00:00",
   "4eff9dfd8b2b7cb05811": "2026-12-17T06:16:09+00:00",
@@ -18238,7 +18239,72 @@
    }
   },
   "2026-12-28 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Told Millions His Greatest Regret Was Never Having Children, So She Brought His Ten-Year-Old Twins to His Gala",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41092,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/981527030_122140036328734825_2968057899486736870_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=O06Vu5iPAJYQ7kNvwHWv4z7&_nc_oc=Adp5eYwY5nBPA1INWREsiSUpswRpAn67tqHhn7eyvg2K3YK7bLGKa2e6EkYZ8wnZccg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=QXsgNn6cqKPlNWBbzmtRXQ&_nc_tpa=Q5bMBQJAnTXBNkDhY6zF88m2uflylE7P8nQizvrK5TR7khSEg3uuABtQBNH1uBXA8IKyAWNRhYW_MVg_lA&oh=00_AQaxQcHCfQBWPabT8KM0eUzGxnbWdnPjBUt98R4l_jmx_A&oe=6B374EBD",
@@ -18250,7 +18316,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-en.jpg"
    },
    "source_key": "post:61572044756992_122140036406734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20257,7 +20323,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61575232821594_122215619948841094": {
    "fingerprint": "4131bf92a366f1045dc4",
