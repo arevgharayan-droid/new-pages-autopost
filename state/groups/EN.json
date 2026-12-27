@@ -17859,7 +17859,15 @@
   "2026-12-28 00:00": {
    "langs": {},
    "slot_iso": "2026-12-28T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939768951_1649904760502917_6506576376289559496_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bV3gBLXC2PwQ7kNvwGCKwVh&_nc_oc=AdpbcnvIqwLasgXBJgkIfZhSJFKCsKYwCH5RU4Kveaqq-dHyY_JqHRKaQLjy68KGa0s&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=4JJIkIOalXt2e5AYd6S9pg&_nc_tpa=Q5bMBQIL0bQCDpp3z5rIZsrV81N2ku5jYZWWFTzw-ApsiR4jXGf1gWGv4KuIigqyQnhXFhupg2rkr-DiOg&oh=00_AQa0e61af5N_NbY8QaSCSOOI5Cw204E9jYBMbf1Xd4q7GA&oe=6B36E0C9",
+    "link": "https://www.facebook.com/share/1CpjMnPe1f/",
+    "origin": "manual",
+    "page_id": "100064502274900",
+    "text": "A few hours before my heart surgery, I slipped back home and heard my husband give a toast to thirty people. \"By nine o'clock tomorrow she'll be gone, and her $350 million is ours.\" His whole family laughed. I recorded every word. Then I found out something worse, about the plane crash that took my parents. The next morning he walked into that operating room in his scrubs, and his knees buckled.\n\nPART 1\n\nI had only gone home to get my mother's rosary. I wanted it with me at the hospital.\n\nThe driveway was full of cars. Nobody had told me there was a party.\n\nI was standing outside the big doors to the dining room when I heard my husband's voice.\n\n\"Tomorrow at nine, my wife will be dead,\" he said. \"And her $350 million finally belongs to this family.\"\n\nThen I heard the glasses clink.\n\nSpencer Aldridge is a heart surgeon. A famous one. People fly in from all over to have him operate on them. In less than eight hours, my chest was going to be open on his table.\n\nI'd been married to him for seven years.\n\nI don't know how I had the sense to do it, but I took out my phone and started recording through the crack in the door.\n\n\"We can finally quit pretending to love that girl,\" said Gloria, my mother-in-law. She was smiling like it was Christmas morning.\n\nMy father-in-law, Franklin, laughed so hard he had to put down his drink.\n\n\"Good work, son! First the plane three years ago, and now this!\"\n\n\"Dad, shut up!\" Spencer yelled.\n\nI almost dropped the phone.\n\nThree years ago my parents died in a small plane. Nobody could ever tell me why it came down. Everything they had came to me.\n\nSpencer held me every night for weeks after that. I used to thank God I had him.\n\nA light came on over my head.\n\n\"Is somebody out there?\" he called.\n\nI got down behind a big planter and held my breath. My heart was already bad. It was pounding so hard I thought it would do his work for him.\n\nHe went back in.\n\nI made it to my car, drove two blocks, and pulled over. Then I called Walter Pennington. He was my father's lawyer for thirty years.\n\n\"Walter, it's Corinne. Spencer's going to kill me tomorrow, in the surgery. I have him on tape.\"\n\nHe didn't say anything for a moment.\n\n\"Don't go home,\" he said. \"And Corinne, there's something you need to hear. I should have told you a long time ago.\"\n\n\"What is it?\"\n\n\"Six months before he died, your father hired a private investigator. He had found out your husband was paying somebody on the side. It was all very quiet.\"\n\n\"Paying who?\"\n\nI heard him take a breath.\n\n\"The mechanic who worked on your parents' plane.\"\n\nI couldn't get any air.\n\nAll those nights he held me while I cried for my mother and dad. He knew. The whole time, he knew.\n\nI looked at the clock on the dashboard. It was past one in the morning.\n\nHe was expecting me at seven.\n\n\"Walter,\" I said, \"tell me where to bring this phone.\"\n\nPart 2 is waiting for you in the first comment 😉 Type \"OK\" and hit LIKE if you want to read how this ends 👇"
+   },
+   "source_key": "post:100064502274900_1649905040502889",
+   "status": "preparing"
   },
   "2026-12-28 12:00": {
    "langs": {},
@@ -18867,6 +18875,14 @@
    "page_id": "100064502274900",
    "slot": "2026-12-17 21:00",
    "status": "used"
+  },
+  "post:100064502274900_1649905040502889": {
+   "fingerprint": "72c1a3523035667c119a",
+   "link": "https://www.facebook.com/share/1CpjMnPe1f/",
+   "origin": "manual",
+   "page_id": "100064502274900",
+   "slot": "2026-12-28 00:00",
+   "status": "reserved"
   },
   "post:100066730531753_1470671921833812": {
    "fingerprint": "37a81253eee63e619db0",
