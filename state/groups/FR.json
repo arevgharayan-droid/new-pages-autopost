@@ -36,6 +36,7 @@
   "87dbb117d6651e1dcf63": "2026-12-23T23:11:26+00:00",
   "8bac3d027c8e8c6fd6f5": "2026-12-25T22:57:09+00:00",
   "8f01fadea07db4e56dd7": "2026-12-13T23:58:07+00:00",
+  "92fad3a53615d742d611": "2026-12-27T21:58:10+00:00",
   "9d1a916842625d54afaf": "2026-12-15T22:29:42+00:00",
   "a02a84d0ba9271f98a41": "2026-12-17T06:29:08+00:00",
   "a1d25694398a53f3458c": "2026-12-19T11:19:44+00:00",
@@ -18409,7 +18410,72 @@
    }
   },
   "2026-12-28 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma famille m'a placée à la table 22 avec mon bébé de trois semaines, jusqu'à ce que le héros de la soirée traverse la salle pour me saluer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41044,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939739227_122157404151043653_421649909882739721_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nHqlTzoPqWEQ7kNvwH4uBMO&_nc_oc=AdqXOp1QyBd_2Svd2Q-bXKyk3JUV_dsH7Ny_SlTVQsWxPb75JL6zJpKRY6oCH1ik-h4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5Li43Js7eFWiDasxEwiI7A&_nc_tpa=Q5bMBQKQaHjwT-Lh_Ixgu8U-NIOTcCkCnbz6F0fXXoRmkSbBVAhIva708N1HsThKzXv1b5Oqbw0VEcqwyQ&oh=00_AQYn2hjB9kFJf8gmrITnyb2i2M5M1KD7preJdLTOpqVF5Q&oe=6B375B8C",
@@ -18421,7 +18487,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1200-fr.jpg"
    },
    "source_key": "post:61581309613138_122157404235043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20247,7 +20313,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-28 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
