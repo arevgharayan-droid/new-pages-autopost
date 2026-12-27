@@ -18963,7 +18963,23 @@
   "2026-12-28 18:00": {
    "langs": {},
    "slot_iso": "2026-12-28T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/930452344_122140144052734825_7083660572473402619_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GvvKn9VeP8kQ7kNvwFFnum2&_nc_oc=AdqZ9eGlAvcVVoo-tnx7opKYMNrjbxLgFL05DfuZJf17XUUTBQnr0mxPhNdNP_k8wSw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=EC_t6SUiMG4TwvZcGi1pYA&_nc_tpa=Q5bMBQK_u99E13UvhDbwbuEP9MsUItrmVwlGt1m9WJQuOlSzTMKa9rZFC4VSVaBV5V2eOA3RKCynAHXeTA&oh=00_AQbpCKSuomCXwr5DK0lDD5HJfOafal80BROdjANt-sZLwA&oe=6B37669D",
+    "link": "https://www.facebook.com/share/18wYuYHGci/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"An eight-year-old girl in worn-out sneakers threw herself onto wet pavement so my disabled son could cross a muddy puddle without falling, while strangers stood watching. She had no idea I was a billionaire, or that one week later, I would find her sitting alone on a park bench, desperately waiting for a mother who was too sick to wake up. What began as one child's extraordinary kindness was about to force me into a decision that could destroy the empire I'd spent my life building.\n\nMy name is Ronan Vale. I'm 35, the founder and CEO of Vale Meridian Group, a multimillion-dollar logistics empire operating across seven states.\n\nPeople call me ruthless, disciplined, and untouchable.\n\nBut none of them have ever watched me kneel in a parking lot, fighting to keep my hands steady while adjusting my seven-year-old son's prosthetic legs.\n\n\"\"Dad! Stop!\"\" Eli protested that cold October morning. \"\"I can do it myself!\"\"\n\n\"\"I know, buddy. I'm just checking.\"\"\n\n\"\"You're always checking!\"\"\n\nI pulled my hands away, swallowing the familiar fear tightening my chest.\n\nThree years earlier, a devastating illness had taken both of Eli's legs below the knees. He endured painful rehabilitation, cruel questions from other children, and nights when he cried because his prosthetics hurt.\n\nHis mother, Catherine, had been his greatest strength.\n\n\"\"You can hate today, sweetheart,\"\" she used to whisper. \"\"Tomorrow can be different.\"\"\n\nThen a car accident on Interstate 84 took her from us forever.\n\nSince that day, protecting Eli had become my entire world.\n\n\"\"Promise me something, Dad,\"\" Eli said as we approached Linden Cove Park in Portland.\n\n\"\"Anything.\"\"\n\n\"\"No meetings. No business calls. Just us.\"\"\n\nI looked into his serious brown eyes.\n\n\"\"I promise.\"\"\n\nThe playground was crowded. Children raced across climbing ropes while parents chatted over steaming coffee.\n\nThen I noticed a little girl sitting alone.\n\nShe couldn't have been older than eight. Her faded denim jacket was worn at the elbows, her purple sneakers were scuffed, and a battered blue backpack rested beside her.\n\nShe held a paperback book, but she wasn't reading.\n\nShe was watching Eli.\n\nMy jaw tightened.\n\nI'd seen strangers stare at my son's artificial legs with pity, discomfort, or cruel curiosity.\n\nI was already preparing to intervene.\n\nBut something about this girl stopped me.\n\nShe wasn't staring at his prosthetics.\n\nShe was watching his face, as though silently asking whether he wanted a friend.\n\nThen Eli approached a muddy stretch of pavement, and his right prosthetic foot slipped.\n\n\"\"ELI!\"\" I shouted, lunging forward.\n\nBefore I could reach him, the little girl sprang from the bench, dropped her backpack, and pulled off her jacket.\n\nShe spread it across the wet pavement.\n\nThen she lowered herself toward the ground and looked directly at my son.\n\n\"\"Step on my jacket,\"\" she said gently. \"\"I'm steady.\"\"\n\nI froze.\n\nAnd as Eli stared at her in disbelief, I realized I was witnessing something no amount of money could ever buy.\n\nBut I had no idea that this little girl was carrying a secret that would soon change both our lives.\n\nEveryone, please type “YES” in the comments so Facebook can boost this post and we can share the FULL STORY in the comments. ⬇️💬 Thank you, everyone. ❤️\"",
+    "wp_media_id": 41068,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-fr.jpg"
+   },
+   "source_key": "post:61572044756992_122140144184734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-28 21:00": {
    "langs": {},
@@ -20566,6 +20582,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-18 23:00",
    "status": "used"
+  },
+  "post:61572044756992_122140144184734825": {
+   "fingerprint": "7883933a2569791a1626",
+   "link": "https://www.facebook.com/share/18wYuYHGci/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-28 18:00",
+   "status": "reserved"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",

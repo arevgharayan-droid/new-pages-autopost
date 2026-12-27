@@ -53,6 +53,7 @@
   "d97f8242120f4fde6fdf": "2026-12-18T06:18:00+00:00",
   "dda56189d068487e5d82": "2026-12-14T00:09:09+00:00",
   "e01ea549e8ebeb92cf12": "2026-12-25T05:29:52+00:00",
+  "e2241e2f066ee2179c04": "2026-12-27T22:11:08+00:00",
   "e785e26caddc82ac889d": "2026-12-26T22:59:17+00:00",
   "ecde0b4a07e98302eb7f": "2026-12-15T22:16:36+00:00",
   "eda80859c4287a247e78": "2026-12-19T11:19:37+00:00",
@@ -18939,7 +18940,72 @@
    }
   },
   "2026-12-28 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ho sentito mio marito dire «Spero che quella maiala non si presenti» al suo compleanno da 15.000 dollari, e ho risposto con due sole parole",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41069,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/980737134_1604983214986023_3097111753206432323_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Hovs8xMSxWMQ7kNvwHRuvwb&_nc_oc=AdrrAt1-3Dw-vY7QidqiiGgz1aZXIl_qAhcDh_Dm54z1fJB8nSeu73DA65sjB2AKKeo&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=gmW5MFbst39nKv_NqWLMFw&_nc_tpa=Q5bMBQLYSjU19ZGxc-0R1VOlUZXqDjcXSMkGFrt_41eezCbkahTBGMMM6io7aQP1Mv1GfsWudF139m_vjg&oh=00_AQb5qtiL3kRQyKpUNeOnVZXTLy9SN9hF7YC5YSjMZ1AJGw&oe=6B37530D",
@@ -18951,7 +19017,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-it.jpg"
    },
    "source_key": "post:100064230806326_1604983461652665",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19954,7 +20020,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-28 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1607299101421101": {
    "fingerprint": "6960afeb93f7835bdd42",
