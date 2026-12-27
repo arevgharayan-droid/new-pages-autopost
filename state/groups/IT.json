@@ -18676,12 +18676,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198023946740204_1956207805535361",
        "error": null,
        "last_attempt": "2026-12-27T02:39:19+04:00",
        "mode": "schedule",
        "photo_id": "122198023910740204",
        "post_id": "522563040946534_122198023946740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio figlio ha portato a casa per Natale un anziano povero e cieco, ma quando mia madre ha visto il tatuaggio sul suo braccio ha urlato ed è corsa ad abbracciarlo",
@@ -18732,7 +18734,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1761827175335974",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
