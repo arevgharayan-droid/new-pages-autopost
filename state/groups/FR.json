@@ -18649,12 +18649,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141555259478092_1951667562942457",
        "error": null,
        "last_attempt": "2026-12-27T03:00:06+04:00",
        "mode": "schedule",
        "photo_id": "122141555199478092",
        "post_id": "1359229170603183_122141555259478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il a bloqué toutes mes cartes au moment où j'achetais du lait pour notre bébé, mais il ignorait qui se cachait derrière son prêt",
@@ -18709,7 +18711,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-0000-fr.jpg"
    },
    "source_key": "post:100064502274900_1649910403835686",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
