@@ -4,6 +4,7 @@
   "003adeb50b23c6e95d15": "2026-12-14T22:42:55+00:00",
   "035f68d04cd093f99426": "2026-12-15T22:23:09+00:00",
   "03ac0bb2f355c7536a6f": "2026-12-18T06:24:20+00:00",
+  "0941a3417d2dc40735f2": "2026-12-27T22:17:51+00:00",
   "097def168888a5a0ad31": "2026-12-14T22:56:18+00:00",
   "0e07bc7b40da14ce1db1": "2026-12-19T11:26:25+00:00",
   "13b1e1275c249cbaa9ad": "2026-12-25T05:36:35+00:00",
@@ -19238,7 +19239,74 @@
    }
   },
   "2026-12-28 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je l'ai retrouvée en larmes près d'une benne après l'anniversaire de sa meilleure amie, puis la petite Charlotte a tendu les mains",
+     "warnings": [
+      "длина статьи 1015 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41081,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939739966_1714937256676355_2961001019804217155_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kBrqPst8XFsQ7kNvwHRa8DO&_nc_oc=AdowcanK_d1lkDf7pmJF0PlasjTmOFkmgh_3SYSkizygEvFNJ4qApmi24QrGerQ61aM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hnN5UQcuwiK-I24ZCMD9SA&_nc_tpa=Q5bMBQLwb_dTN4d5iXvKwKVn36aluAoJK2Bq31HmsTe_JK42LODQgzN_4OEtde2-NVS7qPFfLP74YQROrQ&oh=00_AQZKyg-JeblXSD-626aeh8OwwNQWjp2I-A61n6iorBDHcg&oe=6B377645",
@@ -19250,7 +19318,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-2100-fr.jpg"
    },
    "source_key": "post:100044802900629_1718988062937941",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19965,7 +20033,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2026-12-28 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1730125208506171": {
    "fingerprint": "a018fd5abc9cf3282fcc",
