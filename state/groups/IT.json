@@ -19491,7 +19491,23 @@
   "2026-12-29 00:00": {
    "langs": {},
    "slot_iso": "2026-12-29T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939739506_1762857388566286_6575146384357341040_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wgn69WVcmHcQ7kNvwG8TRu3&_nc_oc=AdojVscYmyc4rWkrrJrjagXSH7sRMv0RscQilUJ-KTQIwEcHkxBN6hcu-NBwqPqvubg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=oHAhL0Hv5RnTLxMounhwaQ&_nc_tpa=Q5bMBQK6TE7GW1XQefpqb59YKOqLqsANv2yaIMv1eO3FAb7o1EBNifT8eEXkopF1ePrXWoaDAEj8e8rZxA&oh=00_AQYavyE5e_33ooRHEihrI35MG-99RE1qDVHq3hQkUoo-lA&oe=6B3751FF",
+    "link": "https://www.facebook.com/share/1ChvmPfFfx/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"On the day we divorced, my husband threw $26 in my face and told me to disappear. Ten years later, after becoming a billionaire, he went on TV and claimed he had never had children. I looked at my sleeping twins and called my lawyer. “Get everything ready. We're going to surprise him at his company's anniversary party.”\n\nPART 1\n\n“My biggest regret is building a business empire without having children to pass it on to.”\n\nDerek Harrington said those words during a live TV interview.\n\nHe wore an expensive suit and had a sad look on his face, as if he were a man who had given up love to become successful.\n\nThe host looked at him with sympathy.\n\n“Have you ever thought about starting a family?”\n\nDerek gave a sad smile.\n\n“Maybe it's too late for that now.”\n\nPeople on social media quickly began talking about him.\n\n“Poor man! He's rich, but nobody is waiting for him at home.”\n\n“What a shame! He has so much money but no children to carry on his name.”\n\nI turned off the TV.\n\nBeside me, my ten-year-old twins were sleeping on the couch.\n\nNoah had a small frown on his face. Sophie was hugging her pillow and smiling in her sleep.\n\nBoth children had their father's eyes, nose, and even some of his expressions.\n\nBut ten years ago, that same lonely billionaire had thrown $26 at me.\n\n“Take the money and get out, Claire. I never want to see you again. You're disgusting.”\n\nI was pregnant when we signed the divorce papers.\n\nIn the months that followed, I lived in a tiny apartment and worked from home while dealing with morning sickness and constant exhaustion.\n\nWhen the twins were born, nobody was waiting for us outside the hospital room.\n\nWhen both babies got sick on the same night, I ran through the hospital, crying and begging for help.\n\nDerek was never there.\n\nI sent him letters, hospital reports, and pictures of our newborn babies.\n\nHe never replied.\n\nFinally, his assistant told me that if I contacted Mr. Harrington again, he would consider it harassment.\n\nSo I stopped trying.\n\nI took any job I could find. I checked business documents, translated contracts, and wrote reports for small companies.\n\nI worked while my children slept and rested whenever I had time.\n\nSome days, I barely had enough money for food.\n\nBut I saved every dollar I could.\n\nTen years later, Derek had become the head of one of the biggest business groups in the country.\n\nBut I was no longer the poor woman he had thrown out of his life.\n\nI picked up my phone and called my lawyer, Daniel Brooks.\n\n“Get all the papers ready. We're going to the Harrington Group's anniversary party.”\n\nDaniel answered right away.\n\n“Are you sure? We could handle the paternity case privately.”\n\nI looked at my children.\n\n“Not yet. First, I want to hear what he has to say.”\n\nA week later, the main ballroom of the Grand Whitmore Hotel was full of business leaders, reporters, and wealthy investors.\n\nDerek had just announced a new charity to help poor children.\n\n“No child should ever have to grow up feeling unwanted or alone,” he said as the guests applauded.\n\nThat was when I walked into the ballroom with Daniel.\n\nNoah and Sophie stayed close to me. Before we came, I had promised them they could leave whenever they wanted. They also didn't have to answer any questions from strangers.\n\nDerek saw me right away.\n\nHis smile disappeared.\n\nThen he looked at the twins.\n\nThe glass in his hand began to shake.\n\n“Claire... Who are those children?”\n\nBefore I could answer, Sophie looked up at him.\n\n“Are you the man Mommy says we shouldn't bother?”\n\nDerek stood frozen.\n\"",
+    "wp_media_id": 41087,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-it.jpg"
+   },
+   "source_key": "post:100045261260562_1762857418566283",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20359,6 +20375,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-27 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1762857418566283": {
+   "fingerprint": "867cbac1e333cf60d505",
+   "link": "https://www.facebook.com/share/1ChvmPfFfx/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 00:00",
+   "status": "reserved"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
