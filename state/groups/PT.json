@@ -18517,7 +18517,10 @@
      "generated": true,
      "pages": {},
      "title": "Me lo encontré trece años después del divorcio y me gritó que no tenía derecho a estar allí, hasta que mis gemelas subieron al escenario a recibir sus medallas de oro",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41057,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18548,7 +18551,10 @@
      "generated": true,
      "pages": {},
      "title": "Treze anos depois do divórcio, ele me humilhou no Carnegie Hall — até minhas filhas gêmeas subirem ao palco para receber a medalha de ouro",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41056,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -18567,6 +18573,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-28T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939721969_1605470804937264_7585354984746862075_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8v9YxbMiEWQQ7kNvwGEgq-w&_nc_oc=AdpShUy93ySe3MI_TflzhmDSOvZ0nGALI-nKt8sgCW1J4XNOQNUEESE_ngNYWeKz2Zs&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=OFBNMfNM13-NCWGSt2nkkQ&_nc_tpa=Q5bMBQJgeVwdPB4SlWnxrTx2h8ftWVL2Orgft_VNPDoC8Vsup8o6MiOfHhU8V98Emw8UuF8w3TxYk4CVbw&oh=00_AQbEBrD_MP6YMes988qNVvhSIyY1VMMABlqLwDL2egf2aA&oe=6B375BCB",
@@ -18578,7 +18585,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1500-pt.jpg"
    },
    "source_key": "post:100064230806326_1605471094937235",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19524,7 +19531,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-28 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064230806326_1607299101421101": {
    "fingerprint": "6960afeb93f7835bdd42",
