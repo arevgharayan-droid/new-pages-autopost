@@ -44,6 +44,7 @@
   "bf5ef28f897e51687018": "2026-12-20T08:46:12+00:00",
   "bf754f9b820f59b55ca8": "2026-12-15T22:57:19+00:00",
   "bf7c0359fd0588ba1ff1": "2026-12-13T23:47:33+00:00",
+  "c4c8c732f69a0cec6848": "2026-12-27T22:04:20+00:00",
   "c54123405f008ebaeac7": "2026-12-18T06:17:25+00:00",
   "c96c2afeee8d045e272b": "2026-12-18T06:23:20+00:00",
   "cbf2f97915556a841e87": "2026-12-18T06:34:56+00:00",
@@ -17908,7 +17909,72 @@
    }
   },
   "2026-12-28 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Thirteen Years After He Left Me, My Ex Snapped \"Who Said You Could Be Here?\" Until My Twin Daughters Walked Onto the Carnegie Hall Stage",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41054,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939721969_1605470804937264_7585354984746862075_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8v9YxbMiEWQQ7kNvwGEgq-w&_nc_oc=AdpShUy93ySe3MI_TflzhmDSOvZ0nGALI-nKt8sgCW1J4XNOQNUEESE_ngNYWeKz2Zs&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=l6iwCuPGjY2KCSalnc1LfQ&_nc_tpa=Q5bMBQJmhvjS3r6v1fmzrJiJoHEWsHUMrGpZayWG5nWbVYS4Yx1L-5VkKZLMjF4hj0KCPJNfCO4wGV2Mbw&oh=00_AQZbHXiw_xpPEpgWy4IMPMICzq1qf7ehRkwi8emM20OVtw&oe=6B375BCB",
@@ -17920,7 +17986,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1500-en.jpg"
    },
    "source_key": "post:100064230806326_1605471094937235",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18942,7 +19008,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-28 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
