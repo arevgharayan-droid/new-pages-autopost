@@ -19517,7 +19517,23 @@
   "2026-12-29 00:00": {
    "langs": {},
    "slot_iso": "2026-12-29T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939767534_1762832178568807_5983888743669434191_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=H3dg0YzGNtkQ7kNvwHJ_Ohn&_nc_oc=AdoNSqJ4SzzXsDlYnoG4rIHLrWGy-SIU71gdrLJvrPdsebwu6Cn529MaY_qPl3uv1to&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=wLu9CCnvnXFMgM15hGgHuQ&_nc_tpa=Q5bMBQIZyqVDWyYvpkzYkGKD5mi8iaXcOdaEB-ZHbHcpdEm8lRHtnF7h3OdCa8ew_Xfx5bXkXS634Jcnxw&oh=00_AQar0NkCbEid_EyotvYUiaQRORekaRgobd1iYWp1PQ_9Iw&oe=6B374A68",
+    "link": "https://www.facebook.com/share/1EbnNJHqou/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My DIL requested 100 cookies for her Christmas party but refused to pay me after I'd bought all the ingredients myself — when my son discovered what she'd done, he made her regret it.\n\nI'm 73, and since my husband passed away, I've lived alone on a modest pension. I used to earn extra money baking cakes and cookies, but arthritis in my hands forced me to stop a few years ago.\n\nA week before Christmas, my daughter-in-law, Melissa, phoned me.\n\n\"\"Mom, I'm throwing a Christmas party for 40 people, and I need 100 decorated cookies. Bakeries are charging a ridiculous amount for them! Could you make them?\"\"\n\nI was hesitant.\n\n\"\"Melissa, sweetheart, I don't know if I can handle that many cookies because of the pain in my hands.\"\"\n\nBut Melissa insisted:\n\n\"\"I'll pay for all the ingredients and your time. I promise. Please, we're family.\"\"\n\nFinally, I agreed.\n\nI purchased all the ingredients using my own money.\n\nFor three days, I baked and decorated Christmas trees, little Santas, snowflakes, and other festive cookies.\n\nBy the time I finished, my fingers were so swollen I could hardly hold a spoon.\n\nThen Melissa arrived to collect the cookies.\n\nShe packed them into several containers and was about to leave when I hesitantly asked:\n\n\"\"Sweetheart, I'm really sorry to ask. But I had to buy more medication this month because of my condition, and I'm completely out of money. Would you be able to give me the money for the cookies as soon as possible?\"\"\n\nHer expression shifted before she burst out laughing.\n\n\"\"Wait. You actually expect me to pay you?\"\"\n\nI stood frozen.\n\n\"\"But you promised...\"\"\n\nShe responded:\n\n\"\"Oh, come on! Who even charges their own family for Christmas cookies? You're so greedy!\"\"\n\nMy voice shook as I tried to explain:\n\n\"\"Sweetheart, I would've gladly made the cookies for your party for free. But I wasn't expecting to spend that much...\"\"\n\nWithout a hint of shame, Melissa grabbed the containers and said before walking out:\n\n\"\"Stop pretending you're poor! You should be ashamed of yourself for even asking me for money for cookies!\"\"\n\nI stood there in tears.\n\nThe $120 I'd used to buy ingredients was meant to last me until my next pension payment.\n\nThe following evening, my son, Daniel, came over to drop off my grandchildren while he and Melissa attended the party I'd baked the cookies for.\n\nAs Daniel brought the children inside, he spotted my swollen hands.\n\n\"\"Mom, what happened?\"\"\n\nI replied:\n\n\"\"Oh, it's just from all the cookies I made for Melissa. It's okay, honey, don't worry.\"\"\n\n\"\"What cookies?\"\" he asked, surprised.\n\nI stared at him, confused.\n\nApparently, Daniel knew nothing about it.\n\nHe didn't know Melissa had requested the cookies or that she'd refused to pay me.\n\nHis expression suddenly changed. He kissed my forehead and promised to handle everything.\n\nLater that evening, my other son, Michael, called me from the party and said:\n\n\"\"You won't believe what happened to Melissa. You need to see this. I sent you a photo. Look at it right now!\"\"\"",
+    "wp_media_id": 41088,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1762832218568803",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20374,6 +20390,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-27 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1762832218568803": {
+   "fingerprint": "e876437f48390c3ab637",
+   "link": "https://www.facebook.com/share/1EbnNJHqou/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 00:00",
+   "status": "reserved"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
