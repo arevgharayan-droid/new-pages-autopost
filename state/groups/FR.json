@@ -14,6 +14,7 @@
   "24f9cb62e4db273e8328": "2026-12-14T00:02:08+00:00",
   "2570798837c1b7879d19": "2026-12-15T22:16:22+00:00",
   "276415121ae6f7bf0e67": "2026-12-23T23:18:08+00:00",
+  "28721bf8918ff54355df": "2026-12-27T22:11:17+00:00",
   "2bfe739f7444a1a133dd": "2026-12-15T22:38:45+00:00",
   "2d6e42e49ddbe4d40f32": "2026-12-23T23:24:43+00:00",
   "30c8a60553e84525f28e": "2026-12-17T06:17:46+00:00",
@@ -18961,7 +18962,74 @@
    }
   },
   "2026-12-28 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Une fillette de huit ans s'est jetée sur le bitume mouillé pour aider mon fils handicapé, ignorant que j'étais milliardaire. Une semaine plus tard, je l'ai retrouvée seule sur un banc",
+     "warnings": [
+      "длина статьи 956 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41070,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/930452344_122140144052734825_7083660572473402619_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GvvKn9VeP8kQ7kNvwFFnum2&_nc_oc=AdqZ9eGlAvcVVoo-tnx7opKYMNrjbxLgFL05DfuZJf17XUUTBQnr0mxPhNdNP_k8wSw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=EC_t6SUiMG4TwvZcGi1pYA&_nc_tpa=Q5bMBQK_u99E13UvhDbwbuEP9MsUItrmVwlGt1m9WJQuOlSzTMKa9rZFC4VSVaBV5V2eOA3RKCynAHXeTA&oh=00_AQbpCKSuomCXwr5DK0lDD5HJfOafal80BROdjANt-sZLwA&oe=6B37669D",
@@ -18973,7 +19041,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-fr.jpg"
    },
    "source_key": "post:61572044756992_122140144184734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20589,7 +20657,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
