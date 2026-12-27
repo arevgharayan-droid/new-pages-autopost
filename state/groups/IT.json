@@ -18644,12 +18644,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198024744740204_1923811475720910",
        "error": null,
        "last_attempt": "2026-12-27T02:51:47+04:00",
        "mode": "schedule",
        "photo_id": "122198024690740204",
        "post_id": "522563040946534_122198024744740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mi ha bloccata per la trentasettesima volta la sera del mio premio, ma stavolta non l'ho pregato di tornare",
@@ -18700,7 +18702,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-1800-it.jpg"
    },
    "source_key": "post:100067526447776_1495497699377764",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
