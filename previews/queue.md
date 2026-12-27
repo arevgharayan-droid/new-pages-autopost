@@ -158,11 +158,16 @@
 - ⏭ уже взята (used, 2026-12-26 15:00): https://www.facebook.com/share/1FD6ermaLv/
 - ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1Eq3BwcQgx/
 - ⏭ уже взята (used, 2026-12-26 21:00): https://www.facebook.com/share/1JrKZH5qen/
-- ✅ чужая страница · 1794 знаков, фото есть · «"My son invited a poor, elderly man to spend Christmas with our family. But the moment my 73-year-ol…»
-- ✅ чужая страница · 3270 знаков, фото есть · «Everyone around the table screamed during Sunday dinner when my father-in-law tried to attack me for…»
-- ✅ чужая страница · 3888 знаков, фото есть · «My husband's phone accidentally connected to the car's Bluetooth, and I heard my best friend mocking…»
-- ✅ чужая страница · 5534 знаков, фото есть · «Two Days After His Father's Funeral, My Husband Walked Into Our Kitchen With His 26-Year-Old Girlfri…»
-- ✅ чужая страница · 3697 знаков, фото есть · «My husband shut off all my cards while I was at the store trying to buy formula and diapers for our …»
+- ⏭ уже взята (used, 2026-12-27 12:00): https://www.facebook.com/share/1UoCAjhvbf/
+- ⏭ уже взята (used, 2026-12-27 15:00): https://www.facebook.com/share/1HFjxTgaJP/
+- ⏭ уже взята (used, 2026-12-27 18:00): https://www.facebook.com/share/1FhBaWdwh4/
+- ⏭ уже взята (used, 2026-12-27 21:00): https://www.facebook.com/share/19PfpDmZSj/
+- ⏭ уже взята (used, 2026-12-28 00:00): https://www.facebook.com/share/1AMWXyMotm/
+- ✅ чужая страница · 6639 знаков, фото есть · «My 17-Year-Old Stepsister Sold Two of My $800 Evening Gowns, Ruined the Third, and Smirked, “We Need…»
+- ✅ чужая страница · 5706 знаков, фото есть · «Thirty minutes before our wedding, my fiancé sneered, “I'd never marry a mechanic's daughter.” I qui…»
+- ✅ чужая страница · 3271 знаков, фото есть · «"An eight-year-old girl in worn-out sneakers threw herself onto wet pavement so my disabled son coul…»
+- ✅ чужая страница · 2999 знаков, фото есть · «I Found My Daughter Crying Beside A Dumpster After A Birthday Party I brought my daughter to her bes…»
+- ✅ чужая страница · 3004 знаков, фото есть · «"My DIL requested 100 cookies for her Christmas party but refused to pay me after I'd bought all the…»
 
 ### IT (17 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -322,11 +327,16 @@
 - ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1WWefuHcYz/
 - ⏭ уже взята (used, 2026-12-26 21:00): https://www.facebook.com/share/1JcEyE42p9/
 - ⏭ уже взята (used, 2026-12-27 00:00): https://www.facebook.com/share/14zFSrVMQkW/
-- ✅ чужая страница · 1794 знаков, фото есть · «"My son invited a poor, elderly man to spend Christmas with our family. But the moment my 73-year-ol…»
-- ✅ чужая страница · 2487 знаков, фото есть · «My husband forgot to hang up after yelling at me for asking when he'd be home with our newborn daugh…»
-- ✅ чужая страница · 4427 знаков, фото есть · «My boyfriend blocked me for the thirty-seventh time on the night I received the Best Designer of the…»
-- ✅ чужая страница · 3792 знаков, фото есть · «After Five Years Away From Home, I Returned Without Warning, Determined to Discipline My Daughter fo…»
-- ✅ чужая страница · 4719 знаков, фото есть · «On Christmas Eve, My Mother-In-Law Put Her Hands On My 2-Year-Old Daughter While My Husband Sat At T…»
+- ⏭ уже взята (used, 2026-12-27 12:00): https://www.facebook.com/share/1UoCAjhvbf/
+- ⏭ уже взята (used, 2026-12-27 15:00): https://www.facebook.com/share/1G1gcTyR9H/
+- ⏭ уже взята (used, 2026-12-27 18:00): https://www.facebook.com/share/1Cw42TBWSH/
+- ⏭ уже взята (used, 2026-12-27 21:00): https://www.facebook.com/share/1RhmGWJNTz/
+- ⏭ уже взята (used, 2026-12-28 00:00): https://www.facebook.com/share/155Ypno3u19/
+- ✅ чужая страница · 5669 знаков, фото есть · «My Billionaire Husband Was Having Lunch With His Former Girlfriend While Doctors Were Giving Me Emer…»
+- ✅ чужая страница · 5375 знаков, фото есть · «I Announced That I Wouldn't Be Giving Out Christmas Checks This Year — By December 23, Only One of M…»
+- ✅ чужая страница · 5428 знаков, фото есть · «I was paying $15,000 for my husband’s 55th birthday dinner when I heard him through the door, tellin…»
+- ✅ чужая страница · 4247 знаков, фото есть · «"Ten years after my husband threw $30 at me and ordered me out of his life while I was pregnant with…»
+- ✅ чужая страница · 3542 знаков, фото есть · «"On the day we divorced, my husband threw $26 in my face and told me to disappear. Ten years later, …»
 
 ### EN (16 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -485,11 +495,16 @@
 - ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1L2yck5wjG/
 - ⏭ уже взята (used, 2026-12-26 21:00): https://www.facebook.com/share/14zZxqvNbBi/
 - ⏭ уже взята (used, 2026-12-27 00:00): https://www.facebook.com/share/1AMnVZXGFz/
-- ✅ чужая страница · 6859 знаков, фото есть · «Three Minutes After Our Divorce Became Official, I Left With My Two Daughters. Eight Relatives Gathe…»
-- ✅ чужая страница · 4614 знаков, фото есть · «STAND AT ATTENTION AND SALUTE ME!” My Mom’s Arrogant Fiancé, an Army Major, Yelled While Gripping My…»
-- ✅ чужая страница · 2328 знаков, фото есть · «My Granddaughter Came Home From School With All Her Personal Belongings Packed Into a Black Garbage …»
-- ✅ чужая страница · 5093 знаков, фото есть · «On Christmas Eve, My 4-Year-Old Daughter Whispered, “Mommy, I'm Cold… But Daddy Told Me Not To Tell …»
-- ✅ чужая страница · 2955 знаков, фото есть · «A few hours before my heart surgery, I slipped back home and heard my husband give a toast to thirty…»
+- ⏭ уже взята (used, 2026-12-27 12:00): https://www.facebook.com/share/1A8hmboPzF/
+- ⏭ уже взята (used, 2026-12-27 15:00): https://www.facebook.com/share/1AMxMkmKW2/
+- ⏭ уже взята (used, 2026-12-27 18:00): https://www.facebook.com/share/1JJr1QEkLw/
+- ⏭ уже взята (used, 2026-12-27 21:00): https://www.facebook.com/share/1HR5qHUTFp/
+- ⏭ уже взята (used, 2026-12-28 00:00): https://www.facebook.com/share/1CpjMnPe1f/
+- ✅ чужая страница · 3186 знаков, фото есть · «My twin daughters go to college in two different states. This year they both fell in love. I'd waved…»
+- ✅ чужая страница · 3451 знаков, фото есть · «Thirteen years after our divorce, I unexpectedly encountered my ex-husband at a prestigious academic…»
+- ✅ чужая страница · 4247 знаков, фото есть · «"Ten years after my husband threw $30 at me and ordered me out of his life while I was pregnant with…»
+- ✅ чужая страница · 2994 знаков, фото есть · «I arrived at my dad’s hotel gala and heard my stepmother order, “Security, remove her.” Without a wo…»
+- ✅ чужая страница · 6918 знаков, фото есть · «My Husband Sent Me to Prison for Two Years After His Mistress Faked a Miscarriage. Every Month, He B…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -627,9 +642,14 @@
 - ⏭ уже взята (used, 2026-12-26 15:00): https://www.facebook.com/share/18qspaK6yo/
 - ⏭ уже взята (used, 2026-12-26 18:00): https://www.facebook.com/share/1ATzL3mzy7/
 - ⏭ уже взята (used, 2026-12-27 00:00): https://www.facebook.com/share/1CwCvP2vNa/
-- ✅ чужая страница · 2333 знаков, фото есть · «"I was wrapping Christmas presents around midnight when I overheard my husband telling someone on th…»
-- ✅ чужая страница · 4427 знаков, фото есть · «My boyfriend blocked me for the thirty-seventh time on the night I received the Best Designer of the…»
-- ✅ чужая страница · 5110 знаков, фото есть · «Two Days Before Christmas, My Son’s Daycare Director Called At 10:32 A.M. And Declared, “Your 3-Year…»
-- ✅ чужая страница · 4222 знаков, фото есть · «After 28 Days of Watching My Husband Choose His First Love's Little Boy Over Our Own Son, I Heard My…»
-- ✅ чужая страница · 4158 знаков, фото есть · «I'd been awake for 22 hours when I climbed onto the wrong private jet and fell asleep. It belonged t…»
+- ⏭ уже взята (used, 2026-12-27 12:00): https://www.facebook.com/share/1QTaXzqfjN/
+- ⏭ уже взята (used, 2026-12-27 15:00): https://www.facebook.com/share/1Cw42TBWSH/
+- ⏭ уже взята (used, 2026-12-27 18:00): https://www.facebook.com/share/1HHLG2qekJ/
+- ⏭ уже взята (used, 2026-12-27 21:00): https://www.facebook.com/share/1MmTFubRXu/
+- ⏭ уже взята (used, 2026-12-28 00:00): https://www.facebook.com/share/1E8E4fHaSW/
+- ✅ чужая страница · 5375 знаков, фото есть · «I Announced That I Wouldn't Be Giving Out Christmas Checks This Year — By December 23, Only One of M…»
+- ✅ чужая страница · 3451 знаков, фото есть · «Thirteen years after our divorce, I unexpectedly encountered my ex-husband at a prestigious academic…»
+- ✅ чужая страница · 3867 знаков, фото есть · «"At 2:46 a.m., my triplets were sleeping peacefully for the first time in seventeen nights, and inst…»
+- ✅ чужая страница · 2616 знаков, фото есть · «"For 12 years, I bought and wrapped my own $7 Christmas present to hide from our five kids that thei…»
+- ✅ чужая страница · 3592 знаков, фото есть · «I turned to my husband. “One more word from your mother about my salary, and I’ll make her regret it…»
 
