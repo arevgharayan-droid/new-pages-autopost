@@ -18245,3 +18245,4 @@
 {"slot": "2026-12-28 12:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": ["длина текста FB 757 слов (исходник 948, цель ±10%)"], "t": "2026-12-27T21:58:00+00:00", "group": "IT"}
 {"slot": "2026-12-28 12:00", "lang": "EN", "action": "generated", "backend": "subscription", "warnings": ["длина статьи 954 слов"], "t": "2026-12-27T21:58:01+00:00", "group": "EN"}
 {"slot": "2026-12-28 12:00", "lang": "IT", "action": "wp_post", "id": 41042, "status": "future", "t": "2026-12-27T21:58:02+00:00", "group": "IT"}
+{"slot": "2026-12-28 12:00", "lang": "EN", "action": "wp_post", "id": 41043, "status": "future", "t": "2026-12-27T21:58:02+00:00", "group": "EN"}
