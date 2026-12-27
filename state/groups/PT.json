@@ -18,6 +18,7 @@
   "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
   "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
   "0cf73c34370d5260bf06": "2026-12-25T05:30:13+00:00",
+  "0e0eba48fef46baba4da": "2026-12-27T22:16:06+00:00",
   "0f17494b4d17f87e9c57": "2026-12-15T22:38:11+00:00",
   "0f330fd04862f24a102d": "2026-12-19T17:48:47+00:00",
   "0f72306a03676de963ff": "2026-12-19T17:48:47+00:00",
@@ -40,6 +41,7 @@
   "1f03af091b98a193f8c2": "2026-12-17T06:37:27+00:00",
   "1f226bc28e6534f4fee9": "2026-12-23T23:12:28+00:00",
   "1f47424d4cefd55e41ef": "2026-12-14T23:08:19+00:00",
+  "1f674b7c7462805ab776": "2026-12-27T22:16:06+00:00",
   "1fa9f35f234c63a1907f": "2026-12-23T23:06:07+00:00",
   "219c9101ad7902e5e81f": "2026-12-17T06:22:44+00:00",
   "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
@@ -139,9 +141,11 @@
   "78ef69e9a84556768e51": "2026-12-18T06:22:43+00:00",
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
+  "7fbb6659eeaf2fa253a3": "2026-12-27T22:16:06+00:00",
   "86944151ba6a4fd9c22d": "2026-12-17T06:22:44+00:00",
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
+  "8c25109acfbe6653aeb4": "2026-12-27T22:16:06+00:00",
   "8c754e6b444d74bff7ee": "2026-12-18T06:17:15+00:00",
   "8ea171509971f2631f92": "2026-12-25T05:36:16+00:00",
   "8fb87bacf11c0969d773": "2026-12-23T20:51:17+00:00",
@@ -19021,7 +19025,93 @@
    }
   },
   "2026-12-28 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "12 Jahre lang kaufte ich mir mein eigenes Weihnachtsgeschenk für 7 Dollar, damit die Kinder nichts merkten – dieses Jahr überreichten sie uns zwei identische Kisten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41075,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante 12 años me compré y envolví mi propio regalo de Navidad para que mis hijos no supieran que su padre nunca me daba nada, hasta que me entregaron dos cajas idénticas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41077,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Twaalf jaar kocht ik mijn eigen kerstcadeau van 7 dollar, tot onze kinderen ons twee identieke dozen gaven",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41074,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante 12 anos, embrulhei meu próprio presente de Natal de 7 dólares para esconder dos nossos filhos que o pai nunca me dava nada, até que eles nos entregaram duas caixas idênticas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41076,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939739253_1762891081896250_9135516383234439488_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=j-RrcVeW2M8Q7kNvwGriChQ&_nc_oc=Ado32oLdHlc2hbWeZzfoB4LFYgwxaL43tD-aGKkjXK8x3nEB7eCFFiOqDQDtkmBU7W8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-wNrz3WZTTIlJykRSMDaNA&_nc_tpa=Q5bMBQLFwfMBB8KJhJHi_HuTKoWw38ac-0Rkzka8QHs6zHENgo1tesLaC8L2T9RUp0nop8OBWQa5xD9_Uw&oh=00_AQZQ5XuydPlrNGE8v3L1J-G7hr0jZnwLtSpgTMQF-1jpQg&oe=6B375FFF",
@@ -19033,7 +19123,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-2100-pt.jpg"
    },
    "source_key": "post:100045261260562_1762891111896247",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19825,7 +19915,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-28 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",
