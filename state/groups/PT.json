@@ -80,6 +80,7 @@
   "486ec44bd906c80c1ef4": "2026-12-23T23:24:46+00:00",
   "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
+  "49ed5b535fc5c568f0a6": "2026-12-27T21:58:14+00:00",
   "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
   "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
   "4ec2ffc0044c0a568122": "2026-12-26T22:33:28+00:00",
@@ -117,6 +118,7 @@
   "66dd6fbd4b2f121e9b12": "2026-12-15T22:32:59+00:00",
   "681f05fc7f8006b9ea02": "2026-12-17T20:59:03+00:00",
   "6cc42360dd1331309efc": "2026-12-15T22:22:54+00:00",
+  "6ce26d74ce313319655f": "2026-12-27T21:58:14+00:00",
   "6e17dd1fe8df55fd6893": "2026-12-14T22:36:25+00:00",
   "6eec1775dbd1578e0e84": "2026-12-17T06:37:27+00:00",
   "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
@@ -189,6 +191,7 @@
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
   "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c09506f4e981ca8dfdca": "2026-12-25T22:43:49+00:00",
+  "c0f14f0117476a610a67": "2026-12-27T21:58:14+00:00",
   "c1933e4859fccba481c2": "2026-12-17T06:06:59+00:00",
   "c4347caf0dc10624142b": "2026-12-15T22:28:58+00:00",
   "c48d26893631f9b1c645": "2026-12-15T22:16:40+00:00",
@@ -234,6 +237,7 @@
   "f138a5289c661d853813": "2026-12-25T05:30:13+00:00",
   "f1430efd5b4453ae20c4": "2026-12-14T22:36:25+00:00",
   "f157d94ffa4cd04c26ba": "2026-12-26T22:39:30+00:00",
+  "f1b22ad83c2ddc4177da": "2026-12-27T21:58:14+00:00",
   "f42655b147146a0ddac8": "2026-12-20T08:44:03+00:00",
   "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
   "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
@@ -18214,7 +18218,93 @@
    }
   },
   "2026-12-28 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich sagte, es gäbe dieses Jahr keine Weihnachtsschecks – am 23. Dezember wollte nur noch eines meiner sieben Enkelkinder kommen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41046,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Les dije a mis hijos y nietos que este año no habría cheques de Navidad: el 23 de diciembre, solo uno de mis siete nietos seguía queriendo venir",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41048,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik zei dat er dit jaar geen kerstcheques zouden komen: op 23 december wilde nog maar één van mijn zeven kleinkinderen langskomen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41045,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Avisei que não haveria cheques de Natal — no dia 23, só um dos meus sete netos ainda queria vir",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41047,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-28T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/939742289_1607298908087787_602157800481549900_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=XTidgU2CoMkQ7kNvwE-_elo&_nc_oc=AdpImQO9cwUxjzAmLPwXCeyzdL5pElwbkjDtocpVMxb_gUYJIr7MigC4GKrU8I8Gszo&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=SjwHw_VArbn_gXtAo9oY8w&_nc_tpa=Q5bMBQJCHDgZM1KiVaZ5R5mPky-wT1_nfRFyMtOgLTSb241kyQ12I5Ks3vNISppGK3aM_FTojHFF0KCbDQ&oh=00_AQYlHmgm7shEeGYgR_4EFAu1H4zu9SS4t6TcNRBH1P4XUg&oe=6B3752AE",
@@ -18226,7 +18316,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1200-pt.jpg"
    },
    "source_key": "post:100064230806326_1607299101421101",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19177,7 +19267,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-28 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1631396592353734": {
    "fingerprint": "ca36f6987d1f9af15542",
