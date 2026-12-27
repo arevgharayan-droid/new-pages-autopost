@@ -18754,7 +18754,23 @@
   "2026-12-28 18:00": {
    "langs": {},
    "slot_iso": "2026-12-28T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930207454_122140006760734825_6955607145416096600_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sYqr9Kdr8IEQ7kNvwFqB4ds&_nc_oc=AdoLHSG0SS8PDjd0WHJF_VIZh8u70-nLxobLv6AlaimPodhAXwj-2EDumlE3HUttCQA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vKrrYMJ23KCHCI4vXX3wJg&_nc_tpa=Q5bMBQJRDobvphv2VTdAZSmGICbPiGdr9uK6vox8dCUEw8vsVxIco_5BNZwK_TxBlJcqgmguK3_zgxxpxA&oh=00_AQa9RlH4Gz_7sd5fQQT8cUZBRiL6hGUpDDi9SudVRL5LeA&oe=6B374D29",
+    "link": "https://www.facebook.com/share/1AU7JxwLX9/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"At 2:46 a.m., my triplets were sleeping peacefully for the first time in seventeen nights, and instead of thanking the young housekeeper who had comforted them, I humiliated her and threw her out. Hours later, a question from my nanny about the girl's godmother would lead me to a heartbreaking secret behind the two cups of coffee she had prepared every day for sixteen years.\n\n“GET YOUR HANDS OFF MY CHILDREN! YOU'RE FIRED!”\n\nMy furious voice shattered the silence of my luxurious penthouse on Manhattan's Upper East Side. All three of my babies immediately woke up screaming.\n\nAt forty-one, I was a billionaire who owned six luxury hotels, yet I couldn't manage a single peaceful night inside my own home.\n\nStanding beside the cribs was Rosie Callahan, a twenty-four-year-old housekeeper wearing a simple gray uniform. She had worked for me for only two days, and her fingers were gently wrapped around my youngest son's tiny hand.\n\n“Sir, please, I can explain,” she whispered, quickly standing up.\n\n“You have no right to touch my children! I pay qualified professionals to do that!”\n\nShe lowered her eyes without arguing.\n\nMy three-month-old sons, Mason, Dylan, and Gabe, had lost their mother, Ellen, shortly after birth because of unexpected complications. Since then, grief had turned me into an angry, emotionally distant man who was terrified of even holding his own children.\n\nI'd hired five nannies in less than a month, exhausting them with my demands and the babies' relentless crying. Their nursery contained expensive smart cribs, surveillance cameras, advanced sensors, and imported toys, yet nothing seemed capable of comforting them.\n\nRosie explained that she'd entered the nursery to collect towels while the night nurse prepared their bottles next door. Hearing their desperate cries, she'd washed her hands, checked their diapers, and asked the nurse for permission to comfort them.\n\nShe'd held each baby separately, singing an old lullaby until they settled. Then she'd placed them safely on their backs in their individual cribs and remained beside them.\n\n“They just needed someone close, sir,” she said softly. “Someone to make them feel safe.”\n\nHer words wounded my pride.\n\n“My children don't need advice from a cleaning lady.”\n\n“I'm sorry, sir. I never meant to disrespect you.”\n\n“Pack your things and leave.”\n\nBefore walking away, Rosie glanced at my sons with an expression that looked almost maternal.\n\n“When Gabe cries, Mason usually wakes up. Dylan settles when you speak slowly to him. They're triplets, sir, but they're three different little boys.”\n\nThe realization that a housekeeper who had been there for two days understood my children better than I did was unbearable.\n\n“GET OUT OF MY HOME!”\n\nWithout another word, she placed her spare uniform on the table and disappeared through the doorway.\n\nI switched on the lights, determined to prove everything was under control. Instead, Mason began screaming, Dylan followed, and little Gabe waved his tiny fists desperately.\n\nI tried comforting him, but my awkward movements only made things worse.\n\nThen Gabe suddenly stopped crying.\n\nHis little mouth opened as he struggled to draw a breath, and his breathing became frighteningly irregular.\n\n“Gabe? Buddy, look at Daddy!”\n\nThe night nurse rushed inside, took one look at him, and immediately called 911.\n\n“We need emergency medical assistance! Three-month-old infant experiencing difficulty breathing!”\n\nMy entire body froze as I stared helplessly at my son, terrified that I was about to lose another person I loved.\n\nThen a familiar voice came from the hallway.\n\n“Mr. Voss! What's wrong with the baby?”\n\nI turned around.\n\nRosie was rushing toward me—the very woman I had just humiliated, and the woman whose extraordinary secret would soon shatter everything I believed about love, grief, and money.\n\nRead more in the comment 👇\"",
+    "wp_media_id": 41060,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-pt.jpg"
+   },
+   "source_key": "post:61572044756992_122140007018734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-28 21:00": {
    "langs": {},
@@ -20162,6 +20178,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-26 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122140007018734825": {
+   "fingerprint": "c6d1e2bb26c870ff572a",
+   "link": "https://www.facebook.com/share/1AU7JxwLX9/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-28 18:00",
+   "status": "reserved"
   },
   "post:61576792898556_122132885702893096": {
    "fingerprint": "aea429beafadefe97978",
