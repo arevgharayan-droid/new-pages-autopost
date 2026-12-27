@@ -2,6 +2,8 @@
  "enabled_since": "2026-11-28T03:15:49+04:00",
  "output_fps": {
   "001ae78bbbf022c3b5a7": "2026-12-25T05:30:13+00:00",
+  "00339b8780335b7debe6": "2026-12-27T22:21:39+00:00",
+  "00a008923705e47f45ed": "2026-12-27T22:21:39+00:00",
   "0111856c075771ac0263": "2026-12-17T06:01:03+00:00",
   "01a483f31f763fb74224": "2026-12-14T23:08:19+00:00",
   "03796a5be3e82246dabe": "2026-12-18T06:33:32+00:00",
@@ -92,6 +94,7 @@
   "50b05939c3cb98b0dc3f": "2026-12-26T22:39:30+00:00",
   "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
   "5314442d53c1e9c40230": "2026-12-13T23:41:50+00:00",
+  "54bcd50dd437ca3d24f3": "2026-12-27T22:21:39+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
   "555f20908a43225531dc": "2026-12-25T22:49:20+00:00",
   "55a45a11015fe2cfdab3": "2026-12-26T22:50:48+00:00",
@@ -192,6 +195,7 @@
   "b2d038f2c53825ff1466": "2026-12-14T00:05:14+00:00",
   "b336f63ba2c7c5bc2672": "2026-12-27T22:04:19+00:00",
   "b3931d686c27f022ba4e": "2026-12-25T05:42:23+00:00",
+  "b4085c3f7dffeccfe46b": "2026-12-27T22:21:39+00:00",
   "b5f2bb12c7410c3dfd4e": "2026-12-26T22:55:49+00:00",
   "b7ac281fbabfe93db2c7": "2026-12-13T23:41:50+00:00",
   "b80c2f09bb9c4964a5f4": "2026-12-14T22:49:10+00:00",
@@ -19290,7 +19294,99 @@
    }
   },
   "2026-12-29 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als meine Schwiegermutter beim Frühstück meine Bankkarte forderte, reichte ich ihr stattdessen einen versiegelten Umschlag",
+     "warnings": [
+      "длина текста FB 470 слов (исходник 572, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41084,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegra me exigió mi tarjeta delante de toda la familia, pero lo que le entregué en un sobre la dejó sin color",
+     "warnings": [
+      "длина текста FB 484 слов (исходник 572, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41086,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze eiste mijn bankpas aan het ontbijt, maar ik overhandigde haar een verzegelde envelop die haar gezicht deed betrekken",
+     "warnings": [
+      "длина текста FB 473 слов (исходник 572, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41083,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha sogra exigiu meu cartão na frente de toda a família, e o envelope que entreguei a ela mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41085,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939740921_1761921318659893_3414270591483296308_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dGHNz29b9QEQ7kNvwFqJkoe&_nc_oc=AdqU34-VKdgARcFUm6-UZXC8p_1KSLEl0AybRIjpuN9A8_lekwJez1RZKj1JC784Muc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=f9cd5UzRXg535BlnJFwTsw&_nc_tpa=Q5bMBQKgjS5Eeu_lZp97u6DQYJvmmQtjN6L4tmchhThz2-Hy7rAKCWHAxRBpLDy98lZHjGeEogWndJ2rCQ&oh=00_AQanaTaQww9aeONsmtlJ4cDipb-mYMhQmRx5QbT01TfJeg&oe=6B3761A3",
@@ -19302,7 +19398,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-pt.jpg"
    },
    "source_key": "post:100045261260562_1761921461993212",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20089,7 +20185,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1762891111896247": {
    "fingerprint": "be5fcc0740539de2c531",
