@@ -1932,7 +1932,7 @@
   "1332465683280302_122131347951419554": "2026-12-27T11:13:25+00:00",
   "1332465683280302_122131348743419554": "2026-12-27T14:13:16+00:00",
   "1332465683280302_122131349421419554": "2026-12-27T17:13:22+00:00",
-  "1332465683280302_122131406037419554": "2026-12-27T11:36:07+00:00"
+  "1332465683280302_122131406037419554": "2026-12-27T20:13:35+00:00"
  },
  "slots": {
   "2026-12-14 00:00": {
@@ -17570,21 +17570,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149555515384397_3747444988742186",
        "error": null,
        "last_attempt": "2026-12-27T15:37:07+04:00",
        "mode": "schedule",
        "photo_id": "122149555455384397",
        "post_id": "1305129636009664_122149555515384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131406037419554_1174408235234844",
        "error": null,
        "last_attempt": "2026-12-27T15:36:04+04:00",
        "mode": "schedule",
        "photo_id": "122131405983419554",
        "post_id": "1332465683280302_122131406037419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Hours Before My Heart Surgery, I Overheard My Husband Toast to My Death, and Then Learned the Truth About My Parents' Plane Crash",
@@ -17649,7 +17653,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-0000-en.jpg"
    },
    "source_key": "post:100064502274900_1649905040502889",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
