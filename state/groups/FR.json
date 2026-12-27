@@ -18651,12 +18651,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122141554431478092_1130202669974017",
        "error": null,
        "last_attempt": "2026-12-27T02:54:13+04:00",
        "mode": "schedule",
        "photo_id": "122141554377478092",
        "post_id": "1359229170603183_122141554431478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Deux jours après l'enterrement de son père, mon mari est entré dans notre cuisine avec sa maîtresse de 26 ans et m'a lancé : « Je vais hériter de 4 millions, vous vous débrouillerez, ta fille et toi",
@@ -18711,7 +18712,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261227-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122157296187043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
