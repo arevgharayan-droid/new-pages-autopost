@@ -18953,12 +18953,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198309120740204_1502440695285614",
        "error": null,
        "last_attempt": "2026-12-28T02:17:00+04:00",
        "mode": "schedule",
        "photo_id": "122198309090740204",
        "post_id": "522563040946534_122198309120740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ho sentito mio marito dire «Spero che quella maiala non si presenti» al suo compleanno da 15.000 dollari, e ho risposto con due sole parole",
@@ -19009,7 +19011,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-it.jpg"
    },
    "source_key": "post:100064230806326_1604983461652665",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
