@@ -2083,7 +2083,7 @@
   "1359229170603183_122141774307478092": "2026-12-28T08:13:48+00:00",
   "1359229170603183_122141774895478092": "2026-12-28T11:14:09+00:00",
   "1359229170603183_122141775687478092": "2026-12-28T14:13:43+00:00",
-  "1359229170603183_122141776167478092": "2026-12-27T22:19:24+00:00",
+  "1359229170603183_122141776167478092": "2026-12-28T17:14:01+00:00",
   "1359229170603183_122141776665478092": "2026-12-27T22:24:52+00:00"
  },
  "slots": {
@@ -18657,21 +18657,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146138101427489_3170043639993992",
        "error": null,
        "last_attempt": "2026-12-28T02:21:26+04:00",
        "mode": "schedule",
        "photo_id": "122146138047427489",
        "post_id": "1349968994863034_122146138101427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141776167478092_1640954511400582",
        "error": null,
        "last_attempt": "2026-12-28T02:19:21+04:00",
        "mode": "schedule",
        "photo_id": "122141776113478092",
        "post_id": "1359229170603183_122141776167478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Je l'ai retrouvée en larmes près d'une benne après l'anniversaire de sa meilleure amie, puis la petite Charlotte a tendu les mains",
@@ -18728,7 +18732,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-2100-fr.jpg"
    },
    "source_key": "post:100044802900629_1718988062937941",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
