@@ -18636,12 +18636,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141776665478092_2300273187556929",
        "error": null,
        "last_attempt": "2026-12-28T02:24:50+04:00",
        "mode": "schedule",
        "photo_id": "122141776629478092",
        "post_id": "1359229170603183_122141776665478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma belle-fille m'a demandé 100 biscuits de Noël sans jamais me payer, mais quand mon fils a découvert la vérité, elle a vite regretté",
@@ -18696,7 +18698,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-fr.jpg"
    },
    "source_key": "post:100045261260562_1762832218568803",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
