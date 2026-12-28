@@ -18699,12 +18699,13 @@
       "522563040946534": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122198308166740204_4550179101915371",
        "error": null,
        "last_attempt": "2026-12-28T02:03:53+04:00",
        "mode": "schedule",
        "photo_id": "122198308106740204",
        "post_id": "522563040946534_122198308166740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mentre io lottavo in sala parto, mio marito miliardario pranzava con l'ex: mi offrì 5 milioni per sparire con nostro figlio, e io feci una sola telefonata",
@@ -18757,7 +18758,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1200-it.jpg"
    },
    "source_key": "post:61581309613138_122157407193043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
