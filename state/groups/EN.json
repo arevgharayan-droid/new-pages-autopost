@@ -1932,7 +1932,7 @@
   "1332465683280302_122131516929419554": "2026-12-28T08:13:37+00:00",
   "1332465683280302_122131517331419554": "2026-12-28T11:13:57+00:00",
   "1332465683280302_122131517943419554": "2026-12-28T17:13:31+00:00",
-  "1332465683280302_122131518621419554": "2026-12-27T22:16:11+00:00",
+  "1332465683280302_122131518621419554": "2026-12-28T20:13:11+00:00",
   "1332465683280302_122131519857419554": "2026-12-28T14:13:35+00:00"
  },
  "slots": {
@@ -17832,21 +17832,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149675857384397_1144227891756737",
        "error": null,
        "last_attempt": "2026-12-28T02:19:37+04:00",
        "mode": "schedule",
        "photo_id": "122149675803384397",
        "post_id": "1305129636009664_122149675857384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131518621419554_1186164287724347",
        "error": null,
        "last_attempt": "2026-12-28T02:16:09+04:00",
        "mode": "schedule",
        "photo_id": "122131518561419554",
        "post_id": "1332465683280302_122131518621419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Husband Sent Me to Prison After His Mistress Faked a Miscarriage — On the Day I Was Released, He Learned the Terrifying Truth",
@@ -17911,7 +17915,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-en.jpg"
    },
    "source_key": "post:100045261260562_1762715368580488",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
