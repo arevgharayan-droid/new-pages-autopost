@@ -245,7 +245,6 @@
  "outputs": {
   "1024244057448787_122132481561305242": "2026-12-14T17:10:15+00:00",
   "1024244057448787_122132482767305242": "2026-12-14T20:10:15+00:00",
-  "1024244057448787_122132484963305242": "2026-12-14T14:10:25+00:00",
   "1024244057448787_122132696763305242": "2026-12-15T07:09:41+00:00",
   "1024244057448787_122132700603305242": "2026-12-15T10:10:36+00:00",
   "1024244057448787_122132704101305242": "2026-12-15T17:40:18+00:00",
@@ -307,7 +306,6 @@
   "1024244057448787_122134383825305242": "2026-12-27T22:24:12+00:00",
   "1087024577829555_122129315037306568": "2026-12-14T17:12:11+00:00",
   "1087024577829555_122129315391306568": "2026-12-14T20:12:07+00:00",
-  "1087024577829555_122129315865306568": "2026-12-14T14:12:21+00:00",
   "1087024577829555_122129387961306568": "2026-12-15T07:11:06+00:00",
   "1087024577829555_122129388495306568": "2026-12-15T10:12:32+00:00",
   "1087024577829555_122129388981306568": "2026-12-15T17:42:11+00:00",
@@ -369,7 +367,6 @@
   "1087024577829555_122130507951306568": "2026-12-27T22:24:30+00:00",
   "1152263657979221_122128093359422051": "2026-12-14T17:08:01+00:00",
   "1152263657979221_122128093845422051": "2026-12-14T20:08:07+00:00",
-  "1152263657979221_122128094835422051": "2026-12-14T14:08:09+00:00",
   "1152263657979221_122128215453422051": "2026-12-15T07:08:04+00:00",
   "1152263657979221_122128216029422051": "2026-12-15T10:08:19+00:00",
   "1152263657979221_122128217157422051": "2026-12-15T17:38:08+00:00",
@@ -431,7 +428,6 @@
   "1152263657979221_122129966265422051": "2026-12-27T22:22:38+00:00",
   "1171031499435218_122137640001427262": "2026-12-14T17:08:22+00:00",
   "1171031499435218_122137640481427262": "2026-12-14T20:08:21+00:00",
-  "1171031499435218_122137641639427262": "2026-12-14T14:08:30+00:00",
   "1171031499435218_122137782027427262": "2026-12-15T07:08:16+00:00",
   "1171031499435218_122137782795427262": "2026-12-15T10:08:43+00:00",
   "1171031499435218_122137784175427262": "2026-12-15T17:38:26+00:00",
@@ -493,7 +489,6 @@
   "1171031499435218_122139775005427262": "2026-12-27T22:22:57+00:00",
   "1173139019226829_122130072867434484": "2026-12-14T17:08:44+00:00",
   "1173139019226829_122130073179434484": "2026-12-14T20:08:42+00:00",
-  "1173139019226829_122130073659434484": "2026-12-14T14:08:52+00:00",
   "1173139019226829_122130203901434484": "2026-12-15T07:08:30+00:00",
   "1173139019226829_122130204981434484": "2026-12-15T10:09:06+00:00",
   "1173139019226829_122130205683434484": "2026-12-15T17:38:48+00:00",
@@ -555,7 +550,6 @@
   "1173139019226829_122132245803434484": "2026-12-27T22:23:30+00:00",
   "1174850269054562_122134089945429628": "2026-12-14T17:09:07+00:00",
   "1174850269054562_122134090227429628": "2026-12-14T20:09:05+00:00",
-  "1174850269054562_122134090839429628": "2026-12-14T14:09:14+00:00",
   "1174850269054562_122134227957429628": "2026-12-15T07:08:47+00:00",
   "1174850269054562_122134228281429628": "2026-12-15T10:09:28+00:00",
   "1174850269054562_122134228917429628": "2026-12-15T17:39:10+00:00",
@@ -617,7 +611,6 @@
   "1174850269054562_122136136065429628": "2026-12-27T22:23:12+00:00",
   "1177473045460010_122133274119417362": "2026-12-14T17:09:30+00:00",
   "1177473045460010_122133274503417362": "2026-12-14T20:09:27+00:00",
-  "1177473045460010_122133275253417362": "2026-12-14T14:09:38+00:00",
   "1177473045460010_122133475557417362": "2026-12-15T07:09:04+00:00",
   "1177473045460010_122133476397417362": "2026-12-15T10:09:50+00:00",
   "1177473045460010_122133477285417362": "2026-12-15T17:39:31+00:00",
@@ -1505,7 +1498,6 @@
   "122173542986730181": "2026-12-27T22:24:47+00:00",
   "1235586376308601_122128841559438484": "2026-12-14T17:09:53+00:00",
   "1235586376308601_122128842033438484": "2026-12-14T20:09:50+00:00",
-  "1235586376308601_122128842741438484": "2026-12-14T14:10:02+00:00",
   "1235586376308601_122128964205438484": "2026-12-15T07:09:23+00:00",
   "1235586376308601_122128964529438484": "2026-12-15T10:10:14+00:00",
   "1235586376308601_122128964913438484": "2026-12-15T17:39:55+00:00",
@@ -1565,7 +1557,6 @@
   "1235586376308601_122130854331438484": "2026-12-28T14:10:02+00:00",
   "1235586376308601_122130855429438484": "2026-12-28T17:10:08+00:00",
   "1235586376308601_122130855795438484": "2026-12-27T22:23:24+00:00",
-  "1244444885420265_122136976887427595": "2026-12-14T17:07:48+00:00",
   "1244444885420265_122136977457427595": "2026-12-14T20:07:42+00:00",
   "1244444885420265_122137151151427595": "2026-12-15T07:07:49+00:00",
   "1244444885420265_122137151817427595": "2026-12-15T10:07:53+00:00",
@@ -1628,7 +1619,6 @@
   "1244444885420265_122139481941427595": "2026-12-27T22:22:03+00:00",
   "1302761819594789_122133847329502416": "2026-12-14T17:10:41+00:00",
   "1302761819594789_122133848085502416": "2026-12-14T20:10:42+00:00",
-  "1302761819594789_122133849201502416": "2026-12-14T14:10:46+00:00",
   "1302761819594789_122134064691502416": "2026-12-15T07:09:57+00:00",
   "1302761819594789_122134065543502416": "2026-12-15T10:11:02+00:00",
   "1302761819594789_122134066377502416": "2026-12-15T17:40:41+00:00",
@@ -1690,7 +1680,6 @@
   "1302761819594789_122137368909502416": "2026-12-27T22:23:57+00:00",
   "1415822921604354_122128750005501700": "2026-12-14T17:11:02+00:00",
   "1415822921604354_122128751379501700": "2026-12-14T20:10:59+00:00",
-  "1415822921604354_122128752753501700": "2026-12-14T14:11:06+00:00",
   "1415822921604354_122129008965501700": "2026-12-15T07:10:13+00:00",
   "1415822921604354_122129009805501700": "2026-12-15T10:11:21+00:00",
   "1415822921604354_122129010981501700": "2026-12-15T17:41:02+00:00",
@@ -1752,7 +1741,6 @@
   "1415822921604354_122132102481501700": "2026-12-27T22:23:47+00:00",
   "1419259861265391_122122014237514001": "2026-12-14T17:11:24+00:00",
   "1419259861265391_122122014843514001": "2026-12-14T20:11:21+00:00",
-  "1419259861265391_122122016637514001": "2026-12-14T14:11:29+00:00",
   "1419259861265391_122122219815514001": "2026-12-15T07:10:30+00:00",
   "1419259861265391_122122220583514001": "2026-12-15T10:11:46+00:00",
   "1419259861265391_122122221393514001": "2026-12-15T17:41:25+00:00",
@@ -1814,7 +1802,6 @@
   "1419259861265391_122125355103514001": "2026-12-27T22:23:35+00:00",
   "1493487907172332_122121171723520102": "2026-12-14T17:11:47+00:00",
   "1493487907172332_122121172173520102": "2026-12-14T20:11:45+00:00",
-  "1493487907172332_122121173181520102": "2026-12-14T14:11:54+00:00",
   "1493487907172332_122121451419520102": "2026-12-15T07:10:46+00:00",
   "1493487907172332_122121452523520102": "2026-12-15T10:12:09+00:00",
   "1493487907172332_122121453195520102": "2026-12-15T17:41:47+00:00",
@@ -1876,7 +1863,6 @@
   "1493487907172332_122124480561520102": "2026-12-27T22:23:40+00:00",
   "580671671787911_122172538604730181": "2026-12-14T17:12:34+00:00",
   "580671671787911_122172538934730181": "2026-12-14T20:12:33+00:00",
-  "580671671787911_122172539762730181": "2026-12-14T14:12:43+00:00",
   "580671671787911_122172605636730181": "2026-12-15T07:11:22+00:00",
   "580671671787911_122172606374730181": "2026-12-15T10:12:56+00:00",
   "580671671787911_122172606656730181": "2026-12-15T17:42:35+00:00",
@@ -1938,275 +1924,6 @@
   "580671671787911_122173543046730181": "2026-12-27T22:24:47+00:00"
  },
  "slots": {
-  "2026-12-14 21:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128093359422051_993465566890717",
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122128093329422051",
-       "post_id": "1152263657979221_122128093359422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137640001427262_2718111811988992",
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122137639971427262",
-       "post_id": "1171031499435218_122137640001427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130072867434484_4612574602318077",
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122130072837434484",
-       "post_id": "1173139019226829_122130072867434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134089945429628_3127334024280316",
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122134089837429628",
-       "post_id": "1174850269054562_122134089945429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133274119417362_4655439374727281",
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122133274089417362",
-       "post_id": "1177473045460010_122133274119417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128841559438484_992960927228491",
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122128841523438484",
-       "post_id": "1235586376308601_122128841559438484",
-       "status": "done"
-      }
-     },
-     "title": "Silvester: Schwiegermutter spuckt in den Teller meines Sohnes und droht mit dem Kinderheim – dann klingelte es an der Tür",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39992,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129315037306568_2710692789365584",
-       "error": null,
-       "last_attempt": "2026-12-14T03:55:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122129315007306568",
-       "post_id": "1087024577829555_122129315037306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172538604730181_1967557394208243",
-       "error": null,
-       "last_attempt": "2026-12-14T03:55:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122172538574730181",
-       "post_id": "580671671787911_122172538604730181",
-       "status": "done"
-      }
-     },
-     "title": "Mi suegra escupió en el plato de mi hijo de 7 años en Nochevieja y le dijo que mañana iría a un orfanato, pero cuando sonó el timbre, la sonrisa de mi esposo se esfumó",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39994,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136976887427595_1143158865015113",
-       "error": null,
-       "last_attempt": "2026-12-14T03:52:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122136976851427595",
-       "post_id": "1244444885420265_122136976887427595",
-       "status": "done"
-      }
-     },
-     "title": "Mijn schoonmoeder spuugde tijdens het oudejaarsdiner in het bord van mijn zevenjarige zoon en zei dat hij morgen naar een kindertehuis ging, maar toen ging de deurbel",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39991,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132481561305242_1727345372421512",
-       "error": null,
-       "last_attempt": "2026-12-14T03:55:02+04:00",
-       "mode": "schedule",
-       "photo_id": "122132481531305242",
-       "post_id": "1024244057448787_122132481561305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133847329502416_2639053499853204",
-       "error": null,
-       "last_attempt": "2026-12-14T03:54:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122133847293502416",
-       "post_id": "1302761819594789_122133847329502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128750005501700_1592875442605878",
-       "error": null,
-       "last_attempt": "2026-12-14T03:54:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122128749969501700",
-       "post_id": "1415822921604354_122128750005501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122122014237514001_1157595816858113",
-       "error": null,
-       "last_attempt": "2026-12-14T03:53:57+04:00",
-       "mode": "schedule",
-       "photo_id": "122122014207514001",
-       "post_id": "1419259861265391_122122014237514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121171723520102_2189043308649320",
-       "error": null,
-       "last_attempt": "2026-12-14T03:54:09+04:00",
-       "mode": "schedule",
-       "photo_id": "122121171687520102",
-       "post_id": "1493487907172332_122121171723520102",
-       "status": "done"
-      }
-     },
-     "title": "Na ceia de Ano Novo, minha sogra cuspiu no prato do meu filho de 7 anos e disse: \"Coma tudo. Amanhã você vai para um orfanato.\" Meu marido riu — e então a campainha tocou",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39993,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-14T21:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937451565_122155562931043653_7478975547511691681_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mg2SajMiVDMQ7kNvwFZ4J_J&_nc_oc=AdqdAFdHdgr0Bjy74I4N-GJ0Ry2r3x32Mk2EnK65WzkfzoHWZZCt0UTFk8NEIU48kGQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=yJok2nK_tQvUYBAzMGrh3A&_nc_tpa=Q5bMBQKlb-E1n9IqCSJzB69XSlnDVKxc7_6TR46Yd8h3OlmlHEv8yCO1_nfO-eRKvpIk3qFpJa4wQr_pIA&oh=00_AQWi0OByb_o43SYYI3Wl1MLpwuiWFe6zXD7AvbZrkGH7OQ&oe=6B250557",
-    "link": "https://www.facebook.com/share/155TTHEFeex/",
-    "origin": "manual",
-    "page_id": "61581309613138",
-    "text": "During New Year's Eve Dinner, My Mother-In-Law Spat Into My 7-Year-Old Son's Plate And Said, “Eat Up. Tomorrow, You're Going To An Orphanage.” My Husband Laughed, And His Sister Smiled. When My Little Boy Burst Into Tears And Promised To Be Good, I Quietly Pressed A Button In My Pocket. They Thought Threatening To Take My Son Away Would Make Me Surrender Half Of My $1.1 Million Home. Then The Doorbell Rang — And My Husband's Smile Disappeared.\nThe New Year's Eve I Chose My Son\n\n“Finish what's on your plate, young man. Tomorrow, you'll be living in a children's home, and nobody there is going to put up with your nonsense.”\n\nMy mother-in-law leaned across our beautifully decorated dining table, pulled my seven-year-old son's plate toward herself, and deliberately spat into his dinner before sliding it back in front of him.\n\nFor a moment, I couldn't believe what I had witnessed. Around us, candles flickered inside glass holders, a silver garland hung above the fireplace, and the cheerful voices of a New Year's Eve television special drifted from the adjoining living room. Everything looked like the picture of a happy American family celebrating the holidays together, yet my little boy sat trembling in his chair, staring at the food he had been enjoying only moments earlier.\n\nMy husband, sitting directly across from me, gave an uncomfortable chuckle.\n\n“Come on, Natalie. Mom's only joking. Don't make a whole thing out of it.”\n\nI looked at him, searching for some indication that he understood what had just happened, but instead of defending the child he had once promised to love as his own, he reached for his wineglass.\n\nUnderneath the table, I slipped my hand into the pocket of my cardigan and pressed a small emergency button.\n\nThen I stood up.\n\nWhat my husband's family didn't know was that I had spent the previous several days uncovering a carefully organized scheme involving my savings, my property, and, most unforgivably, my little boy.\n\nThey believed they were about to begin the new year considerably wealthier than they had ended the old one.\n\nInstead, that evening marked the beginning of the unraveling of everything they had planned.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Pin” comment and give us a “Like” to receive the full story.) 👇",
-    "wp_media_id": 39989,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-2100-pt.jpg"
-   },
-   "source_key": "post:61581309613138_122155563129043653",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-15 00:00": {
    "langs": {
     "AR": {

@@ -1962,7 +1962,7 @@
   "1332465683280302_122131406037419554": "2026-12-27T20:13:35+00:00",
   "1332465683280302_122131516929419554": "2026-12-28T08:13:37+00:00",
   "1332465683280302_122131517331419554": "2026-12-28T11:13:57+00:00",
-  "1332465683280302_122131517943419554": "2026-12-27T22:10:24+00:00",
+  "1332465683280302_122131517943419554": "2026-12-28T17:13:31+00:00",
   "1332465683280302_122131518621419554": "2026-12-27T22:16:11+00:00",
   "1332465683280302_122131519857419554": "2026-12-28T14:13:35+00:00"
  },
@@ -17863,21 +17863,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149674795384397_2728190924284928",
        "error": null,
        "last_attempt": "2026-12-28T02:13:50+04:00",
        "mode": "schedule",
        "photo_id": "122149674741384397",
        "post_id": "1305129636009664_122149674795384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131517943419554_1709053063932441",
        "error": null,
        "last_attempt": "2026-12-28T02:10:21+04:00",
        "mode": "schedule",
        "photo_id": "122131517889419554",
        "post_id": "1332465683280302_122131517943419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Stepmother Ordered Security to Throw Me Out of My Mother's Ballroom, So I Quietly Took Back the Hotel, the Land, and $24 Million",
@@ -17940,7 +17944,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1763184208533604",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
