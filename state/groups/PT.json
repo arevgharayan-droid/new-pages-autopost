@@ -243,7 +243,6 @@
   "ff7d90ddbce768696dc7": "2026-12-15T20:52:14+00:00"
  },
  "outputs": {
-  "1024244057448787_122132479167305242": "2026-12-14T08:10:17+00:00",
   "1024244057448787_122132480235305242": "2026-12-14T11:09:39+00:00",
   "1024244057448787_122132481561305242": "2026-12-14T17:10:15+00:00",
   "1024244057448787_122132482767305242": "2026-12-14T20:10:15+00:00",
@@ -307,7 +306,6 @@
   "1024244057448787_122134383219305242": "2026-12-27T22:14:27+00:00",
   "1024244057448787_122134383537305242": "2026-12-27T22:20:19+00:00",
   "1024244057448787_122134383825305242": "2026-12-27T22:24:12+00:00",
-  "1087024577829555_122129314263306568": "2026-12-14T08:12:10+00:00",
   "1087024577829555_122129314605306568": "2026-12-14T11:11:07+00:00",
   "1087024577829555_122129315037306568": "2026-12-14T17:12:11+00:00",
   "1087024577829555_122129315391306568": "2026-12-14T20:12:07+00:00",
@@ -371,8 +369,6 @@
   "1087024577829555_122130507081306568": "2026-12-27T22:14:50+00:00",
   "1087024577829555_122130507609306568": "2026-12-27T22:20:42+00:00",
   "1087024577829555_122130507951306568": "2026-12-27T22:24:30+00:00",
-  "1152263657979221_122128092021422051": "2026-12-14T08:08:04+00:00",
-  "1152263657979221_122128092699422051": "2026-12-14T11:08:01+00:00",
   "1152263657979221_122128093359422051": "2026-12-14T17:08:01+00:00",
   "1152263657979221_122128093845422051": "2026-12-14T20:08:07+00:00",
   "1152263657979221_122128094835422051": "2026-12-14T14:08:09+00:00",
@@ -435,7 +431,6 @@
   "1152263657979221_122129965185422051": "2026-12-27T22:11:11+00:00",
   "1152263657979221_122129965839422051": "2026-12-27T22:17:21+00:00",
   "1152263657979221_122129966265422051": "2026-12-27T22:22:38+00:00",
-  "1171031499435218_122137638537427262": "2026-12-14T08:08:23+00:00",
   "1171031499435218_122137639353427262": "2026-12-14T11:08:15+00:00",
   "1171031499435218_122137640001427262": "2026-12-14T17:08:22+00:00",
   "1171031499435218_122137640481427262": "2026-12-14T20:08:21+00:00",
@@ -499,7 +494,6 @@
   "1171031499435218_122139773721427262": "2026-12-27T22:11:22+00:00",
   "1171031499435218_122139774555427262": "2026-12-27T22:17:33+00:00",
   "1171031499435218_122139775005427262": "2026-12-27T22:22:57+00:00",
-  "1173139019226829_122130071775434484": "2026-12-14T08:08:45+00:00",
   "1173139019226829_122130072249434484": "2026-12-14T11:08:30+00:00",
   "1173139019226829_122130072867434484": "2026-12-14T17:08:44+00:00",
   "1173139019226829_122130073179434484": "2026-12-14T20:08:42+00:00",
@@ -563,7 +557,6 @@
   "1173139019226829_122132244591434484": "2026-12-27T22:12:32+00:00",
   "1173139019226829_122132245293434484": "2026-12-27T22:18:27+00:00",
   "1173139019226829_122132245803434484": "2026-12-27T22:23:30+00:00",
-  "1174850269054562_122134088595429628": "2026-12-14T08:09:08+00:00",
   "1174850269054562_122134089249429628": "2026-12-14T11:08:46+00:00",
   "1174850269054562_122134089945429628": "2026-12-14T17:09:07+00:00",
   "1174850269054562_122134090227429628": "2026-12-14T20:09:05+00:00",
@@ -627,7 +620,6 @@
   "1174850269054562_122136134289429628": "2026-12-27T22:11:44+00:00",
   "1174850269054562_122136135057429628": "2026-12-27T22:17:44+00:00",
   "1174850269054562_122136136065429628": "2026-12-27T22:23:12+00:00",
-  "1177473045460010_122133273231417362": "2026-12-14T08:09:30+00:00",
   "1177473045460010_122133273741417362": "2026-12-14T11:09:02+00:00",
   "1177473045460010_122133274119417362": "2026-12-14T17:09:30+00:00",
   "1177473045460010_122133274503417362": "2026-12-14T20:09:27+00:00",
@@ -1517,7 +1509,6 @@
   "122173542368730181": "2026-12-27T22:15:13+00:00",
   "122173542608730181": "2026-12-27T22:21:06+00:00",
   "122173542986730181": "2026-12-27T22:24:47+00:00",
-  "1235586376308601_122128840785438484": "2026-12-14T08:09:53+00:00",
   "1235586376308601_122128841001438484": "2026-12-14T11:09:23+00:00",
   "1235586376308601_122128841559438484": "2026-12-14T17:09:53+00:00",
   "1235586376308601_122128842033438484": "2026-12-14T20:09:50+00:00",
@@ -1581,7 +1572,6 @@
   "1235586376308601_122130854331438484": "2026-12-27T22:12:07+00:00",
   "1235586376308601_122130855429438484": "2026-12-27T22:18:03+00:00",
   "1235586376308601_122130855795438484": "2026-12-27T22:23:24+00:00",
-  "1244444885420265_122136976365427595": "2026-12-14T11:07:42+00:00",
   "1244444885420265_122136976887427595": "2026-12-14T17:07:48+00:00",
   "1244444885420265_122136977457427595": "2026-12-14T20:07:42+00:00",
   "1244444885420265_122136978459427595": "2026-12-14T14:07:56+00:00",
@@ -1644,7 +1634,6 @@
   "1244444885420265_122139480933427595": "2026-12-27T22:10:48+00:00",
   "1244444885420265_122139481317427595": "2026-12-27T22:16:34+00:00",
   "1244444885420265_122139481941427595": "2026-12-27T22:22:03+00:00",
-  "1302761819594789_122133845391502416": "2026-12-14T08:10:40+00:00",
   "1302761819594789_122133846027502416": "2026-12-14T11:09:58+00:00",
   "1302761819594789_122133847329502416": "2026-12-14T17:10:41+00:00",
   "1302761819594789_122133848085502416": "2026-12-14T20:10:42+00:00",
@@ -1708,7 +1697,6 @@
   "1302761819594789_122137367787502416": "2026-12-27T22:14:05+00:00",
   "1302761819594789_122137368459502416": "2026-12-27T22:19:56+00:00",
   "1302761819594789_122137368909502416": "2026-12-27T22:23:57+00:00",
-  "1415822921604354_122128748025501700": "2026-12-14T08:11:01+00:00",
   "1415822921604354_122128748805501700": "2026-12-14T11:10:14+00:00",
   "1415822921604354_122128750005501700": "2026-12-14T17:11:02+00:00",
   "1415822921604354_122128751379501700": "2026-12-14T20:10:59+00:00",
@@ -1772,7 +1760,6 @@
   "1415822921604354_122132100951501700": "2026-12-27T22:13:42+00:00",
   "1415822921604354_122132101809501700": "2026-12-27T22:19:35+00:00",
   "1415822921604354_122132102481501700": "2026-12-27T22:23:47+00:00",
-  "1419259861265391_122122012713514001": "2026-12-14T08:11:25+00:00",
   "1419259861265391_122122013517514001": "2026-12-14T11:10:32+00:00",
   "1419259861265391_122122014237514001": "2026-12-14T17:11:24+00:00",
   "1419259861265391_122122014843514001": "2026-12-14T20:11:21+00:00",
@@ -1836,7 +1823,6 @@
   "1419259861265391_122125353189514001": "2026-12-27T22:12:54+00:00",
   "1419259861265391_122125354299514001": "2026-12-27T22:18:49+00:00",
   "1419259861265391_122125355103514001": "2026-12-27T22:23:35+00:00",
-  "1493487907172332_122121169677520102": "2026-12-14T08:11:46+00:00",
   "1493487907172332_122121170271520102": "2026-12-14T11:10:50+00:00",
   "1493487907172332_122121171723520102": "2026-12-14T17:11:47+00:00",
   "1493487907172332_122121172173520102": "2026-12-14T20:11:45+00:00",
@@ -1900,7 +1886,6 @@
   "1493487907172332_122124478863520102": "2026-12-27T22:13:18+00:00",
   "1493487907172332_122124480081520102": "2026-12-27T22:19:13+00:00",
   "1493487907172332_122124480561520102": "2026-12-27T22:23:40+00:00",
-  "580671671787911_122172537878730181": "2026-12-14T08:12:35+00:00",
   "580671671787911_122172538190730181": "2026-12-14T11:11:25+00:00",
   "580671671787911_122172538604730181": "2026-12-14T17:12:34+00:00",
   "580671671787911_122172538934730181": "2026-12-14T20:12:33+00:00",
@@ -1966,275 +1951,6 @@
   "580671671787911_122173543046730181": "2026-12-27T22:24:47+00:00"
  },
  "slots": {
-  "2026-12-14 15:00": {
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128092699422051_1139941308805747",
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:30+04:00",
-       "mode": "schedule",
-       "photo_id": "122128092669422051",
-       "post_id": "1152263657979221_122128092699422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137639353427262_1734909221544319",
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:41+04:00",
-       "mode": "schedule",
-       "photo_id": "122137639323427262",
-       "post_id": "1171031499435218_122137639353427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130072249434484_1463199762639940",
-       "error": null,
-       "last_attempt": "2026-12-14T03:49:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122130072219434484",
-       "post_id": "1173139019226829_122130072249434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134089249429628_1168035059280037",
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122134089195429628",
-       "post_id": "1174850269054562_122134089249429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133273741417362_2334948213742566",
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122133273711417362",
-       "post_id": "1177473045460010_122133273741417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128841001438484_1463296715439830",
-       "error": null,
-       "last_attempt": "2026-12-14T03:49:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122128840971438484",
-       "post_id": "1235586376308601_122128841001438484",
-       "status": "done"
-      }
-     },
-     "title": "Eine Woche nach der Scheidung stand mein Ex mit zwölf Verwandten vor meiner Wohnung – doch als die Tür aufging, erstarrten alle dreizehn",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39982,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129314605306568_1486485712987842",
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:43+04:00",
-       "mode": "schedule",
-       "photo_id": "122129314575306568",
-       "post_id": "1087024577829555_122129314605306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172538190730181_2369594440509248",
-       "error": null,
-       "last_attempt": "2026-12-14T03:51:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122172538160730181",
-       "post_id": "580671671787911_122172538190730181",
-       "status": "done"
-      }
-     },
-     "title": "Una semana después del divorcio, mi exmarido llegó a mi condominio con doce familiares y sus maletas, pero cuando se abrió la puerta, los trece se quedaron helados",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39984,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122136976365427595_1829463688378235",
-       "error": null,
-       "last_attempt": "2026-12-14T03:48:07+04:00",
-       "mode": "schedule",
-       "photo_id": "122136976335427595",
-       "post_id": "1244444885420265_122136976365427595",
-       "status": "done"
-      }
-     },
-     "title": "Een week na de scheiding stonden mijn ex en twaalf familieleden met koffers voor mijn deur, maar toen de bel ging, verstijfden ze allemaal",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39981,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132480235305242_3199999057005932",
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122132480199305242",
-       "post_id": "1024244057448787_122132480235305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133846027502416_1970773757228212",
-       "error": null,
-       "last_attempt": "2026-12-14T03:50:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122133845997502416",
-       "post_id": "1302761819594789_122133846027502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128748805501700_2385390805635090",
-       "error": null,
-       "last_attempt": "2026-12-14T03:49:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122128748763501700",
-       "post_id": "1415822921604354_122128748805501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122122013517514001_2475774186578020",
-       "error": null,
-       "last_attempt": "2026-12-14T03:49:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122122013481514001",
-       "post_id": "1419259861265391_122122013517514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121170271520102_1063839376744951",
-       "error": null,
-       "last_attempt": "2026-12-14T03:49:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122121170241520102",
-       "post_id": "1493487907172332_122121170271520102",
-       "status": "done"
-      }
-     },
-     "title": "Uma semana após o divórcio, meu ex apareceu no meu apartamento de 1,2 milhão de dólares com 12 parentes e as malas. Quando abri a porta, os 13 congelaram",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 39983,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-14T15:00:00+04:00",
-   "source": {
-    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935831283_1479539444306923_313521427833756440_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SOob-XMIEJkQ7kNvwE-jxcY&_nc_oc=AdovSvrfbWuuRhBSPY2w5b4vNwO0Y0Asi0h0BdUYNFCLUryAUeeQ-A3ahG5yjSu_yuk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0BvOFbU9TfmY57ANij5Wqg&_nc_tpa=Q5bMBQLMrifUZ-Y1i_mdE7PQYgC_tAWpVSq9Xhob_3OE-pcJVKYlRpUwscIYlioN43OERGFgLxSpkOqDuQ&oh=00_AQUB4h_BdZ12G7gbEmdorx0Tej4exCulX_lVxwCgJvMXRQ&oe=6B2515EA",
-    "link": "https://www.facebook.com/share/19tJAmHU8X/",
-    "origin": "manual",
-    "page_id": "100067526447776",
-    "text": "Seven days after our divorce, my ex husband showed up at my 1.2 million dollar condominium with twelve relatives and all their suitcases. My former mother in law ordered, “Get the bedrooms ready. We’re staying for several days.” I smiled and opened the door. When they saw who was about to walk in, all thirteen of them froze.\n\nSeven days after our divorce, my ex husband showed up at my one point two million dollar condominium with twelve relatives and demanded that I come downstairs to help carry their luggage.\n\n“Hurry up, Brenda! My mom is tired, and we still need to have breakfast.”\n\nIt was six thirty on a Wednesday morning. From my bedroom window on the sixth floor of a building in Buckhead, Atlanta, I could see two SUVs parked outside the entrance.\n\nI immediately recognized Carlos Dawson, my ex husband, his mother, Gloria, and his sister Melanie, who had brought her husband and two children along. Several of his uncles, their wives, and a teenage cousin were there too.\n\nThey had brought so many suitcases that anyone would have thought they were moving in.\n\n“Carlos, we got divorced last week.”\n\n“I know. You don't have to keep reminding me. My mom has a medical appointment in Atlanta, and we decided to make a family trip out of it. We're staying for a few days.”\n\nHe wasn't even asking for permission.\n\nMy name is Brenda Mercer. I'm thirty nine years old, and during the three years of my marriage, that family turned my condominium into their personal hotel.\n\nThey would show up without warning, help themselves to whatever was in my refrigerator, take over the bedrooms, and expect me to pay for everything, including their meals.\n\nCarlos worked as a sales supervisor and earned approximately four thousand dollars a month. He gave fifteen hundred to his mother and another five hundred to his sister.\n\nI covered practically all our household expenses with my salary as a project director at an engineering company.\n\nWhenever I tried to discuss the financial imbalance, Gloria always had something to say.\n\n“That's what you got married for, sweetheart. You can't go around counting every dollar you spend on your husband.”\n\nDuring our final month living together, I came down with a respiratory infection. I had a fever and could barely get out of bed, yet Carlos insisted that I transfer three thousand dollars to him so he could cover the cost of a vacation he had promised his mother.\n\nThat night, I realized I didn't have a life partner. I had a man who used my sacrifices to impress his family.\n\nI filed for divorce.\n\nAfter several months of separation and legal proceedings, it was finally official.\n\nWhen we left our last appointment, Carlos had given me a warning.\n\n“Don't think you're going to keep everything. That condominium belongs to me too.”\n\nI didn't argue. My lawyer had already explained my legal position.\n\nAnd now, seven days later, there he was again, acting as though nothing had changed.\n\n“Come downstairs and get us. The security guard won't let us in.”\n\n“Have you booked somewhere to stay?”\n\n“Why would we waste money on a hotel when you have four bedrooms?”\n\nI hung up.\n\nMy phone rang again. It was Mr. Davis, the building's security manager.\n\n“Ms. Brenda, I'm sorry to bother you. Mr. Carlos says he still lives here, but his resident access has been deactivated.”\n\nI watched Gloria for a few seconds as she waved her arms around, arguing with another security guard.\n\nI had an appointment that morning concerning the claim Carlos had filed against the condominium. My lawyer had warned me that he might show up.\n\nWhat nobody had told me was that he planned to bring his entire family along.\n\n“Let them come up, Mr. Davis. Register them as visitors. I'll take care of everything.”\n\nI put on a white shirt and a pair of jeans, then tied my hair back. After that, I took a folder out of my desk drawer.\n\nFor the past week, I had been arranging to have the condominium renovated. The old furniture had been removed, and the new pieces were scheduled to arrive that afternoon.\n\nThere were no extra beds, dining table, or enough sofas left to accommodate everyone.\n\nWhen I opened the door, Gloria walked in first and dropped her handbag onto the freshly polished floor.\n\n“About time you opened the door! Get the bedrooms ready and make some coffee, Brenda. We're starving!”\n\nThe others began filing inside. Melanie immediately asked which bedroom her children would be using.\n\nCarlos strode toward the living room as though he owned the place, but stopped when he saw that all it contained was a sofa, a small table, and a television.\n\n“Where's all the furniture?”\n\n“I had it removed.”\n\nGloria walked through the condominium, opened two empty bedrooms, and came back looking furious.\n\n“So where exactly are we supposed to sleep?”\n\n“At a hotel, I would imagine.”\n\nMy former mother in law burst out laughing.\n\n“This is my son's home! We don't need to pay for a hotel!”\n\nThen one of Carlos's uncles, Mr. Scott, spoke up.\n\n“Gloria, you told us Carlos had already taken care of the condominium and that it would soon be entirely in his name.”\n\nI looked at my ex husband.\n\nHe lowered his eyes.\n\nThat explained why they had arrived with such confidence. But what Melanie said next confirmed that they were hiding something even more serious from me.\n\n“Mom, show her the message Carlos sent to the family group. He explained exactly what was going to happen to this property.”\n\nGloria clutched her phone against her chest.\n\nAnd for the first time since she had walked in, she stopped shouting.\n\nI opened the folder in my hands and showed them a copy of the property's registration with the Fulton County Property Records.\n\nThe condominium had never been part of our marital assets, nor had it ever been registered in either Carlos's or my name.\n\nIt had belonged to a family trust for four years, long before we got married.\n\nJust then, the doorbell rang.\n\nI opened the door.\n\nMy parents had arrived, accompanied by the representative of the trust and two judicial officials assigned to verify the property's status.\n\nAll thirteen of them froze.\n\nPart 2 is already in the first comment 😉 Type “TRUST” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 39978,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261214-1500-pt.jpg"
-   },
-   "source_key": "post:100067526447776_1481551394105728",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-14 18:00": {
    "langs": {
     "AR": {
