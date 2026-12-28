@@ -2085,7 +2085,7 @@
   "522563040946534_122198308640740204": "2026-12-28T11:14:04+00:00",
   "522563040946534_122198309120740204": "2026-12-28T14:13:36+00:00",
   "522563040946534_122198309768740204": "2026-12-28T17:13:38+00:00",
-  "522563040946534_122198310212740204": "2026-12-27T22:27:15+00:00"
+  "522563040946534_122198310212740204": "2026-12-28T20:13:31+00:00"
  },
  "slots": {
   "2026-12-15 00:00": {
@@ -18908,21 +18908,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131373979497242_40917866297859974",
        "error": null,
        "last_attempt": "2026-12-28T02:25:52+04:00",
        "mode": "schedule",
        "photo_id": "122131373949497242",
        "post_id": "1429453570242845_122131373979497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198310212740204_1171324552331005",
        "error": null,
        "last_attempt": "2026-12-28T02:27:12+04:00",
        "mode": "schedule",
        "photo_id": "122198310182740204",
        "post_id": "522563040946534_122198310212740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Il giorno del divorzio mi lanciò 26 dollari in faccia. Dieci anni dopo, da miliardario, disse in TV di non aver mai avuto figli",
@@ -18975,7 +18979,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-0000-it.jpg"
    },
    "source_key": "post:100045261260562_1762857418566283",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
