@@ -18680,12 +18680,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122141775687478092_4916637798571953",
        "error": null,
        "last_attempt": "2026-12-28T02:12:47+04:00",
        "mode": "schedule",
        "photo_id": "122141775627478092",
        "post_id": "1359229170603183_122141775687478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Une fillette de huit ans s'est jetée sur le bitume mouillé pour aider mon fils handicapé, ignorant que j'étais milliardaire. Une semaine plus tard, je l'ai retrouvée seule sur un banc",
@@ -18742,7 +18744,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261228-1800-fr.jpg"
    },
    "source_key": "post:61572044756992_122140144184734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
