@@ -18988,7 +18988,23 @@
   "2026-12-29 15:00": {
    "langs": {},
    "slot_iso": "2026-12-29T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/990175340_1764283281757030_8125400499008074223_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ppgFbYpgsVkQ7kNvwFFUWmU&_nc_oc=Adopeb-YohY8qPOseK0KypX-x0cDgfnfq6DDF2wgE36ZkwKssKUsbokeMjUAbvKl2og&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pJpBP0PKtt5tonYnBj8KvQ&_nc_tpa=Q5bMBQKPzP6gJFJDKcfI8GcjaoRlN0X45fupxMxtSClyOTiiROiUVVKa--hoCG-mgplcOKJH25b71wDyeQ&oh=00_AQaOZX_PrSTn8WAaVxNfHd3fC-pPncrRP9BceAtwJFdZAg&oe=6B38ED7A",
+    "link": "https://www.facebook.com/share/1E88iHtaqX/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My husband left me and our three-day-old son, shivering with a cold, to vacation with his mistress. While they shared photos of cocktails and sunsets, I screamed into a dea:d phone, holding my fading baby and desperately waiting for an ambulance. Five days later, they returned tanned and laughing, carrying designer bags. Then my husband noticed the empty crib. “Where is my son?” he whispered—and his smile vanished.\n\nThe first time my husband shattered my world, he was smiling at a beach bar beneath a fiery orange sunset. Our three-day-old son lay wrapped in a blue blanket, struggling to breathe while Daniel enjoyed a cocktail beside the woman he insisted was “just a client.”\n\nI called him nineteen times.\n\nMy twentieth call went directly to voicemail.\n\n“Daniel, please,” I sobbed into my phone, cradling Noah against my chest as his little body shook. “He’s burning up. I need the car. I need you.”\n\nMy battery showed one percent.\n\nThen the screen went black.\n\nOutside, rain battered the windows of our picture-perfect suburban home, the one Daniel proudly displayed online. Inside, I sat on the nursery floor, my stitches tea:ring, milk soaking my shirt, and my newborn desperately gasping for air.\n\nDaniel had taken both sets of car keys.\n\nHe'd also taken my wallet. Whether accidentally or deliberately, I never found out.\n\nI crawled into the hallway and pounded on the wall until my knuckles split. Our neighbor, Mrs. Alvarez, heard me despite the storm. She found me barefoot and trembling, holding Noah as though my heartbeat could somehow keep him alive.\n\nHours later at the hospital, a nurse lifted Noah from my arms as doctors rushed to help him. I remember the bright lights. The beeping monitors. My voice repeating, “Please, take me instead,” until a doctor held my shoulders and reminded me to breathe.\n\nMy mother-in-law, Vivian, arrived before Daniel. Not to offer support, but to manage appearances.\n\n“You look hysterical,” she whispered, straightening her pearl earrings. “Don’t tell people Daniel was away. It sounds trashy.”\n\nI stared at her blankly.\n\nShe moved closer. “Men make mistakes. Mothers protect families.”\n\nBy morning, Daniel’s vacation pictures were everywhere. He and Celeste, his real estate partner, stood barefoot on a private balcony. He kissed her temple. Her caption: Finally free.\n\nI saved every picture.\n\nVivian noticed me taking screenshots and chuckled. “What will you do, Grace? Cry in court? Daniel owns the house, the accounts, the business. You own a diaper bag.”\n\nShe was mistaken.\n\nBefore becoming a mother, before getting married, before Daniel persuaded me I was “too emotional” for the courtroom, I'd worked as a litigation attorney. My silence wasn't weakness. My injuries didn't mean I was defeated.\n\nAnd while Daniel enjoyed drinks beneath foreign skies, I made a single call using the hospital landline.\n\nNot to him.\n\nTo my former law partner....\n\nTo be continued in C0mments 👇",
+    "wp_media_id": 41142,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-it.jpg"
+   },
+   "source_key": "post:100045261260562_1764283435090348",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 18:00": {
    "langs": {},
@@ -19899,6 +19915,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-29 00:00",
    "status": "used"
+  },
+  "post:100045261260562_1764283435090348": {
+   "fingerprint": "5b5cf5973b90296108c1",
+   "link": "https://www.facebook.com/share/1E88iHtaqX/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 15:00",
+   "status": "reserved"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
