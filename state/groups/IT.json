@@ -18713,7 +18713,23 @@
   "2026-12-29 12:00": {
    "langs": {},
    "slot_iso": "2026-12-29T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939391958_1497795742481293_4408457013505757872_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tX-Oo5pImxcQ7kNvwGZElxy&_nc_oc=Adqk3WhckmKEd7EFtuS6pUh4eHoWdSao6XMKznyICWcF2PSbcOpkKj0oNiO7NdBSaTQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=CpWe69F3qMTKQxkm3v6lLQ&_nc_tpa=Q5bMBQI30dQIVHHqHC2dZSvv_8XY0Q3Rgf39VLbcVOshQGDf073kGSaa3Mq5e3qxXhhxE3zdIBJUg7_TBg&oh=00_AQaOJBDPbqQp3FIQ9KiWPu0E1o-0-bjQGuuBxXkbittqbg&oe=6B38DCAC",
+    "link": "https://www.facebook.com/share/1FDjzmawvx/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "My Fiancé’s Childhood Friend Yanked on My Wedding Dress in Front of Everyone, and He Told Me Not to Ruin the Fun. I Smiled, Took Off My Veil, and Placed It on Her Head. It Was the Fourth Time Our Wedding Had Fallen Apart Because of That Woman, but This Time, I Was the One Who Walked Away. By the Time He Discovered I Had Accepted a Job Overseas, It Was Too Late.\n\nOn my wedding day, Lauren Dawson gave my wedding dress a sharp tug in front of all the guests.\n\n“Oops! My hand slipped.”\n\nMy fiancé, Ryan Cooper, burst out laughing.\n\n“Always so mischievous. Remember, today is your future sister-in-law's special day.”\n\nLauren clung to his arm.\n\n“We women understand each other, right, Tessa? You're not going to get mad at me over a little joke.”\n\nRyan nodded.\n\n“Don't be so sensitive.”\n\nEveryone expected me to burst into tears or start an argument.\n\nInstead, I removed my veil and gently placed it on Lauren's head.\n\n“Perfect. Just remember to save me a seat at your wedding reception.”\n\nThe silence was absolute.\n\nLauren pretended to be offended and shamelessly sat on Ryan's lap.\n\n“We've always joked around like this. I didn't know Tessa was so sensitive.”\n\nHe gently stroked her cheek.\n\n“Don't worry.”\n\nThen he looked at me irritably.\n\n“Lauren is just childish! Do you really need to argue with her?”\n\nWhat a ridiculous excuse.\n\nI was six months younger than Lauren.\n\nEver since that woman returned from overseas, Ryan had become the most attentive man in the world.\n\nHe remembered her allergies, prepared her favorite drinks, and drove her to work every day.\n\nHe had even forbidden me from ordering seafood, my favorite food, because Lauren was allergic and might feel left out.\n\nFor years, I had tried to understand their relationship.\n\nBut this was supposed to be our fourth wedding.\n\nAt the first one, Ryan left me standing alone in front of the guests because Lauren had a fever.\n\nAt the second, he disappeared for the entire night to watch the sunrise with her.\n\nAt the third, Lauren took my wedding dress for herself, and the ceremony was canceled once again.\n\nThat was why I had chosen a discreet hotel this time and hadn't invited my family.\n\nI was even wearing a T-shirt and jeans underneath my wedding dress.\n\nSomewhere deep down, I had known exactly how this day would end.\n\nI changed my clothes.\n\n“Tessa!” Ryan shouted. “Don't you dare embarrass me in front of everyone!”\n\nI picked up my handbag.\n\n“Have fun.”\n\nAs I closed the door, I heard him comforting Lauren.\n\n“Forget about the wedding. We'll go to your favorite restaurant tonight.”\n\nA little while later, she sent me a video.\n\nShe was hugging Ryan, drinking with her arm linked through his while their friends cheered.\n\nI watched it several times.\n\nI didn't shed a single tear.\n\nWhen I got home, I opened my company's email and applied for the international transfer I had turned down six months earlier to marry Ryan.\n\nIt was a two-year opportunity in Dublin, with excellent prospects for promotion.\n\nMy supervisor called me immediately.\n\n“Tessa! You finally accepted! You have no idea how happy I am.”\n\nI began preparing my documents.\n\nI would be leaving in less than fifteen days.\n\nThat night, Ryan came home in the early hours of the morning and found the apartment completely dark.\n\n“Tessa!”\n\nHe flung open the bedroom door.\n\n“Lauren drank too much. I had to take her home.”\n\n“I understand. Good night.”\n\n“She already apologized! What more do you want?”\n\nI settled beneath the covers.\n\n“To sleep, Ryan. I just want to sleep.”\n\nHe stormed out and slammed the door.\n\nThe following morning, while he was having breakfast, I placed my engagement ring and the keys to the apartment we had chosen to live in after getting married on the table.\n\n“What does this mean?” he asked.\n\nBefore I could answer, his father called.\n\n“Ryan! What the hell did you do yesterday? Do you have any idea who just canceled our company's most important investment meeting?”\n\nRyan looked up.\n\nFor the first time, he seemed genuinely frightened.\n\nAnd he still had no idea that the meeting had been arranged by the brother of the woman he had just humiliated for the fourth time.\n\nPart 2 is already in the first comment 😉 Type “WEDDING” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 41128,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1200-it.jpg"
+   },
+   "source_key": "post:100067526447776_1498013869126147",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 15:00": {
    "langs": {},
@@ -20037,6 +20053,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-27 18:00",
    "status": "used"
+  },
+  "post:100067526447776_1498013869126147": {
+   "fingerprint": "37798b7478322c6c24dc",
+   "link": "https://www.facebook.com/share/1FDjzmawvx/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-29 12:00",
+   "status": "reserved"
   },
   "post:100070164069260_1483923023956486": {
    "fingerprint": "f6a55080161250fa906b",

@@ -18227,7 +18227,23 @@
   "2026-12-29 12:00": {
    "langs": {},
    "slot_iso": "2026-12-29T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933745967_1494822072778660_5369784328287143216_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=db0hLvOw7rAQ7kNvwH-mYAE&_nc_oc=AdpzPHRYjdQKRmnJqCa2OU0c4gzG5Vi6jxdCK8Gp0kd8nMx8AvpXbGp_GINYHqGlojY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hF7mt6bQFuR2Tjo4Rp6bYA&_nc_tpa=Q5bMBQIgh9Dh-GZo9t69pgM94cEfCdhQcmvSdWyzaks9lMdFenEH1kohK1T-ZwGqLKkn9-A19Hr9kCAI5A&oh=00_AQbjHo-xsoCUWJHiTiL6h_Rz-MwwVx84WfbgE2p4sA43mg&oe=6B38E985",
+    "link": "https://www.facebook.com/share/1G2KrxTYdz/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "After six years of emotional neglect, my arrogant husband k:icke:d me out of our home to please his mother, never realizing that the mansion legally belonged to me and that the red folder I was holding was about to trigger a raid by federal agents in our living room.\n\nMy name is Nora Callahan, and for six agonizing years, I had been nothing more than an unpaid servant in my own home. I had put my personal goals and career on hold while my husband, Greg, fed his arrogant ego at my expense. However, my breaking point didn't come after some grand or dramatic betrayal. It happened at exactly 4:40 on a freezing Tuesday morning, when Greg shook my shoulder so violently that my teeth rattled.\n\n“Get up,” he demanded coldly, without even looking me in the eyes. “Pam needs her blood pressure medication right now, and I want bacon, toast, and scrambled eggs ready before I get dressed for my five o'clock client meeting.”\n\nPam was his mother, a bitter woman who had moved into our house three weeks earlier without any warning or consultation, immediately treating me like an unpaid housekeeper. As I stood in the dark bedroom, listening to Greg bark orders at me while his mother coughed loudly down the hallway, something vital inside me finally snapped. Six years of postponed ambitions, ignored tears, and emotional neglect suddenly transformed into absolute, icy clarity. I didn't say a word. I simply pulled a sturdy hard-shell suitcase from beneath the bed, packed my essential clothes, and retrieved a thick red leather folder hidden behind a secret panel in the master closet.\n\nInside that red folder were two explosive secrets: the original deed proving that the spacious four-bedroom suburban home belonged exclusively to me, thanks to the private inheritance left by my late aunt, Dorothy, and detailed financial audits proving that I had secretly funded Greg's entire consulting business, along with evidence that he had been illegally diverting company funds to pay for his personal luxuries.\n\nAs I dragged my heavy suitcase down the foyer staircase, Greg and Pam stood near the front door, chuckling condescendingly.\n\n“Look at her, throwing a little hysterical tantrum,” Pam croaked loudly, taking a slow sip of her morning tea. “She'll be crawling back and begging to come home within forty-eight hours, once she realizes she can't even afford a cheap motel room.”\n\n“Let her walk out,” Greg sneered, folding his arms with a cruel smile. “She doesn't have a single penny without my paycheck. Let's see how far that pathetic pride of yours gets you, Nora!”\n\nI didn't look back. I stepped out into the crisp morning air, checked into an extended-stay suite downtown, and turned off my phone completely for three full days so I could clear my head and consult my lawyer.\n\nOn the morning of the fourth day, I finally switched my phone back on. It was immediately flooded with more than eighty missed calls and frantic text messages. Before I could even read the notifications, Greg's caller ID lit up the screen again. I answered, expecting his usual arrogance and condescension. Instead, a shrill, hysterical scream erupted from the other end of the line.\n\n“Nora! Oh my God, Nora, you have to help us! Something terrible has happened. They're inside the house right now...”\n\nGreg thought he held all the cards, completely unaware of the explosive secrets hidden inside my red folder. He was about to discover the hard way who truly owned the house and controlled his entire life.\n\nPart 2 is already in the first comment 😉 Type “CARD” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 41131,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1200-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1497017215892479",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 15:00": {
    "langs": {},
@@ -19513,6 +19529,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-27 15:00",
    "status": "used"
+  },
+  "post:100067526447776_1497017215892479": {
+   "fingerprint": "e914dd4de1ad518b02e0",
+   "link": "https://www.facebook.com/share/1G2KrxTYdz/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-29 12:00",
+   "status": "reserved"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
