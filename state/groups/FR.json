@@ -18925,7 +18925,23 @@
   "2026-12-30 21:00": {
    "langs": {},
    "slot_iso": "2026-12-30T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742065_1765222421663116_7629393549975662965_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ZaFO5zmULxoQ7kNvwGD0Qf2&_nc_oc=AdrUnjpjG5jR0xnv5r7GRVgNwL1juyMocANTEcVeQH4qu7ck0lFNT8wVdfvZnWlkEuQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9HLREvNdcsqMGuP5-nk6FQ&_nc_tpa=Q5bMBQLPv21Xoa4kQOVzKU4r69btW3xgO7hDe6JYtCA8gKFKZwkANmFXs8O9S4r8TveLIDZuqTJwXpyVAA&oh=00_AQb_KTsNOw6e2ipXigDQDP__65WcR2x8Td03RPOBUQMv2A&oe=6B3A140B",
+    "link": "https://www.facebook.com/share/19p7X6h6fZ/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My parents told Grandma they were taking her to lunch. Three hours later, I received a call from a nursing facility. Her suitcase was sitting in their lobby, and my parents were nowhere to be found. I drove 190 miles to collect her. She buckled her seatbelt, looked me in the eye, and said, “Don’t call them. I’ll tell you exactly where to drive.”\n\nMy parents told Grandma Margaret they were going out for lunch.\n\nThree hours later, a nursing facility in Pennsylvania contacted me.\n\n“Are you Ethan Bennett?” the woman asked. “Your grandmother listed you as her emergency contact. Her suitcase is here in our lobby, but the relatives who brought her left before the admission process was completed.”\n\nI stood in my apartment kitchen in Baltimore, holding a cup of coffee I'd suddenly lost interest in.\n\n“What do you mean, left?”\n\nThe administrator hesitated. “They said they needed to retrieve paperwork from their car. They never returned.”\n\nI called Dad. Straight to voicemail.\n\nMom. Same thing.\n\nI drove 190 miles, gripping the steering wheel tightly.\n\nWhen I arrived, Grandma sat beside a brown suitcase and a grocery bag containing her medications. Despite the warm lobby, she still wore her church coat. Her gray hair was neatly pinned, and she wore the calm expression she always had when she was furious.\n\nI crouched beside her. “Grandma.”\n\nShe looked at me for several seconds before standing.\n\nNo tears. No questions.\n\nShe headed toward my car, got inside, and buckled her seatbelt.\n\n“Don’t call them,” she said.\n\nI looked at her.\n\n“I’ll tell you where to drive.”\n\n“Where?”\n\n“First, the county courthouse.”\n\nThat caught my attention immediately.\n\nOn the highway, she reached into her purse and handed me a folded bank statement. Three withdrawals were circled in red. Twelve thousand dollars. Eighteen thousand. Twenty-five thousand.\n\nAll within six weeks.\n\n“Your father has power of attorney,” she explained. “Temporary. I signed it after my surgery because I trusted him.”\n\nMy stomach clenched.\n\n“He told me I was becoming forgetful. He said I needed help managing bills.” She gazed out the window. “Then yesterday I discovered this.”\n\n“Did you ask him?”\n\n“I did.”\n\n“And?”\n\n“He told me the money was being used to cover my care.”\n\nI glanced at the lone suitcase in the back seat.\n\nGrandma laughed bitterly.\n\n“At lunch today, your mother said we were stopping somewhere with a garden. They walked me inside that facility, completed nothing, and disappeared.”\n\nMy phone vibrated. Dad.\n\nGrandma reached over and flipped it facedown.\n\n“Courthouse first,” she repeated. “Then the bank. Then one more place.”\n\n“What place?”\n\nShe looked directly at me.\n\n“My house.”\n\nI swallowed hard. “Why?”\n\n“Because if they’ve done what I believe they’ve done, your parents didn’t simply leave me there today.”\n\nShe retrieved a small envelope from inside her coat. Two words appeared across the front in my grandfather’s handwriting: HOUSE DEED.\n\n“I hid this before they came to pick me up,” she said. “I wanted to see whether they would search for it.”\n\nHer voice dropped.\n\n“They wanted me out of the way.”\n\nDiscover more in the c0mments 👇\"",
+    "wp_media_id": 41258,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-2100-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1765222478329777",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 00:00": {
    "langs": {},
@@ -19843,6 +19859,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
    "status": "used"
+  },
+  "post:100045261260562_1765222478329777": {
+   "fingerprint": "e6f6abeeadb97e1f4678",
+   "link": "https://www.facebook.com/share/19p7X6h6fZ/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-30 21:00",
+   "status": "reserved"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
