@@ -18460,7 +18460,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1177473045460010": {
+       "attempts": 1,
+       "last_attempt": "2026-12-30T01:59:19+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Am Morgen nach der Hochzeit knallte mein Schwiegervater einen Gürtel auf den Tisch – doch er wusste nicht, wer ich wirklich bin",
      "warnings": [
       "длина текста FB 438 слов (исходник 525, цель ±10%)"
