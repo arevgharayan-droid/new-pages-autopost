@@ -2031,7 +2031,7 @@
   "1359229170603183_122142036759478092": "2026-12-29T08:13:49+00:00",
   "1359229170603183_122142038163478092": "2026-12-29T11:13:43+00:00",
   "1359229170603183_122142038997478092": "2026-12-29T14:13:47+00:00",
-  "1359229170603183_122142039567478092": "2026-12-29T01:48:43+00:00",
+  "1359229170603183_122142039567478092": "2026-12-29T20:13:26+00:00",
   "1359229170603183_122142040899478092": "2026-12-29T17:12:23+00:00"
  },
  "slots": {
@@ -18581,21 +18581,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146488387427489_1885416195825243",
        "error": null,
        "last_attempt": "2026-12-29T05:50:41+04:00",
        "mode": "schedule",
        "photo_id": "122146488333427489",
        "post_id": "1349968994863034_122146488387427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142039567478092_3042988702738342",
        "error": null,
        "last_attempt": "2026-12-29T05:48:40+04:00",
        "mode": "schedule",
        "photo_id": "122142039513478092",
        "post_id": "1359229170603183_122142039567478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mon mari venait de mourir quand son médecin a couru derrière moi dans le couloir, livide, quelque chose caché dans le dos",
@@ -18650,7 +18654,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-0000-fr.jpg"
    },
    "source_key": "post:100064502274900_1655209063305820",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
