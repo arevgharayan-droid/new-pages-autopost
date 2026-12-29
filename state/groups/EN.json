@@ -24,6 +24,7 @@
   "72c894e435d0ae32d82c": "2026-12-19T15:24:21+00:00",
   "73b132c4a43a422b5e46": "2026-12-25T22:50:03+00:00",
   "74ddf60666af2240d2f9": "2026-12-23T23:26:10+00:00",
+  "7671698e1e9e6249ac61": "2026-12-29T01:39:08+00:00",
   "7b27dbdcde405958a3f1": "2026-12-19T17:15:04+00:00",
   "7df46a7406abcebe9f35": "2026-12-19T19:20:22+00:00",
   "82b472552150d9922f9c": "2026-12-25T22:37:31+00:00",
@@ -18189,7 +18190,72 @@
    }
   },
   "2026-12-29 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Grabbed a 70-Year-Old Grandma by the Arm on Christmas Eve and Called Her a Cook, Then a White Rental Car Pulled Into the Driveway",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41152,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/982480248_122162166867170576_5325890344324035296_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QMyI54Z-eMkQ7kNvwEOUrH3&_nc_oc=AdrrgTafc9Om3JPPH79zz2XAilcoQ_dX-QcyDyL0HJqKHyPYJKsf0oXh0JxBj1Q0s08&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=XCLKRmiWzecmZ8JcrJFtiw&_nc_tpa=Q5bMBQLalHrtRkAWpilXwt0ms7Sy3rU_DE4QQY8hxgjO10OIpV_FqyjswrHWbqZRmP8xH36dw06LKa2YMw&oh=00_AQZxy709ZOF3jD4ON7Uh-oACDc4mSMvNRk7AilBiEdxp-A&oe=6B38F723",
@@ -18201,7 +18267,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1800-en.jpg"
    },
    "source_key": "post:61585117295331_122162166885170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20134,7 +20200,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-29 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585369480106_122151464859178982": {
    "fingerprint": "9c61282a7ecb75ea81d0",
