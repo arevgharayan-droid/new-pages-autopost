@@ -18662,12 +18662,13 @@
       "1359229170603183": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122142038163478092_1487754760005122",
        "error": null,
        "last_attempt": "2026-12-29T05:35:46+04:00",
        "mode": "schedule",
        "photo_id": "122142038109478092",
        "post_id": "1359229170603183_122142038163478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Payez, maman » : devant trois chariots à 980 dollars, elle a refermé son portefeuille et quitté le magasin",
@@ -18722,7 +18723,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-fr.jpg"
    },
    "source_key": "post:100045261260562_1764276551757703",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
