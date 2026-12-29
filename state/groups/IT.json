@@ -45,6 +45,7 @@
   "af9823bfa76e2c83b97f": "2026-12-29T01:27:37+00:00",
   "b1e47f2f3821a9f19003": "2026-12-25T05:49:12+00:00",
   "c01bb9dcdfc74dfe137c": "2026-12-23T23:34:46+00:00",
+  "c33130a353118f9ac013": "2026-12-29T21:53:13+00:00",
   "c3381b470cdf9464c502": "2026-12-19T19:20:29+00:00",
   "cf70a3248d8a242663c3": "2026-12-29T01:40:06+00:00",
   "d0dcd000d23e07956082": "2026-12-19T21:59:09+00:00",
@@ -18959,7 +18960,74 @@
    }
   },
   "2026-12-30 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mamma, ti prego, non farmi mantenere quella promessa»: la vigilia di Natale in cui mio figlio di 17 anni ruppe il silenzio",
+     "warnings": [
+      "длина текста FB 607 слов (исходник 721, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41239,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742303_1695021198986601_7685304491903543343_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d82aaRyevVMQ7kNvwEVX1hl&_nc_oc=Ado0V6PshdYGF5jEtS0rdDJjwtsY7iKvatFJ54VBcfQBIyk8c5fIyvXS2VIio3gYeQ4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YzWauB1m-FNk_6ggTdt6-g&_nc_tpa=Q5bMBQIOmbdCCt07ORLAygvc9zOP9rLcMRKj7nEkNm7eizTOYEU9TPk7UW-gMHUINB60bB8jCfVIqGkJCg&oh=00_AQZK9u23bHv5C4XglcLv4xpzXQn0O8FxTEY-Gl4CBKB5XA&oe=6B3A0067",
@@ -18971,7 +19039,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-it.jpg"
    },
    "source_key": "post:100054362119467_1695021762319878",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19955,7 +20023,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-30 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488047373188779": {
    "fingerprint": "617ababfa67462b14bb7",
