@@ -20,6 +20,7 @@
   "2d6e42e49ddbe4d40f32": "2026-12-23T23:24:43+00:00",
   "30c8a60553e84525f28e": "2026-12-17T06:17:46+00:00",
   "31f085dbe283ab6444c3": "2026-12-19T21:59:12+00:00",
+  "3d55bb8af2bef2d95188": "2026-12-29T01:34:18+00:00",
   "3fb921915d33a512d69d": "2026-12-17T06:00:56+00:00",
   "452a57935b2f85e900b5": "2026-12-14T23:11:45+00:00",
   "45466fd51bd291f4b87d": "2026-12-26T22:59:22+00:00",
@@ -18706,7 +18707,72 @@
    }
   },
   "2026-12-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Payez, maman » : devant trois chariots à 980 dollars, elle a refermé son portefeuille et quitté le magasin",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41149,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939767604_1764276328424392_2596763259790112981_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aX3_CpeZCTYQ7kNvwGH0rts&_nc_oc=AdoSiubm1BbIDe1GilrabS6IlClKcj17QDQd7n_sRo9i_rV7bS8lp2mdTfQNXCHGmao&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=5PjV7OUmWVDa4vgPjMMYbg&_nc_tpa=Q5bMBQI1G1oxfxk7h8gv1vMZoFzxGv1IWHSWS4lR9RRitSg3WkyRKjW7z3QzPIAkMygRt-imVMtXyD2vtQ&oh=00_AQbwyMPXqdMqMu7vvcp-Hv7Qt37b9ER98vYSojCbg3OEBA&oe=6B38ED53",
@@ -18718,7 +18784,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-fr.jpg"
    },
    "source_key": "post:100045261260562_1764276551757703",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19631,7 +19697,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
