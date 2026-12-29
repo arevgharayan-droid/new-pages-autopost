@@ -18390,7 +18390,15 @@
   "2026-12-31 00:00": {
    "langs": {},
    "slot_iso": "2026-12-31T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/984500935_122162407203170576_5831570537917207414_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rA2C5z7_aTEQ7kNvwFj6qmR&_nc_oc=Adr_3tNYsBDb2qBbMVczHWLt4-HDPZj_8hO0XpHHKHQ8Q-02597cNMFPptrQiPpwYM0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=8AvnCVudFFfHPSYZb3uSsQ&_nc_tpa=Q5bMBQJZo1c3JymUW61YVenOFlMvC1nGwYDOuHtpIEXPi7E-_J2DtGb_I0_1HxBd3BOy7PeBZI9GJqYoaQ&oh=00_AQYIsfq2OUguhVZ4A19hywKmQDcaQXnsyjosOaTDWCrshQ&oe=6B39FF48",
+    "link": "https://www.facebook.com/share/1duNLhaBjY/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "I was 18 when my mom met me at the hospital doors: \"There's no room at home for a useless girl and her mistake.\" I left with my newborn, one diaper bag, and the envelope Grandma said to open only if I had nowhere left to go. What happened next hit the family like a storm!\n\nPART 1\n\nMy daughter was three days old. I was eighteen.\n\nA nurse pushed my wheelchair through the hospital lobby, its front wheel rattling as we approached the glass exit doors and the scorching June heat outside. My mother was already waiting beside my old four-hundred-dollar sedan. The trunk was open, and she was holding my spare keys.\n\nInside were all my belongings, stuffed into two black garbage bags. She had packed them before I even went into labor.\n\nThe nurse held the glass door open with her hip.\n\n“Is someone here to take you home, sweetheart?”\n\n“Her mother,” my mother answered in her sweetest churchgoing voice.\n\nThen, without lowering her volume, she added, “There’s no room at home for a useless girl and her mistake.”\n\nThe nurse fell silent.\n\nI clenched my jaw until it hurt. I refused to look at my mother. Instead, I signed the discharge papers with trembling but steady hands, secured my newborn daughter in her car seat, and thanked the nurse for helping me.\n\nThen I drove straight past my mother without asking why she had done it.\n\nI pulled into the parking lot behind a grocery store with barely half a tank of gas and made four desperate phone calls.\n\nThe first was to my choir friend's mother.\n\n“Cora, sweetheart... I wish I could help, but this really isn't a good time for us.”\n\nThe second was to my baby's father.\n\nHe sent me straight to voicemail.\n\nThe third was to my Aunt Judith.\n\n“Sweetheart, your mother is under an awful lot of pressure right now. Just go home and apologize. By Sunday, everything will be forgotten. Family is family, Cora.”\n\n“Thank you for answering, Aunt Judith,” I replied before ending the call.\n\nThe fourth number belonged to my grandmother, Opal Hale.\n\nShe had been dead for ten months.\n\nAt eleven that night, the only porch light still shining belonged to Bess Alderman, my grandmother's closest friend. Bess was seventy-one years old.\n\nBefore I could even knock, she swung the screen door open.\n\n“Get inside, honey! Don't stand out there letting every mosquito in the county find you!”\n\nShe didn't ask questions.\n\nShe pulled the bottom drawer from her bedroom dresser, placed a patchwork quilt over two kitchen chairs, and made a little sleeping space for my newborn. Then she warmed a bottle and looked at me over her glasses.\n\n“Opal told me you'd come someday. She never said when. You still have that envelope?”\n\nI nodded.\n\n“Have you opened it?”\n\n“No, ma'am. I still have it.”\n\nBess sat down across from me.\n\n“Your grandmother was sitting right there in that same chair when she made me promise to remember her exact words. She said, 'Tell Cora to open it only when she has nowhere left to go.' I asked her, 'Opal, what if the girl never runs out of road?'”\n\nBess paused.\n\n“And your grandmother said, 'She will.'”\n\nAt two in the morning, I sat at Bess's oilcloth-covered kitchen table, listening to my newborn's tiny breaths coming from the dresser drawer.\n\nI placed the envelope in front of me and read the words written across its front.\n\n“Open only if you have nowhere left to go.”\n\nI had expected to find a few twenty-dollar bills, maybe enough to pay for a cheap motel room and buy diapers.\n\nBut when I opened it, something much more important slid onto the table.\n\nFirst came a thick cream-colored business card:\n\nStroud, Attorney-at-Law, Cottonwood Falls.\n\nThen came several heavy legal documents stamped with official courthouse seals.\n\nI turned to the third page.\n\nMy own name was printed in crisp black letters.\n\nI read it once.\n\nThen again.\n\nAnd then a third time, unable to believe what I was seeing.\n\nPart 2 is already in the first comment 😉 Type “NEXT” and press LIKE if you want to continue reading till the end of this story 👇"
+   },
+   "source_key": "post:61585117295331_122162407221170576",
+   "status": "preparing"
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20376,6 +20384,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-29 18:00",
    "status": "used"
+  },
+  "post:61585117295331_122162407221170576": {
+   "fingerprint": "46d8c6d5a7c38cee5b48",
+   "link": "https://www.facebook.com/share/1duNLhaBjY/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-31 00:00",
+   "status": "reserved"
   },
   "post:61585369480106_122151464859178982": {
    "fingerprint": "9c61282a7ecb75ea81d0",
