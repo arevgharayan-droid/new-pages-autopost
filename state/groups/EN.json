@@ -17598,7 +17598,23 @@
   "2026-12-30 15:00": {
    "langs": {},
    "slot_iso": "2026-12-30T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939741614_1694222549066466_1249590872919358181_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=R-i_0AjlugsQ7kNvwG-hFoR&_nc_oc=Adqgieh0UYXqt6-fRa3iNajl8WEECb53KjXT8hPgZvq5uL4y3MG1IDYPey-fmufLr_k&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=5TuApeyRdUuHeblizaJeZQ&_nc_tpa=Q5bMBQJDjCIbOoZOqKLgT9Z6ZmmIgnoJmBlbeSQjdViheUjumZfYbc3BIFTufxHrg6LgD_MxntZvuD-YTQ&oh=00_AQbun9LNhNotu46XXLOIozpl2fOd5dP9D-iVt_VmcrAoOg&oe=6B3A0AED",
+    "link": "https://www.facebook.com/share/1AVtr5UQCR/",
+    "origin": "manual",
+    "page_id": "100054362119467",
+    "text": "On Christmas Eve, I returned home from deployment only to find a strange woman wearing my bathrobe. “Kyle’s wife passed away overseas. I’m his fiancée,” she told me. Before I could answer, my six-year-old son ran into my arms, sobbing. My husband turned pale when he saw me. He begged me not to make a scene—but one phone call exposed a lie far worse than his affair.\n\n“I'm sorry, but Kyle's wife passed away overseas. I'm his fiancée. Who exactly are you?”\n\nThe blonde woman standing in my doorway on Christmas Eve was wearing my burgundy bathrobe, my slippers, and an engagement ring I had never seen before. Behind her, beside our Christmas tree, was a folded American flag displayed underneath my military portrait.\n\nI hadn't been home in eleven months.\n\nI certainly hadn't passed away.\n\nBefore I could answer, I heard my six-year-old son scream from somewhere inside the house.\n\n“MOMMY!”\n\nThe woman turned around just as Caleb came running down the hallway. He threw himself into my arms, nearly knocking my military duffel bag off my shoulder. His little hands grabbed my uniform, and he began crying so hard that I could barely understand what he was saying.\n\n“Daddy said you weren't coming back! He said you went to heaven!”\n\nI dropped my bag.\n\nMy name is Rebecca Mitchell. I was thirty-four years old, a United States Army staff sergeant stationed at Fort Liberty, North Carolina, when I returned unexpectedly from a deployment in Kuwait two days ahead of schedule.\n\nI'd imagined surprising my husband and son on Christmas Eve. Instead, I discovered that my husband had apparently erased me from my own family.\n\nThe woman in my doorway stared at Caleb, then at me.\n\n“Wait a minute. You're Rebecca?”\n\n“Yes. And unless something changed while I was serving overseas, this is my house.”\n\nShe stepped backward.\n\n“That's impossible. Kyle showed me the letter. He told me the Army notified him in September.”\n\n“Notified him of what?”\n\nHer face lost its color.\n\n“That you'd passed away.”\n\nI held Caleb against my chest and walked inside. The living room smelled like cinnamon candles. Christmas stockings hung from the fireplace, but there were only three of them.\n\nKyle. Caleb. Brooke.\n\nMine was missing.\n\nI looked toward the woman.\n\n“I'm assuming you're Brooke?”\n\nShe nodded.\n\n“How long have you been living here?”\n\n“Since November. Kyle said he needed help with Caleb. He said the house felt empty without…”\n\nIf you’re still reading, thank you for being here and following this story with me. ❤️ There are still a few things that haven’t been revealed, and the ending changes everything. If you’re curious about what happened next and would like to continue with the full story, leave a little “PIN” below. I’ll know you want to see the rest. 💕",
+    "wp_media_id": 41229,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-en.jpg"
+   },
+   "source_key": "post:100054362119467_1694222869066434",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-30 18:00": {
    "langs": {},
@@ -18551,6 +18567,14 @@
    "page_id": "100054362119467",
    "slot": "2026-12-16 18:30",
    "status": "used"
+  },
+  "post:100054362119467_1694222869066434": {
+   "fingerprint": "8f5b6cffb6146f6962b7",
+   "link": "https://www.facebook.com/share/1AVtr5UQCR/",
+   "origin": "manual",
+   "page_id": "100054362119467",
+   "slot": "2026-12-30 15:00",
+   "status": "reserved"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
