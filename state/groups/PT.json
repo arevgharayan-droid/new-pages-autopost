@@ -241,7 +241,6 @@
  "outputs": {
   "1024244057448787_122132704101305242": "2026-12-15T17:40:18+00:00",
   "1024244057448787_122132705427305242": "2026-12-15T20:10:29+00:00",
-  "1024244057448787_122132707209305242": "2026-12-15T12:40:43+00:00",
   "1024244057448787_122132708079305242": "2026-12-15T15:40:34+00:00",
   "1024244057448787_122133015261305242": "2026-12-15T22:10:16+00:00",
   "1024244057448787_122133049257305242": "2026-12-16T09:40:13+00:00",
@@ -303,7 +302,6 @@
   "1024244057448787_122134560027305242": "2026-12-29T01:54:39+00:00",
   "1087024577829555_122129388981306568": "2026-12-15T17:42:11+00:00",
   "1087024577829555_122129389455306568": "2026-12-15T20:12:21+00:00",
-  "1087024577829555_122129389857306568": "2026-12-15T12:42:39+00:00",
   "1087024577829555_122129390169306568": "2026-12-15T15:42:30+00:00",
   "1087024577829555_122129456019306568": "2026-12-15T22:12:11+00:00",
   "1087024577829555_122129459661306568": "2026-12-16T09:42:07+00:00",
@@ -365,7 +363,6 @@
   "1087024577829555_122130594609306568": "2026-12-29T01:54:56+00:00",
   "1152263657979221_122128217157422051": "2026-12-15T17:38:08+00:00",
   "1152263657979221_122128217715422051": "2026-12-15T20:08:13+00:00",
-  "1152263657979221_122128219221422051": "2026-12-15T12:38:32+00:00",
   "1152263657979221_122128220211422051": "2026-12-15T15:38:20+00:00",
   "1152263657979221_122128354593422051": "2026-12-15T22:08:03+00:00",
   "1152263657979221_122128361439422051": "2026-12-16T09:37:58+00:00",
@@ -427,7 +424,6 @@
   "1152263657979221_122130122769422051": "2026-12-29T01:51:59+00:00",
   "1171031499435218_122137784175427262": "2026-12-15T17:38:26+00:00",
   "1171031499435218_122137785129427262": "2026-12-15T20:08:34+00:00",
-  "1171031499435218_122137785747427262": "2026-12-15T12:38:51+00:00",
   "1171031499435218_122137786653427262": "2026-12-15T15:38:39+00:00",
   "1171031499435218_122137925787427262": "2026-12-15T22:08:22+00:00",
   "1171031499435218_122137935297427262": "2026-12-16T09:38:21+00:00",
@@ -489,7 +485,6 @@
   "1171031499435218_122139934119427262": "2026-12-29T01:52:17+00:00",
   "1173139019226829_122130205683434484": "2026-12-15T17:38:48+00:00",
   "1173139019226829_122130206091434484": "2026-12-15T20:08:56+00:00",
-  "1173139019226829_122130206691434484": "2026-12-15T12:39:13+00:00",
   "1173139019226829_122130207423434484": "2026-12-15T15:39:02+00:00",
   "1173139019226829_122130330993434484": "2026-12-15T22:08:45+00:00",
   "1173139019226829_122130337641434484": "2026-12-16T09:38:43+00:00",
@@ -551,7 +546,6 @@
   "1173139019226829_122132393139434484": "2026-12-29T01:53:15+00:00",
   "1174850269054562_122134228917429628": "2026-12-15T17:39:10+00:00",
   "1174850269054562_122134229391429628": "2026-12-15T20:09:20+00:00",
-  "1174850269054562_122134229979429628": "2026-12-15T12:39:33+00:00",
   "1174850269054562_122134230435429628": "2026-12-15T15:39:25+00:00",
   "1174850269054562_122134372239429628": "2026-12-15T22:09:08+00:00",
   "1174850269054562_122134385259429628": "2026-12-16T09:39:03+00:00",
@@ -613,7 +607,6 @@
   "1174850269054562_122136285093429628": "2026-12-29T01:52:34+00:00",
   "1177473045460010_122133477285417362": "2026-12-15T17:39:31+00:00",
   "1177473045460010_122133477675417362": "2026-12-15T20:09:43+00:00",
-  "1177473045460010_122133478485417362": "2026-12-15T12:39:56+00:00",
   "1177473045460010_122133479109417362": "2026-12-15T15:39:47+00:00",
   "1177473045460010_122133667983417362": "2026-12-15T22:09:30+00:00",
   "1177473045460010_122133685839417362": "2026-12-16T09:39:26+00:00",
@@ -1487,7 +1480,6 @@
   "122173629902730181": "2026-12-29T01:55:12+00:00",
   "1235586376308601_122128964913438484": "2026-12-15T17:39:55+00:00",
   "1235586376308601_122128965303438484": "2026-12-15T20:10:05+00:00",
-  "1235586376308601_122128965813438484": "2026-12-15T12:40:20+00:00",
   "1235586376308601_122128966179438484": "2026-12-15T15:40:10+00:00",
   "1235586376308601_122129122713438484": "2026-12-15T22:09:53+00:00",
   "1235586376308601_122129128539438484": "2026-12-16T09:39:50+00:00",
@@ -1549,7 +1541,6 @@
   "1235586376308601_122131041237438484": "2026-12-29T01:52:55+00:00",
   "1244444885420265_122137152423427595": "2026-12-15T17:37:48+00:00",
   "1244444885420265_122137152975427595": "2026-12-15T20:07:50+00:00",
-  "1244444885420265_122137153593427595": "2026-12-15T12:38:06+00:00",
   "1244444885420265_122137154385427595": "2026-12-15T15:38:05+00:00",
   "1244444885420265_122137315401427595": "2026-12-15T22:07:50+00:00",
   "1244444885420265_122137333809427595": "2026-12-16T09:37:51+00:00",
@@ -1611,7 +1602,6 @@
   "1244444885420265_122139699303427595": "2026-12-29T01:51:18+00:00",
   "1302761819594789_122134066377502416": "2026-12-15T17:40:41+00:00",
   "1302761819594789_122134067175502416": "2026-12-15T20:10:50+00:00",
-  "1302761819594789_122134068123502416": "2026-12-15T12:41:06+00:00",
   "1302761819594789_122134068795502416": "2026-12-15T15:40:59+00:00",
   "1302761819594789_122134342341502416": "2026-12-15T22:10:41+00:00",
   "1302761819594789_122134354083502416": "2026-12-16T09:40:37+00:00",
@@ -1673,7 +1663,6 @@
   "1302761819594789_122137637559502416": "2026-12-29T01:54:22+00:00",
   "1415822921604354_122129010981501700": "2026-12-15T17:41:02+00:00",
   "1415822921604354_122129011821501700": "2026-12-15T20:11:11+00:00",
-  "1415822921604354_122129013489501700": "2026-12-15T12:41:31+00:00",
   "1415822921604354_122129014323501700": "2026-12-15T15:41:20+00:00",
   "1415822921604354_122129268267501700": "2026-12-15T22:11:00+00:00",
   "1415822921604354_122129284575501700": "2026-12-16T09:40:58+00:00",
@@ -1735,7 +1724,6 @@
   "1415822921604354_122132384031501700": "2026-12-29T01:54:07+00:00",
   "1419259861265391_122122221393514001": "2026-12-15T17:41:25+00:00",
   "1419259861265391_122122222047514001": "2026-12-15T20:11:35+00:00",
-  "1419259861265391_122122222983514001": "2026-12-15T12:41:54+00:00",
   "1419259861265391_122122223919514001": "2026-12-15T15:41:44+00:00",
   "1419259861265391_122122424889514001": "2026-12-15T22:11:25+00:00",
   "1419259861265391_122122437039514001": "2026-12-16T09:41:20+00:00",
@@ -1797,7 +1785,6 @@
   "1419259861265391_122125638651514001": "2026-12-29T01:53:31+00:00",
   "1493487907172332_122121453195520102": "2026-12-15T17:41:47+00:00",
   "1493487907172332_122121453711520102": "2026-12-15T20:11:58+00:00",
-  "1493487907172332_122121454527520102": "2026-12-15T12:42:15+00:00",
   "1493487907172332_122121455205520102": "2026-12-15T15:42:06+00:00",
   "1493487907172332_122121632691520102": "2026-12-15T22:11:47+00:00",
   "1493487907172332_122121641199520102": "2026-12-16T09:41:44+00:00",
@@ -1859,7 +1846,6 @@
   "1493487907172332_122124863049520102": "2026-12-29T01:53:48+00:00",
   "580671671787911_122172606656730181": "2026-12-15T17:42:35+00:00",
   "580671671787911_122172607016730181": "2026-12-15T20:12:46+00:00",
-  "580671671787911_122172607862730181": "2026-12-15T12:43:01+00:00",
   "580671671787911_122172608360730181": "2026-12-15T15:42:53+00:00",
   "580671671787911_122172676292730181": "2026-12-15T22:12:33+00:00",
   "580671671787911_122172679130730181": "2026-12-16T09:42:30+00:00",
@@ -1921,281 +1907,6 @@
   "580671671787911_122173629962730181": "2026-12-29T01:55:12+00:00"
  },
  "slots": {
-  "2026-12-15 16:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128219221422051_1898421604649225",
-       "error": null,
-       "last_attempt": "2026-12-15T03:03:13+04:00",
-       "mode": "schedule",
-       "photo_id": "122128219191422051",
-       "post_id": "1152263657979221_122128219221422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137785747427262_2269891340273456",
-       "error": null,
-       "last_attempt": "2026-12-15T03:03:25+04:00",
-       "mode": "schedule",
-       "photo_id": "122137785717427262",
-       "post_id": "1171031499435218_122137785747427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130206691434484_970897622627866",
-       "error": null,
-       "last_attempt": "2026-12-15T03:04:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122130206661434484",
-       "post_id": "1173139019226829_122130206691434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134229979429628_1137268475794240",
-       "error": null,
-       "last_attempt": "2026-12-15T03:03:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122134229949429628",
-       "post_id": "1174850269054562_122134229979429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133478485417362_3110348755983966",
-       "error": null,
-       "last_attempt": "2026-12-15T03:03:03+04:00",
-       "mode": "schedule",
-       "photo_id": "122133478455417362",
-       "post_id": "1177473045460010_122133478485417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128965813438484_2603567820120009",
-       "error": null,
-       "last_attempt": "2026-12-15T03:04:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122128965783438484",
-       "post_id": "1235586376308601_122128965813438484",
-       "status": "done"
-      }
-     },
-     "title": "Millionär bietet der zehnjährigen Tochter einer Putzfrau eine Million Dollar, wenn sie ihn wieder gehen lässt – doch was das Mädchen dann tat, ließ den ganzen Innenhof verstummen",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40081,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129389857306568_1755692535976159",
-       "error": null,
-       "last_attempt": "2026-12-15T03:06:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122129389827306568",
-       "post_id": "1087024577829555_122129389857306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172607862730181_2539172566576887",
-       "error": null,
-       "last_attempt": "2026-12-15T03:07:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122172607832730181",
-       "post_id": "580671671787911_122172607862730181",
-       "status": "done"
-      }
-     },
-     "title": "Le ofrecí un millón de dólares a la hija de una conserje si lograba hacerme caminar, y lo que hizo la niña dejó mudo a todo el patio",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40105,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137153593427595_1192640616788682",
-       "error": null,
-       "last_attempt": "2026-12-15T03:02:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122137153563427595",
-       "post_id": "1244444885420265_122137153593427595",
-       "status": "done"
-      }
-     },
-     "title": "Een rijke man hield een cheque van een miljoen dollar voor een schoonmaaksterdochter en riep: \"Zorg dat ik weer kan lopen.\" Wat ze toen deed, liet iedereen verstommen",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40080,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132707209305242_1451019820096865",
-       "error": null,
-       "last_attempt": "2026-12-15T03:06:31+04:00",
-       "mode": "schedule",
-       "photo_id": "122132707179305242",
-       "post_id": "1024244057448787_122132707209305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134068123502416_1471680235154647",
-       "error": null,
-       "last_attempt": "2026-12-15T03:06:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122134068093502416",
-       "post_id": "1302761819594789_122134068123502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129013489501700_1516683527020701",
-       "error": null,
-       "last_attempt": "2026-12-15T03:05:45+04:00",
-       "mode": "schedule",
-       "photo_id": "122129013459501700",
-       "post_id": "1415822921604354_122129013489501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122122222983514001_1723185092753074",
-       "error": null,
-       "last_attempt": "2026-12-15T03:04:59+04:00",
-       "mode": "schedule",
-       "photo_id": "122122222953514001",
-       "post_id": "1419259861265391_122122222983514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121454527520102_1801481550957482",
-       "error": null,
-       "last_attempt": "2026-12-15T03:05:22+04:00",
-       "mode": "schedule",
-       "photo_id": "122121454497520102",
-       "post_id": "1493487907172332_122121454527520102",
-       "status": "done"
-      }
-     },
-     "title": "Ofereci um milhão de dólares à filha de dez anos de uma faxineira para que me fizesse andar de novo — o que ela fez deixou todo o pátio em silêncio",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40082,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-15T16:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939138587_122138055086734825_4582151704071961657_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ip72tewFt_oQ7kNvwGzuU1k&_nc_oc=AdrzsV-y9vKS6b32plzyh2LFX7x09XorA48eMFqpZcItidd_Kx4vtS0iQyLWU0vZcT4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bdlj6asjz6IkqITQA7ADZQ&_nc_tpa=Q5bMBQKZEx5P4OBShXpW2jvyVNwZYEnfw0NfilaxrI6rvsbirqcbVNs-36432q_bLCydz88JbvR3AI2v2A&oh=00_AQVIYImtDtVnZgP6eh4Rp63m9jMDnvWoi7vPSqJECDvT3Q&oe=6B263733",
-    "link": "https://www.facebook.com/share/1AMgk2uEun/",
-    "origin": "manual",
-    "page_id": "61572044756992",
-    "text": "\"“Make me walk again, little girl, and I'll give your family a million dollars.” My wealthy friends laughed as I held the check in front of a janitor's ten-year-old daughter. But instead of running away in embarrassment, she approached my wheelchair and did something that silenced the entire courtyard and would leave even my doctors searching for answers.\nAt fifty-one, I'd accumulated enough wealth to buy practically anything. Unfortunately, the one thing I desperately wanted was something money couldn't purchase.\nSix years earlier, a helicopter accident had left me unable to use my legs. I'd consulted renowned specialists in Boston, visited expensive overseas clinics, and participated in experimental treatment programs.\nAll I wanted was to feel grass beneath my bare feet again.\nThat Saturday afternoon, I attended an exclusive donor event at Silver Pines Neurological Institute. A string quartet played softly while wealthy executives enjoyed expensive wine beneath the afternoon sun.\nMy longtime associates, Garrett Boone, Silas Mercer, and Owen Whitaker, stood beside my titanium wheelchair, laughing at practically everything I said.\nAfter three decades of building my aerospace fortune, I knew their laughter had more to do with my bank account than my personality.\nAcross the courtyard, a janitor named Maria Carter was cleaning spilled wine from the marble terrace. Her ten-year-old daughter, Emily, swept fallen flower petals with a broom nearly as tall as she was.\nThe little girl wore a faded cotton dress and worn-out sneakers. Every few moments, I noticed her looking in my direction.\nFinally, my patience ran out.\n“Come here, young lady. Is there something particularly interesting about my legs?”\nMaria immediately rushed toward us.\n“I'm terribly sorry, sir. Emily, apologize.”\nBut Emily looked directly into my eyes.\n“Do you feel sorry for me?” I demanded.\n“No, sir.”\n“Then why are you staring?”\n“Because you make me sad.”\nMy associates chuckled, but Emily continued speaking.\n“You could buy the nicest shoes in the whole world, but you don't look like you have anywhere you really want to go.”\nHer innocent observation caught me completely off guard.\n“And everybody around you keeps laughing,” she added, “but your eyes look lonely.”\nNobody laughed this time.\nFor years, powerful executives had carefully measured every word they spoke around me. Yet a ten-year-old girl had exposed something I'd spent millions trying to hide.\nEmbarrassed, I reached into my blazer and pulled out my checkbook.\n“Let's see how clever you really are.”\nI wrote a figure across the check and held it toward her.\n“One million dollars. Enough to buy your mother a beautiful house, new clothes, and anything else your family needs.”\nMaria stared at the check in disbelief.\n“There's just one condition,” I continued. “Make me walk again.”\nGarrett burst out laughing.\nMaria grabbed Emily's arm.\n“Come on, sweetheart. We need to leave.”\nBut Emily gently pulled away.\nShe placed her broom against the wall and walked directly toward my wheelchair.\nThe courtyard fell silent as she crouched beside me, carefully studying my motionless legs.\nThen she looked up, her expression completely serious.\nWhat she did next made my fingers loosen around the million-dollar check—and for the first time in six years, I forgot how impossible my request was supposed to be.\n....FULL STORY IN THE COMMENT 👇👇👇\"",
-    "wp_media_id": 40078,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1630-pt.jpg"
-   },
-   "source_key": "post:61572044756992_122138055182734825",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
-  "2026-12-15 18:00": {
-   "langs": {},
-   "slot_iso": "2026-12-15T18:00:00+04:00",
-   "status": "cancelled"
-  },
   "2026-12-15 19:30": {
    "adhoc": true,
    "langs": {

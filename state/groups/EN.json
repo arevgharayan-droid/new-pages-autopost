@@ -1946,7 +1946,7 @@
   "1332465683280302_122131519857419554": "2026-12-28T14:13:35+00:00",
   "1332465683280302_122131739079419554": "2026-12-29T08:13:29+00:00",
   "1332465683280302_122131739673419554": "2026-12-29T11:13:20+00:00",
-  "1332465683280302_122131740231419554": "2026-12-29T01:39:26+00:00",
+  "1332465683280302_122131740231419554": "2026-12-29T14:13:37+00:00",
   "1332465683280302_122131741011419554": "2026-12-29T01:45:17+00:00",
   "1332465683280302_122131741629419554": "2026-12-29T01:51:41+00:00"
  },
@@ -17835,21 +17835,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149950609384397_1169260052640694",
        "error": null,
        "last_attempt": "2026-12-29T05:43:04+04:00",
        "mode": "schedule",
        "photo_id": "122149950573384397",
        "post_id": "1305129636009664_122149950609384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131740231419554_1674092200278105",
        "error": null,
        "last_attempt": "2026-12-29T05:39:24+04:00",
        "mode": "schedule",
        "photo_id": "122131740201419554",
        "post_id": "1332465683280302_122131740231419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Grabbed a 70-Year-Old Grandma by the Arm on Christmas Eve and Called Her a Cook, Then a White Rental Car Pulled Into the Driveway",
@@ -17912,7 +17916,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1800-en.jpg"
    },
    "source_key": "post:61585117295331_122162166885170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
