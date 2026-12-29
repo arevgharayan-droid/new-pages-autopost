@@ -19252,12 +19252,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198408702740204_2993658561002238",
        "error": null,
        "last_attempt": "2026-12-29T05:39:37+04:00",
        "mode": "schedule",
        "photo_id": "122198408642740204",
        "post_id": "522563040946534_122198408702740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mio marito ci ha lasciati, me e nostro figlio di tre giorni, per andare in vacanza con l'amante: quando è tornato e ha visto la culla vuota, il suo sorriso è sparito",
@@ -19308,7 +19310,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1764283435090348",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
