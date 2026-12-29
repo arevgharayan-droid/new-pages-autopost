@@ -18,6 +18,7 @@
   "5666f6c6a91e4e7447f1": "2026-12-23T23:05:12+00:00",
   "5884d5b0eaff42f4ff11": "2026-12-19T11:19:32+00:00",
   "5c9f4acad24070aa013b": "2026-12-19T11:25:46+00:00",
+  "67729ed57c64a7a1f13b": "2026-12-29T01:33:10+00:00",
   "69b2a775f17de1bba33e": "2026-12-15T20:56:08+00:00",
   "6bb8f5bb945ed63af36c": "2026-12-23T23:16:12+00:00",
   "72c894e435d0ae32d82c": "2026-12-19T15:24:21+00:00",
@@ -17925,7 +17926,72 @@
    }
   },
   "2026-12-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "My Father Humiliated Me at Dinner in Front of My 5-Year-Old Son, Telling Me I \"Married a Poor Man\" and Not to Come Back for Thanksgiving. I Had Five Words for Him",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41141,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939742008_1764274581757900_8393238543786853414_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9NNRhUcvE6gQ7kNvwELfdiH&_nc_oc=Adq_5n1Q1q5mAAtoo_APQpYEa3foHKexNJhVasdFKoZW7vrQWIcf-HE5CgVH8xJDwdo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cmk383ekfiGmE5UuyMat4A&_nc_tpa=Q5bMBQJ6sSNbUDB8qYMbqKZQKieuldK_IuIVrEWHrP5ThRkpMQI1yKlbxyK-fns6taNKeGult_SOeWUWGw&oh=00_AQZiYQN-RiE_VQ6sITsuZbb-utVg8DOekb2I3gNHt40s3A&oe=6B38DEF1",
@@ -17937,7 +18003,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-en.jpg"
    },
    "source_key": "post:100045261260562_1764274898424535",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18859,7 +18925,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1711035020690526": {
    "fingerprint": "64322214b1820309b830",
