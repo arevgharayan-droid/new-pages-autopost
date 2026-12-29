@@ -19306,7 +19306,23 @@
   "2026-12-30 00:00": {
    "langs": {},
    "slot_iso": "2026-12-30T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/926872836_122140275608734825_2859039355340940424_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=zenE1wMnJ88Q7kNvwEkkmDe&_nc_oc=Adox0DHrc-V4XUBUssyZEJ0o9c0en3VfvbFIV9Z2qhgVo0GzKLtcdF9AUPZiMemqeGg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kYymTqIAqT4omCVPY8CUtQ&_nc_tpa=Q5bMBQKaugPtab14KrE6rcftmA_Ms8ocgsfPHI2-g9TDCVHq9NaylIFSoMD86srvU4UznHdMROkJG8vd4g&oh=00_AQbqppFZIWr3WVJipwtLJpwN48Qt8PRKNREWT0kDCrq7VQ&oe=6B38E78A",
+    "link": "https://www.facebook.com/share/19NyVCBD9A/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"My three-year-old daughter slipped through a forbidden door and sang to Lorenzo Moretti, New York’s most feared mafia boss, while he lay unconscious and surrounded by machines. She should never have been in that room, but after forty-nine nights of almost no response, his heart reacted to her voice, and by breakfast, the woman who ran his estate knew exactly what Mia had done.\n\nI took the job at the Moretti estate because I was tired of watching my daughter sleep in laundry carts while I worked overnight shifts.\n\nFor eighteen months, I’d done anything New York would pay me to do. Diner breakfasts. Apartment cleaning. Laundry until sunrise. Then this job appeared, offering enough money for Mia and me to finally breathe.\n\nThere was one rule.\n\n“The second-floor medical wing is forbidden,” Isabella, the silver-haired head of household, told me coldly.\n\n“I understand.”\n\nI didn’t ask why. Desperate women learn quickly that curiosity can cost them a paycheck.\n\nBut Mia was three.\n\nWhile I was being shown the linen rooms, she wandered upstairs with her gray stuffed rabbit dangling from one hand. At the end of the hallway, she found a heavy door slightly open and pushed it.\n\nInside lay Lorenzo Moretti.\n\nThirty-eight. Powerful. Terrifying enough that grown men lowered their voices when they said his name.\n\nThree weeks earlier, his car had flipped three times after being struck at nearly seventy miles an hour. He survived, but he never woke.\n\nMia knew none of that.\n\nShe saw only a pale man lying alone while a machine breathed for him.\n\n“Mister?” she whispered.\n\nNothing.\n\n“Are you sleeping?”\n\nShe dragged a chair beside his bed, climbed onto it, and touched his motionless hand.\n\n“Aren’t you scared sleeping all alone?”\n\nThen she smiled.\n\n“I can sing.”\n\nShe began singing “You Are My Sunshine,” the little song I used whenever thunder frightened her.\n\nAt the doorway, Lorenzo’s ICU nurse, Elena Whitmore, froze.\n\nShe stared at his monitor.\n\nHis heart rate climbed five beats.\n\nThen seven.\n\nFor forty-nine nights, medication, voices, and human touch had barely changed that line.\n\nMia finished, kissed Lorenzo’s hand, and whispered, “Tomorrow I’ll sing better.”\n\nShe walked away without realizing Elena had seen everything.\n\nElena didn’t report her.\n\nBut the next morning, she checked Lorenzo’s cardiac record again.\n\nThe response was still there.\n\nSmall.\n\nMeasurable.\n\nReal.\n\nShe printed the strip and hid it in her locker.\n\nI knew none of this when Isabella entered the staff kitchen while I was pouring tea.\n\n“A word, Clara.”\n\nMy stomach tightened.\n\nI followed her into an office that smelled of cedar and furniture polish. Isabella shut the door behind us, and the click of the lock seemed deafening.\n\nThen she turned toward me.\n\nHer expression was ice.\n\n“Your daughter went upstairs yesterday.”\n\nMy blood went cold.\n\nThe story is too long to post in the caption, so just say you \"\"\"\"Yes\"\"\"\". The full story will be in the comments below.👇\"",
+    "wp_media_id": 41172,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-0000-pt.jpg"
+   },
+   "source_key": "post:61572044756992_122140275764734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -20764,6 +20780,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122140275764734825": {
+   "fingerprint": "4816676a12849808c7a2",
+   "link": "https://www.facebook.com/share/19NyVCBD9A/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2026-12-30 00:00",
+   "status": "reserved"
   },
   "post:61576792898556_122132885702893096": {
    "fingerprint": "aea429beafadefe97978",
