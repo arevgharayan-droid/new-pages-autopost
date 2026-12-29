@@ -28,6 +28,7 @@
   "5829714c989536165fbb": "2026-12-25T22:50:41+00:00",
   "5e5c13b53f631a68dde5": "2026-12-17T06:09:41+00:00",
   "61397460ed16bc6c0779": "2026-12-23T23:05:17+00:00",
+  "6a52bbfc28dd2e094d87": "2026-12-29T21:52:53+00:00",
   "6caec2c8a8d80e739ebf": "2026-12-15T20:56:22+00:00",
   "7a816b211a349737beaa": "2026-12-17T06:32:32+00:00",
   "7c930a02e6257506ef34": "2026-12-19T19:20:26+00:00",
@@ -18370,7 +18371,72 @@
    }
   },
   "2026-12-30 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À son mariage, mon fils a ri quand sa femme m'a jeté une assiette de restes : quinze minutes après mon départ, il courait derrière moi en hurlant mon nom",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41234,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939741337_1694223379066383_6567946030225623529_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8fwn-oUNomkQ7kNvwEpZlmB&_nc_oc=Adr5tv333nK_r51p4_rAx3y9wQ8w04gcKMq9XMEp9BLQLJBYZTaMIpCZJHEQch9Zmxc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SiYdO6NV8rF5it952Zk5oA&_nc_tpa=Q5bMBQLGE-UQxKG3VTRNEjaKSNf4CfMyJDl2dPPFlaEXWzpfz2EnDr1BFIhApy61hZPMzOaPEZHCoOaTrA&oh=00_AQaZS5syI9SFcK9HYGcIeGuq9vbbz8H-pPqzYVaNM-icvA&oe=6B39F793",
@@ -18382,7 +18448,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-fr.jpg"
    },
    "source_key": "post:100054362119467_1694224009066320",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19363,7 +19429,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-30 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1491721992821317": {
    "fingerprint": "4e2af23c6e08f0eb3061",

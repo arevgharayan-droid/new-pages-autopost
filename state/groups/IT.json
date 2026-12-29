@@ -18961,7 +18961,23 @@
   "2026-12-30 15:00": {
    "langs": {},
    "slot_iso": "2026-12-30T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742303_1695021198986601_7685304491903543343_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d82aaRyevVMQ7kNvwEVX1hl&_nc_oc=Ado0V6PshdYGF5jEtS0rdDJjwtsY7iKvatFJ54VBcfQBIyk8c5fIyvXS2VIio3gYeQ4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=YzWauB1m-FNk_6ggTdt6-g&_nc_tpa=Q5bMBQIOmbdCCt07ORLAygvc9zOP9rLcMRKj7nEkNm7eizTOYEU9TPk7UW-gMHUINB60bB8jCfVIqGkJCg&oh=00_AQZK9u23bHv5C4XglcLv4xpzXQn0O8FxTEY-Gl4CBKB5XA&oe=6B3A0067",
+    "link": "https://www.facebook.com/share/1HvhzcY6mx/",
+    "origin": "manual",
+    "page_id": "100054362119467",
+    "text": "Just weeks before Christmas, I couldn't understand why my 17-year-old son had suddenly stopped talking to me. Ever since my stage-four cancer diagnosis, he'd laughed with his father but barely looked me in the eye. I cried myself to sleep, wondering if he was already learning to live without me. Then, on Christmas Eve, he turned on his phone camera, took my trembling hands, and whispered, “Mom, please don't make me keep that promise.” My husband turned to me in shock. I immediately burst into tears.\n\nI couldn't understand why my seventeen-year-old son had suddenly stopped talking to me just weeks before Christmas. He still laughed with his father, joked with his friends, and helped his grandmother decorate the house. But whenever I walked into a room, he found an excuse to leave.\n\nWhat hurt most was that he'd stopped coming upstairs to say goodnight—a little tradition we'd shared since he was four years old.\n\nI'd recently been diagnosed with stage-four cancer, and I was beginning to wonder whether my son was already preparing himself for a life without me.\n\nThen, on Christmas Eve, Daniel placed his phone on our dining table, turned on the camera, and took both my hands.\n\n“Mom, before anything happens to you, there's something I need you to say. And I need Dad to hear it, too.”\n\nHis fingers were trembling.\n\nMy husband put down his coffee.\n\nNothing could have prepared me for what our son had been keeping to himself.\n\nI'm fifty-one years old, and until that November, I'd considered myself an ordinary American mother living an ordinary life in Columbus, Ohio.\n\nMy husband, Michael, and I had been married for twenty-four years. I worked in the administrative office of an elementary school, and Michael managed a local hardware store. Our only child, Daniel, was a high school senior who couldn't decide whether he wanted to study engineering or computer science.\n\nOur biggest disagreements usually involved his messy bedroom, Michael forgetting to take the trash out, and whether we should spend Christmas morning at home or at my mother's house.\n\nI never imagined I'd be sitting in an oncologist's office asking whether I'd live long enough to see my son graduate.\n\nI remember almost everything about that appointment except the doctor's exact words. There was a photograph of the Rocky Mountains behind his desk, a half-empty box of tissues beside his computer, and a little ceramic mug filled with pens.\n\nI stared at those mountains while he explained the results of my tests.\n\nStage four.\n\nTreatment options.\n\nUncertain outcomes.\n\nMichael reached across the desk and took my hand.\n\n“But there's something you can do, isn't there, Doctor? You're not telling us there's nothing we can do?”\n\nDr. Reynolds leaned forward.\n\n“There are treatment options we can discuss. We'll need to consider how your wife responds and make decisions as we go.”\n\nI finally looked away from the photograph.\n\n“My son's graduating in May. Do you think I'll be there?”\n\nMichael squeezed my hand.\n\n“Honey, let's not get ahead of ourselves.”\n\n“I'm not getting ahead of myself. I'm asking a question.”\n\nThe doctor looked at me kindly.\n\n“I wish I could give you a definite answer. Right now, I can't.”\n\nI'd spent seventeen years reminding Daniel to finish his homework, brush his teeth, and remember his lunch money. Suddenly, I was wondering whether I'd be around to remind him to call home from college.\n\nOn the drive home, Michael kept insisting that medical science had come a long way.\n\n“People live with cancer for years now. You hear those stories all the time.”\n\n“I know.”\n\n“We're going to get another opinion if we need one. We're not giving up.”\n\n“Nobody said anything about giving up, Michael.”\n\nIf you’ve made it this far, thank you so much for taking the time to read. ❤️ It truly means a lot to have you here. There’s still so much more to this story, and if you’d like to know how everything unfolds, leave a little “GREAT” below. I’ll know you’re still here with me. 💕",
+    "wp_media_id": 41233,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-it.jpg"
+   },
+   "source_key": "post:100054362119467_1695021762319878",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-30 18:00": {
    "langs": {},
@@ -19932,6 +19948,14 @@
    "page_id": "100054362119467",
    "slot": "2026-12-26 21:00",
    "status": "used"
+  },
+  "post:100054362119467_1695021762319878": {
+   "fingerprint": "5c574c0708563d9bad85",
+   "link": "https://www.facebook.com/share/1HvhzcY6mx/",
+   "origin": "manual",
+   "page_id": "100054362119467",
+   "slot": "2026-12-30 15:00",
+   "status": "reserved"
   },
   "post:100059505912199_1488047373188779": {
    "fingerprint": "617ababfa67462b14bb7",
