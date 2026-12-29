@@ -131,10 +131,12 @@
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
   "7fbb6659eeaf2fa253a3": "2026-12-27T22:16:06+00:00",
+  "83cf71d0aeb5fab59df1": "2026-12-29T21:52:59+00:00",
   "845159684c19155adde4": "2026-12-29T01:33:45+00:00",
   "86944151ba6a4fd9c22d": "2026-12-17T06:22:44+00:00",
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "899a63246e4ed24452bb": "2026-12-17T06:16:42+00:00",
+  "8ba921aa9ba87731db78": "2026-12-29T21:52:59+00:00",
   "8c25109acfbe6653aeb4": "2026-12-27T22:16:06+00:00",
   "8c754e6b444d74bff7ee": "2026-12-18T06:17:15+00:00",
   "8e1cdd61b43751edfd9f": "2026-12-29T01:33:45+00:00",
@@ -166,6 +168,7 @@
   "a5ed63265b9307a2b249": "2026-12-29T01:33:45+00:00",
   "a68b4f0f283bb24ba78f": "2026-12-27T22:10:18+00:00",
   "a6939800793dfeba57cc": "2026-12-19T17:48:47+00:00",
+  "a69d18bb1ba670d639f7": "2026-12-29T21:52:59+00:00",
   "a8200ce29544805e08e1": "2026-12-23T20:51:17+00:00",
   "a8636f9b701aef5fb54d": "2026-12-25T05:36:16+00:00",
   "a9b5a66938bbc536bc21": "2026-12-26T22:39:30+00:00",
@@ -240,6 +243,7 @@
   "f70f1b345fa3ceec78d2": "2026-12-29T01:50:55+00:00",
   "f7caf6edf734b2adc377": "2026-12-29T01:50:55+00:00",
   "fb0dbcbd62300dabb8e3": "2026-12-29T21:46:39+00:00",
+  "fd3438fe487de9954e4a": "2026-12-29T21:52:59+00:00",
   "ff7d90ddbce768696dc7": "2026-12-15T20:52:14+00:00"
  },
  "outputs": {
@@ -18172,7 +18176,93 @@
    }
   },
   "2026-12-30 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er vergaß aufzulegen und sagte einer anderen Frau, er würde mich verlassen – sechs Tage später wurde er beim Jahrestagsessen kreidebleich",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41236,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo olvidó colgar el teléfono y oí lo que le dijo a otra mujer, así que preparé una cena de aniversario que nunca olvidará",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41238,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man vergat op te hangen en ik hoorde hem tegen een andere vrouw zeggen dat hij bij me wegging",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41235,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ele esqueceu de desligar o telefone e eu ouvi tudo: seis dias depois, o rosto dele ficou branco no nosso jantar de aniversário",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41237,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939741387_1694217915733596_432695095697436415_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sRNY2IXzYWYQ7kNvwF08noR&_nc_oc=AdohAbFS_beb3CLioMmTlN2w7tbb2iP_4uDThYlzYmN59YV6bRhTICWe-4cFIDLKwN8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cNXsZVqv8pOV1OmOLxFliA&_nc_tpa=Q5bMBQLYd43ViwMkWwzBzslGcd4xjobOLm_g-jPcsJbUkLRXbTCKv8q0s8q-2YYHyQuo5Cbl8Wace7YSlg&oh=00_AQb_0GlVCzTJcHClG-OqcASSCunC2lxoAxVr_YTlcTeXyw&oe=6B39E3B8",
@@ -18184,7 +18274,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-pt.jpg"
    },
    "source_key": "post:100054362119467_1694218285733559",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19074,7 +19164,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-30 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
