@@ -18174,7 +18174,23 @@
   "2026-12-30 15:00": {
    "langs": {},
    "slot_iso": "2026-12-30T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939741387_1694217915733596_432695095697436415_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sRNY2IXzYWYQ7kNvwF08noR&_nc_oc=AdohAbFS_beb3CLioMmTlN2w7tbb2iP_4uDThYlzYmN59YV6bRhTICWe-4cFIDLKwN8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cNXsZVqv8pOV1OmOLxFliA&_nc_tpa=Q5bMBQLYd43ViwMkWwzBzslGcd4xjobOLm_g-jPcsJbUkLRXbTCKv8q0s8q-2YYHyQuo5Cbl8Wace7YSlg&oh=00_AQb_0GlVCzTJcHClG-OqcASSCunC2lxoAxVr_YTlcTeXyw&oe=6B39E3B8",
+    "link": "https://www.facebook.com/share/1EvMdiJmdX/",
+    "origin": "manual",
+    "page_id": "100054362119467",
+    "text": "My husband forgot to hang up the phone, and I heard him tell another woman, “I can’t stand my wife anymore. I’m leaving her for you.” That evening, he came home with flowers and kissed my forehead as though nothing had happened. I smiled and said nothing. Six days later, I invited both our families to our anniversary dinner. The moment I began my toast, his face went white.\n“Of course I hate her. I can barely stand being around her anymore. Once this project is finished, I'm filing for divorce and marrying you.”\nThose were my husband's exact words, spoken six feet away from another woman while I sat in our nursery holding our seven-week-old daughter. Warren had forgotten to disconnect our phone call, and by the time I finally pressed the red button, I had heard something else that made me question whether our entire marriage had been a lie.\nSix days later, he would sit at the head of our dining table, surrounded by both our families, accepting compliments for being such a devoted husband and father. What he didn't know was that the little black tablet beside my dinner plate contained something he couldn't explain away.\nBut I'm getting ahead of myself.\nWarren and I had been married for two years. We lived in a comfortable three-bedroom house in Westchester County, New York, and until our daughter, Piper, was born, I genuinely believed we had a good marriage. We weren't perfect, but I'd always thought we were two people working toward the same future.\nThen motherhood showed me a side of my husband I'd never seen before.\nThe afternoon everything changed, I called Warren at his architecture firm. Piper had been unusually fussy that day, I hadn't showered since the previous morning, and there were two chicken breasts defrosting in the refrigerator.\n“Hey, honey. Do you know what time you'll be home? I'm trying to figure out dinner.”\nHe let out an irritated sigh.\n“Bethany, seriously? I'm in the middle of something.”\n“I'm not asking you to come home right now. I just need to know whether—”\n“Stop checking up on me! Some of us actually have to work for a living.”\nI looked down at the baby in my arms.\n“Warren, I've been up since three this morning.”\n“And whose idea was it to have a baby? You wanted this, Bethany. You can't expect everybody else to rearrange their lives because you're tired.”\nThat hurt more than I wanted to admit. We'd spent nearly a year trying to get pregnant. He had cried when I showed him the positive pregnancy test, and he'd been the one who picked out Piper's crib.\nNow he was talking as though fatherhood were an inconvenience I'd imposed on him.\n“Fine. I'll put your dinner in the refrigerator. Love you.”\nHe didn't answer.\nI placed my phone beside Piper's bottle and started adjusting her blanket. A few seconds later, I noticed the call timer was still running.\nThen I heard a woman laugh.\n“Was that your miserable little housewife again?”\nThank you for staying with this story all the way to this point. ❤️ I really appreciate every person who takes the time to read. If you’re still curious about what happens next and want to continue with the full story, leave a little “PIN” below. I’d love to know who’s still here. 💕",
+    "wp_media_id": 41230,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-pt.jpg"
+   },
+   "source_key": "post:100054362119467_1694218285733559",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-30 18:00": {
    "langs": {},
@@ -19051,6 +19067,14 @@
    "page_id": "100054362119467",
    "slot": "2026-12-16 18:30",
    "status": "used"
+  },
+  "post:100054362119467_1694218285733559": {
+   "fingerprint": "5d3fa708972301ced3e5",
+   "link": "https://www.facebook.com/share/1EvMdiJmdX/",
+   "origin": "manual",
+   "page_id": "100054362119467",
+   "slot": "2026-12-30 15:00",
+   "status": "reserved"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
