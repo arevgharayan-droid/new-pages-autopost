@@ -18636,12 +18636,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142038997478092_1955855799096774",
        "error": null,
        "last_attempt": "2026-12-29T05:42:30+04:00",
        "mode": "schedule",
        "photo_id": "122142038961478092",
        "post_id": "1359229170603183_122142038997478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle a fait fondre l'alliance de mon défunt mari pour sa bague, alors la veille du mariage, j'ai changé le cadeau que je comptais lui offrir",
@@ -18698,7 +18700,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1800-fr.jpg"
    },
    "source_key": "post:61585117295331_122162183991170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
