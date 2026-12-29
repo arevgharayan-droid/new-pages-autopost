@@ -50,6 +50,7 @@
   "22fb7b9a5eae29b81374": "2026-12-15T22:46:07+00:00",
   "2641abb278ad6ddd9576": "2026-12-14T22:42:21+00:00",
   "27e8cf2f9c8abf06c725": "2026-12-26T22:44:43+00:00",
+  "283625d5703afed9cbee": "2026-12-29T01:27:44+00:00",
   "28c8cc6db2536d961ca0": "2026-12-20T08:44:03+00:00",
   "2acbd0c864f12ace196a": "2026-12-18T06:11:21+00:00",
   "2c44468cf62e35b172f7": "2026-12-15T20:52:14+00:00",
@@ -59,7 +60,9 @@
   "2f5617cb6e651fe95f83": "2026-12-26T22:33:28+00:00",
   "319dc582a97cdb4d5a55": "2026-12-19T15:24:40+00:00",
   "324e1ed1fe8bc77f2aaa": "2026-12-15T22:22:54+00:00",
+  "34ae0850033f44c36a86": "2026-12-29T01:27:44+00:00",
   "3552e8d81e9097c2ea2d": "2026-12-23T23:12:28+00:00",
+  "38114b8dad3824531f03": "2026-12-29T01:27:44+00:00",
   "38512fb79b1819899eab": "2026-12-26T22:55:49+00:00",
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
@@ -79,6 +82,7 @@
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "49890f96ce39c51c4bfe": "2026-12-27T22:04:19+00:00",
   "49ed5b535fc5c568f0a6": "2026-12-27T21:58:14+00:00",
+  "4a7dfb9c425c93c9c7dc": "2026-12-29T01:27:44+00:00",
   "4bf0f577e08d94201579": "2026-12-27T22:10:18+00:00",
   "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
   "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
@@ -18225,7 +18229,93 @@
    }
   },
   "2026-12-29 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er warf mich für seine Mutter aus unserem Haus – doch er ahnte nicht, dass es mir gehörte und was in meiner roten Mappe lag",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41135,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi marido me echó de casa para complacer a su madre, sin saber que la mansión era mía y que mi carpeta roja traería a los agentes federales a su sala",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41137,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na zes jaar werd ik de deur uitgezet door mijn man en zijn moeder, maar de rode map in mijn koffer bracht de FBI in hun woonkamer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41134,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Depois de seis anos de desprezo, meu marido me expulsou de casa para agradar a mãe, sem saber que a mansão era minha e que a pasta vermelha traria agentes federais à sala de estar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41136,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933745967_1494822072778660_5369784328287143216_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=db0hLvOw7rAQ7kNvwH-mYAE&_nc_oc=AdpzPHRYjdQKRmnJqCa2OU0c4gzG5Vi6jxdCK8Gp0kd8nMx8AvpXbGp_GINYHqGlojY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=hF7mt6bQFuR2Tjo4Rp6bYA&_nc_tpa=Q5bMBQIgh9Dh-GZo9t69pgM94cEfCdhQcmvSdWyzaks9lMdFenEH1kohK1T-ZwGqLKkn9-A19Hr9kCAI5A&oh=00_AQbjHo-xsoCUWJHiTiL6h_Rz-MwwVx84WfbgE2p4sA43mg&oe=6B38E985",
@@ -18237,7 +18327,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1200-pt.jpg"
    },
    "source_key": "post:100067526447776_1497017215892479",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19536,7 +19626,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
