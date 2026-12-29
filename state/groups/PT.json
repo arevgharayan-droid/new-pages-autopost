@@ -18513,7 +18513,10 @@
      "generated": true,
      "pages": {},
      "title": "Meine Schwiegermutter gab meinem autistischen Sohn und mir Plastikteller, während alle anderen vom feinen Porzellan aßen – doch vor dem Dessert bat mein Mann die Gäste, unter ihre Teller zu schauen",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41144,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -18525,7 +18528,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi suegra nos dio platos de plástico a mi hijo autista y a mí mientras los demás comían en porcelana fina, pero antes del postre mi esposo pidió a todos que miraran debajo de sus platos",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41146,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18556,7 +18562,10 @@
      "generated": true,
      "pages": {},
      "title": "Minha sogra serviu pratos de plástico para mim e meu filho autista, enquanto todos comiam na porcelana fina — até que meu marido pediu que os convidados olhassem embaixo dos pratos",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41145,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -18575,6 +18584,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939742621_1764264448425580_8378035303627755327_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NwRizE41HE8Q7kNvwHDfi9R&_nc_oc=AdqQ3_VNnpdF0KxH7iHRJPAN5sIB1iTmeFeORUhwf1TWIGbIMhgIoEwyPhBJTYxPuV4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=fb_b81tKH3VlrQgUeeAY7Q&_nc_tpa=Q5bMBQJcrQS16l9tnLLkeUhc_PN11n1jaS0c69sdDbKSJ9NwbQH8gUASOV4oVfiQGgWa_VDyYV5Z2f2O-g&oh=00_AQZVLeC1wuN5wRgLkCbs7nLuAh_CC6Qo4DDIOp9fQBADsg&oe=6B38D686",
@@ -18586,7 +18596,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-pt.jpg"
    },
    "source_key": "post:100045261260562_1764264998425525",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19424,7 +19434,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",
