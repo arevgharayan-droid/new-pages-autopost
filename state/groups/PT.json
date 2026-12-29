@@ -47,6 +47,7 @@
   "21b65b78bc3f308d7b51": "2026-12-15T22:46:52+00:00",
   "21c5facba8630d02417e": "2026-12-26T22:55:49+00:00",
   "21e7ff580f3c744f27ca": "2026-12-25T05:36:16+00:00",
+  "223fa665c865f9f09bdf": "2026-12-29T01:45:11+00:00",
   "22fb7b9a5eae29b81374": "2026-12-15T22:46:07+00:00",
   "2641abb278ad6ddd9576": "2026-12-14T22:42:21+00:00",
   "27e8cf2f9c8abf06c725": "2026-12-26T22:44:43+00:00",
@@ -76,6 +77,7 @@
   "43ecc0a9606f2bc59772": "2026-12-23T23:18:40+00:00",
   "44dac9c415392667a61a": "2026-12-14T22:54:58+00:00",
   "44ed5658b87776ab72f5": "2026-12-19T21:59:13+00:00",
+  "45b03dfdaad70d23b31d": "2026-12-29T01:45:11+00:00",
   "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
   "486ec44bd906c80c1ef4": "2026-12-23T23:24:46+00:00",
   "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
@@ -129,6 +131,7 @@
   "74075fa7834d6637dd4d": "2026-12-23T23:24:46+00:00",
   "75d781aab7f8877ac598": "2026-12-14T22:48:06+00:00",
   "7605983e577cba1fba21": "2026-12-23T23:06:53+00:00",
+  "7628e20efe6bfd3eaa67": "2026-12-29T01:45:11+00:00",
   "76b71cb5782e0fda17bb": "2026-12-26T22:50:48+00:00",
   "7739fc3a1ae20d2b63d2": "2026-12-17T06:01:03+00:00",
   "78a92d2aad6b41cc1f42": "2026-12-17T06:22:44+00:00",
@@ -247,6 +250,7 @@
   "f157d94ffa4cd04c26ba": "2026-12-26T22:39:30+00:00",
   "f1b22ad83c2ddc4177da": "2026-12-27T21:58:14+00:00",
   "f42655b147146a0ddac8": "2026-12-20T08:44:03+00:00",
+  "f470dab52c55f4752a53": "2026-12-29T01:45:11+00:00",
   "f48da42ec0e0c611d52b": "2026-12-17T06:06:59+00:00",
   "f4c8bfbf108bac5e5a31": "2026-12-18T06:11:21+00:00",
   "f52d9217ddd6785e7573": "2026-12-14T22:42:21+00:00",
@@ -19032,7 +19036,96 @@
    }
   },
   "2026-12-29 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Er aß mit seiner Ex zu Mittag, während ich nach der Geburt um mein Leben kämpfte – dann bot er mir 5 Millionen Dollar, damit ich mit unserem Sohn für immer verschwinde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41165,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo multimillonario almorzaba con su exnovia mientras yo luchaba por mi vida tras dar a luz, y cuando le rogué que conociera a nuestro hijo, me ofreció 5 millones por desaparecer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41167,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Hij lunchte met zijn ex terwijl ik na de bevalling vocht voor mijn gezondheid, en bood me daarna 5 miljoen om voorgoed te verdwijnen",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41164,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Enquanto eu lutava pela vida após o parto, meu marido bilionário almoçava com a ex e me ofereceu 5 milhões para sumir com nosso filho",
+     "warnings": [
+      "длина текста FB 801 слов (исходник 948, цель ±10%)",
+      "длина статьи 591 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41166,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939738676_122157407007043653_3362953023456172429_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lZzku_u7ewgQ7kNvwGr4dS5&_nc_oc=Adrc8obD5NjWA17T35QqpoGHo7BjQMstHKCm55sNAYgCmXq3N-hrQVK9Ixvs0VwGCXc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=FFc2mkVboJ6BAIqS-hGXnQ&_nc_tpa=Q5bMBQK-nE8ErXi-vC2OaurUZn5KbMUr6ETPGEraevRD6SoWnEjcEFUmdpFRN7yqJQnkfIvcDGTg21nGTw&oh=00_AQYoaVaYCHBOcr3lAPbWI4WG97tDvIKCUv5pXB3Fmw3JtQ&oe=6B38E153",
@@ -19044,7 +19137,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-2100-pt.jpg"
    },
    "source_key": "post:61581309613138_122157407193043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20656,7 +20749,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-29 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",

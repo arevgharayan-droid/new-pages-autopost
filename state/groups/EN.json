@@ -18471,7 +18471,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1332465683280302": {
+       "attempts": 1,
+       "last_attempt": "2026-12-29T05:45:15+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "My Husband Told Me I Was Too Poor to Sit at His Family's Wedding Table, Until a Waiter Stepped Up and Said, \"Madam…",
      "warnings": [],
      "wp_error": null,
