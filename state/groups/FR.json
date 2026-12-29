@@ -45,6 +45,7 @@
   "b0d7e2b793d1e5b633a3": "2026-12-18T06:17:57+00:00",
   "b6495b458d848e38da76": "2026-12-17T06:23:54+00:00",
   "b8074f6119f6e6d16d78": "2026-12-27T22:04:45+00:00",
+  "bc9ac802afcd92c49ec6": "2026-12-29T01:57:48+00:00",
   "c14bdf712f64a92f09b5": "2026-12-18T21:09:03+00:00",
   "c232aa2a464f4eae522e": "2026-12-25T05:58:18+00:00",
   "c3ebf2bd7e0b70ed60f9": "2026-12-20T08:44:28+00:00",
@@ -19169,7 +19170,74 @@
    }
   },
   "2026-12-29 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Arrête ton cinéma, ce n'était qu'une blague » : il a laissé sa femme blessée au sol, mais leur fille de 3 ans, elle, a compris que sa maman avait besoin d'aide",
+     "warnings": [
+      "длина статьи 997 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41182,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767346_122157760149043653_8784028579344376426_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=q2K0BbuN1TwQ7kNvwGIhH_e&_nc_oc=AdpFYFh-bDG7OjApmP3I3LqbSviW_4DaJVlCd1vy1Oa-bJOeNce1z0TX7LzKFmxGjpU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=b_rN9YywDCR3eKyww9_79g&_nc_tpa=Q5bMBQI7JUgUc9LRiW6gR_qKZjMazhgw3gJDmO-RPIx5qe31ry2deJeRvVcbRQ6RJ1b-Btgr6rSf8tr7Ww&oh=00_AQZlIp7OiaisrPNYaWxwmYZqRVEFqlUvmMalWOrXumgGLw&oe=6B38F074",
@@ -19181,7 +19249,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122157760299043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -21311,7 +21379,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-29 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
