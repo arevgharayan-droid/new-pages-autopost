@@ -18372,7 +18372,23 @@
   "2026-12-30 15:00": {
    "langs": {},
    "slot_iso": "2026-12-30T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939741337_1694223379066383_6567946030225623529_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=8fwn-oUNomkQ7kNvwEpZlmB&_nc_oc=Adr5tv333nK_r51p4_rAx3y9wQ8w04gcKMq9XMEp9BLQLJBYZTaMIpCZJHEQch9Zmxc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=SiYdO6NV8rF5it952Zk5oA&_nc_tpa=Q5bMBQLGE-UQxKG3VTRNEjaKSNf4CfMyJDl2dPPFlaEXWzpfz2EnDr1BFIhApy61hZPMzOaPEZHCoOaTrA&oh=00_AQaZS5syI9SFcK9HYGcIeGuq9vbbz8H-pPqzYVaNM-icvA&oe=6B39F793",
+    "link": "https://www.facebook.com/share/1UTKBttM74/",
+    "origin": "manual",
+    "page_id": "100054362119467",
+    "text": "At my son's wedding, his bride dropped a plate of scraps in front of me and sneered, “You spent your whole life washing dishes. What makes you think you deserve to eat with our guests?” My own son burst out laughing. Humiliated, I picked up my purse and walked out without a word. Fifteen minutes later, the music stopped, and my son came running out of the reception hall, shouting, “MOM, WHAT HAVE YOU DONE?!” But the real surprise was still tucked inside my purse.\n“Let's not pretend you're some honored guest, Dolores. You didn't pay for a single chair in this room. Be grateful we're letting you sit in one.”\nMy daughter-in-law dropped a plate of scraps in front of me at my son's wedding reception. Wrapped around the stems of her bridal bouquet was a faded piece of fabric embroidered with a yellow daisy—a flower I hadn't expected to see again after twenty-five years.\nI looked toward my only son, hoping he would defend me.\nInstead, Connor raised his champagne glass and laughed.\n“Come on, Mom. You've spent your whole life eating leftovers in kitchens. Why are you suddenly acting like you're too good for them?”\nOne hundred and ten guests heard him.\nI folded my napkin, picked up my purse, and walked out without saying another word.\nFifteen minutes later, Connor came running out of the banquet hall, screaming my name. Behind him walked twenty-two women in white aprons.\nHis beautiful wedding was falling apart, and I hadn't lifted a finger.\nMy name is Dolores Bennett. I was sixty-five years old and had spent forty years catering weddings, graduations, anniversary parties, and corporate dinners throughout Nashville, Tennessee.\nI'd prepared meals for wealthy businessmen, politicians, and families whose floral arrangements cost more than my monthly mortgage.\nYet I'd never attended a wedding as an invited guest.\nI was always the woman behind the swinging kitchen door, making sure everybody else's special evening went perfectly.\nWhen Connor announced his engagement, I bought myself a sage green dress on a monthly payment plan. I had my hair professionally styled and purchased a pair of cream-colored shoes that pinched my toes.\nFor once, I wanted to sit at a beautifully decorated table instead of clearing one.\nConnor was thirty-two, a civil engineer, and the only child I'd raised after his father walked out when he was barely old enough to walk.\nHis bride, Sabrina, was twenty-nine and worked as a luxury event planner for her godmother, Gloria.\nI'd met Sabrina only four times before the wedding. Whenever I invited her over for dinner, she conveniently had other plans.\n“Mom, she's around successful people all day,” Connor once explained. “You can't expect her to spend her weekends sitting in your little kitchen talking about grocery prices.”\n“I thought she might enjoy getting to know her future mother-in-law.”\n“Well, not everybody finds your life as interesting as you do.”\nThank you for staying with me this far. ❤️ It truly means a lot that you took the time to read this story. There’s still more waiting ahead, and I hope you’ll stay until the very end. If you’re still here, leave a little “PIN” below. Sending love to everyone who made it this far. 💕",
+    "wp_media_id": 41231,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-fr.jpg"
+   },
+   "source_key": "post:100054362119467_1694224009066320",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-30 18:00": {
    "langs": {},
@@ -19340,6 +19356,14 @@
    "page_id": "100054362119467",
    "slot": "2026-12-26 21:00",
    "status": "used"
+  },
+  "post:100054362119467_1694224009066320": {
+   "fingerprint": "ca970dabca5738d10183",
+   "link": "https://www.facebook.com/share/1UTKBttM74/",
+   "origin": "manual",
+   "page_id": "100054362119467",
+   "slot": "2026-12-30 15:00",
+   "status": "reserved"
   },
   "post:100059505912199_1491721992821317": {
    "fingerprint": "4e2af23c6e08f0eb3061",

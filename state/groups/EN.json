@@ -27,6 +27,7 @@
   "7671698e1e9e6249ac61": "2026-12-29T01:39:08+00:00",
   "7b27dbdcde405958a3f1": "2026-12-19T17:15:04+00:00",
   "7df46a7406abcebe9f35": "2026-12-19T19:20:22+00:00",
+  "80cec8e08e09ba223538": "2026-12-29T21:52:28+00:00",
   "82b472552150d9922f9c": "2026-12-25T22:37:31+00:00",
   "8c3b960f70eecead4d6f": "2026-12-29T01:51:15+00:00",
   "8dcfc5891fa1a3181911": "2026-12-27T21:58:01+00:00",
@@ -17596,7 +17597,72 @@
    }
   },
   "2026-12-30 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Came Home From Deployment on Christmas Eve and a Stranger in My Bathrobe Told Me I Was Dead",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41232,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939741614_1694222549066466_1249590872919358181_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=R-i_0AjlugsQ7kNvwG-hFoR&_nc_oc=Adqgieh0UYXqt6-fRa3iNajl8WEECb53KjXT8hPgZvq5uL4y3MG1IDYPey-fmufLr_k&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=5TuApeyRdUuHeblizaJeZQ&_nc_tpa=Q5bMBQJDjCIbOoZOqKLgT9Z6ZmmIgnoJmBlbeSQjdViheUjumZfYbc3BIFTufxHrg6LgD_MxntZvuD-YTQ&oh=00_AQbun9LNhNotu46XXLOIozpl2fOd5dP9D-iVt_VmcrAoOg&oe=6B3A0AED",
@@ -17608,7 +17674,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-en.jpg"
    },
    "source_key": "post:100054362119467_1694222869066434",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18574,7 +18640,7 @@
    "origin": "manual",
    "page_id": "100054362119467",
    "slot": "2026-12-30 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100059505912199_1488104649849718": {
    "fingerprint": "34993a98ca5be9799a7b",
