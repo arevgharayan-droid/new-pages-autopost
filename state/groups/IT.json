@@ -18913,12 +18913,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198409518740204_1940154153671136",
        "error": null,
        "last_attempt": "2026-12-29T05:51:51+04:00",
        "mode": "schedule",
        "photo_id": "122198409488740204",
        "post_id": "522563040946534_122198409518740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mi ha storto il braccio davanti a venti invitati, ma non sapeva chi fosse la \"vecchia\" a cui puntava la penna in faccia",
@@ -18969,7 +18971,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-2100-it.jpg"
    },
    "source_key": "post:61585117295331_122162166885170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
