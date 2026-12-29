@@ -19260,7 +19260,15 @@
   "2026-12-29 21:00": {
    "langs": {},
    "slot_iso": "2026-12-29T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939767346_122157760149043653_8784028579344376426_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=q2K0BbuN1TwQ7kNvwGIhH_e&_nc_oc=AdpFYFh-bDG7OjApmP3I3LqbSviW_4DaJVlCd1vy1Oa-bJOeNce1z0TX7LzKFmxGjpU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=b_rN9YywDCR3eKyww9_79g&_nc_tpa=Q5bMBQI7JUgUc9LRiW6gR_qKZjMazhgw3gJDmO-RPIx5qe31ry2deJeRvVcbRQ6RJ1b-Btgr6rSf8tr7Ww&oh=00_AQZlIp7OiaisrPNYaWxwmYZqRVEFqlUvmMalWOrXumgGLw&oe=6B38F074",
+    "link": "https://www.facebook.com/share/1E3EkUpfg4/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "“Stop Being Dramatic. It Was Just a Joke,” My Husband Said After His Childhood Friend Pulled My Chair Away While I Was Holding Our Three-Year-Old Daughter at His Mother's 65th Birthday Dinner. Nearly 20 Adults Had Attended the Celebration, Yet My Little Girl Was the One Who Covered Me With a Blanket and Whispered, “Mommy, I'm Holding the Chair for You. You Can Sit Down Now.” Two Days Later, I Woke Up in the Hospital and Learned What the Security Camera Had Captured My Husband Doing While Our Daughter Was Begging for Help\n\nMy husband's childhood friend pulled a chair out from underneath me during my mother-in-law's birthday dinner. I fell backward, struck my head against the hardwood floor, and found myself unable to get up.\n\nInstead of rushing to my side, my husband looked at me with irritation.\n\n“Come on, honey. It was a joke. Stop making everyone uncomfortable.”\n\nHis mother instructed the guests to finish their dessert, while his childhood friend laughed and insisted I was being overly sensitive.\n\nAmong nearly twenty adults, the only person who understood that something was seriously wrong was my three-year-old daughter.\n\nThat night, she covered me with a blanket, gently wiped my face, and dragged a wooden chair beside me.\n\n“Mommy, I'm holding it really tight. You can sit down now.”\n\nThe following morning, my husband's younger brother arrived unexpectedly. Within moments of seeing me, he called 911.\n\nTwo days later, I opened my eyes in a hospital room and discovered what my little girl had endured.\n\nBut it wasn't until the security camera footage was recovered that my husband finally understood what his family had done.\n\nBy then, I had already made a decision that would change our lives forever.\n\n-----------------\n\nTo our dear readers, thank you from the bottom of our hearts for staying with us this far! ❤️ Your time and support mean so much to us. There’s still more to uncover, so if you’re curious to see how it all ends, leave a little “T0” in the c0mments! 💕👇"
+   },
+   "source_key": "post:61581309613138_122157760299043653",
+   "status": "preparing"
   },
   "2026-12-30 00:00": {
    "langs": {},
@@ -21134,6 +21142,14 @@
    "page_id": "61581309613138",
    "slot": "2026-12-28 12:00",
    "status": "used"
+  },
+  "post:61581309613138_122157760299043653": {
+   "fingerprint": "8b8bab1ea5bf401cbbb8",
+   "link": "https://www.facebook.com/share/1E3EkUpfg4/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2026-12-29 21:00",
+   "status": "reserved"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
