@@ -1915,7 +1915,7 @@
   "1332465683280302_122131739079419554": "2026-12-29T08:13:29+00:00",
   "1332465683280302_122131739673419554": "2026-12-29T11:13:20+00:00",
   "1332465683280302_122131740231419554": "2026-12-29T14:13:37+00:00",
-  "1332465683280302_122131741011419554": "2026-12-29T01:45:17+00:00",
+  "1332465683280302_122131741011419554": "2026-12-29T17:12:13+00:00",
   "1332465683280302_122131741629419554": "2026-12-29T01:51:41+00:00"
  },
  "slots": {
@@ -17530,21 +17530,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122149951479384397_1210588684813122",
        "error": null,
        "last_attempt": "2026-12-29T05:48:46+04:00",
        "mode": "schedule",
        "photo_id": "122149951425384397",
        "post_id": "1305129636009664_122149951479384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131741011419554_1646594573822467",
        "error": null,
        "last_attempt": "2026-12-29T05:45:15+04:00",
        "mode": "schedule",
        "photo_id": "122131740957419554",
        "post_id": "1332465683280302_122131741011419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "My Husband Told Me I Was Too Poor to Sit at His Family's Wedding Table, Until a Waiter Stepped Up and Said, \"Madam…",
@@ -17607,7 +17611,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-2100-en.jpg"
    },
    "source_key": "post:61581309613138_122157418761043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
