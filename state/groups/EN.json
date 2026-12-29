@@ -17927,7 +17927,23 @@
   "2026-12-29 15:00": {
    "langs": {},
    "slot_iso": "2026-12-29T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939742008_1764274581757900_8393238543786853414_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9NNRhUcvE6gQ7kNvwELfdiH&_nc_oc=Adq_5n1Q1q5mAAtoo_APQpYEa3foHKexNJhVasdFKoZW7vrQWIcf-HE5CgVH8xJDwdo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=cmk383ekfiGmE5UuyMat4A&_nc_tpa=Q5bMBQJ6sSNbUDB8qYMbqKZQKieuldK_IuIVrEWHrP5ThRkpMQI1yKlbxyK-fns6taNKeGult_SOeWUWGw&oh=00_AQZiYQN-RiE_VQ6sITsuZbb-utVg8DOekb2I3gNHt40s3A&oe=6B38DEF1",
+    "link": "https://www.facebook.com/share/1Mp9MgWMx7/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My Father Hum:i:liated Me at Dinner in Front of My Five-Year-Old Son: “You Married a Poor Man.” My Sister Laughed, My Mother Said Nothing, and Dad Told Me to Leave, Adding, “Don’t Come Back for Thanksgiving. We’re Happier Without You.” I Lifted My Son Into My Arms and Said Five Words...\n\nMy father humi:li:ated me at his dinner table in front of my five-year-old son.\n\nIt was a Sunday evening in October at my parents’ home outside Columbus, Ohio. My husband, Daniel, was covering an emergency shift at the small auto repair shop where he worked as a mechanic, so I came with our son, Noah.\n\nDinner had just begun when my sister Vanessa started bragging about the new SUV her husband had purchased.\n\n“Seventy-two thousand,” she said, smiling as if she'd achieved something extraordinary.\n\nMy father, Richard Coleman, lifted his wineglass approvingly. “That’s what happens when you marry a man with ambition.”\n\nThen he turned toward me.\n\n“You married a poor man.”\n\nSilence fell over the table.\n\nNoah stopped eating his mashed potatoes.\n\nI felt his little knee against mine beneath the table.\n\nVanessa laughed.\n\nNot nervously. Genuinely.\n\n“Dad’s not wrong,” she said. “Daniel still fixes cars for a living. Emily used to have standards.”\n\nMy mother, Susan, kept staring at her plate.\n\nI waited for her to speak.\n\nTo say anything.\n\nShe didn't.\n\nI calmly replied, “Daniel owns half that repair shop now.”\n\nMy father shrugged. “Half of something small is still small.”\n\n“Dad.”\n\n“What?” His voice grew louder. “I spent money putting you through college. You had opportunities. Then you married a mechanic and moved into a house the size of my garage.”\n\nNoah glanced at me.\n\n“Mommy, is Daddy poor?”\n\nHis question hurt more than anything else.\n\nI set down my fork.\n\nMy father reclined in his chair. “Children should understand reality.”\n\n“No,” I said. “Children should understand respect.”\n\nHis expression instantly changed.\n\nRichard Coleman had always considered disagreement a sign of disrespect.\n\n“If you’re going to lecture me in my own house,” he said, pointing toward the hallway, “get out.”\n\nVanessa grinned.\n\nMy mother said nothing.\n\nThen Dad uttered the words I'd remember for years.\n\n“And don’t come back for Thanksgiving. We’re happier without you.”\n\nTears filled Noah’s eyes.\n\nI stood up, helped him put on his coat, and lifted him into my arms, although he was becoming too heavy to carry comfortably.\n\nAs I reached the doorway, my father said, “Maybe someday you’ll understand what you threw away.”\n\nI turned back.\n\nEveryone was staring.\n\nVanessa expected tears.\n\nMy mother expected an apology.\n\nMy father expected submission.\n\nInstead, I met his gaze and spoke five words.\n\n“You’ll regret saying that, Dad.”\n\nThen I left.\n\nWhat my family didn't realize was that Daniel and I had been keeping something private for nearly three years.\n\nAnd by Thanksgiving, my father would learn just how mistaken he'd been about the “poor man” I'd married.\n\nThe rest of the story is below 👇",
+    "wp_media_id": 41139,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-en.jpg"
+   },
+   "source_key": "post:100045261260562_1764274898424535",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-29 18:00": {
    "langs": {},
@@ -18836,6 +18852,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-28 21:00",
    "status": "used"
+  },
+  "post:100045261260562_1764274898424535": {
+   "fingerprint": "8de7b6e94fa48252033e",
+   "link": "https://www.facebook.com/share/1Mp9MgWMx7/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-29 15:00",
+   "status": "reserved"
   },
   "post:100053521322779_1711035020690526": {
    "fingerprint": "64322214b1820309b830",
