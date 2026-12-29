@@ -89,7 +89,9 @@
   "4ec2ffc0044c0a568122": "2026-12-26T22:33:28+00:00",
   "4f55bebc8002cd4903e2": "2026-12-17T06:01:03+00:00",
   "50b05939c3cb98b0dc3f": "2026-12-26T22:39:30+00:00",
+  "51264d32b1e976e7c125": "2026-12-29T22:04:19+00:00",
   "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
+  "51ba8ae481e460386f43": "2026-12-29T22:04:19+00:00",
   "54bcd50dd437ca3d24f3": "2026-12-27T22:21:39+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
   "555f20908a43225531dc": "2026-12-25T22:49:20+00:00",
@@ -122,6 +124,7 @@
   "6eec1775dbd1578e0e84": "2026-12-17T06:37:27+00:00",
   "6f14a594683c9e9c50d2": "2026-12-15T22:46:07+00:00",
   "74075fa7834d6637dd4d": "2026-12-23T23:24:46+00:00",
+  "7465c9f35d6e2306f3cd": "2026-12-29T22:04:19+00:00",
   "7605983e577cba1fba21": "2026-12-23T23:06:53+00:00",
   "7628e20efe6bfd3eaa67": "2026-12-29T01:45:11+00:00",
   "76b71cb5782e0fda17bb": "2026-12-26T22:50:48+00:00",
@@ -187,6 +190,7 @@
   "b5f2bb12c7410c3dfd4e": "2026-12-26T22:55:49+00:00",
   "b8a23750096bb62680ef": "2026-12-15T22:32:59+00:00",
   "ba5a2dd8292c0b53c923": "2026-12-29T01:39:25+00:00",
+  "bb72c95e7e69f2e06af0": "2026-12-29T22:04:19+00:00",
   "bbe07b09459cbb76f602": "2026-12-25T05:48:04+00:00",
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
   "bcb503089bcb60799969": "2026-12-23T23:24:46+00:00",
@@ -18712,9 +18716,111 @@
    }
   },
   "2026-12-30 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meine Kinder schenkten mir zum 70. Geburtstag einen Sarg als Scherz – doch ihr Lachen verstummte, als sie den Deckel öffneten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41255,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mis hijos me regalaron un ataúd por mis 70 años como broma, pero su risa se apagó al ver lo que había dentro",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41257,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn kinderen gaven me een doodskist voor mijn 70e verjaardag, maar hun lach verdween toen ze zagen wat ik erin had gelegd",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41254,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Os filhos deram um caixão de presente nos 70 anos da mãe, mas o riso acabou quando viram o que ela havia colocado dentro",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41256,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939767208_1764694351715923_7080646499861597997_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SypuMDMJO14Q7kNvwF7KqGb&_nc_oc=Adq6pbSlvPRCsTDjM_xIOOK3xRiCBuZ7TPL4Jpp0OJvTmc785I02CF7znsBNhgDYeVE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=_Did1lFYSdnTy9SOyo2KNg&_nc_tpa=Q5bMBQLyyujj3wQBXOO82CAxKwMmwB0K2tD-FG9gp-MGP5K0FbUgQmS4Z0GvS6F28CCcLkOxaJmDZEomSw&oh=00_AQYcvkf4EIIPa7OHvCXMazIU2hyq-HeSv97JOg8aSpN3tg&oe=6B39F7C2",
+    "link": "https://www.facebook.com/share/1Jeswhwqo5/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My children gave me a coffin as a joke for my 70th birthday — but their laughter faded when they discovered what I'd put inside.\n\nEver since my husband died five years ago, my three adult children had grown increasingly interested in their inheritance.\n\nEvery family gathering somehow turned into a conversation about my property, savings, or will.\n\nI usually ignored it, but their jokes about my age were becoming increasingly cruel.\n\nFor my 70th birthday, I organized a backyard celebration with nearly forty friends and relatives.\n\nEverything was going beautifully until my eldest son, Robert, announced it was time to reveal my special present.\n\nHe and his brother disappeared into the garage and returned carrying a full-sized wooden coffin.\n\n\"Happy birthday, Mom! We figured we'd save ourselves some money down the road!\"\n\nMy daughter burst out laughing.\n\nSeveral guests looked uneasy.\n\n\"Come on, Mom. Get inside! Let's see if it fits!\" Robert continued.\n\nMy teenage granddaughter walked away in tears.\n\nI wanted to cry, too, but forced a smile instead.\n\n\"How thoughtful of you. Actually, this is exactly what I needed.\"\n\nMy children exchanged amused looks.\n\nI asked two guests to help carry the coffin inside.\n\nTwenty minutes later, I returned and asked everyone to gather around it.\n\n\"Since you're all so concerned about what happens when I die, I've decided to put something inside.\"\n\nMy daughter's smile vanished.\n\nRobert chuckled.\n\n\"Your will?\"\n\n\"Something far more interesting.\"\n\nI handed him the key to the small padlock I'd attached to the lid.\n\n\"Go ahead.\"\n\nRobert unlocked it and slowly lifted the lid.\n\nFor several seconds, everyone stood in silence.\n\nThen the guests erupted into applause.",
+    "wp_media_id": 41253,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-2100-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1764694511715907",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 00:00": {
    "langs": {},
@@ -19556,6 +19662,14 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
+   "status": "used"
+  },
+  "post:100045261260562_1764694511715907": {
+   "fingerprint": "4d23fe82d1c1816d8d38",
+   "link": "https://www.facebook.com/share/1Jeswhwqo5/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-30 21:00",
    "status": "used"
   },
   "post:100053521322779_1705965254530836": {
