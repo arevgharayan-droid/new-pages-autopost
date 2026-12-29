@@ -19200,7 +19200,23 @@
   "2026-12-31 00:00": {
    "langs": {},
    "slot_iso": "2026-12-31T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/990688933_122162410659170576_7713001632248228099_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9v85T2EDopMQ7kNvwGnspO8&_nc_oc=Adq2d-ec5OwTwvVJXJgCh3Qp2xCZfuhg2D0DxvHC8A0OexhwUdyHwapoJYcontIEQtw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=zdlGVfVfH2dc_vyaJgissw&_nc_tpa=Q5bMBQLupfbvs-L70kKybyf8n-Bxcn6eSegFjYDjhsQTW63KivKI04S4cnuWA-THbFpLD09bae1Oo5vIuw&oh=00_AQZeIT8MjOemo9szLgyj0IW-u6rnnmBdv8lhLupsSyfYUA&oe=6B3A038E",
+    "link": "https://www.facebook.com/share/14za4VHhKAK/",
+    "origin": "manual",
+    "page_id": "61585117295331",
+    "text": "A year after the divorce, my ex-M.I.L spotted me at the hospital. With a smug smile, she said: \"Leaving you was the best decision my son ever made. Now he has a baby boy with your best friend.\" I just smiled: \"Is that what you believe?\" 5 minutes later, a man entered the room... and her face lost all color.\n\nPART 1\n\nTwo years into our marriage, with no baby on the way, I gently suggested over Saturday coffee that my husband and I both get a basic fertility workup.\n\nI'm an emergency physician. I said it the way I'd say it to any couple.\n\n\"We should both get tested, Todd. Half of infertility cases involve the male side. Let's stop guessing.\"\n\nTodd Lindqvist slammed his mug down so hard the saucer rattled. His smile vanished.\n\n\"I'm not walking into some clinic waiting room with a plastic cup so your colleagues can gossip about me! Maybe if you weren't pulling three nights a week in the ER, your body wouldn't be broken!\"\n\nI stared at him.\n\nBefore I could say anything, he went quiet in a way I would later recognize as calculation. Within weeks, I learned that Todd had whispered to his mother, and through her to their entire church, Grace Lutheran on the north side of Milwaukee, that I was defective. That I was \"barren.\" That a career like mine \"does something to a woman.\"\n\nTwo years after that conversation, while I was pulling a grueling double shift at St. Brigid's Medical Center, my husband emptied his closet, left divorce papers on the kitchen counter, and moved straight into a duplex owned by Lacey Moran, my best friend since high school.\n\nLacey was the same woman who had sat on my couch weeks earlier with a bottle of pinot noir, patting my hand.\n\n\"Maybe motherhood just isn't your lane, Shannon,\" she'd said. \"Some people are built for careers.\"\n\nI'd believed her. I'd even thanked her.\n\nA year after the divorce became final, on a raw Thursday evening in November, I was standing near the maternity wing elevators after a twelve-hour shift, handing a trauma chart to our charge nurse, Amos Pruitt.\n\n\"Gunshot graze to the left forearm, sutured, tetanus up to date,\" I was saying. \"Discharge instructions are in the system, but the patient's mother might call...\"\n\nAmos stiffened, looking past my left shoulder.\n\nI turned.\n\nMy former mother-in-law, Bev Lindqvist, stood squarely in the center of the corridor, waiting until nurses were close enough to overhear. She wore a camel-colored coat and held a bakery box tied with a blue ribbon. Her chin lifted slightly as her eyes swept my tired face.\n\n\"Leaving you was the best decision my son ever made,\" she announced brightly, in a voice that carried cleanly down the hall. \"Now he has a healthy baby boy with your best friend. God always finds a way to give a good man the family he deserves.\"\n\nBeside me, Amos sucked in a sharp breath through his teeth. An aide froze mid-stride beside her linen cart.\n\nSix years of quiet humiliation, compressed into twenty-eight cruel words.\n\nI pressed my thumb against the glass of my grandmother's thin gold watch on my wrist. I didn't flinch. I looked straight into Bev's triumphant eyes and kept my voice as flat as a resting monitor.\n\n\"Is that what you believe?\"\n\nBev blinked rapidly, clearly rattled that I hadn't dissolved into tears the way she'd rehearsed in her car.\n\n\"Excuse me?\"\n\n\"I asked if that's what you truly believe.\" I lowered my voice half an octave so she had to lean closer. \"Because belief and truth rarely live under the same roof, Bev.\"\n\nColor blotched high across her cheekbones.\n\nBefore she could snap back, the automatic glass doors at the far end of the maternity wing hissed open.\n\nPart 2 is already in the first comment 😉 Type “OK” and press LIKE if you want to continue reading till the end of this story 👇",
+    "wp_media_id": 41269,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-0000-fr.jpg"
+   },
+   "source_key": "post:61585117295331_122162410677170576",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -21265,6 +21281,14 @@
    "page_id": "61585117295331",
    "slot": "2026-12-29 18:00",
    "status": "used"
+  },
+  "post:61585117295331_122162410677170576": {
+   "fingerprint": "9cb063d80c1e481c5f70",
+   "link": "https://www.facebook.com/share/14za4VHhKAK/",
+   "origin": "manual",
+   "page_id": "61585117295331",
+   "slot": "2026-12-31 00:00",
+   "status": "reserved"
   },
   "post:61587321322233_122142442629244044": {
    "fingerprint": "c8a8dc0880c6f133a6e6",
