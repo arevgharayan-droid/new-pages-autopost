@@ -53,6 +53,7 @@
   "cac8517ea34fd9f3a95f": "2026-12-23T23:31:22+00:00",
   "d0cbf97deccc7151fb88": "2026-12-18T06:36:43+00:00",
   "d743dddbcc61b8028b79": "2026-12-15T22:34:49+00:00",
+  "d9c7e5472396855a83d0": "2026-12-29T21:46:23+00:00",
   "de65ee9f2dfcde286935": "2026-12-26T22:52:46+00:00",
   "e2d40b5907ff2ed47149": "2026-12-18T06:11:31+00:00",
   "ead04d2615a8a7c00661": "2026-12-26T22:40:01+00:00",
@@ -18093,7 +18094,74 @@
    }
   },
   "2026-12-30 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "À 19 ans, mes parents m'ont chassée parce que je refusais d'interrompre ma grossesse. Dix ans plus tard, j'ai frappé à leur porte avec ma fille, et mon secret les a fait trembler",
+     "warnings": [
+      "длина текста FB 389 слов (исходник 316, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41223,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/981609160_122115160340586586_2211878170542043655_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=FeDG6s1XI5sQ7kNvwELayhn&_nc_oc=AdoQIbnQGKEJTm1iBT9DlDlEgSa4nFbrLPl83nXnk9TjdceQ_Q0qxg3Rdc3UC_X5foo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AFAHd2wEAAAA&_nc_gid=YM_0nCIlXDi7XzeWLNkIKg&_nc_tpa=Q5bMBQKLrMohNvpLEmNt9iSD1j5n39VHs8N2APhjiI-yq7LouI9tp7PTgBzv4JJjQg-eHO-srZnOChNYSA&oh=00_AQa13RE-Ixe2T6mmnlDbTrmuAC6eNgZmwzOAM9UEOa3Kpg&oe=6B39EC75",
@@ -18105,7 +18173,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1200-fr.jpg"
    },
    "source_key": "post:1075563472306859_122115160394586586",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19667,7 +19735,7 @@
    "origin": "manual",
    "page_id": "1075563472306859",
    "slot": "2026-12-30 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:522563040946534_122195646116740204": {
    "fingerprint": "78e72bc64a0807e94614",
