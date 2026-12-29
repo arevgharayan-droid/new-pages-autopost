@@ -40,6 +40,7 @@
   "9d1a916842625d54afaf": "2026-12-15T22:29:42+00:00",
   "a02a84d0ba9271f98a41": "2026-12-17T06:29:08+00:00",
   "a1d25694398a53f3458c": "2026-12-19T11:19:44+00:00",
+  "ad1d068681438a8f5df2": "2026-12-29T01:27:55+00:00",
   "b0266e96952d9b025ccc": "2026-12-25T22:37:32+00:00",
   "b0d7e2b793d1e5b633a3": "2026-12-18T06:17:57+00:00",
   "b6495b458d848e38da76": "2026-12-17T06:23:54+00:00",
@@ -18429,7 +18430,74 @@
    }
   },
   "2026-12-29 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "J'ai pris la gifle destinée à une vieille dame dans une boutique de luxe, mais je n'étais pas prête à découvrir qui était vraiment son fils",
+     "warnings": [
+      "длина текста FB 1247 слов (исходник 1063, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41138,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939741289_1493746522886215_1033485918375962135_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fNdRczMRbrwQ7kNvwHBwhFD&_nc_oc=Ado5T45E-aBR69UM8WaA6h0_HHCGspGLkMMzcoYDwuK2Cjtx36aPriSR9Si-A-GJAiY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Lg7FTYlSFk4WcxgxdsWfng&_nc_tpa=Q5bMBQJ6_Q6DPkmH0G8p6ULmhTv8a03p4XbedGOrEYgNxu2Zx96cQziwg0k4VdVaWjQeBQ7PMHEo9OaB9g&oh=00_AQZ9EPSHSAcRkzhhv1OcTsKvBj9CNc7xQIV0QjyOH6yyfA&oe=6B38CA29",
@@ -18441,7 +18509,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1200-fr.jpg"
    },
    "source_key": "post:100067526447776_1497432049184329",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19903,7 +19971,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-29 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1487310270284428": {
    "fingerprint": "96e060f9665b170374d7",
