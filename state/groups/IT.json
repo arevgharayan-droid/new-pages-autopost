@@ -19513,7 +19513,23 @@
   "2026-12-30 21:00": {
    "langs": {},
    "slot_iso": "2026-12-30T21:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742023_1765260144992677_6607234927639436481_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=nY-60WjkVbQQ7kNvwGnug7H&_nc_oc=AdqjsDcj-lkXKRp2wLThTa18wH6N_Q49sdzc7RDrXeXV1BE_CdNYsYNcQM10IkNdbPw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=XtDe66IvhZEllFq2Vkg98w&_nc_tpa=Q5bMBQIFWGPCq1aDBdFsPeU2JK-JPND84N1oGjdVwNjZK7KAoVg6U0TRBLWk-_oOl32chiADxnAn0cJxtQ&oh=00_AQbbJybl1LsdBTpFYmwZ458XDA4r9L70ikMPIRgTXi06Ig&oe=6B39ED8E",
+    "link": "https://www.facebook.com/share/1AJQMUhA4M/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"He returned home for his mother's heart surgery, only to discover his pregnant wife eating on the floor like a servant. His mother insisted the baby was a farmhand's, his former girlfriend had taken over their bedroom, and a secret note revealed that Emma had to disappear before giving birth. Lucas chose to protect his wife before demanding answers.\n\nPART 1\n\nWhen Lucas Hartman entered the estate kitchen, he found Emma sitting barefoot against the wall. Seven months pregnant, she was quietly crying over a bowl of leftovers.\n\n\"\"Hurry up, you shameless thing!\"\" Agnes Doyle demanded.\n\n\"\"Then scrub the floor, and do not sit at the table.\"\"\n\n\"\"Yes, Mrs. Doyle,\"\" Emma answered.\n\nLucas dropped his luggage and crouched beside her. \"\"Sweetheart, what have they done to you?\"\"\n\nAgnes approached with an uneasy smile. She'd been employed to look after Eleanor while Lucas was away.\n\n\"\"Your mother wanted to explain personally.\"\"\n\n\"\"Did you force my wife onto the floor?\"\"\n\n\"\"I only follow orders.\"\"\n\nSeventy-one-year-old Eleanor Hartman entered the kitchen, supported by her cane. \"\"That woman does not deserve a seat at our table, son.\n\nThe baby she is carrying is not yours.\"\"\n\nA chill ran through Lucas. \"\"What are you saying?\"\"\n\n\"\"We have photographs and medical documents. While you worked abroad, she slept with a farmhand.\"\"\n\n\"\"It is a lie!\"\" Emma cried.\n\nLucas gently helped her up. \"\"Proof can wait.\n\nMy wife needs food and rest.\"\"\n\n\"\"Her bedroom is l0cked,\"\" Agnes explained. \"\"She sleeps by the laundry room.\"\"\n\n\"\"I came home to care for you,\"\" Lucas said to his mother, \"\"and you treated the mother of my child like this?\"\"\n\n\"\"He is not your child,\"\" Eleanor maintained.\n\nTheir bedroom smelled of unfamiliar perfume and contained expensive dresses and another woman's shoes. \"\"Whose are these?\"\"\n\n\"\"Lena's,\"\" Emma replied. \"\"Agnes's daughter.\n\nYour first girlfriend. Your mother invited her and says she would have been a better wife.\"\"\n\nEverything began when Sam Porter caught Emma as she became dizzy outside her prenatal clinic. A photograph transformed an innocent act of assistance into a scandal, followed by hum!liation and isolation.\n\nAgnes disabled Emma's phone. Her conversations with Lucas became infrequent and closely monitored.\n\n\"\"Rosa fed me secretly,\"\" Emma explained. \"\"They fired her after twenty-two years, and Sam was thr0wn out too.\"\"\n\nLucas held her close and felt their baby k!ck. \"\"Forgive me for not being here.\"\"\n\nThat evening, he prepared dinner and gave Emma the seat at the head of the table. Eleanor promised to present evidence the following morning.\n\nLucas remained awake long after Emma fell asleep. Listening to her breathing, he vowed to investigate whoever had produced the evidence, who stood to benefit, and why his wife had been treated like a disgrace.\n\nLater, while looking for a blanket, Lucas opened a drawer near the laundry room. Inside lay their t0rn wedding photograph and a note that read: \"\"Before that baby is born, Emma has to disappear from this house.\"\"\"",
+    "wp_media_id": 41259,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-2100-it.jpg"
+   },
+   "source_key": "post:100045261260562_1765260164992675",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 00:00": {
    "langs": {},
@@ -20450,6 +20466,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
    "status": "used"
+  },
+  "post:100045261260562_1765260164992675": {
+   "fingerprint": "90ecf6c8b77ae66d30a2",
+   "link": "https://www.facebook.com/share/1AJQMUhA4M/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-30 21:00",
+   "status": "reserved"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",

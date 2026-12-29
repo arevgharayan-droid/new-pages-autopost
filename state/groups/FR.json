@@ -23,6 +23,7 @@
   "45466fd51bd291f4b87d": "2026-12-26T22:59:22+00:00",
   "49a73dcd7857b56bde9d": "2026-12-15T22:43:09+00:00",
   "4e2d8d1b60abc8ceaffb": "2026-12-15T22:46:01+00:00",
+  "4e63e41f4b97b5b0ba0a": "2026-12-29T22:05:48+00:00",
   "4e8ce891cb968ffc6867": "2026-12-18T06:05:02+00:00",
   "4f9b6141f985a8b0325d": "2026-12-18T06:30:55+00:00",
   "5829714c989536165fbb": "2026-12-25T22:50:41+00:00",
@@ -18923,7 +18924,72 @@
    }
   },
   "2026-12-30 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mes parents ont déposé Mamie dans une maison de retraite et ont disparu, mais elle savait déjà exactement où je devais conduire",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41260,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742065_1765222421663116_7629393549975662965_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ZaFO5zmULxoQ7kNvwGD0Qf2&_nc_oc=AdrUnjpjG5jR0xnv5r7GRVgNwL1juyMocANTEcVeQH4qu7ck0lFNT8wVdfvZnWlkEuQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=9HLREvNdcsqMGuP5-nk6FQ&_nc_tpa=Q5bMBQLPv21Xoa4kQOVzKU4r69btW3xgO7hDe6JYtCA8gKFKZwkANmFXs8O9S4r8TveLIDZuqTJwXpyVAA&oh=00_AQb_KTsNOw6e2ipXigDQDP__65WcR2x8Td03RPOBUQMv2A&oe=6B3A140B",
@@ -18935,7 +19001,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1765222478329777",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19866,7 +19932,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-30 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
