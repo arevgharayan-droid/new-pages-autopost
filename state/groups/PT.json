@@ -241,7 +241,6 @@
  "outputs": {
   "1024244057448787_122132704101305242": "2026-12-15T17:40:18+00:00",
   "1024244057448787_122132705427305242": "2026-12-15T20:10:29+00:00",
-  "1024244057448787_122132708079305242": "2026-12-15T15:40:34+00:00",
   "1024244057448787_122133015261305242": "2026-12-15T22:10:16+00:00",
   "1024244057448787_122133049257305242": "2026-12-16T09:40:13+00:00",
   "1024244057448787_122133049845305242": "2026-12-16T12:40:13+00:00",
@@ -302,7 +301,6 @@
   "1024244057448787_122134560027305242": "2026-12-29T01:54:39+00:00",
   "1087024577829555_122129388981306568": "2026-12-15T17:42:11+00:00",
   "1087024577829555_122129389455306568": "2026-12-15T20:12:21+00:00",
-  "1087024577829555_122129390169306568": "2026-12-15T15:42:30+00:00",
   "1087024577829555_122129456019306568": "2026-12-15T22:12:11+00:00",
   "1087024577829555_122129459661306568": "2026-12-16T09:42:07+00:00",
   "1087024577829555_122129459973306568": "2026-12-16T12:42:06+00:00",
@@ -363,7 +361,6 @@
   "1087024577829555_122130594609306568": "2026-12-29T01:54:56+00:00",
   "1152263657979221_122128217157422051": "2026-12-15T17:38:08+00:00",
   "1152263657979221_122128217715422051": "2026-12-15T20:08:13+00:00",
-  "1152263657979221_122128220211422051": "2026-12-15T15:38:20+00:00",
   "1152263657979221_122128354593422051": "2026-12-15T22:08:03+00:00",
   "1152263657979221_122128361439422051": "2026-12-16T09:37:58+00:00",
   "1152263657979221_122128361997422051": "2026-12-16T12:38:01+00:00",
@@ -424,7 +421,6 @@
   "1152263657979221_122130122769422051": "2026-12-29T01:51:59+00:00",
   "1171031499435218_122137784175427262": "2026-12-15T17:38:26+00:00",
   "1171031499435218_122137785129427262": "2026-12-15T20:08:34+00:00",
-  "1171031499435218_122137786653427262": "2026-12-15T15:38:39+00:00",
   "1171031499435218_122137925787427262": "2026-12-15T22:08:22+00:00",
   "1171031499435218_122137935297427262": "2026-12-16T09:38:21+00:00",
   "1171031499435218_122137935861427262": "2026-12-16T12:38:20+00:00",
@@ -485,7 +481,6 @@
   "1171031499435218_122139934119427262": "2026-12-29T01:52:17+00:00",
   "1173139019226829_122130205683434484": "2026-12-15T17:38:48+00:00",
   "1173139019226829_122130206091434484": "2026-12-15T20:08:56+00:00",
-  "1173139019226829_122130207423434484": "2026-12-15T15:39:02+00:00",
   "1173139019226829_122130330993434484": "2026-12-15T22:08:45+00:00",
   "1173139019226829_122130337641434484": "2026-12-16T09:38:43+00:00",
   "1173139019226829_122130338625434484": "2026-12-16T12:38:42+00:00",
@@ -546,7 +541,6 @@
   "1173139019226829_122132393139434484": "2026-12-29T01:53:15+00:00",
   "1174850269054562_122134228917429628": "2026-12-15T17:39:10+00:00",
   "1174850269054562_122134229391429628": "2026-12-15T20:09:20+00:00",
-  "1174850269054562_122134230435429628": "2026-12-15T15:39:25+00:00",
   "1174850269054562_122134372239429628": "2026-12-15T22:09:08+00:00",
   "1174850269054562_122134385259429628": "2026-12-16T09:39:03+00:00",
   "1174850269054562_122134385943429628": "2026-12-16T12:39:06+00:00",
@@ -607,7 +601,6 @@
   "1174850269054562_122136285093429628": "2026-12-29T01:52:34+00:00",
   "1177473045460010_122133477285417362": "2026-12-15T17:39:31+00:00",
   "1177473045460010_122133477675417362": "2026-12-15T20:09:43+00:00",
-  "1177473045460010_122133479109417362": "2026-12-15T15:39:47+00:00",
   "1177473045460010_122133667983417362": "2026-12-15T22:09:30+00:00",
   "1177473045460010_122133685839417362": "2026-12-16T09:39:26+00:00",
   "1177473045460010_122133686331417362": "2026-12-16T12:39:29+00:00",
@@ -1480,7 +1473,6 @@
   "122173629902730181": "2026-12-29T01:55:12+00:00",
   "1235586376308601_122128964913438484": "2026-12-15T17:39:55+00:00",
   "1235586376308601_122128965303438484": "2026-12-15T20:10:05+00:00",
-  "1235586376308601_122128966179438484": "2026-12-15T15:40:10+00:00",
   "1235586376308601_122129122713438484": "2026-12-15T22:09:53+00:00",
   "1235586376308601_122129128539438484": "2026-12-16T09:39:50+00:00",
   "1235586376308601_122129128983438484": "2026-12-16T12:39:50+00:00",
@@ -1541,7 +1533,6 @@
   "1235586376308601_122131041237438484": "2026-12-29T01:52:55+00:00",
   "1244444885420265_122137152423427595": "2026-12-15T17:37:48+00:00",
   "1244444885420265_122137152975427595": "2026-12-15T20:07:50+00:00",
-  "1244444885420265_122137154385427595": "2026-12-15T15:38:05+00:00",
   "1244444885420265_122137315401427595": "2026-12-15T22:07:50+00:00",
   "1244444885420265_122137333809427595": "2026-12-16T09:37:51+00:00",
   "1244444885420265_122137334541427595": "2026-12-16T12:37:48+00:00",
@@ -1602,7 +1593,6 @@
   "1244444885420265_122139699303427595": "2026-12-29T01:51:18+00:00",
   "1302761819594789_122134066377502416": "2026-12-15T17:40:41+00:00",
   "1302761819594789_122134067175502416": "2026-12-15T20:10:50+00:00",
-  "1302761819594789_122134068795502416": "2026-12-15T15:40:59+00:00",
   "1302761819594789_122134342341502416": "2026-12-15T22:10:41+00:00",
   "1302761819594789_122134354083502416": "2026-12-16T09:40:37+00:00",
   "1302761819594789_122134354785502416": "2026-12-16T12:40:37+00:00",
@@ -1663,7 +1653,6 @@
   "1302761819594789_122137637559502416": "2026-12-29T01:54:22+00:00",
   "1415822921604354_122129010981501700": "2026-12-15T17:41:02+00:00",
   "1415822921604354_122129011821501700": "2026-12-15T20:11:11+00:00",
-  "1415822921604354_122129014323501700": "2026-12-15T15:41:20+00:00",
   "1415822921604354_122129268267501700": "2026-12-15T22:11:00+00:00",
   "1415822921604354_122129284575501700": "2026-12-16T09:40:58+00:00",
   "1415822921604354_122129285943501700": "2026-12-16T12:40:58+00:00",
@@ -1724,7 +1713,6 @@
   "1415822921604354_122132384031501700": "2026-12-29T01:54:07+00:00",
   "1419259861265391_122122221393514001": "2026-12-15T17:41:25+00:00",
   "1419259861265391_122122222047514001": "2026-12-15T20:11:35+00:00",
-  "1419259861265391_122122223919514001": "2026-12-15T15:41:44+00:00",
   "1419259861265391_122122424889514001": "2026-12-15T22:11:25+00:00",
   "1419259861265391_122122437039514001": "2026-12-16T09:41:20+00:00",
   "1419259861265391_122122438233514001": "2026-12-16T12:41:20+00:00",
@@ -1785,7 +1773,6 @@
   "1419259861265391_122125638651514001": "2026-12-29T01:53:31+00:00",
   "1493487907172332_122121453195520102": "2026-12-15T17:41:47+00:00",
   "1493487907172332_122121453711520102": "2026-12-15T20:11:58+00:00",
-  "1493487907172332_122121455205520102": "2026-12-15T15:42:06+00:00",
   "1493487907172332_122121632691520102": "2026-12-15T22:11:47+00:00",
   "1493487907172332_122121641199520102": "2026-12-16T09:41:44+00:00",
   "1493487907172332_122121641835520102": "2026-12-16T12:41:41+00:00",
@@ -1846,7 +1833,6 @@
   "1493487907172332_122124863049520102": "2026-12-29T01:53:48+00:00",
   "580671671787911_122172606656730181": "2026-12-15T17:42:35+00:00",
   "580671671787911_122172607016730181": "2026-12-15T20:12:46+00:00",
-  "580671671787911_122172608360730181": "2026-12-15T15:42:53+00:00",
   "580671671787911_122172676292730181": "2026-12-15T22:12:33+00:00",
   "580671671787911_122172679130730181": "2026-12-16T09:42:30+00:00",
   "580671671787911_122172679478730181": "2026-12-16T12:42:30+00:00",
@@ -1907,276 +1893,6 @@
   "580671671787911_122173629962730181": "2026-12-29T01:55:12+00:00"
  },
  "slots": {
-  "2026-12-15 19:30": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1152263657979221": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128220211422051_1569727869547560",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:11+04:00",
-       "mode": "schedule",
-       "photo_id": "122128220181422051",
-       "post_id": "1152263657979221_122128220211422051",
-       "status": "done"
-      },
-      "1171031499435218": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137786653427262_30431948919726252",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:17+04:00",
-       "mode": "schedule",
-       "photo_id": "122137786623427262",
-       "post_id": "1171031499435218_122137786653427262",
-       "status": "done"
-      },
-      "1173139019226829": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130207423434484_1704807254574388",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:34+04:00",
-       "mode": "schedule",
-       "photo_id": "122130207393434484",
-       "post_id": "1173139019226829_122130207423434484",
-       "status": "done"
-      },
-      "1174850269054562": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134230435429628_1217951513995087",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:23+04:00",
-       "mode": "schedule",
-       "photo_id": "122134230405429628",
-       "post_id": "1174850269054562_122134230435429628",
-       "status": "done"
-      },
-      "1177473045460010": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133479109417362_1200520495730483",
-       "error": null,
-       "last_attempt": "2026-12-15T03:08:54+04:00",
-       "mode": "schedule",
-       "photo_id": "122133479067417362",
-       "post_id": "1177473045460010_122133479109417362",
-       "status": "done"
-      },
-      "1235586376308601": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128966179438484_1176403505079265",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122128966143438484",
-       "post_id": "1235586376308601_122128966179438484",
-       "status": "done"
-      }
-     },
-     "title": "Sieben Jahre nach meiner Verstoßung hörte ich am Grab meines Exmanns plötzlich seine Stimme hinter mir",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40113,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1087024577829555": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129390169306568_1393169396119467",
-       "error": null,
-       "last_attempt": "2026-12-15T03:10:10+04:00",
-       "mode": "schedule",
-       "photo_id": "122129390133306568",
-       "post_id": "1087024577829555_122129390169306568",
-       "status": "done"
-      },
-      "580671671787911": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122172608360730181_1703581108144470",
-       "error": null,
-       "last_attempt": "2026-12-15T03:10:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122172608330730181",
-       "post_id": "580671671787911_122172608360730181",
-       "status": "done"
-      }
-     },
-     "title": "Siete años después de echarme embarazada de su mansión, mi exmarido murió en un accidente aéreo; en su tumba oí su voz a mi espalda",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40115,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1244444885420265": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122137154385427595_29699477323016748",
-       "error": null,
-       "last_attempt": "2026-12-15T03:08:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122137154337427595",
-       "post_id": "1244444885420265_122137154385427595",
-       "status": "done"
-      }
-     },
-     "title": "Zeven jaar nadat hij me zwanger de deur uit zette, hoorde ik op zijn begrafenis een stem achter me: die van de man die we net hadden begraven",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40112,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1024244057448787": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132708079305242_2782099805520332",
-       "error": null,
-       "last_attempt": "2026-12-15T03:10:04+04:00",
-       "mode": "schedule",
-       "photo_id": "122132708049305242",
-       "post_id": "1024244057448787_122132708079305242",
-       "status": "done"
-      },
-      "1302761819594789": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134068795502416_1871799837494205",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122134068759502416",
-       "post_id": "1302761819594789_122134068795502416",
-       "status": "done"
-      },
-      "1415822921604354": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129014323501700_1484461363017388",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:52+04:00",
-       "mode": "schedule",
-       "photo_id": "122129014293501700",
-       "post_id": "1415822921604354_122129014323501700",
-       "status": "done"
-      },
-      "1419259861265391": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122122223919514001_2413871352759067",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122122223889514001",
-       "post_id": "1419259861265391_122122223919514001",
-       "status": "done"
-      },
-      "1493487907172332": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121455205520102_1040449935782412",
-       "error": null,
-       "last_attempt": "2026-12-15T03:09:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122121455175520102",
-       "post_id": "1493487907172332_122121455205520102",
-       "status": "done"
-      }
-     },
-     "title": "Sete anos depois de ser expulsa grávida da mansão do marido, ela levou o filho ao cemitério para se despedir do pai, e ouviu uma voz atrás de si",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40114,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-15T19:30:00+04:00",
-   "source": {
-    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938275880_122137861538734825_1211541167361741798_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=70eGmoatQ_QQ7kNvwHJYSHq&_nc_oc=Adqj2ZjwyB2T7lJZnoLdbKOyYGO5ASb0zh2eXMBJS5FOa3citTZCg0z2gEBSThe68RM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kwukJJ2tD_U8nt7nzhRF9A&_nc_tpa=Q5bMBQL7OOqWMQRSJzn3gdlbYU7uj7Qz2dCVQf17UQKOzMXGTqrihsvUCM360NL4OxdtwulRj8YswZ1KRw&oh=00_AQVTsd_sGZrF_nShWtNCKHaCJItpnplbEqyqfi4FPIfwjg&oe=6B265D3B",
-    "link": "https://www.facebook.com/share/1ADMSTm5mS/",
-    "origin": "manual",
-    "page_id": "61572044756992",
-    "text": "\"Seven years after my ex-husband kicked me out of our home while I was pregnant, I received news that he had died in a plane crash. I took my son to the cemetery and told him, “Say goodbye to your father.” Just then, I heard a voice behind me—the voice of the very man we had just buried.\n\nPart 1\n\nThe night I left the Whitmore mansion, I was three months pregnant and wearing the same black dress I had worn to dinner. The housekeeper watched me pack from the hallway, too embarrassed to look at me. In seven years, she was the only person in that house who ever apologized to me.\n\nMy name is Rachel Monroe. I married Grant Whitmore when I was twenty-four, a scholarship kid from a Dayton duplex who had worked her way through community college and then a state school, marrying into one of the wealthiest families in Columbus, Ohio. His mother, Eleanor, never let me forget it. She corrected my grammar at dinner, criticized my shoes, and introduced me to her friends as \"\"Grant's little project.\"\"\n\nI put up with it because I loved him, and because I believed love would eventually outweigh her contempt.\n\nIt didn't.\n\nThe night everything collapsed, Grant and his mother were waiting for me in the study. Grant's cousin Sabrina Hale, who had practically lived in our house since her own divorce, sat on the sofa, dabbing her eyes. On the desk lay a stack of glossy photographs.\n\nIn them, I was lying on a hotel bed, my hair a mess, my dress unbuttoned. Beside me was a man I had never seen in my life.\n\n\"\"Explain this,\"\" Grant said. His voice was dead calm, which was worse than shouting.\n\n\"\"I've never seen this man. Grant, I don't even remember that room.\"\"\n\n\"\"The photographs are dated last Thursday,\"\" Eleanor said. \"\"You told us you were visiting a friend.\"\"\n\nI had been. I remembered one glass of wine with a coworker, then a blank. I woke up the next morning in my own car, parked outside my office, with a pounding headache and no memory of how I'd gotten there.\n\n\"\"I think someone drugged me,\"\" I said.\n\nSabrina made a soft, pitying sound. \"\"Rachel, please. Don't make this worse.\"\"\n\nI put my hand over my stomach. \"\"I'm pregnant, Grant.\"\"\n\nEleanor didn't flinch. \"\"Then we'll order a paternity test after the baby is born, if you insist on keeping it.\"\"\n\nGrant wouldn't meet my eyes. That was the moment I understood he had already decided.\n\nTwo days later, a lawyer arrived with divorce papers and a prenuptial agreement I had barely read. Eleanor sat across from me in her pearls and slid a check across the table.\n\n\"\"Twelve million dollars,\"\" she said. \"\"In exchange for your signature, your silence, and your departure. Disappear quietly, and this family will never speak of you again.\"\"\n\nI looked at the number. It was more money than anyone in my family had ever touched.\n\nI signed the divorce papers because I couldn't afford to fight them. But when the attorney wired the funds into a new account under my name, I did something no one expected. I never moved a cent. I wrote the account number on an index card, sealed it in an envelope, and put it in a drawer.\n\nI wasn't being noble. I was afraid. Taking that money felt like admitting I had been paid for something I never did.\n\nI rented a one-bedroom apartment above a laundromat in Dayton and found work as a line assembler at an electronics plant. Seven months later, I gave birth to my son, Theo, alone, in a county hospital, with a nurse holding my hand because no one else was there to do it.\n\n(I know you're all very curious about the next part, so if you want to read more, please leave a \"\"LIFE\"\" comment below!) 👇👇\"",
-    "wp_media_id": 40111,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261215-1930-pt.jpg"
-   },
-   "source_key": "post:61572044756992_122137861694734825",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-15 21:00": {
    "langs": {},
    "slot_iso": "2026-12-15T21:00:00+04:00",
