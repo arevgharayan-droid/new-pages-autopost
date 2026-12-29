@@ -48,6 +48,7 @@
   "21e7ff580f3c744f27ca": "2026-12-25T05:36:16+00:00",
   "223fa665c865f9f09bdf": "2026-12-29T01:45:11+00:00",
   "22fb7b9a5eae29b81374": "2026-12-15T22:46:07+00:00",
+  "2442ae8a59651b047f5e": "2026-12-29T22:09:56+00:00",
   "27e8cf2f9c8abf06c725": "2026-12-26T22:44:43+00:00",
   "283625d5703afed9cbee": "2026-12-29T01:27:44+00:00",
   "28c8cc6db2536d961ca0": "2026-12-20T08:44:03+00:00",
@@ -67,6 +68,7 @@
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
   "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
+  "3df5cdc69f7e55b2fd22": "2026-12-29T22:09:56+00:00",
   "3fb2bf61627a4c798b12": "2026-12-19T15:24:40+00:00",
   "403b3b00c33a4e8b5878": "2026-12-25T22:37:40+00:00",
   "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
@@ -118,6 +120,7 @@
   "662d9b84132a37691868": "2026-12-25T05:42:23+00:00",
   "66dd6fbd4b2f121e9b12": "2026-12-15T22:32:59+00:00",
   "681f05fc7f8006b9ea02": "2026-12-17T20:59:03+00:00",
+  "68cbf41e80db357b306c": "2026-12-29T22:09:56+00:00",
   "6cc42360dd1331309efc": "2026-12-15T22:22:54+00:00",
   "6ce26d74ce313319655f": "2026-12-27T21:58:14+00:00",
   "6e6e7496d711d46608fb": "2026-12-27T22:10:18+00:00",
@@ -179,6 +182,7 @@
   "a9b5a66938bbc536bc21": "2026-12-26T22:39:30+00:00",
   "aa10752c8735b6f8817b": "2026-12-15T22:22:54+00:00",
   "aaa83988a666584256ed": "2026-12-23T23:06:07+00:00",
+  "ac90f9eab158d339c32c": "2026-12-29T22:09:56+00:00",
   "ad0919cd80e03bf1c005": "2026-12-17T20:59:03+00:00",
   "adc797277e544014ea2d": "2026-12-19T11:19:45+00:00",
   "aef789dcdf0c479db321": "2026-12-25T22:49:20+00:00",
@@ -18981,7 +18985,97 @@
    }
   },
   "2026-12-31 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Tag der Geburt unserer Tochter lud mich mein Ex-Mann zu seiner Hochzeit ein – drei Tage später stand ich mit dem Baby im Arm im Saal",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41266,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Me invitó a su boda el día que di a luz a su hija, sin saber que yo llevaría una carpeta con la verdad",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41268,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op de dag dat ik beviel van zijn dochter, nodigde mijn ex me uit voor zijn bruiloft. Drie dagen later liep ik met onze baby binnen",
+     "warnings": [
+      "длина текста FB 565 слов (исходник 710, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41265,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "No dia em que dei à luz a filha dele, meu ex-marido me convidou para o seu casamento — e eu aceitei com um sorriso calmo",
+     "warnings": [
+      "длина текста FB 495 слов (исходник 710, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41267,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/981609517_122157845457043653_1383818989208075336_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ToJA0iyRWAUQ7kNvwF5tcec&_nc_oc=AdrXaPU81sSm-i2PWzV6PmGwhBPLdTtUoSkoSKeAzoaNawpT35-PkPPYFK8WScQq2_8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=iZJ4w6FRvgC6i6r4yv9dug&_nc_tpa=Q5bMBQLkhUQWJJ0BlHKwcRwq9tqoPU4TX3oGPaoY7dyOqIg5rkZxmPMryZXz62oUeniwyNHVDRs6cnhfOQ&oh=00_AQZr0dpA_aMhmZtL5ZvL4lqZnNJhnjBI37c04M-AqTMgZw&oe=6B3A057C",
@@ -18993,7 +19087,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-0000-pt.jpg"
    },
    "source_key": "post:61581309613138_122157845511043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20660,7 +20754,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-31 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
