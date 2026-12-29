@@ -18462,7 +18462,10 @@
      "title": "Am Morgen nach der Hochzeit knallte mein Schwiegervater einen Gürtel auf den Tisch – doch er wusste nicht, wer ich wirklich bin",
      "warnings": [
       "длина текста FB 438 слов (исходник 525, цель ±10%)"
-     ]
+     ],
+     "wp_error": null,
+     "wp_id": 41244,
+     "wp_status": "future"
     },
     "EN": {
      "pages": {},
@@ -18474,7 +18477,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi suegro dejó un cinturón en la mesa del desayuno y ordenó a mi marido que me enseñara a obedecer, pero no sabía quién era yo",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41246,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -18505,7 +18511,10 @@
      "generated": true,
      "pages": {},
      "title": "No dia seguinte ao casamento, o sogro pôs um cinto na mesa e mandou o marido “ensinar a esposa a obedecer”, mas ele não sabia quem estava à sua frente",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41245,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -18524,6 +18533,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-30T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/989430938_122131634985337152_2705126631057644385_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fKTQVQAkOT8Q7kNvwEq3HZl&_nc_oc=AdrBBFJSHB7W1m79bWnwX69LczJ2KMCFhZjno34lyh1gpfQ-o1uoKIyK7Rf6D4YQ0KU&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=yfNpGa0p1GxeUibzZpguBQ&_nc_tpa=Q5bMBQK6P2zQFDkqTgZH4e0wf8sJtfvMoMfRJbhOuQjnxkayOLEHIvOkmB3IdfSGgBhGhM6LTcjlDfWT8A&oh=00_AQbRpMzWuocELo5JwFSb0fFzUNmfWQafT642xX7HhXj18A&oe=6B39F25A",
@@ -18535,7 +18545,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1800-pt.jpg"
    },
    "source_key": "post:61590114583400_122131683657337152",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20364,7 +20374,7 @@
    "origin": "manual",
    "page_id": "61590114583400",
    "slot": "2026-12-30 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61591429329254_122144158215380977": {
    "fingerprint": "48a5fc8896aff9557c1a",
