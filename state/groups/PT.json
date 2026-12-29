@@ -17905,7 +17905,23 @@
   "2026-12-30 12:00": {
    "langs": {},
    "slot_iso": "2026-12-30T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/981609160_122115160340586586_2211878170542043655_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=FeDG6s1XI5sQ7kNvwELayhn&_nc_oc=AdoQIbnQGKEJTm1iBT9DlDlEgSa4nFbrLPl83nXnk9TjdceQ_Q0qxg3Rdc3UC_X5foo&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJfPMC4EAAAA&_nc_gid=TfRZBCQ3FO9tlU7Xk5y19Q&_nc_tpa=Q5bMBQJWV0lNxHKM2al7naM3bKABuPOhqCz-aV1IAKM4WP2E-d1AbwvvG3MSUZf5AMIySVkf3ofUx9UHqw&oh=00_AQZT_BrRtpkZ58X_pmie7-j8S_z2Rb7XD2hn9TgSp97afw&oe=6B39EC75",
+    "link": "https://www.facebook.com/share/1A7Jyd7hpg/",
+    "origin": "manual",
+    "page_id": "1075563472306859",
+    "text": "A 19 anni, i miei genitori mi cacciarono di casa perché mi rifiutai di interrompere la gravidanza. Dieci anni dopo, tornai con mia figlia. Quando rivelai il segreto che avevo custodito per tutto quel tempo, entrambi iniziarono a tremare… 😳\n\nAvevo appena diciannove anni quando trovai il coraggio di mostrare ai miei genitori il test di gravidanza positivo.\n\n— Chi è il padre? — domandò mio padre, Frank.\n\n— Non posso dirvelo.\n\nMia madre mi guardò sconvolta.\n\n— Stai proteggendo qualcuno?\n\n— È complicato. Ma non posso interrompere questa gravidanza. Un giorno capirete il perché.\n\nMio padre si alzò furiosamente.\n\n— O rinunci a questo bambino, oppure te ne vai da casa mia!\n\nCercai di spiegargli la situazione, ma non volle ascoltarmi.\n\nMeno di un'ora dopo, ero fuori casa con una borsa e nessun posto dove andare.\n\nMia madre piangeva dietro la porta, senza fare nulla per fermarlo.\n\nLasciai il Michigan, cambiai numero di telefono e iniziai una nuova vita.\n\nChiamai mia figlia Willow.\n\nI dieci anni successivi furono i più difficili della mia esistenza. Lavoravo in due posti diversi, studiavo fino a tarda notte e dormivo pochissimo.\n\nMa ogni volta che guardavo mia figlia, trovavo la forza di andare avanti.\n\nIl giorno del suo decimo compleanno, Willow mi fece una domanda.\n\n— Mamma, posso conoscere i miei nonni? Anche solo una volta?\n\nDopo aver riflettuto a lungo, accettai.\n\nViaggiammo per otto ore fino alla casa dei miei genitori.\n\nQuando mio padre aprì la porta, mi fissò come se avesse visto un fantasma.\n\n— Paige?\n\nMia madre apparve alle sue spalle. Appena vide Willow, rimase senza parole.\n\nDopo dieci anni di silenzio, finalmente trovai il coraggio di parlare.\n\n— Devo raccontarvi la verità. La verità su Willow e sul vero motivo per cui non potevo interrompere la gravidanza.\n\nEntrambi impallidirono.\n\nContinuarono a fissare mia figlia e, quando pronunciai il nome di suo padre, le loro mani iniziarono a tremare… 😱\n\n**La seconda parte nel primo commento. 👇**",
+    "wp_media_id": 41221,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1200-pt.jpg"
+   },
+   "source_key": "post:1075563472306859_122115160394586586",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-30 15:00": {
    "langs": {},
@@ -19259,6 +19275,14 @@
    "page_id": "100088352495897",
    "slot": "2026-12-05 22:30",
    "status": "used"
+  },
+  "post:1075563472306859_122115160394586586": {
+   "fingerprint": "af06a575d34be79058d5",
+   "link": "https://www.facebook.com/share/1A7Jyd7hpg/",
+   "origin": "manual",
+   "page_id": "1075563472306859",
+   "slot": "2026-12-30 12:00",
+   "status": "reserved"
   },
   "post:61550300516548_122344653146010017": {
    "fingerprint": "15ded1894255f3f25654",
