@@ -30,6 +30,7 @@
   "1669ab460beddfbe788f": "2026-12-17T06:37:27+00:00",
   "17d44d008a25b3b844f2": "2026-12-25T05:48:04+00:00",
   "185df01cd242b2569c21": "2026-12-29T01:50:55+00:00",
+  "18c14bc79727cf1f1052": "2026-12-29T21:58:45+00:00",
   "18c3b4c95150cb83aa6c": "2026-12-19T11:25:50+00:00",
   "1a43f685da7928646082": "2026-12-25T22:54:26+00:00",
   "1b6618a094dbb533d157": "2026-12-26T22:33:28+00:00",
@@ -156,6 +157,7 @@
   "987b670b38a092aea7a1": "2026-12-27T22:10:18+00:00",
   "997288109285d7a1010a": "2026-12-23T23:12:28+00:00",
   "9bdecd47b86f1219045d": "2026-12-17T06:10:39+00:00",
+  "9c57fa459dbca9de6e02": "2026-12-29T21:58:45+00:00",
   "9ce5fde6c92943d1150c": "2026-12-17T06:06:59+00:00",
   "9dd042322cd18fd61a58": "2026-12-15T22:16:40+00:00",
   "a06115a1187ddd5a9c53": "2026-12-19T11:25:50+00:00",
@@ -189,6 +191,7 @@
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
   "bcb503089bcb60799969": "2026-12-23T23:24:46+00:00",
   "bcf648e041e09614f983": "2026-12-17T06:06:59+00:00",
+  "bdaabe181b9ec075f9ab": "2026-12-29T21:58:45+00:00",
   "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c09506f4e981ca8dfdca": "2026-12-25T22:43:49+00:00",
   "c0f14f0117476a610a67": "2026-12-27T21:58:14+00:00",
@@ -207,6 +210,7 @@
   "cf9f56bc70a55422138d": "2026-12-19T11:25:50+00:00",
   "d00158ff6fdd6ccab759": "2026-12-15T22:16:40+00:00",
   "d180ef2e3d863df98325": "2026-12-15T22:28:58+00:00",
+  "d191d55a2265d119ab6f": "2026-12-29T21:58:45+00:00",
   "d1a9958992764ed86cf0": "2026-12-25T05:36:16+00:00",
   "d487cbf39d3c2f9eb746": "2026-12-18T06:05:08+00:00",
   "d50f0cc48382df368bed": "2026-12-15T22:16:40+00:00",
@@ -18441,9 +18445,103 @@
    }
   },
   "2026-12-30 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Morgen nach der Hochzeit knallte mein Schwiegervater einen Gürtel auf den Tisch – doch er wusste nicht, wer ich wirklich bin",
+     "warnings": [
+      "длина текста FB 438 слов (исходник 525, цель ±10%)"
+     ]
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi suegro dejó un cinturón en la mesa del desayuno y ordenó a mi marido que me enseñara a obedecer, pero no sabía quién era yo",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Toen mijn schoonvader de dag na mijn bruiloft een riem op tafel legde, had hij niet door met wie hij te maken had",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41243,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "No dia seguinte ao casamento, o sogro pôs um cinto na mesa e mandou o marido “ensinar a esposa a obedecer”, mas ele não sabia quem estava à sua frente",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-30T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/989430938_122131634985337152_2705126631057644385_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fKTQVQAkOT8Q7kNvwEq3HZl&_nc_oc=AdrBBFJSHB7W1m79bWnwX69LczJ2KMCFhZjno34lyh1gpfQ-o1uoKIyK7Rf6D4YQ0KU&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ADqbNqUEAAAA&_nc_gid=yfNpGa0p1GxeUibzZpguBQ&_nc_tpa=Q5bMBQK6P2zQFDkqTgZH4e0wf8sJtfvMoMfRJbhOuQjnxkayOLEHIvOkmB3IdfSGgBhGhM6LTcjlDfWT8A&oh=00_AQbRpMzWuocELo5JwFSb0fFzUNmfWQafT642xX7HhXj18A&oe=6B39F25A",
+    "link": "https://www.facebook.com/share/1Dh772LJz9/",
+    "origin": "manual",
+    "page_id": "61590114583400",
+    "text": "Le lendemain de mon mariage, mon beau-père a posé une ceinture sur la table du petit-déjeuner et ordonné à mon mari de m’apprendre à obéir. Comme il refusait, il a tenté de me frapper lui-même. En moins de deux secondes, je l’ai envoyé sur le canapé sous les yeux de toute sa famille. Ils ignoraient que la jeune épouse qu’ils pensaient pouvoir intimider avait derrière elle douze années de taekwondo et un titre de championne....\n\n« Prends la ceinture, Lucas. Apprends à ta nouvelle femme qui commande dans cette famille avant qu'elle ne se fasse des idées. »\n\nLa lourde ceinture en cuir claqua violemment contre la table, brisant le calme qui régnait dans la grande demeure des Delmas, près de Bordeaux.\n\nJe me figeai, ma tasse de café noir entre les mains.\n\nIl était à peine huit heures du matin. C'était mon premier jour en tant que femme mariée, et mon beau-père, Georges Delmas, se tenait devant nous, le regard dur.\n\nJe tournai les yeux vers Lucas, persuadée qu'il allait rire ou demander à son père d'arrêter cette plaisanterie de mauvais goût.\n\nPendant nos six mois de relation, Lucas s'était toujours montré doux, attentionné et bienveillant.\n\nPourtant, il restait immobile, les poings serrés et les yeux rivés au sol.\n\nJe ne l'avais jamais vu aussi soumis.\n\n« Tu m'as entendu ? » reprit Georges. « Dans cette maison, les femmes parlent quand on leur donne la parole et obéissent sans discuter. Apprends-lui les bonnes manières aujourd'hui, sinon je m'en chargerai. »\n\n« Papa, s'il te plaît… Pas maintenant », balbutia Lucas.\n\n« Maintenant ! »\n\nGeorges frappa la table en chêne massif du plat de la main.\n\n« Elle croit peut-être qu'être professeure dans un lycée la met à notre niveau ? Montre-lui quelle est sa place ! »\n\nMon cœur battait de plus en plus fort.\n\nCe n'était pas de la peur.\n\nC'était de la colère.\n\nCe que mon beau-père ignorait, c'est que derrière mon métier de professeure d'éducation physique et d'entraîneuse de gymnastique se cachaient douze années d'entraînement intensif.\n\nJ'étais ceinture noire troisième dan et ancienne championne universitaire de France de taekwondo.\n\nLucas ne bougea toujours pas. Des larmes de honte commencèrent à lui monter aux yeux.\n\nGeorges saisit alors lui-même la ceinture à boucle en laiton.\n\n« Espèce de lâche ! Tu n'es même pas capable de te faire respecter ! »\n\nIl se tourna vers moi.\n\n« Puisque tu ne sais pas contrôler ta femme, je vais le faire à ta place. »\n\nIl traversa brusquement la pièce, brandissant la ceinture dans ma direction.\n\nLa boucle métallique brilla dans la lumière du matin avant de s'abattre vers mon visage.\n\nJe ne reculai pas.\n\nDes milliers d'heures d'entraînement avaient appris à mon corps à réagir presque instinctivement.\n\nEn une fraction de seconde, je tendis la main droite pour intercepter son attaque…\n\nGeorges pensait donner une leçon d'obéissance à sa belle-fille devant toute sa famille.\n\nIl allait découvrir qu'il avait choisi la mauvaise personne.\n\nLa suite de ce petit-déjeuner inoubliable vous attend dans le premier commentaire. 👇",
+    "wp_media_id": 41242,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1800-pt.jpg"
+   },
+   "source_key": "post:61590114583400_122131683657337152",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-30 21:00": {
    "langs": {},
@@ -20259,6 +20357,14 @@
    "page_id": "61589490035610",
    "slot": "2026-12-05 21:00",
    "status": "used"
+  },
+  "post:61590114583400_122131683657337152": {
+   "fingerprint": "53d76652c405490bb4d0",
+   "link": "https://www.facebook.com/share/1Dh772LJz9/",
+   "origin": "manual",
+   "page_id": "61590114583400",
+   "slot": "2026-12-30 18:00",
+   "status": "reserved"
   },
   "post:61591429329254_122144158215380977": {
    "fingerprint": "48a5fc8896aff9557c1a",
