@@ -3,6 +3,7 @@
  "output_fps": {
   "03ce5a2f4ec23455cf3b": "2026-12-18T06:31:17+00:00",
   "04ee80629b0d2a32446f": "2026-12-15T22:29:28+00:00",
+  "0520615c90b3d43435d9": "2026-12-29T01:34:01+00:00",
   "090e79c482aec6762fed": "2026-12-17T20:58:49+00:00",
   "1a471eb420f8874b82b0": "2026-12-19T15:24:26+00:00",
   "2317d16f1ae82a924000": "2026-12-23T23:11:38+00:00",
@@ -18986,7 +18987,72 @@
    }
   },
   "2026-12-29 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mio marito ci ha lasciati, me e nostro figlio di tre giorni, per andare in vacanza con l'amante: quando è tornato e ha visto la culla vuota, il suo sorriso è sparito",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41148,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-29T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/990175340_1764283281757030_8125400499008074223_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ppgFbYpgsVkQ7kNvwFFUWmU&_nc_oc=Adopeb-YohY8qPOseK0KypX-x0cDgfnfq6DDF2wgE36ZkwKssKUsbokeMjUAbvKl2og&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=pJpBP0PKtt5tonYnBj8KvQ&_nc_tpa=Q5bMBQKPzP6gJFJDKcfI8GcjaoRlN0X45fupxMxtSClyOTiiROiUVVKa--hoCG-mgplcOKJH25b71wDyeQ&oh=00_AQaOZX_PrSTn8WAaVxNfHd3fC-pPncrRP9BceAtwJFdZAg&oe=6B38ED7A",
@@ -18998,7 +19064,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261229-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1764283435090348",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19922,7 +19988,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-29 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
