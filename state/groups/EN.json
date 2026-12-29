@@ -29,6 +29,7 @@
   "7b27dbdcde405958a3f1": "2026-12-19T17:15:04+00:00",
   "7df46a7406abcebe9f35": "2026-12-19T19:20:22+00:00",
   "82b472552150d9922f9c": "2026-12-25T22:37:31+00:00",
+  "8c3b960f70eecead4d6f": "2026-12-29T01:51:15+00:00",
   "8dcfc5891fa1a3181911": "2026-12-27T21:58:01+00:00",
   "92bba9d9c9c358fe7b15": "2026-12-15T22:22:46+00:00",
   "92d2c59bbb14bba7da0c": "2026-12-14T22:57:58+00:00",
@@ -18717,7 +18718,72 @@
    }
   },
   "2026-12-30 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "I Gave My Husband's Family $10,000 Every Month, Until They Demanded More and He Slapped Me at My Own Table",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41178,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-30T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/939768241_1654264660066927_323581200151889027_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_zk3ARsdqvcQ7kNvwFq7GYd&_nc_oc=Adp6eDPKzx3pFNffveN96yN45xAUO0cQcsX19rQlaVG-wEtQulJNLBkxOYrMD7vxJcQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=KZZ01UxZl7ryASdW3gMaPA&_nc_tpa=Q5bMBQLph-AarJXYODpAWbYx5PHOptFMmni49LtNBzIrAUGjhOXxNr848PLE_7kmhOM3nj-ALamkgM-ifA&oh=00_AQZstTbQfhw0rRzbBee5ZZcadS190s3b1_D5IDaD9Cjj1g&oe=6B38F22F",
@@ -18729,7 +18795,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-0000-en.jpg"
    },
    "source_key": "post:100064502274900_1654264703400256",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19828,7 +19894,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2026-12-30 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1470671921833812": {
    "fingerprint": "37a81253eee63e619db0",
