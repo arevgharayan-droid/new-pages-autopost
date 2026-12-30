@@ -2008,7 +2008,7 @@
   "1359229170603183_122142038997478092": "2026-12-29T14:13:47+00:00",
   "1359229170603183_122142039567478092": "2026-12-29T20:13:26+00:00",
   "1359229170603183_122142040899478092": "2026-12-29T17:12:23+00:00",
-  "1359229170603183_122142249675478092": "2026-12-29T21:47:26+00:00",
+  "1359229170603183_122142249675478092": "2026-12-30T08:13:41+00:00",
   "1359229170603183_122142250737478092": "2026-12-29T21:54:12+00:00",
   "1359229170603183_122142251661478092": "2026-12-29T22:00:43+00:00",
   "1359229170603183_122142253299478092": "2026-12-29T22:07:08+00:00",
@@ -18005,21 +18005,25 @@
       },
       "1349968994863034": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122146750821427489_1158628840129003",
        "error": null,
        "last_attempt": "2026-12-30T01:49:43+04:00",
        "mode": "schedule",
        "photo_id": "122146750791427489",
        "post_id": "1349968994863034_122146750821427489",
-       "status": "published"
+       "status": "done"
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142249675478092_1688185936383063",
        "error": null,
        "last_attempt": "2026-12-30T01:47:23+04:00",
        "mode": "schedule",
        "photo_id": "122142249639478092",
        "post_id": "1359229170603183_122142249675478092",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "À 19 ans, mes parents m'ont chassée parce que je refusais d'interrompre ma grossesse. Dix ans plus tard, j'ai frappé à leur porte avec ma fille, et mon secret les a fait trembler",
@@ -18076,7 +18080,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1200-fr.jpg"
    },
    "source_key": "post:1075563472306859_122115160394586586",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
