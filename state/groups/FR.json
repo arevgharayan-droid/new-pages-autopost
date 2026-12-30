@@ -17972,12 +17972,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142251661478092_1978821196616339",
        "error": null,
        "last_attempt": "2026-12-30T02:00:41+04:00",
        "mode": "schedule",
        "photo_id": "122142251595478092",
        "post_id": "1359229170603183_122142251661478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Paralysée depuis six ans, la fille du parrain de la mafia n'avait jamais été comprise, jusqu'à la nuit où une simple femme de chambre a désobéi et monté l'escalier interdit",
@@ -18035,7 +18037,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1800-fr.jpg"
    },
    "source_key": "post:100059505912199_1545240734136109",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
