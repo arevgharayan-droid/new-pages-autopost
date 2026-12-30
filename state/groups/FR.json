@@ -17995,12 +17995,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142250737478092_1648441770657877",
        "error": null,
        "last_attempt": "2026-12-30T01:54:09+04:00",
        "mode": "schedule",
        "photo_id": "122142250683478092",
        "post_id": "1359229170603183_122142250737478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "À son mariage, mon fils a ri quand sa femme m'a jeté une assiette de restes : quinze minutes après mon départ, il courait derrière moi en hurlant mon nom",
@@ -18055,7 +18057,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1500-fr.jpg"
    },
    "source_key": "post:100054362119467_1694224009066320",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
