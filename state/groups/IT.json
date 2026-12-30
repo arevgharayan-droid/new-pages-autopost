@@ -18565,12 +18565,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198488460740204_2429903594465984",
        "error": null,
        "last_attempt": "2026-12-30T02:05:39+04:00",
        "mode": "schedule",
        "photo_id": "122198488400740204",
        "post_id": "522563040946534_122198488460740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "La fidanzata del miliardario urla contro la domestica che balla con i suoi figli, ma i bambini la difendono e svelano un segreto",
@@ -18621,7 +18623,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-1800-it.jpg"
    },
    "source_key": "post:100059505912199_1547230273937155",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
