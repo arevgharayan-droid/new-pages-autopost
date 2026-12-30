@@ -17362,12 +17362,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142253299478092_2229286648014223",
        "error": null,
        "last_attempt": "2026-12-30T02:07:06+04:00",
        "mode": "schedule",
        "photo_id": "122142253269478092",
        "post_id": "1359229170603183_122142253299478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mes parents ont déposé Mamie dans une maison de retraite et ont disparu, mais elle savait déjà exactement où je devais conduire",
@@ -17422,7 +17424,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-2100-fr.jpg"
    },
    "source_key": "post:100045261260562_1765222478329777",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
