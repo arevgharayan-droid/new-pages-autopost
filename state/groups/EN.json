@@ -1849,7 +1849,7 @@
   "1332465683280302_122131880325419554": "2026-12-30T08:13:17+00:00",
   "1332465683280302_122131880955419554": "2026-12-30T11:13:39+00:00",
   "1332465683280302_122131881807419554": "2026-12-30T14:13:43+00:00",
-  "1332465683280302_122131882995419554": "2026-12-29T22:03:54+00:00",
+  "1332465683280302_122131882995419554": "2026-12-30T17:13:33+00:00",
   "1332465683280302_122131883835419554": "2026-12-29T22:09:47+00:00"
  },
  "slots": {
@@ -16898,21 +16898,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150141313384397_1176130001988019",
        "error": null,
        "last_attempt": "2026-12-30T02:07:33+04:00",
        "mode": "schedule",
        "photo_id": "122150141283384397",
        "post_id": "1305129636009664_122150141313384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122131882995419554_1483547883929451",
        "error": null,
        "last_attempt": "2026-12-30T02:03:50+04:00",
        "mode": "schedule",
        "photo_id": "122131882959419554",
        "post_id": "1332465683280302_122131882995419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "They Fed My 10-Year-Old Daughter Scraps for 61 Days While Eating Steak, Then I Took My Father-in-Law's Chair",
@@ -16975,7 +16979,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261230-2100-en.jpg"
    },
    "source_key": "post:100045261260562_1765090495009642",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
