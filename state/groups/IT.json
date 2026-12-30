@@ -1997,7 +1997,7 @@
   "522563040946534_122198487920740204": "2026-12-30T11:13:44+00:00",
   "522563040946534_122198488460740204": "2026-12-30T14:14:02+00:00",
   "522563040946534_122198488952740204": "2026-12-30T17:13:52+00:00",
-  "522563040946534_122198489372740204": "2026-12-29T22:17:02+00:00"
+  "522563040946534_122198489372740204": "2026-12-30T20:14:09+00:00"
  },
  "slots": {
   "2026-12-16 22:30": {
@@ -18214,21 +18214,24 @@
       "1429453570242845": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122131845897497242_3254113028313609",
        "error": null,
        "last_attempt": "2026-12-30T02:16:08+04:00",
        "mode": "schedule",
        "photo_id": "122131845867497242",
        "post_id": "1429453570242845_122131845897497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198489372740204_954580517649967",
        "error": null,
        "last_attempt": "2026-12-30T02:17:01+04:00",
        "mode": "schedule",
        "photo_id": "122198489342740204",
        "post_id": "522563040946534_122198489372740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mi lanciò 28 dollari in faccia e mi disse di sparire. Dieci anni dopo, in TV, giurò di non aver mai avuto figli",
@@ -18279,7 +18282,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-0000-it.jpg"
    },
    "source_key": "post:61585117295331_122162440011170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
