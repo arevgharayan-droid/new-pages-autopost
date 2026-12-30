@@ -17632,12 +17632,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142253995478092_1987825349268951",
        "error": null,
        "last_attempt": "2026-12-30T02:13:35+04:00",
        "mode": "schedule",
        "photo_id": "122142253965478092",
        "post_id": "1359229170603183_122142253995478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Un an après mon divorce, mon ex-belle-mère m'a humiliée en plein hôpital… cinq minutes plus tard, un homme est entré et son visage a blêmi",
@@ -17692,7 +17694,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-0000-fr.jpg"
    },
    "source_key": "post:61585117295331_122162410677170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
