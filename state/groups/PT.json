@@ -6,6 +6,7 @@
   "00a008923705e47f45ed": "2026-12-27T22:21:39+00:00",
   "00b508e909274cc55352": "2026-12-31T07:42:51+00:00",
   "03796a5be3e82246dabe": "2026-12-18T06:33:32+00:00",
+  "03ced106053200e8584b": "2026-12-31T22:19:53+00:00",
   "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
   "06cff9499e22f67f591d": "2026-12-26T22:44:43+00:00",
   "07c46733f77b35825f2b": "2026-12-18T06:28:01+00:00",
@@ -43,6 +44,7 @@
   "283625d5703afed9cbee": "2026-12-29T01:27:44+00:00",
   "28c8cc6db2536d961ca0": "2026-12-20T08:44:03+00:00",
   "2acbd0c864f12ace196a": "2026-12-18T06:11:21+00:00",
+  "2ad769e03cb7a1d6e0de": "2026-12-31T22:19:53+00:00",
   "2d6184ab42242e3206c6": "2026-12-25T05:52:39+00:00",
   "2d9909ae86ce39c5ba54": "2026-12-26T22:44:43+00:00",
   "2e6a24b9601b94aa34d7": "2026-12-18T06:33:32+00:00",
@@ -123,8 +125,10 @@
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
   "7fbb6659eeaf2fa253a3": "2026-12-27T22:16:06+00:00",
+  "816c0892c1f47dac6ddf": "2026-12-31T22:19:53+00:00",
   "83cf71d0aeb5fab59df1": "2026-12-29T21:52:59+00:00",
   "845159684c19155adde4": "2026-12-29T01:33:45+00:00",
+  "845a03d43b95048945ea": "2026-12-31T22:19:53+00:00",
   "847313c90087bbb903b1": "2026-12-31T07:24:21+00:00",
   "84cb49c4c66552c75a58": "2026-12-31T22:08:19+00:00",
   "877db8069cd78a7f87bf": "2026-12-31T22:13:57+00:00",
@@ -17162,9 +17166,110 @@
   },
   "2027-01-01 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Sie stürzte mit ihrer Tochter auf dem Arm zu Boden, alle lachten – doch in der Nacht sah ihr Mann etwas, das ihn für immer verstummen ließ",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41423,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi silla desapareció cuando iba a sentarme con mi hija de tres años en brazos, y mientras todos reían, ella fue la única que intentó salvarme",
+     "warnings": [
+      "длина текста FB 817 слов (исходник 1003, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41425,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ze trok mijn stoel weg terwijl ik mijn dochtertje vasthield: iedereen lachte, behalve mijn driejarige Gracie",
+     "warnings": [],
+     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Puxaram a cadeira de uma mãe com a filha no colo, todos riram e continuaram comendo, mas a câmera da sala de jantar revelou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41424,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2027-01-01T16:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/927341179_122140638266734825_4757252986471176608_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eLUtNLsnpoEQ7kNvwGH2uej&_nc_oc=Adrt2HYO5GW0Njo3MxshHC3eiLq2A19ZZy6xNmUg3f1SJpOb2OSYzjrzWUSakYd2zko&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=fh8IoNJMyrE4tHweiGLAXw&_nc_tpa=Q5bMBQIdgw18Eo5TwM2mSnHQElBURxUr06wk1LkEbABAB59IdXCC2LZj0nOiwkGFQe_Q2ukKIbNCmM22oA&oh=00_AQZI7rXdgWkm2Udacca8Y9AEyiHbt9ye4dteLPfonTD5rQ&oe=6B3CAE8C",
+    "link": "https://www.facebook.com/share/1Ctku89Gx4/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"While I was holding my three-year-old daughter, my husband's friend pulled my chair out from under me, sending my head crashing against the floor. Everyone laughed and continued eating while my little girl screamed, “Daddy, Mommy is bl:ee:ding!” Hours later, she tried to call emergency services, but her father took the phone away from her. At seven in the morning, her uncle lifted the blanket covering my body. Then my daughter pointed to the small camera in the dining room… and my husband fell silent.\n\nThe chair disappeared from beneath me just as I was trying to sit down with my three-year-old daughter in my arms.\n\nI fell backward.\n\nI felt a brutal impact against the back of my head. The large hair clip holding my hair in place snapped against the floor, and one of its sharp ends pierced my scalp.\n\nThen everything went silent.\n\nI couldn't move. I couldn't speak. I couldn't even call for help.\n\nAnd the most terrifying part was hearing everyone burst out laughing.\n\n“Look at her!” Megan, my husband's longtime friend, shouted between fits of laughter. “She looks like an upside-down turtle!”\n\nWe were celebrating my mother-in-law Carol's birthday at her house. The table was covered with food, the guests were raising their glasses, and I had arrived carrying my little Gracie.\n\nMegan had waited until the very last second to pull my chair away.\n\nMy husband, Ryan, didn't even get up.\n\n“Nora, don't exaggerate. Megan was just playing around with you.”\n\nMy mother-in-law put down her cutlery.\n\n“Can't you even sit down properly? Did you have to ruin my birthday?”\n\nI wanted to answer.\n\nI wanted to tell them that something was terribly wrong.\n\nBut my body wouldn't obey me.\n\nGracie knelt beside me.\n\n“Mommy! Mommy, get up!”\n\nHer tiny hands tried to lift me by the shoulders.\n\nMegan pretended to wipe away a tear.\n\n“I'm sorry, Ryan. I didn't know your wife was so delicate.”\n\n“You don't need to apologize,” he replied. “Lately, she's been looking for any excuse to start an argument.”\n\nMy mother-in-law slammed her hand against the table.\n\n“Leave her alone! When she's done playing the victim, she'll get up. Keep eating!”\n\nAnd that's exactly what they did.\n\nNobody called an ambulance.\n\nNobody even checked whether I was still breathing.\n\nThen something impossible happened.\n\nI saw myself from above.\n\nMy body was still lying on the floor, my hair spread around my head. A dark stain was beginning to spread beneath me.\n\nI was dead.\n\nAnd none of them knew it.\n\nGracie dragged a chair over and placed it beside my body.\n\n“Mommy, I'll hold it for you. You can sit up now.”\n\nI tried to hug her.\n\nMy hands passed right through her tiny shoulders.\n\nI realized I would never hold her against my chest again.\n\nWhile the adults continued eating, Carol began complaining.\n\n“Other women have grandchildren who carry on the family name. All I have is a little girl. And Nora doesn't even want to give me another grandchild.”\n\nMegan smiled.\n\n“Gracie is already three. She should think about giving Ryan a little boy.”\n\nMy husband took a sip of wine.\n\n“Ever since the little girl was born, Nora has only had eyes for her.”\n\nI remembered the day we found out we were having a daughter.\n\nRyan had kissed my belly and told me our little girl would be his princess.\n\nNow he couldn't even bring himself to defend her.\n\n“My mommy is good!” Gracie protested. “She bought Grandma's dress!”\n\nThen she tugged at Ryan's sleeve.\n\n“Daddy, tell them my mommy is good.”\n\nHe roughly brushed her hand away.\n\n“Children don't interrupt adults!”\n\nGracie stumbled against a chair.\n\nI rushed toward her, but my arms passed right through her again.\n\nMy little girl returned to my body and rested her cheek against my chest.\n\n“Mommy, hug me…”\n\nI had always responded when she said those words.\n\nUntil that night.\n\nWhen dinner was over, Carol walked past me and nudged me with her foot.\n\n“Are you still putting on this little act?”\n\nGracie was stroking my hair when she raised one hand.\n\nHer fingers were stained with blood.\n\n“Daddy! Mommy is bleeding!”\n\nRyan didn't even turn around.\n\n“Then get a napkin and wipe it off.”\n\nMy daughter ran from one adult to another, desperately begging for help.\n\nNobody listened to her.\n\nFinally, she came back to me and began carefully cleaning my head.\n\n“Don't cry, Mommy. Gracie is here.”\n\nWhen night fell, everyone went to bed.\n\nMy mother-in-law turned off the lights.\n\nGracie dragged a blanket over from the sofa and covered my legs. Then she curled up beside me.\n\n“Mommy, don't get cold.”\n\nI knelt beside her, crying even though she couldn't see me.\n\nHours later, Ryan came downstairs to get some water.\n\n“Daddy! Mommy still hasn't woken up!”\n\nHe frowned.\n\n“Is she still carrying on with that?”\n\nThen I heard a voice from upstairs.\n\n“Ryan, darling, are you going to be much longer?”\n\nIt was Megan.\n\nMy husband smiled and went upstairs.\n\nGracie tried to stop him.\n\nWe followed him to the bedroom.\n\nThere, I saw Megan wrap her arms around his neck and kiss him on the lips.\n\nRyan didn't pull away.\n\nInstead, he drew her even closer.\n\nThen Gracie opened the door.\n\n“LET GO OF MY DADDY! HE'S MY MOMMY'S HUSBAND!”\n\nMy daughter ran toward the bed to pull them apart.\n\nAnd when Ryan stood up, I still had the ridiculous hope that he would finally do the right thing.\n\nI had no idea what he was about to do to our little girl.\n\nPart 2 is already in the first comment 😉 Type “CHAIR” and press LIKE if you want to continue reading till the end of this story 👇\"",
+    "wp_media_id": 41422,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1600-pt.jpg"
+   },
+   "source_key": "post:61572044756992_122140638320734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-01 18:00": {
    "langs": {},
@@ -18785,6 +18890,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-30 00:00",
    "status": "used"
+  },
+  "post:61572044756992_122140638320734825": {
+   "fingerprint": "35a7e4384b698b8ca0f9",
+   "link": "https://www.facebook.com/share/1Ctku89Gx4/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-01 16:00",
+   "status": "reserved"
   },
   "post:61576792898556_122132885702893096": {
    "fingerprint": "aea429beafadefe97978",
