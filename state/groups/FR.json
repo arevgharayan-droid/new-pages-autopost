@@ -34,6 +34,7 @@
   "954a43ee5d6ee3dbd80b": "2026-12-29T01:47:09+00:00",
   "a1d25694398a53f3458c": "2026-12-19T11:19:44+00:00",
   "ad1d068681438a8f5df2": "2026-12-29T01:27:55+00:00",
+  "afe53d75612a2556baa1": "2026-12-31T07:44:08+00:00",
   "b0266e96952d9b025ccc": "2026-12-25T22:37:32+00:00",
   "b0d7e2b793d1e5b633a3": "2026-12-18T06:17:57+00:00",
   "b0e25c6977f68e915c23": "2026-12-29T21:59:19+00:00",
@@ -17812,7 +17813,74 @@
    }
   },
   "2027-01-01 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le soir de Noël, ma belle-mère a giflé ma fille de deux ans et mon mari a ri : quatorze minutes plus tard, une vidéo de 19 secondes l'a laissé sans voix",
+     "warnings": [
+      "длина статьи 992 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41361,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/991080907_1502452478770207_8423890560322548504_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tLhGMZHpABwQ7kNvwFR8kjg&_nc_oc=AdrPpKXZMgYQ89JwVnThbU5tPLe0MCHbKDudgr2_o297ixnpx7z2vFzlh074-J7gY7w&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=9nDWrP5wzE1gCdGRkZS69w&_nc_tpa=Q5bMBQLyHeKySB2oRTaj-mr1Vhv8Y3FtQihb-3W39MTaA8TwfLA0s9Bm4Y4B8II-chbAFsmPHXljDpOlfw&oh=00_AQYQ3dv_xbhOwqW_7zSD8B5jJdUsE1PihZnbwIYaCC0SkA&oe=6B3BC77C",
@@ -17824,7 +17892,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20270101-0000-fr.jpg"
    },
    "source_key": "post:100070164069260_1502974942051294",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19394,7 +19462,7 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2027-01-01 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100078010841607_1139251742018510": {
    "fingerprint": "15b04431c421e1b5851a",
