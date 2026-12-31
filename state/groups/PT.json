@@ -144,6 +144,7 @@
   "91b0193dde94878d3b20": "2026-12-29T21:46:39+00:00",
   "935a3ffb14bc91c21ecd": "2026-12-25T22:54:26+00:00",
   "93813b21fbf78683eb3b": "2026-12-31T07:30:42+00:00",
+  "93f2822393f4c355fbc7": "2026-12-31T22:32:27+00:00",
   "94bc45387b24064616dc": "2026-12-18T21:09:14+00:00",
   "950679c0a5372d5accee": "2026-12-25T22:49:20+00:00",
   "954e229e155bb2c862ca": "2026-12-25T05:42:23+00:00",
@@ -159,9 +160,11 @@
   "a0ae5d31a00c4e93d565": "2026-12-31T22:26:33+00:00",
   "a0c9da623cdc1af33166": "2026-12-23T23:06:07+00:00",
   "a1178171a5aa05074e70": "2026-12-29T01:39:25+00:00",
+  "a1719c64bb685d28877d": "2026-12-31T22:32:27+00:00",
   "a23b3a26f02f20727ad6": "2026-12-31T22:20:46+00:00",
   "a24c58678d1dbcaaa627": "2026-12-25T22:49:20+00:00",
   "a27455fcd80113033d70": "2026-12-23T20:51:17+00:00",
+  "a315f8b8635be2e8d7cb": "2026-12-31T22:32:27+00:00",
   "a5ed63265b9307a2b249": "2026-12-29T01:33:45+00:00",
   "a68b4f0f283bb24ba78f": "2026-12-27T22:10:18+00:00",
   "a6939800793dfeba57cc": "2026-12-19T17:48:47+00:00",
@@ -183,6 +186,7 @@
   "b4085c3f7dffeccfe46b": "2026-12-27T22:21:39+00:00",
   "b5f2bb12c7410c3dfd4e": "2026-12-26T22:55:49+00:00",
   "ba5a2dd8292c0b53c923": "2026-12-29T01:39:25+00:00",
+  "ba7d24d9376b65f45228": "2026-12-31T22:32:27+00:00",
   "bb72c95e7e69f2e06af0": "2026-12-29T22:04:19+00:00",
   "bbe07b09459cbb76f602": "2026-12-25T05:48:04+00:00",
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
@@ -17822,9 +17826,111 @@
    }
   },
   "2027-01-02 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Der mächtigste Mann Chicagos wurde an Silvester vor seinem eigenen Restaurant abgewiesen – doch dann reichte ihm ein kleiner Junge sein kaputtes Feuerwehrauto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41450,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "El hombre más temido de Chicago fue rechazado en Nochevieja en su propio restaurante, hasta que el hijo de seis años de una madre soltera le entregó un camión de bomberos roto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41452,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op oudejaarsavond werd de gevreesde maffiabaas weggestuurd bij zijn eigen restaurant, tot een moeder haar gesloten buurtcafé voor hem opende en haar zoontje iets zei waar hij stil van werd",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41449,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "O homem mais temido de Chicago foi barrado em um restaurante que era dele na noite de Réveillon, até que o filho de seis anos de uma mãe solo lhe entregou um brinquedo quebrado",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41451,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/929370112_122140520210734825_3346966638641462352_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Mp8HztF5xegQ7kNvwGbr3kU&_nc_oc=Adqu3GQ_WzoQcfG3wMYYVXx_vS2FuoIGvkbvNMy2GUYRLOgWHPMeznM7-kgO2Xa5bwQ&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=IQm_Cc00Je-XEw2n0ycStg&_nc_tpa=Q5bMBQKfNRt8B3OL8Vl_nXDYU03VTWFHVKp9etYg8_tyh16W5Gid4w1DOWYzBUWtgfa5OWQwrVuzSzZoTw&oh=00_AQZdS0xA6aF98uPuUqR2r9Ze3luS_iBeEu0MYbLe8qw18g&oe=6B3CC604",
+    "link": "https://www.facebook.com/share/1JWrp2LZBf/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"The most powerful man in Chicago was turned away from a restaurant he secretly owned on New Year's Eve. Nobody knew who he was, and for once, he didn't want them to. But when a struggling single mother opened her locked diner to offer him a cup of coffee, her six-year-old son did something that left the feared mafia boss completely speechless.\n\nMy name is Victor Rossi, and I've spent twenty years building an empire that makes grown men tremble. But that freezing December night, all my money and power couldn't buy me the one thing I desperately wanted—to be treated like an ordinary human being.\n\nThe restaurant manager barely glanced at me before announcing that every table was reserved. I could have revealed that I owned the entire building and watched him turn pale, but I simply nodded and walked away.\n\nOutside, snow fell heavily across the empty Chicago streets. My driver had already left at my request, and I'd switched off my phone because I couldn't bear another conversation filled with fake respect and hidden fear.\n\nBy eleven o'clock, my expensive overcoat was soaked, and the cold had settled deep into my bones. That's when I noticed a tiny diner on the corner, its flickering neon sign struggling against the darkness.\n\nCLOSED.\n\nThrough the fogged window, I saw a woman counting money beside an old cash register. Her hands were red and cracked, and the exhaustion on her face reminded me of something I'd spent years trying to forget.\n\nI didn't know her name was Clare or that she'd been working since six that morning. I couldn't have known she was silently calculating which bill could wait—rent, groceries, or the medicine her little boy needed.\n\nA small child sat alone in the back booth, pushing a battered plastic fire truck across the table. One wheel was missing, yet he kept adjusting it with the determination of someone who refused to give up.\n\nI stood beneath the weak neon glow, staring at the CLOSED sign. For reasons I couldn't explain, the sight of that little boy and his broken toy made my chest ache.\n\nI turned away, suddenly ashamed of how badly I wanted someone to invite me inside.\n\n\"\"Excuse me!\"\"\n\nThe woman's voice cut through the wind, and I looked back. She stood in the doorway, holding her sweater tightly around herself.\n\n\"\"We're closed,\"\" she said cautiously. \"\"But I can probably manage a cup of coffee.\"\"\n\nFor a moment, I couldn't speak. Nobody had offered me anything without expecting something in return for years.\n\n\"\"Are you sure?\"\" I asked quietly.\n\nShe studied my face, her eyes briefly settling on the fading bruise across my cheekbone. Then she stepped aside.\n\n\"\"Come in before you freeze.\"\"\n\nWarm air wrapped around me as I entered. I chose a counter stool facing the entrance, an old habit I couldn't break, while she poured steaming coffee into a chipped ceramic mug.\n\n\"\"Rough night?\"\" she asked.\n\n\"\"You could say that.\"\"\n\nShe gave me a tired smile, unaware that the watch beneath my wet sleeve cost more than her diner probably earned in months.\n\nThen I heard small footsteps behind me.\n\nThe little boy had climbed down from his booth and was walking toward me, clutching his three-wheeled fire truck.\n\nHe stopped beside my stool and stared directly into my eyes.\n\n\"\"Mister,\"\" he whispered, \"\"you look sad. Did somebody break your heart, too?\"\"\n\nMy fingers tightened around the coffee mug.\n\nBefore I could answer, he placed his broken fire truck on the counter and said something that made my blood run cold.\n\n\"\"You can borrow this. Mommy says firefighters save people... and I think you need saving.\"\"\n\nEveryone, please type “YES” in the comments so Facebook can boost this post and we can share the FULL STORY in the comments. ⬇️💬 Thank you, everyone. ❤️\"",
+    "wp_media_id": 41448,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-pt.jpg"
+   },
+   "source_key": "post:61572044756992_122140520294734825",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -19425,6 +19531,14 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-30 00:00",
+   "status": "used"
+  },
+  "post:61572044756992_122140520294734825": {
+   "fingerprint": "54c627e0c84e59a71717",
+   "link": "https://www.facebook.com/share/1JWrp2LZBf/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-02 00:00",
    "status": "used"
   },
   "post:61572044756992_122140544144734825": {
