@@ -14,6 +14,7 @@
   "28721bf8918ff54355df": "2026-12-27T22:11:17+00:00",
   "2d6e42e49ddbe4d40f32": "2026-12-23T23:24:43+00:00",
   "31f085dbe283ab6444c3": "2026-12-19T21:59:12+00:00",
+  "397ccfa0418b3b32788e": "2026-12-31T22:33:52+00:00",
   "3d489f856ebe076ca28e": "2026-12-29T22:12:15+00:00",
   "3d55bb8af2bef2d95188": "2026-12-29T01:34:18+00:00",
   "45466fd51bd291f4b87d": "2026-12-26T22:59:22+00:00",
@@ -17907,7 +17908,74 @@
   },
   "2027-01-01 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Pendant 3 ans, on s'est moqué de moi parce que je déjeunais avec le vieux concierge de l'école, jusqu'à ce qu'un avocat me tende une boîte à chaussures à son enterrement",
+     "warnings": [
+      "длина текста FB 838 слов (исходник 706, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41455,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/923948186_122140544090734825_5337356158300447397_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RnhDf5QEo5cQ7kNvwFjVlji&_nc_oc=AdqRHlBETHPeB-x78Kj0Tf1pNY6KoMh6uHqfUNQA6MMEYSpD8beMHEjexuJE3IoKr7U&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=AQ0fmxBV1fZad6GsTN56gQ&_nc_tpa=Q5bMBQKs62mG5_Nu_kFQDCI-ZAtenzxfSk7tiJNMnuSZSquU7r_plTKi9AwdNbfT4lsTSfcxtigS32ZNOA&oh=00_AQbtk7s03nmHfB2NnBPuIrHLdU6uGfixuYeKi3ytuhBd4g&oe=6B3CAD2E",
@@ -17919,7 +17987,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-2200-fr.jpg"
    },
    "source_key": "post:61572044756992_122140544144734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19750,7 +19818,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2027-01-01 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
