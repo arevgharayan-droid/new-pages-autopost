@@ -79,6 +79,7 @@
   "51264d32b1e976e7c125": "2026-12-29T22:04:19+00:00",
   "51b797c1517561322e91": "2026-12-19T11:19:45+00:00",
   "51ba8ae481e460386f43": "2026-12-29T22:04:19+00:00",
+  "53a29b14d82982ac221c": "2026-12-31T07:30:42+00:00",
   "54bcd50dd437ca3d24f3": "2026-12-27T22:21:39+00:00",
   "54e2928265999f0c4699": "2026-12-18T06:17:15+00:00",
   "555f20908a43225531dc": "2026-12-25T22:49:20+00:00",
@@ -110,6 +111,7 @@
   "76b71cb5782e0fda17bb": "2026-12-26T22:50:48+00:00",
   "783d022e82cb0aff8985": "2026-12-31T07:24:21+00:00",
   "78ef69e9a84556768e51": "2026-12-18T06:22:43+00:00",
+  "7961b4c02e4ff33463aa": "2026-12-31T07:30:42+00:00",
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
   "7fbb6659eeaf2fa253a3": "2026-12-27T22:16:06+00:00",
@@ -125,6 +127,7 @@
   "8fb87bacf11c0969d773": "2026-12-23T20:51:17+00:00",
   "91b0193dde94878d3b20": "2026-12-29T21:46:39+00:00",
   "935a3ffb14bc91c21ecd": "2026-12-25T22:54:26+00:00",
+  "93813b21fbf78683eb3b": "2026-12-31T07:30:42+00:00",
   "94bc45387b24064616dc": "2026-12-18T21:09:14+00:00",
   "950679c0a5372d5accee": "2026-12-25T22:49:20+00:00",
   "954e229e155bb2c862ca": "2026-12-25T05:42:23+00:00",
@@ -182,6 +185,7 @@
   "d7cc69d7bb618509b966": "2026-12-29T21:46:39+00:00",
   "d7fadf000c3e71d3c6f6": "2026-12-19T15:24:40+00:00",
   "d962526b1c795260cf4c": "2026-12-31T07:15:47+00:00",
+  "d9c69720b7e74108fc8a": "2026-12-31T07:30:42+00:00",
   "da22da1b416b1a94853d": "2026-12-20T08:44:03+00:00",
   "da556f92ef68fa8c719c": "2026-12-23T23:18:40+00:00",
   "e3d3ddfe7aa2996639d8": "2026-12-29T01:50:55+00:00",
@@ -17083,7 +17087,86 @@
    }
   },
   "2026-12-31 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ich ertappte die Tochter meiner Haushälterin beim Brotstehlen – die Kameras enthüllten, wer ihrer Mutter das Essen verbot und welches Millionengeheimnis mein Onkel verbarg",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41337,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vi a la hija de mi empleada robando pan y jamón a escondidas porque mi prometida no dejaba comer a su madre; lo que descubrí en las cámaras destruyó mi boda",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Een driejarig meisje stal brood uit mijn koelkast voor haar hongerige moeder, en de camerabeelden van die nacht verwoestten mijn bruiloft",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41336,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Flagrei a filha de 3 anos da minha empregada roubando pão e presunto da geladeira — as câmeras revelaram um segredo que destruiu meu casamento",
+     "warnings": []
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-31T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981385430_1498825212378346_2826423074621500950_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uok6A3jeidkQ7kNvwFPXs_F&_nc_oc=Adp7xSXbaHjcwqn0X5slVGdX43mw_vYXLjvuMxj-yQXiDxVEqbw_9UUx-GCpWKOgnYU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4JiIUI-UZmHDdfpSjyOX1w&_nc_tpa=Q5bMBQIiNsahabM1Ehg_l_jbxdEyqmpY4yBsUGTHW11SOIuS06rct3Y_I-sXaVj0qnWFJx3ISodcdtIfjw&oh=00_AQb2iPSHQv0MfCm5gYxtoXopC9i7ztGi87PFEvadN3kahQ&oe=6B3BE95F",

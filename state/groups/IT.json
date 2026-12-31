@@ -35,6 +35,7 @@
   "ae9c217d7a767e2d42a8": "2026-12-29T01:46:35+00:00",
   "af9823bfa76e2c83b97f": "2026-12-29T01:27:37+00:00",
   "b1e47f2f3821a9f19003": "2026-12-25T05:49:12+00:00",
+  "bad7d7695f6027ab595b": "2026-12-31T07:30:45+00:00",
   "c01bb9dcdfc74dfe137c": "2026-12-23T23:34:46+00:00",
   "c33130a353118f9ac013": "2026-12-29T21:53:13+00:00",
   "c3381b470cdf9464c502": "2026-12-19T19:20:29+00:00",
@@ -17847,7 +17848,72 @@
    }
   },
   "2026-12-31 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi ha sentita dire \"ho già tutto pronto\" e ha creduto che non l'avrei mai lasciato: il giorno del parto, però, un corriere militare ha cambiato ogni cosa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41338,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/944783196_1498834639044070_1002273964929281671_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6G-pDxUE0roQ7kNvwF-fOeG&_nc_oc=AdrMngesUaJWc5v0Z7DZT511Ch8276U0bhVrmZ-dW89C31rArulfMJAvkxPf498bh_w&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=V9Uc8R89j-QfflHRd7DfZA&_nc_tpa=Q5bMBQJP6Fax7t-04Q-bz8N9GcVSHqNqDpY2syx132YIvLIBEUyZQzhwVN3xlUd0zTea8KwCAfVz2YF3Og&oh=00_AQbzcSQ5MG3l6BHlxe5JXMa_g2R3r7RdO0zJShWRosdofg&oe=6B3BCF82",
@@ -17859,7 +17925,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1800-it.jpg"
    },
    "source_key": "post:100067526447776_1500479528879581",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19290,7 +19356,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1483923023956486": {
    "fingerprint": "f6a55080161250fa906b",
