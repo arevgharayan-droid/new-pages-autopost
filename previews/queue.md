@@ -1,6 +1,6 @@
 ## Очереди ссылок по группам
 
-### FR (17 стр.) — ждут публикации: 5
+### FR (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1EY5GF9Bv6/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1Cw759dN3g/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1E73p2D7Kv/
@@ -173,13 +173,14 @@
 - ⏭ уже взята (used, 2026-12-29 18:00): https://www.facebook.com/share/1CSBiNxU5n/
 - ⏭ уже взята (used, 2026-12-29 21:00): https://www.facebook.com/share/1E3EkUpfg4/
 - ⏭ уже взята (used, 2026-12-30 00:00): https://www.facebook.com/share/1CWAPqdTVL/
-- ✅ Cuore e realtà · 1973 знаков, фото есть · «A 19 anni, i miei genitori mi cacciarono di casa perché mi rifiutai di interrompere la gravidanza. D…»
-- ✅ чужая страница · 3190 знаков, фото есть · «At my son's wedding, his bride dropped a plate of scraps in front of me and sneered, “You spent your…»
-- ✅ чужая страница · 2101 знаков, фото есть · «Шесть лет дочь мафиозного босса не могла ходить, пока неприметная горничная не обнаружила то, чего н…»
-- ✅ чужая страница · 3132 знаков, фото есть · «"My parents told Grandma they were taking her to lunch. Three hours later, I received a call from a …»
-- ✅ чужая страница · 3751 знаков, фото есть · «A year after the divorce, my ex-M.I.L spotted me at the hospital. With a smug smile, she said: "Leav…»
+- ⏭ уже взята (used, 2026-12-30 12:00): https://www.facebook.com/share/1A7Jyd7hpg/
+- ⏭ уже взята (used, 2026-12-30 15:00): https://www.facebook.com/share/1UTKBttM74/
+- ⏭ уже взята (used, 2026-12-30 18:00): https://www.facebook.com/share/1AJcnZzvo2/
+- ⏭ уже взята (used, 2026-12-30 21:00): https://www.facebook.com/share/19p7X6h6fZ/
+- ⏭ уже взята (used, 2026-12-31 00:00): https://www.facebook.com/share/14za4VHhKAK/
+- ✅ чужая страница · 2991 знаков, фото есть · «"My ten-year-old son returned from the airplane bathroom and whispered, ""Mom, Dad is sitting a few …»
 
-### IT (17 стр.) — ждут публикации: 5
+### IT (17 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -352,13 +353,14 @@
 - ⏭ уже взята (used, 2026-12-29 18:00): https://www.facebook.com/share/1FevyxvaU9/
 - ⏭ уже взята (used, 2026-12-29 21:00): https://www.facebook.com/share/1JWvXUJQj7/
 - ⏭ уже взята (used, 2026-12-30 00:00): https://www.facebook.com/share/1diPg7ctm5/
-- ✅ чужая страница · 6986 знаков, фото есть · «After Grandpa's will reading, my dad got all $56 million and gave me 2 hours to leave my home of 15 …»
-- ✅ чужая страница · 3981 знаков, фото есть · «Just weeks before Christmas, I couldn't understand why my 17-year-old son had suddenly stopped talki…»
-- ✅ чужая страница · 2916 знаков, фото есть · «Невеста миллиардера устроила скандал из-за танцев домработницы с его детьми, но малыши неожиданно вс…»
-- ✅ чужая страница · 3018 знаков, фото есть · «"He returned home for his mother's heart surgery, only to discover his pregnant wife eating on the f…»
-- ✅ чужая страница · 3654 знаков, фото есть · «On the day we divorced, my husband threw $28 in my face and told me to disappear. Ten years later, a…»
+- ⏭ уже взята (used, 2026-12-30 12:00): https://www.facebook.com/share/1EeWAS8oXG/
+- ⏭ уже взята (used, 2026-12-30 15:00): https://www.facebook.com/share/1HvhzcY6mx/
+- ⏭ уже взята (used, 2026-12-30 18:00): https://www.facebook.com/share/1D61bi1wxA/
+- ⏭ уже взята (used, 2026-12-30 21:00): https://www.facebook.com/share/1AJQMUhA4M/
+- ⏭ уже взята (used, 2026-12-31 00:00): https://www.facebook.com/share/19EpJvEQDY/
+- ✅ чужая страница · 3175 знаков, фото есть · «"“You’re staying home until you apologize to your brother,” my dad declared as the entire family lau…»
 
-### EN (16 стр.) — ждут публикации: 5
+### EN (16 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1FZzu3juLZ/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/p/1Dq2RNi6Jb/
@@ -530,13 +532,14 @@
 - ⏭ уже взята (used, 2026-12-29 18:00): https://www.facebook.com/share/1JWvXUJQj7/
 - ⏭ уже взята (used, 2026-12-29 21:00): https://www.facebook.com/share/1diPg7ctm5/
 - ⏭ уже взята (used, 2026-12-30 00:00): https://www.facebook.com/share/1EVQhggwPK/
-- ✅ Cuore e realtà · 1973 знаков, фото есть · «A 19 anni, i miei genitori mi cacciarono di casa perché mi rifiutai di interrompere la gravidanza. D…»
-- ✅ чужая страница · 2749 знаков, фото есть · «On Christmas Eve, I returned home from deployment only to find a strange woman wearing my bathrobe. …»
-- ✅ чужая страница · 6956 знаков, фото есть · «“Don’t Be Afraid…” A Poor Waitress Took the Hit for the Mafia Boss’s Sister I was carrying a tray of…»
-- ✅ чужая страница · 3400 знаков, фото есть · «"For sixty-one days, my wife's family enjoyed expensive steaks while giving my ten-year-old daughter…»
-- ✅ чужая страница · 3981 знаков, фото есть · «I was 18 when my mom met me at the hospital doors: "There's no room at home for a useless girl and h…»
+- ⏭ уже взята (used, 2026-12-30 12:00): https://www.facebook.com/share/1A7Jyd7hpg/
+- ⏭ уже взята (used, 2026-12-30 15:00): https://www.facebook.com/share/1AVtr5UQCR/
+- ⏭ уже взята (used, 2026-12-30 18:00): https://www.facebook.com/share/1ELLxfh6U5/
+- ⏭ уже взята (used, 2026-12-30 21:00): https://www.facebook.com/share/1ADKEErsVd/
+- ⏭ уже взята (used, 2026-12-31 00:00): https://www.facebook.com/share/1duNLhaBjY/
+- ✅ чужая страница · 6236 знаков, фото есть · «"After Grandpa's will reading, my dad got all $46 million and gave me 3 hours to leave my home of 15…»
 
-### NL+DE+PT+ES (14 стр.) — ждут публикации: 5
+### NL+DE+PT+ES (14 стр.) — ждут публикации: 1
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
 - ⏭ уже взята (used, 2026-11-28 15:00): https://www.facebook.com/share/p/1KbpJsfouA/
 - ⏭ уже взята (used, 2026-11-28 18:00): https://www.facebook.com/share/1SdTDbmDAF/
@@ -687,9 +690,10 @@
 - ⏭ уже взята (used, 2026-12-29 18:00): https://www.facebook.com/share/1FmXo2tyRm/
 - ⏭ уже взята (used, 2026-12-29 21:00): https://www.facebook.com/share/1CGqkMFdp2/
 - ⏭ уже взята (used, 2026-12-30 00:00): https://www.facebook.com/share/19NyVCBD9A/
-- ✅ Cuore e realtà · 1973 знаков, фото есть · «A 19 anni, i miei genitori mi cacciarono di casa perché mi rifiutai di interrompere la gravidanza. D…»
-- ✅ чужая страница · 3182 знаков, фото есть · «My husband forgot to hang up the phone, and I heard him tell another woman, “I can’t stand my wife a…»
-- ✅ чужая страница · 3033 знаков, фото есть · «Le lendemain de mon mariage, mon beau-père a posé une ceinture sur la table du petit-déjeuner et ord…»
-- ✅ чужая страница · 1707 знаков, фото есть · «My children gave me a coffin as a joke for my 70th birthday — but their laughter faded when they dis…»
-- ✅ чужая страница · 4231 знаков, фото есть · «On the Day I Gave Birth to His Child, My Ex-Husband Invited Me to His Wedding. “She's Pregnant. Come…»
+- ⏭ уже взята (used, 2026-12-30 12:00): https://www.facebook.com/share/1A7Jyd7hpg/
+- ⏭ уже взята (used, 2026-12-30 15:00): https://www.facebook.com/share/1EvMdiJmdX/
+- ⏭ уже взята (used, 2026-12-30 18:00): https://www.facebook.com/share/1Dh772LJz9/
+- ⏭ уже взята (used, 2026-12-30 21:00): https://www.facebook.com/share/1Jeswhwqo5/
+- ⏭ уже взята (used, 2026-12-31 00:00): https://www.facebook.com/share/1DxknR5NrJ/
+- ✅ чужая страница · 2715 знаков, фото есть · «"My husband, an OB-GYN, was present when our daughter gave birth — but the moment he saw our newborn…»
 
