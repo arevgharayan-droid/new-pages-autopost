@@ -11,6 +11,7 @@
   "2fbad40e94e43c38b80e": "2026-12-18T06:05:07+00:00",
   "309f29e1cff2a0c84a77": "2026-12-17T20:58:51+00:00",
   "3927e38f48a7669664f5": "2026-12-29T21:57:35+00:00",
+  "3ac17fa7b8613fcf098b": "2026-12-31T07:30:05+00:00",
   "3ed79a222e7fa9372ea0": "2026-12-29T01:45:01+00:00",
   "403ad68cc59cc3f9132b": "2026-12-31T07:15:24+00:00",
   "4f3e3af8958391877f8d": "2026-12-31T07:24:00+00:00",
@@ -16829,7 +16830,72 @@
    }
   },
   "2026-12-31 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Slapped Me on Our Anniversary for Standing Up to His Mistress, But the Envelope I Left Behind Changed Everything",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41332,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981976058_1498835105710690_7067280227527750118_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gwPt1HVgsPIQ7kNvwHbwNBn&_nc_oc=AdqRUE_dlExEhzZoc3HkcNhgLTNHQ4utUSjI3HOwEDoTJwTZYeWZgDKhXWCqSYAfJW0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=LIsNHTBox1MOhPxUviEfSw&_nc_tpa=Q5bMBQLavNhPt-J7Zor_VpZ1F9k_pmMxxmwjH-aGYRBO3VVhipcjK_AUREVtXV7IL_iUMlcA7HG3r43FBw&oh=00_AQZTKnNxogWH1Ia1rkTVJgvNDOTkF7Tg0wR4wSllczA_Xg&oe=6B3BED55",
@@ -16841,7 +16907,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1800-en.jpg"
    },
    "source_key": "post:100067526447776_1499644085629792",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18310,7 +18376,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1486499343698854": {
    "fingerprint": "ae99fd409862273a14d9",
