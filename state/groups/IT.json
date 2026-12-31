@@ -17950,12 +17950,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198619704740204_2625451597968163",
        "error": null,
        "last_attempt": "2026-12-31T11:30:08+04:00",
        "mode": "schedule",
        "photo_id": "122198619674740204",
        "post_id": "522563040946534_122198619704740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Dopo il tumore mi vergognavo dei pannoloni, ma mio cognato ha fatto una cosa crudele senza sapere che mio marito leggeva tutto",
@@ -18006,7 +18008,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1765938534924838",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
