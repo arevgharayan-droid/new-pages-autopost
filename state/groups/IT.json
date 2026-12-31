@@ -2009,7 +2009,7 @@
   "522563040946534_122198488460740204": "2026-12-30T14:14:02+00:00",
   "522563040946534_122198488952740204": "2026-12-30T17:13:52+00:00",
   "522563040946534_122198489372740204": "2026-12-30T20:14:09+00:00",
-  "522563040946534_122198617694740204": "2026-12-31T07:21:21+00:00",
+  "522563040946534_122198617694740204": "2026-12-31T08:15:16+00:00",
   "522563040946534_122198619704740204": "2026-12-31T07:30:10+00:00",
   "522563040946534_122198620052740204": "2026-12-31T07:36:52+00:00",
   "522563040946534_122198620490740204": "2026-12-31T07:43:37+00:00",
@@ -17669,21 +17669,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132139777497242_1181951684436374",
        "error": null,
        "last_attempt": "2026-12-31T11:18:40+04:00",
        "mode": "schedule",
        "photo_id": "122132139747497242",
        "post_id": "1429453570242845_122132139777497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198617694740204_1115942158141589",
        "error": null,
        "last_attempt": "2026-12-31T11:21:18+04:00",
        "mode": "schedule",
        "photo_id": "122198617664740204",
        "post_id": "522563040946534_122198617694740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mio padre mi ha confinata in casa davanti a tutti, e la mattina dopo l'avvocato di famiglia è comparso alla porta sconvolto: «Signore, cosa ha fatto?",
@@ -17734,7 +17738,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1200-it.jpg"
    },
    "source_key": "post:100045261260562_1766366784882013",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
