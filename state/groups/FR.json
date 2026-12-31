@@ -17008,12 +17008,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142625413478092_2085424128815995",
        "error": null,
        "last_attempt": "2026-12-31T11:45:44+04:00",
        "mode": "schedule",
        "photo_id": "122142625359478092",
        "post_id": "1359229170603183_122142625413478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Le soir de Noël, ma belle-mère a giflé ma fille de deux ans et mon mari a ri : quatorze minutes plus tard, une vidéo de 19 secondes l'a laissé sans voix",
@@ -17070,7 +17072,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20270101-0000-fr.jpg"
    },
    "source_key": "post:100070164069260_1502974942051294",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
