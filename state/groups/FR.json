@@ -17909,7 +17909,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2027-01-01T22:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/923948186_122140544090734825_5337356158300447397_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RnhDf5QEo5cQ7kNvwFjVlji&_nc_oc=AdqRHlBETHPeB-x78Kj0Tf1pNY6KoMh6uHqfUNQA6MMEYSpD8beMHEjexuJE3IoKr7U&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=AQ0fmxBV1fZad6GsTN56gQ&_nc_tpa=Q5bMBQKs62mG5_Nu_kFQDCI-ZAtenzxfSk7tiJNMnuSZSquU7r_plTKi9AwdNbfT4lsTSfcxtigS32ZNOA&oh=00_AQbtk7s03nmHfB2NnBPuIrHLdU6uGfixuYeKi3ytuhBd4g&oe=6B3CAD2E",
+    "link": "https://www.facebook.com/share/1Du9PRjVSh/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"For three years, my classmates laughed at me for eating lunch with the elderly school janitor everyone treated like he was invisible. They called him my grandpa, mocked his dirty uniform, and told me I belonged with the cleaning crew. But at his funeral, a mysterious lawyer approached me with an old shoebox and whispered, \"\"Harold left strict instructions that only you can have this.\"\" What happened next made my hands tremble.\n\nMy name is Ellie Parker, and I was eleven years old when I learned that kindness could make you an outcast. I'd been attending Lincoln Elementary School in Chicago since third grade, and my closest friend wasn't another student.\n\nIt was Mr. Harold Whitaker, our elderly school janitor.\n\nI met Harold on my first day of third grade, when I was eight and terrified of starting at a new school. During lunch, I stood alone in the cafeteria, clutching my tray while every table seemed filled with children who already had friends.\n\nThen I heard a gentle voice beside me. \"\"Hey, sweetheart, there's an empty seat over here if you need one.\"\"\n\nI turned and saw an elderly man in a faded blue maintenance uniform, sitting near the cafeteria's back window. His kind smile reminded me of my grandfather, and I nearly cried with relief.\n\nThat afternoon, I told Harold about my new classroom and how frightened I'd been. He listened as though my little problems were the most important things in the world.\n\nSoon, eating lunch together became our daily tradition. Every school day at 12:15, I'd find Harold at our little table, where we'd share stories about homework, family, and ordinary things that somehow felt special.\n\nHe told me about his childhood, his late wife, and the beautiful garden he'd once grown behind his house. Whenever I struggled with school or missed my grandmother, he reminded me that difficult days never lasted forever.\n\nBut my classmates didn't understand our friendship.\n\n\"\"Ellie, going on another lunch date with your janitor boyfriend?\"\" a boy named Tyler shouted one afternoon. Several children burst into laughter while I stood frozen, my cheeks burning.\n\nAnother girl wrinkled her nose and said, \"\"Keep sitting with him, and you'll end up scrubbing toilets!\"\"\n\nI wanted to disappear, but Harold simply smiled and asked whether I'd finished my science project. Somehow, his kindness made their cruelty hurt even more.\n\nFor three years, I endured those jokes because abandoning Harold would have felt worse. He'd welcomed me when nobody else would, and I refused to make him feel ashamed of the work he did.\n\nThen one Monday morning in October, his chair was empty.\n\nI waited through lunch, staring at the untouched seat across from me. When Tuesday passed without him, a terrible feeling settled in my stomach.\n\nOn Wednesday, my teacher quietly told me Harold had died.\n\nI cried so hard that the school counselor called my mother. The thought of never hearing his gentle voice again made the cafeteria feel unbearably lonely.\n\nWhen I learned about his funeral that Saturday, I begged Mom to take me. None of my classmates wanted to attend, and even the children who'd mocked him seemed completely unaffected.\n\nThe chapel was quiet, filled with unfamiliar faces and soft music. I sat beside Mom, remembering the first time Harold had offered me a seat when I had nowhere to belong.\n\nAfter the service, a well-dressed man approached us.\n\n\"\"Excuse me, are you Ellie Parker?\"\"\n\nI nodded, wiping my swollen eyes.\n\n\"\"My name is Sheldon Brooks. I'm Mr. Whitaker's attorney.\"\"\n\nHe reached beneath his chair and lifted an old, worn shoebox. \"\"Harold left very specific instructions that this belongs to you, Ellie, and nobody else.\"\"\n\nMy mother looked stunned as I accepted it. The box felt surprisingly heavy, and my name was written across the lid in Harold's familiar handwriting.\n\nThen Sheldon leaned closer and whispered, \"\"Before you open it, there's something you need to know about who Harold really was...\"\"\n\nEveryone, please type “YES” in the comments so Facebook can boost this post and we can share the FULL STORY in the comments. ⬇️💬 Thank you, everyone. ❤️\"",
+    "wp_media_id": 41453,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-2200-fr.jpg"
+   },
+   "source_key": "post:61572044756992_122140544144734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 00:00": {
    "langs": {},
@@ -19727,6 +19743,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122140544144734825": {
+   "fingerprint": "5a42e6cc12c9d163b488",
+   "link": "https://www.facebook.com/share/1Du9PRjVSh/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-01 22:00",
+   "status": "reserved"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
