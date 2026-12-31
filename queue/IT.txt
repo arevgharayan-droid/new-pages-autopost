@@ -359,3 +359,5 @@ https://www.facebook.com/share/1D61bi1wxA/
 https://www.facebook.com/share/1AJQMUhA4M/
 # 31.12.2026: 00:00 (Ереван)
 https://www.facebook.com/share/19EpJvEQDY/
+# 31.12.2026: 12:00 (Ереван)
+https://www.facebook.com/share/1AT6F9keD9/
