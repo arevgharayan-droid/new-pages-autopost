@@ -1803,7 +1803,7 @@
   "1332465683280302_122132080881419554": "2026-12-31T11:14:31+00:00",
   "1332465683280302_122132081793419554": "2026-12-31T14:14:37+00:00",
   "1332465683280302_122132082159419554": "2026-12-31T17:11:47+00:00",
-  "1332465683280302_122132082711419554": "2026-12-31T07:40:13+00:00"
+  "1332465683280302_122132082711419554": "2026-12-31T20:14:16+00:00"
  },
  "slots": {
   "2026-12-17 23:00": {
@@ -16556,21 +16556,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150429925384397_1837270467566931",
        "error": null,
        "last_attempt": "2026-12-31T11:44:00+04:00",
        "mode": "schedule",
        "photo_id": "122150429895384397",
        "post_id": "1305129636009664_122150429925384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132082711419554_1909887430345963",
        "error": null,
        "last_attempt": "2026-12-31T11:40:11+04:00",
        "mode": "schedule",
        "photo_id": "122132082681419554",
        "post_id": "1332465683280302_122132082711419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Came Home Early to Meet My Newborn Son and Found My Wife Freezing and Starving While My Mom and Sister Partied in Miami",
@@ -16633,7 +16637,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20270101-0000-en.jpg"
    },
    "source_key": "post:100070164069260_1502764318739023",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
