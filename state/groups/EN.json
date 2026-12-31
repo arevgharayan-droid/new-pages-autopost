@@ -23,6 +23,7 @@
   "52a3a6564e5609ef0020": "2026-12-25T05:48:13+00:00",
   "5666f6c6a91e4e7447f1": "2026-12-23T23:05:12+00:00",
   "5884d5b0eaff42f4ff11": "2026-12-19T11:19:32+00:00",
+  "5add87041534655de908": "2026-12-31T22:29:54+00:00",
   "5c9f4acad24070aa013b": "2026-12-19T11:25:46+00:00",
   "60f36afd5d6340e3dda2": "2026-12-31T07:35:02+00:00",
   "670534b7a277352983a9": "2026-12-29T21:46:20+00:00",
@@ -17441,9 +17442,90 @@
   },
   "2027-01-01 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "He Told Mourners His Three Daughters Were Going Into Foster Care at Their Mother's Funeral, Not Knowing the Girls Had Hidden Her Final Secret",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41447,
+     "wp_status": "future"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T22:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/930452280_122140597730734825_294014038227831962_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GtePm0gnxCkQ7kNvwEk_9ZJ&_nc_oc=AdrBFhhSbD0YZNcdwqop98ujnovn1ZgGnM7ZmWhd3DYHgdkqSJU7ZFLqusefUA4eIn0&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=MFe2LzWKC_mVfZYRtRkiMw&_nc_tpa=Q5bMBQIh6unby03Y0RswAGu0hh82wgP9xgSaAV7hcvm4z1zFQJF_ctCB7HxmrjMdB2tvZRQ_ad_GJZ4IBw&oh=00_AQbATLdD9L10Z7_pSSdmiCSYXb-5_JbTm2Bv0aldIxteJQ&oe=6B3CA1F5",
+    "link": "https://www.facebook.com/share/1H9BAp3Mgv/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"At my daughter's funeral, my son-in-law pointed at his three daughters and declared, “They're going into foster care. I deserve a fresh start with my new fiancée.” More than 200 mourners stood in stunned silence. He had no idea the girls had already hidden their mother's diary, secret recordings, and one final envelope that would ruin his wedding before he ever made it to the altar.\n\nPart 1: The Gathering Storm\n\n“If nobody wants to take responsibility for those girls, I'll hand them over to Child Protective Services on Monday. I'm not wasting my life raising children whose mother is already dead.”\n\nThose were the words my son-in-law chose to speak beside my daughter's coffin.\n\nNot in a whisper.\n\nNot through tears.\n\nNot like a grieving husband standing over the woman he had once promised to love forever.\n\nHe said them loudly in the middle of a cemetery in Savannah, Georgia, while the freshly turned earth still covered Emily's grave and the scent of white lilies lingered in the damp afternoon air. My daughter had been buried less than an hour earlier. She was only thirty-five years old. Yet before the mourners had even begun leaving, Brandon was already discussing how to get rid of their three daughters as if they were nothing more than obstacles standing between him and his new life.\n\nSomething inside my chest shattered.\n\nBeside me stood my three granddaughters.\n\nTwelve-year-old Sophie held her mother's framed photograph so tightly that her knuckles had turned white.\n\nNine-year-old Mia stared silently at the freshly covered grave, her expression completely blank.\n\nLittle Chloe, only six, pressed herself against my black coat, trembling so badly that I could feel every movement of her tiny body.\n\nBrandon looked completely untouched by grief. His tailored charcoal suit was spotless. His expensive shoes shone despite the muddy ground. A luxury watch peeked out from beneath his sleeve. Not a single tear had fallen from his eyes.\n\nHis phone vibrated. He glanced at the screen, read a message, and allowed a faint smile to cross his face, as though someone was already waiting to celebrate his freedom.\n\nI stared straight at him.\n\n\"\"What did you just say?\"\"\n\nHe let out an impatient sigh, as if I were the one ruining the funeral.\n\n\"\"Frank, don't start. Emily is gone. I have every right to move on with my life.\"\"\n\n\"\"And what about your daughters?\"\"\n\nHis eyes briefly moved toward the girls before he casually waved his hand.\n\n\"\"My fiancée has no interest in raising three girls who barely respect me. You're their grandfather. If you care about them so much, you can take them.\"\"\n\nA heavy silence spread across the cemetery.\n\nSeveral relatives lowered their heads. My sister covered her mouth with both hands. Even the priest quietly looked away, unwilling to acknowledge the cruelty unfolding in front of everyone.\n\nFor one moment, I wanted to punch him. I wanted to wipe that arrogant expression off his face.\n\nBut then I felt a tiny hand wrap around mine.\n\nIt was Chloe.\n\nShe squeezed my fingers so tightly that my anger gave way to something much heavier.\n\nHeartbreak.\n\nWhen I looked at the girls again, something about their behavior seemed strange.\n\nSophie wasn't crying.\n\nThat frightened me more than anything Brandon had said. She wasn't angry, either. She wasn't begging her father to stay. She simply watched him with a calm, unreadable expression that no twelve-year-old should ever have.\n\nThen she turned toward Mia.\n\nMia looked back.\n\nFinally, both girls glanced at little Chloe.\n\nThe three sisters exchanged a silent understanding. No words. No tears. Just one look.\n\nA strange feeling settled in my stomach.\n\nI suddenly realized they knew something I didn't.\n\nI knelt beside them.\n\n\"\"You're coming home with me,\"\" I whispered.\n\nBrandon gave a small laugh.\n\n\"\"Great. That takes care of my problem.\"\"\n\nHe didn't hug his daughters goodbye. He didn't kiss their foreheads or ask whether they had clothes, medicine, or somewhere comfortable to sleep.\n\nHe simply turned around and walked toward a white luxury van waiting outside the cemetery gates.\n\nA young woman wearing oversized dark sunglasses sat inside. The moment she saw him, she smiled.\n\nBrandon climbed in beside her.\n\nThe van pulled away.\n\nAnd he never once looked back.\n\nAre you curious about what would happen next? If so, don’t forget to type “MORE” and press LIKE to let us know, so we’ll update full story for you soon 😉👇\"",
+    "wp_media_id": 41446,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-2200-en.jpg"
+   },
+   "source_key": "post:61572044756992_122140597982734825",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 00:00": {
    "langs": {},
@@ -19181,6 +19263,14 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
+   "status": "used"
+  },
+  "post:61572044756992_122140597982734825": {
+   "fingerprint": "bcc9fe75aa639d8d644b",
+   "link": "https://www.facebook.com/share/1H9BAp3Mgv/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-01 22:00",
    "status": "used"
   },
   "post:61575232821594_122215619948841094": {
