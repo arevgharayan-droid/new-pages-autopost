@@ -6,6 +6,7 @@
   "090e79c482aec6762fed": "2026-12-17T20:58:49+00:00",
   "1a471eb420f8874b82b0": "2026-12-19T15:24:26+00:00",
   "2317d16f1ae82a924000": "2026-12-23T23:11:38+00:00",
+  "249b5b351631825c5765": "2026-12-31T22:08:55+00:00",
   "28ab5429edade302822a": "2026-12-19T11:26:14+00:00",
   "2b9f667b5cb2fc493a04": "2026-12-29T21:46:37+00:00",
   "340eb65d7b674e2c3678": "2026-12-18T06:36:47+00:00",
@@ -17360,7 +17361,72 @@
   },
   "2027-01-01 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi ha sentita dire \"va bene\" mentre portava l'amante a casa nostra il giorno del parto, ma non sapeva cosa era appena arrivato alla porta",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41408,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/944783196_1498834639044070_1002273964929281671_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6G-pDxUE0roQ7kNvwFdRw6n&_nc_oc=Ado72p5yA-ozjaZicfqeel8xdva7P3OcTwW09KfsSPMa9z1DoMTxVosbNn9B45lS68k&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=0IwsCWN8h6RHipG6oQjATA&_nc_tpa=Q5bMBQIIL0-hyBRRAuzMFKVqvPv0CuWyug_iik1vi-yMyRKdZotZqu02DmnkQX4C9Y01y1Nw3XEzDMbT8Q&oh=00_AQbVKlL-YbasuKkIy9zW0DbQnMBfVFo9kmf8DXkWAJidFQ&oe=6B3CB082",
@@ -17372,7 +17438,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1100-it.jpg"
    },
    "source_key": "post:100067526447776_1500479528879581",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18866,7 +18932,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2027-01-01 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1500479528879581#2026-12-31 18:00": {
    "fingerprint": "3ba09586078d438403b2",
