@@ -17574,7 +17574,23 @@
   "2026-12-31 15:00": {
    "langs": {},
    "slot_iso": "2026-12-31T15:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/992735096_1765938168258208_2988102340938775574_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xTpElnLvKOUQ7kNvwHv2oJN&_nc_oc=AdomoZhAjpCaYfKAF2H_RFqeOFiEcN92T84bktbsbzIQeOCQo8iLAx7nySpBYbxRStE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Z2XweHMSMItRG0lN_cgngA&_nc_tpa=Q5bMBQIlfIPYhh-KNZk0IggiQfoGMsPXTaGSYDh2rckRYhTd07A9d_SAp-SP1y4MxSWzIb6V6BHslYbJcw&oh=00_AQZ0CVCWQE4Nr0wTijewIZnBmo5HXqR-exjwLtrQqkuDPQ&oe=6B3BE61F",
+    "link": "https://www.facebook.com/share/1D1Zyrp1DA/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My brother-in-law knew how ashamed I felt about wearing adult diapers after cancer surgery. While shopping with my husband, he secretly photographed him holding a pack and sent me the picture with the message, \"God, Linda, aren't you embarrassed making Tom do this?\" What he didn't know was that Tom was also logged into my account on his phone.\n\nI was 39 when I was diagnosed with colorectal cancer.\n\nTom and I had spent years trying to conceive. I'd cried over countless negative pregnancy tests. Then cancer was discovered, and suddenly, we were discussing surgery instead of baby names.\n\nThe operation saved my life but left me struggling with bowel control.\n\nI started wearing adult diapers.\n\nThe first time I had an accident in front of Tom, I locked myself in the bathroom. I heard him through the door.\n\n\"Linda, sweetheart, please let me in.\"\n\n\"I can't. I'm so embarrassed.\"\n\n\"Honey, I've loved you for fifteen years. You think a diaper is going to change that?\"\n\nHe waited until I opened the door.\n\nSince then, he's bought my diapers, changed and washed our bedding, and helped me through nights I wouldn't wish on anyone.\n\nHis younger brother, Ryan, was nothing like him.\n\nRyan was the family's long-awaited second child. His parents had spent years hoping for another baby, and once he arrived, he could get away with almost anything.\n\nOnce, he even made his mother cry and then laughed at her.\n\n\"Mom, seriously? It was a joke!\"\n\nFor years, he'd mocked us for not having children.\n\n\"Still no baby? Maybe Tom needs to learn how it's done!\"\n\nWhenever I got upset, he shrugged.\n\n\"Come on, Linda. You know I'm kidding.\"\n\nThankfully, Ryan had moved to another state, so we rarely saw him.\n\nLast weekend, Tom and I visited Ryan and his wife. Before we arrived, Tom had specifically warned his brother not to joke about my medical condition.\n\nI was still recovering and just wanted a normal weekend.\n\nThat evening, Ryan's wife realized she'd forgotten some ingredients for dinner. Tom offered to go to Walmart.\n\nI quietly pulled him aside.\n\n\"Honey, could you get me another pack? I'm almost out.\"\n\n\"Of course, sweetheart. Medium, right?\"\n\nHe kissed my forehead and grabbed his keys.\n\nRyan went along.\n\nAbout twenty minutes later, my phone vibrated.\n\nRyan had sent me a photo.\n\nTom was standing in a store aisle, holding a package of my adult diapers.\n\nUnderneath, Ryan had written: \"God, Linda, aren't you embarrassed making Tom do this?\"\n\nI stared at the picture.\n\nFor months, I'd reminded myself that surviving cancer mattered more than what I wore beneath my clothes.\n\nYet my husband's own brother was mocking something that regularly brought me to tears behind closed doors.\n\nI started typing a reply, but my hands shook so badly that I deleted it.\n\nRyan didn't know that during my recovery, Tom had logged into my messaging account to help manage appointments and important messages.\n\nI'd never logged him out.\n\nA few minutes later, another message arrived.\n\nIt was Tom. \"Honey, did Ryan send you anything?\"\n\nI hesitated before replying: \"No, sweetheart. Why?\"\n\nThree small dots appeared, disappeared, then appeared again.\n\nFinally, Tom replied: \"Okay, honey. I'll see you soon.\"\n\nI put my phone down.\n\nBut before I could get up from the kitchen table, another notification appeared — this time from Ryan.\n\nRead full story in 1st comment 👇",
+    "wp_media_id": 41321,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1500-it.jpg"
+   },
+   "source_key": "post:100045261260562_1765938534924838",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 18:00": {
    "langs": {},
@@ -18549,6 +18565,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-30 21:00",
    "status": "used"
+  },
+  "post:100045261260562_1765938534924838": {
+   "fingerprint": "995233de883c20bd2fce",
+   "link": "https://www.facebook.com/share/1D1Zyrp1DA/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-31 15:00",
+   "status": "reserved"
   },
   "post:100045261260562_1766366784882013": {
    "fingerprint": "9c788148a7cdaf263e73",
