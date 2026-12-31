@@ -16939,7 +16939,23 @@
   "2026-12-31 12:00": {
    "langs": {},
    "slot_iso": "2026-12-31T12:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/989470676_1766213541564004_9060699986487651378_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XdVWnQxvCH8Q7kNvwH15CHR&_nc_oc=AdpNj-lACx4cN9FnQtxaeP9GXhrHQzUVesoSlo6wCru24Zqqyrr4kmQi_qI4P9UoSU0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mjFgCZlVvnddFCleRkTCLQ&_nc_tpa=Q5bMBQIg4zXuN4ghH5lInwOGuNLjhOU34gr2AoJAkD_CnxzfiaFpqUrNVNRd6rOfVUqRymixWQxJvV3kRA&oh=00_AQZaMK7X5q68rfj8hjhHSDY7pw_vlpgH4QSFxc0gFicpfA&oe=6B3BC5A8",
+    "link": "https://www.facebook.com/share/1AZ2nEFkYH/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "\"My husband, an OB-GYN, was present when our daughter gave birth — but the moment he saw our newborn grandson, he insisted she put the baby up for adoption.\n\nOne evening, our daughter Paige, who was still attending college, came home in tears.\n\nShe told us she was pregnant.\n\nAfter learning about the pregnancy, her boyfriend broke up with her, saying he \"\"didn't want to ruin his life over this,\"\" before disappearing from her life.\n\nWe were stunned. We hadn't even known she was dating someone.\n\nWhenever we asked about the baby's father, Paige burst into tears. She said it was too painful to discuss and that his identity no longer mattered.\n\nMy heart ached for her.\n\nBut Paige was our daughter. My husband, Richard, and I promised to support her, no matter what happened.\n\nRichard had been an OB-GYN for 30 years.\n\nHe arranged for a trusted colleague to supervise Paige's pregnancy and deliver her baby.\n\nAlthough Richard was familiar with her medical situation, he respected her privacy and didn't want her to feel uncomfortable.\n\nThe pregnancy was progressing smoothly, but Paige seemed deeply unhappy.\n\nShe was clearly struggling emotionally.\n\nWe reassured her that we'd help raise the baby so she could finish college.\n\nWe repainted a bedroom and prepared for our grandson's arrival, buying a stroller, toys, and baby clothes.\n\nYet nothing seemed to cheer Paige up.\n\nShe barely spoke to us or shared her feelings.\n\nWhenever I asked about the baby's father or why she wouldn't reveal his identity, she dismissed my questions.\n\nEventually, Richard and I stopped asking, believing she needed time.\n\nWhen Paige went into labor, we stayed by her side.\n\nRichard's colleague was delivering the baby when complications suddenly arose.\n\nI was asked to wait outside to give the medical team enough space.\n\nThose hours in the hallway felt like an eternity.\n\nI was terrified for my daughter and grandson.\n\nFinally, Richard emerged.\n\nHis face was deathly pale.\n\n\"\"Oh, my God! Is Paige okay? What about the baby?\"\" I cried out.\n\nRichard answered in a trembling voice.\n\n\"\"They're both alive.\"\"\n\nRelief nearly brought me to my knees.\n\nBut something was terribly wrong. Richard pulled me aside and suddenly said,\n\n\"\"Honey, I don't know how to say this. But Paige needs to put this baby up for adoption. We can't keep him in our family.\"\"\n\nI stared at him in disbelief.\n\n\"\"What?! Richard, that's our grandson!\"\"\n\nHis hands shook.\n\n\"\"You don't understand what Paige has done.\"\"\n\nI demanded an explanation.\n\n\"\"How can you say something like that? You promised to help her raise her son. What's changed?\"\"\n\nHe lowered his voice.\n\n\"\"Everything. Absolutely everything. I know who the father is.\"\"\n\n**See more in the comments 👇**\"",
+    "wp_media_id": 41308,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1200-pt.jpg"
+   },
+   "source_key": "post:100045261260562_1766213581564000",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 15:00": {
    "langs": {},
@@ -17809,6 +17825,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-30 21:00",
    "status": "used"
+  },
+  "post:100045261260562_1766213581564000": {
+   "fingerprint": "5d0f02e6ea5d56bf1400",
+   "link": "https://www.facebook.com/share/1AZ2nEFkYH/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2026-12-31 12:00",
+   "status": "reserved"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",
