@@ -55,6 +55,7 @@
   "38512fb79b1819899eab": "2026-12-26T22:55:49+00:00",
   "38ff434fd814f471df84": "2026-12-31T07:15:47+00:00",
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
+  "3c2610f5de577d5e5066": "2026-12-31T22:13:57+00:00",
   "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
   "3df5cdc69f7e55b2fd22": "2026-12-29T22:09:56+00:00",
   "3fb2bf61627a4c798b12": "2026-12-19T15:24:40+00:00",
@@ -65,6 +66,7 @@
   "43ecc0a9606f2bc59772": "2026-12-23T23:18:40+00:00",
   "44ed5658b87776ab72f5": "2026-12-19T21:59:13+00:00",
   "45b03dfdaad70d23b31d": "2026-12-29T01:45:11+00:00",
+  "481ddcc15fd93d489590": "2026-12-31T22:13:57+00:00",
   "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
   "486ec44bd906c80c1ef4": "2026-12-23T23:24:46+00:00",
   "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
@@ -125,6 +127,7 @@
   "845159684c19155adde4": "2026-12-29T01:33:45+00:00",
   "847313c90087bbb903b1": "2026-12-31T07:24:21+00:00",
   "84cb49c4c66552c75a58": "2026-12-31T22:08:19+00:00",
+  "877db8069cd78a7f87bf": "2026-12-31T22:13:57+00:00",
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "8ba921aa9ba87731db78": "2026-12-29T21:52:59+00:00",
   "8c25109acfbe6653aeb4": "2026-12-27T22:16:06+00:00",
@@ -175,6 +178,7 @@
   "bbe07b09459cbb76f602": "2026-12-25T05:48:04+00:00",
   "bc502fb99bce5224a4dd": "2026-12-18T06:33:32+00:00",
   "bcb503089bcb60799969": "2026-12-23T23:24:46+00:00",
+  "bce35cadb0b5fd2109e7": "2026-12-31T22:13:57+00:00",
   "bdaabe181b9ec075f9ab": "2026-12-29T21:58:45+00:00",
   "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c09506f4e981ca8dfdca": "2026-12-25T22:43:49+00:00",
@@ -16887,9 +16891,111 @@
   },
   "2027-01-01 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann holte unseren Enkel auf die Welt – und forderte kurz darauf, dass unsere Tochter ihn zur Adoption freigibt",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41413,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo, ginecólogo, ayudó a nacer a nuestro nieto, pero al verlo me pidió que Paige lo diera en adopción: \"Sé quién es el padre",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41415,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man hielp onze dochter bevallen, maar toen hij onze kleinzoon zag, eiste hij dat ze het kindje zou afstaan",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41412,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido, obstetra há 30 anos, fez o parto do nosso neto e exigiu que nossa filha o entregasse para adoção: \"Eu sei quem é o pai",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41414,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T13:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/984159482_1610955321055479_6240643106186953386_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=tHu4kSZNi7QQ7kNvwGVcyTm&_nc_oc=Ado6JsGVZ2zmYhrcH2j99nOZ081jPuFuRvOQKnw-_3qPlMtc83FqL4CqUGRDtCgGZDA&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=bbVMYmY6iVMn7qTwdO1ITA&_nc_tpa=Q5bMBQL6INSexBVCWnnEBKc4UIfsh4nFi718N8EeLytHG4hFINtWwkRWmQRKmuB8VCr-Sfo3JJYLtfPeRQ&oh=00_AQZkLutECWeHS33-slSvE1cBkJ7IjWZ5KcSpDQh43Qlgqg&oe=6B3C9B1A",
+    "link": "https://www.facebook.com/share/1G2VpDyw22/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "My husband, an OB-GYN, helped deliver our daughter's baby. But the moment he saw our newborn grandson, something changed. To my disbelief, he insisted that our daughter place the baby for adoption.\n\nOne evening, our daughter Paige, who was still attending college, returned home with tears streaming down her face.\n\nShe gathered her courage and told us she was pregnant.\n\nAfter learning about the pregnancy, her boyfriend had ended their relationship, claiming he wasn't willing to sacrifice his future. He then completely disappeared from her life.\n\nWe were stunned. We hadn't even known she was in a relationship.\n\nEvery time we asked about the baby's father, Paige became emotional. She insisted that discussing him was too painful and that revealing his identity wouldn't change anything.\n\nWatching her struggle broke my heart.\n\nNevertheless, Richard and I promised our daughter that she wouldn't have to face this journey alone.\n\nMy husband had worked as an OB-GYN for 30 years, so he arranged for a trusted colleague to manage Paige's prenatal care and deliver her baby.\n\nAlthough Richard kept himself informed about her health, he respected her privacy and boundaries.\n\nPhysically, Paige's pregnancy was progressing smoothly, but emotionally, she was struggling.\n\nWe reassured her that we would help raise her child so she could complete her college education.\n\nWe decorated a nursery, purchased a stroller, and filled the room with adorable baby clothes and toys.\n\nDespite our efforts, Paige remained unusually withdrawn.\n\nShe rarely opened up to us, and whenever I mentioned the baby's father, she quickly changed the subject.\n\nEventually, Richard and I decided to give her space rather than continue asking uncomfortable questions.\n\nWhen Paige finally went into labor, we stayed by her side.\n\nRichard's colleague was overseeing the delivery when unexpected complications developed. A nurse asked me to step outside so the medical team could work without interruption.\n\nI waited anxiously in the hallway for hours. Every passing minute felt like an eternity.\n\nAll I wanted was for my daughter and grandson to be safe.\n\nFinally, Richard emerged from the delivery room, looking visibly shaken.\n\n“Richard! Is Paige all right? Is the baby okay?” I immediately asked.\n\nHe took a deep breath.\n\n“They're both alive.”\n\nAn overwhelming sense of relief washed over me.\n\nBut instead of smiling, Richard gently pulled me aside.\n\n“Emily, I don't know how to explain this, but Paige needs to consider adoption. This baby can't stay in our family.”\n\nI stared at him in complete disbelief.\n\n“Richard, are you serious? He's our grandson!”\n\nHis hands were trembling.\n\n“You have no idea what Paige has done.”\n\nI demanded an explanation.\n\n“You promised to stand beside her and help raise this little boy. What could possibly have changed?”\n\nRichard glanced toward the delivery room before whispering the words that shattered everything I thought I knew about our family.\n\n“Everything has changed, Emily. I know who the baby's father is.” Full story in 1st comment 👇",
+    "wp_media_id": 41411,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1330-pt.jpg"
+   },
+   "source_key": "post:100064230806326_1610955601055451",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-01 15:00": {
    "langs": {},
@@ -17992,6 +18098,14 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2026-12-28 12:00",
+   "status": "used"
+  },
+  "post:100064230806326_1610955601055451": {
+   "fingerprint": "a74ff1bfd436bb93c69c",
+   "link": "https://www.facebook.com/share/1G2VpDyw22/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2027-01-01 13:30",
    "status": "used"
   },
   "post:100064502274900_1631396592353734": {
