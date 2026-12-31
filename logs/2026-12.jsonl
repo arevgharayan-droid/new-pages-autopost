@@ -20519,3 +20519,4 @@
 {"slot": "2026-12-31 15:00", "lang": "FR", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-31T07:24:02+00:00", "group": "FR"}
 {"slot": "2026-12-31 15:00", "lang": "IT", "action": "generated", "backend": "subscription", "warnings": [], "t": "2026-12-31T07:24:03+00:00", "group": "IT"}
 {"slot": "2026-12-31 15:00", "lang": "FR", "action": "wp_post", "id": 41324, "status": "future", "t": "2026-12-31T07:24:04+00:00", "group": "FR"}
+{"slot": "2026-12-31 15:00", "lang": "IT", "action": "wp_post", "id": 41325, "status": "future", "t": "2026-12-31T07:24:04+00:00", "group": "IT"}

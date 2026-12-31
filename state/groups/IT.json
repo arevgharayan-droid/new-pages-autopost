@@ -17604,7 +17604,10 @@
      "generated": true,
      "pages": {},
      "title": "Dopo il tumore mi vergognavo dei pannoloni, ma mio cognato ha fatto una cosa crudele senza sapere che mio marito leggeva tutto",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41325,
+     "wp_status": "future"
     },
     "NL": {
      "pages": {},
@@ -17635,6 +17638,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-31T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/992735096_1765938168258208_2988102340938775574_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xTpElnLvKOUQ7kNvwHv2oJN&_nc_oc=AdomoZhAjpCaYfKAF2H_RFqeOFiEcN92T84bktbsbzIQeOCQo8iLAx7nySpBYbxRStE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Z2XweHMSMItRG0lN_cgngA&_nc_tpa=Q5bMBQIlfIPYhh-KNZk0IggiQfoGMsPXTaGSYDh2rckRYhTd07A9d_SAp-SP1y4MxSWzIb6V6BHslYbJcw&oh=00_AQZ0CVCWQE4Nr0wTijewIZnBmo5HXqR-exjwLtrQqkuDPQ&oe=6B3BE61F",
@@ -17646,7 +17650,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1500-it.jpg"
    },
    "source_key": "post:100045261260562_1765938534924838",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18634,7 +18638,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1766366784882013": {
    "fingerprint": "9c788148a7cdaf263e73",
