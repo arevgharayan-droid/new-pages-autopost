@@ -17312,7 +17312,10 @@
      "generated": true,
      "pages": {},
      "title": "Mi nuera dejó a sus gemelos en mi puerta en Nochebuena y me pidió que no les quitara los trajes, pero cuando lo hice, llamé llorando: «¿Daniel lo sabe?",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41431,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -17365,6 +17368,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-01T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939770835_1611645140986497_3338644087334343707_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k1FKCVtDU-kQ7kNvwGZJjHh&_nc_oc=Adr1xuZoevSpTgxOtTpcQ5Y1QuyxLXCsZUqJfcjkzCV7DxyTsLQK6s0JYWKXJOtbhF4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=XjAymn3nXx7tmbWctx9JEA&_nc_tpa=Q5bMBQKNgRAnonMd08EeBSc2IuPqIKzQ6QKi9lU85pwJHwZGrbZk35W7BMRVfWd7erA9lJaRkLt4KCypJQ&oh=00_AQYt37SD_hlKOkhuUjP6JotoMt3a42LgwcZK1u0NjGGyNA&oe=6B3CA9D5",
@@ -17376,7 +17380,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1900-pt.jpg"
    },
    "source_key": "post:100064230806326_1611645357653142",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18479,7 +18483,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2027-01-01 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1631396592353734": {
    "fingerprint": "ca36f6987d1f9af15542",
