@@ -20,6 +20,7 @@
   "4e63e41f4b97b5b0ba0a": "2026-12-29T22:05:48+00:00",
   "4e8ce891cb968ffc6867": "2026-12-18T06:05:02+00:00",
   "4f9b6141f985a8b0325d": "2026-12-18T06:30:55+00:00",
+  "552bcef8b21cf90cf158": "2026-12-31T07:30:38+00:00",
   "5829714c989536165fbb": "2026-12-25T22:50:41+00:00",
   "61397460ed16bc6c0779": "2026-12-23T23:05:17+00:00",
   "6a52bbfc28dd2e094d87": "2026-12-29T21:52:53+00:00",
@@ -17260,7 +17261,74 @@
    }
   },
   "2026-12-31 18:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le jour de mon mariage, j'ai vu mon frère verser une poudre blanche dans mon verre… et j'ai échangé nos coupes sans un mot",
+     "warnings": [
+      "длина статьи 1007 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41335,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/983784311_1498833999044134_6226919527791399764_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LqvD2UrHoGcQ7kNvwFIV5L_&_nc_oc=AdqDgyQKC-kc_r0_VrHuiqbsNRd5RxXw3h49eHwBU_RaGWbt_4RIvemhIKwq3iinPyg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=6kcJb7wLyl-YTItA3UJqog&_nc_tpa=Q5bMBQJoOZXnBB_RT4Pfbi1XPCQ-90zS6pCW98FLTHoL7Ja00Kt7B-zhYdwHNWbxZmO6hCFlGMo9y_bZQg&oh=00_AQbFv6cXCqqZYraQ-qzBfOv0RUnKc-eYVITQjKekhOnwkg&oe=6B3BE295",
@@ -17272,7 +17340,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1800-fr.jpg"
    },
    "source_key": "post:100067526447776_1500258635568337",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18820,7 +18888,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1500479528879581": {
    "fingerprint": "3ba09586078d438403b2",
