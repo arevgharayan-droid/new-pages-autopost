@@ -32,6 +32,7 @@
   "8bac3d027c8e8c6fd6f5": "2026-12-25T22:57:09+00:00",
   "92fad3a53615d742d611": "2026-12-27T21:58:10+00:00",
   "954a43ee5d6ee3dbd80b": "2026-12-29T01:47:09+00:00",
+  "9ed06e9d5d8f1c696487": "2026-12-31T22:14:38+00:00",
   "a1d25694398a53f3458c": "2026-12-19T11:19:44+00:00",
   "ad1d068681438a8f5df2": "2026-12-29T01:27:55+00:00",
   "afe53d75612a2556baa1": "2026-12-31T07:44:08+00:00",
@@ -17064,9 +17065,90 @@
   },
   "2027-01-01 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ma fille de huit ans tremblait de douleur deux heures avant son récital, et ma femme ne pensait qu'à sa robe",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41417,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T13:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/985686747_122157971481043653_3268728211283225196_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LojJdacQeyUQ7kNvwF9UeWQ&_nc_oc=AdpVV-AtZgp1uzjjUZ2tUUW3jW3GwaJpiAD3NBrKiKfCZDSjSD2qpa4GM3HCjecxXX4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=knEUEAr-7pKyRGeP1ZqWpg&_nc_tpa=Q5bMBQJDs4hvG8RokTtWU1rpJKLCu9e2--2RPK2IvfSVHzSOtzHJ7N6D6pA8CIK7JPqhdaOssn2HcPN14A&oh=00_AQa3gu8gAc61dbF4GWsofT58tiM1Ythku-DnrQ28ZDg8fg&oe=6B3CA0F6",
+    "link": "https://www.facebook.com/share/16YC6RZ5ayf/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "My eight-year-old daughter was trembling in pain just two hours before her piano recital, yet my wife was more worried about her expensive dress than the tears running down her face. When I discovered the bruises her grandfather had left and learned that my wife had deliberately helped conceal them, I carried my daughter out of the house despite their threats. On our way to the hospital, she secretly pressed a business card into my hand. I recognized the name immediately—it belonged to my wife's younger sister, the woman her entire family had insisted was gone forever nearly thirty years ago.\nChapter One: The Afternoon Everything Changed\n\nFor most of my marriage, I believed that the greatest difference between my wife and me was the way we understood success, but it wasn't until a rainy Friday afternoon in October, when I found our eight-year-old daughter hiding beside her bedroom dresser, that I finally understood how dangerous that difference had become.\n\nMy name is Patrick Bennett, and for nearly eighteen years, I had made my living repairing industrial electrical equipment throughout the greater Nashville area. I was accustomed to working long hours in manufacturing facilities, coming home with grease beneath my fingernails, and finding satisfaction in the simple knowledge that something which hadn't worked that morning was functioning again because of my efforts.\n\nMy wife, Natalie, had been raised in an entirely different world.\n\nHer father, Richard Caldwell, was a celebrated classical pianist who had established the prestigious Cumberland Academy of Music, where wealthy families paid extraordinary amounts of money to have their children trained under his supervision. His reputation extended well beyond Tennessee, and photographs of him standing beside internationally recognized musicians decorated the walls of his elegant Brentwood estate.\n\nWhen our daughter, Lucy, demonstrated an unusual talent for music at the age of four, Richard became convinced that she possessed the potential to accomplish everything he had ever dreamed of achieving through his own children.\n\nInitially, I had been proud of her abilities, although I never imagined that something as beautiful as music could gradually become a source of fear.\n\nThat Friday, I finished an equipment inspection several hours earlier than expected and stopped at a neighborhood bakery to purchase a box of strawberry cupcakes, knowing they were Lucy's favorite.\n\nShe was scheduled to perform at an exclusive recital that evening, and I thought a little celebration beforehand might help settle her nerves.\n\nWhen I entered our house, however, Natalie was standing in the foyer, inspecting the delicate embroidery on Lucy's pale blue recital dress, while Richard occupied an armchair near the staircase, reviewing something on his tablet.\n\n“You're home early,” Natalie remarked, glancing disapprovingly at my work clothes. “Please don't distract Lucy. Several important people are attending tonight, and she needs to remain focused.”\n\nI placed the bakery box on the console table and asked whether our daughter had eaten lunch.\n\n“She had some vegetable broth,” Natalie answered. “We don't want her feeling uncomfortable during the performance.”\n\n“She's eight years old, Natalie. She needs more than broth.”\n\nRichard lowered his tablet and regarded me with the familiar expression of someone who believed that explaining himself to an ordinary working man was an unnecessary inconvenience.\n\n“Exceptional children require exceptional discipline, Patrick. You wouldn't understand the sacrifices involved in developing genuine artistic excellence.”\n\nRather than argue with him, I collected the cupcakes and headed upstairs, where I expected to find Lucy getting dressed.\n\nHalfway down the hallway, I noticed a small notebook lying beneath a decorative bench. Recognizing the purple cover I had purchased for Lucy at the beginning of the school year, I picked it up and opened it.\n\nAcross several pages, written in uneven pencil marks, was the same sentence repeated dozens of times.\n\nI will practice until Grandpa says I can leave.\n\nSome of the letters had been erased so forcefully that the paper had torn.\n\nBefore I could make sense of what I was reading, my phone vibrated with a message from Lucy's tablet.\n\n“Daddy, can you come to my room without Mommy? Please.”\n\nI found her sitting on the carpet in the narrow space between her dresser and the wall, wearing an oversized sweatshirt and a pair of pink pajama pants. Her carefully arranged blonde hair contrasted strangely with her tearful face, and when she attempted to stand, she immediately reached for the dresser to steady herself.\n\nI set everything aside and lowered myself onto the carpet.\n\n“Sweetheart, what's going on?”\n\nShe looked toward the doorway before answering.\n\n“Promise you won't tell me I'm being difficult.”\n\n“Lucy, you can tell me anything. You know that.”(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Visit” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 41416,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1330-fr.jpg"
+   },
+   "source_key": "post:61581309613138_122157971745043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-01 15:00": {
    "langs": {},
@@ -19132,6 +19214,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-31 21:00",
+   "status": "used"
+  },
+  "post:61581309613138_122157971745043653": {
+   "fingerprint": "b86179cb0817b39edc83",
+   "link": "https://www.facebook.com/share/16YC6RZ5ayf/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2027-01-01 13:30",
    "status": "used"
   },
   "post:61585117295331_122157355461170576": {
