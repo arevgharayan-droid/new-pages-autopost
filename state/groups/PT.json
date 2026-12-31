@@ -4,6 +4,7 @@
   "001ae78bbbf022c3b5a7": "2026-12-25T05:30:13+00:00",
   "00339b8780335b7debe6": "2026-12-27T22:21:39+00:00",
   "00a008923705e47f45ed": "2026-12-27T22:21:39+00:00",
+  "00b508e909274cc55352": "2026-12-31T07:42:51+00:00",
   "03796a5be3e82246dabe": "2026-12-18T06:33:32+00:00",
   "06b03e5c3451562557d1": "2026-12-17T20:59:03+00:00",
   "06cff9499e22f67f591d": "2026-12-26T22:44:43+00:00",
@@ -67,6 +68,7 @@
   "4846491097d236b65bcc": "2026-12-18T06:28:01+00:00",
   "486ec44bd906c80c1ef4": "2026-12-23T23:24:46+00:00",
   "495eb54d37759621c139": "2026-12-18T06:28:01+00:00",
+  "495f215b2c2f62fcc511": "2026-12-31T07:42:51+00:00",
   "4975759692c95c31cda4": "2026-12-19T11:19:45+00:00",
   "49890f96ce39c51c4bfe": "2026-12-27T22:04:19+00:00",
   "49ed5b535fc5c568f0a6": "2026-12-27T21:58:14+00:00",
@@ -115,6 +117,7 @@
   "783d022e82cb0aff8985": "2026-12-31T07:24:21+00:00",
   "78ef69e9a84556768e51": "2026-12-18T06:22:43+00:00",
   "7961b4c02e4ff33463aa": "2026-12-31T07:30:42+00:00",
+  "7c611cebe3c5f38e5c13": "2026-12-31T07:42:51+00:00",
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
   "7fbb6659eeaf2fa253a3": "2026-12-27T22:16:06+00:00",
@@ -216,6 +219,7 @@
   "f70f1b345fa3ceec78d2": "2026-12-29T01:50:55+00:00",
   "f7caf6edf734b2adc377": "2026-12-29T01:50:55+00:00",
   "fb0dbcbd62300dabb8e3": "2026-12-29T21:46:39+00:00",
+  "fccbd537e4a2655081d5": "2026-12-31T07:42:51+00:00",
   "fd3438fe487de9954e4a": "2026-12-29T21:52:59+00:00"
  },
  "outputs": {
@@ -17621,9 +17625,111 @@
    }
   },
   "2027-01-01 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Auf meiner Beförderungsfeier schlug mein Mann mich vor allen Gästen – seine Familie sagte nur: „Nur Gott kann dich jetzt retten",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41356,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo me golpeó en plena fiesta de mi ascenso y su familia me dijo: «Solo Dios puede salvarte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41358,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn promotiefeest sloeg mijn man me voor ieders ogen neer – zijn familie zei alleen: \"Alleen God kan je nog redden",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41355,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Na festa da minha promoção, meu marido me agrediu na frente de todos e a família dele disse: \"Só Deus pode te salvar\" — mas uma ligação para meu irmão mudou tudo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41357,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/982246988_1502456588769796_1930747913659027442_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=STLunknjcEQQ7kNvwH8sJlq&_nc_oc=AdrV6ZHbKxhmsNoy9XEA5Yc0UPkx95ChKkmINZaloMX587odTWFUGeJ5ZUa99jsbAoA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=gmvXKEbEJZ7INs4vP1z2rQ&_nc_tpa=Q5bMBQIfn0nSxG4u5g3lasqozpOxiGxNeILpdvGJdRVdAsR3NPnhMbW5Pqw09ks7UI8lmVIz1_faQssGOw&oh=00_AQZi-3GNiddsWcqI94QeGo1W8Sg8RwLBJ0SOePg144CsZw&oe=6B3BEF5C",
+    "link": "https://www.facebook.com/share/1Ker4WcUE9/",
+    "origin": "manual",
+    "page_id": "100070164069260",
+    "text": "At my promotion party, my husband suddenly punched me and forced my head down in front of everyone. Then his whole family turned on me and said, “Only God can save you.” Shaking, humiliated, and terrified, I made one desperate call to my brother: “Bro, save me...”\n\nPART 1\n\nAt my promotion party, my husband punched me so hard my vision flashed white.\n\nOne second, I was standing in the center of our backyard in Plano, Texas, smiling through a toast from my regional director. String lights hung above the patio, my coworkers clapped around the long catering table, and a gold banner reading CONGRATULATIONS, CAMILLE rippled in the evening breeze. I had just been promoted to senior operations manager at a logistics firm after eight years of brutal hours, missed holidays, and fighting twice as hard as the men above me. I was proud. For the first time in years, I let myself show it.\n\nThen my husband, Russell, walked through the crowd with a whiskey glass in one hand and a smile so tight it looked painful.\n\n\"Say it again,\" he said.\n\nPeople laughed nervously, thinking he was joking.\n\nI turned toward him. \"What?\"\n\n\"The part where you said you did this on your own.\"\n\nHis mother, Bernice, stood just behind him in a red silk blouse, lips pressed thin. His younger sister, Tamara, folded her arms. Russell's father stared at the ground like he already knew what was coming and had decided not to stop it.\n\nI lowered my voice. \"Russell, not here.\"\n\nHe stepped closer. \"You think you're better than this family now?\"\n\nMy boss, Joan, shifted beside me. \"Is everything okay?\"\n\nI tried to answer, but Russell grabbed the back of my neck and forced my head down in front of everyone.\n\nGasps broke out.\n\n\"Show some respect,\" he hissed.\n\nI stumbled, one heel sliding on the stone patio. \"Let go of me!\"\n\nInstead, he hit me across the side of the face with his fist.\n\nThe world tilted. My wine glass shattered. Someone screamed. I dropped to one knee, tasting blood, my hair falling across my face as the party dissolved into fragments: Joan shouting my name, chairs scraping, music still playing from the speaker like something grotesque and stupid.\n\nThen his family closed in.\n\nBernice looked down at me with cold satisfaction. \"You brought this on yourself.\"\n\nTamara pointed a manicured finger at my face. \"A woman who forgets her husband deserves to be humbled.\"\n\nI stared at them, unable to understand how they could say this so easily, in public, as if I were the one who had committed an offense.\n\nRussell yanked my arm to pull me upright. \"You embarrassed me.\"\n\n\"You hit me,\" I said, breathless.\n\nHis mother leaned down and said quietly, almost pleasantly, \"Only God can save you now.\"\n\nThat sentence chilled me more than the punch. It wasn't chaos to them. It was a ritual. A correction. They had expected me to bow my head, apologize, and accept it.\n\nMy phone was still in my blazer pocket. My fingers shook so badly I could barely unlock it. Russell saw the movement and reached for me again, but Joan stepped between us for one second, just one, and it was enough.\n\nI hit speed dial.\n\nMy brother picked up on the second ring.\n\n\"Bro,\" I whispered, voice cracking, \"save me...\"\n\nThere was a pause so brief it felt like an inhale. Then Grady's voice changed into something I hadn't heard since we were kids and he caught a man following me to my car after a football game.\n\n\"Where are you?\"\n\n\"Home. Please hurry.\"\n\n\"I'm coming. Do not hang up.\"\n\nAnd for the first time that night, Russell looked scared.\n\n(I know you're curious about the next part, so please be patient and read on in the comments below. Thank you for your understanding of the inconvenience. please leave a 'NICE' comment below and give us a \"Like \" to get full story ) 👇",
+    "wp_media_id": 41354,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20270101-0000-pt.jpg"
+   },
+   "source_key": "post:100070164069260_1503261175356004",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -19000,6 +19106,14 @@
    "origin": "manual",
    "page_id": "100070164069260",
    "slot": "2026-12-19 15:45",
+   "status": "used"
+  },
+  "post:100070164069260_1503261175356004": {
+   "fingerprint": "c2fbefbcdad918168761",
+   "link": "https://www.facebook.com/share/1Ker4WcUE9/",
+   "origin": "manual",
+   "page_id": "100070164069260",
+   "slot": "2027-01-01 00:00",
    "status": "used"
   },
   "post:100086378217913_971979759024622": {
