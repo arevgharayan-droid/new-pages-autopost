@@ -190,7 +190,7 @@
 - ✅ чужая страница · 4117 знаков, фото есть · «"For three years, my classmates laughed at me for eating lunch with the elderly school janitor every…»
 - ✅ чужая страница · 2270 знаков, фото есть · «"When I was already ten centimeters dilated and preparing to give birth, my husband announced that h…»
 
-### IT (17 стр.) — ждут публикации: 5
+### IT (17 стр.) — ждут публикации: 7
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
 - ⏭ уже взята (used, 2026-11-25 15:39): https://www.facebook.com/share/1J1bbud5FR/
 - ⏭ уже взята (used, 2026-11-24 18:00): https://www.facebook.com/share/1CRP6sfKSz/
@@ -370,10 +370,10 @@
 - ⏭ уже взята (used, 2026-12-31 00:00): https://www.facebook.com/share/19EpJvEQDY/
 - ⏭ уже взята (used, 2026-12-31 12:00): https://www.facebook.com/share/1AT6F9keD9/
 - ⏭ уже взята (used, 2026-12-31 15:00): https://www.facebook.com/share/1D1Zyrp1DA/
-- ⏭ уже взята (used, 2026-12-31 18:00): https://www.facebook.com/share/1EYTRiy8uJ/
+- ✅ чужая страница · 4372 знаков, фото есть · «One month before giving birth, I overheard my husband, a special forces captain, confess that he pla…»
 - ⏭ уже взята (used, 2026-12-31 21:00): https://www.facebook.com/share/1DfdzDr18P/
 - ⏭ уже взята (used, 2027-01-01 00:00): https://www.facebook.com/share/1A2DMyX8Br/
-- ⏭ уже взята (used, 2026-12-31 18:00): https://www.facebook.com/share/1A6BEAmpfF/
+- ✅ чужая страница · 4372 знаков, фото есть · «One month before giving birth, I overheard my husband, a special forces captain, confess that he pla…»
 - ✅ чужая страница · 4111 знаков, фото есть · «After Seven Months of Suspecting My Wife of Infidelity, I Walked Into Her Bedroom and Threw Divorce …»
 - ✅ чужая страница · 5043 знаков, фото есть · «On Mother’s Day, my son threw a lavish $38,000 party for his mother-in-law while deliberately ignori…»
 - ✅ чужая страница · 2811 знаков, фото есть · «My daughter-in-law insisted that her three-month-old twins remain bundled up from head to toe, even …»
