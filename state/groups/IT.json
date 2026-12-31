@@ -17594,12 +17594,14 @@
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198621006740204_1907571150584994",
        "error": null,
        "last_attempt": "2026-12-31T11:48:26+04:00",
        "mode": "schedule",
        "photo_id": "122198620976740204",
        "post_id": "522563040946534_122198621006740204",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Dopo 37 anni di matrimonio mi lasciò con 3.000 dollari. Cinque anni dopo, in banca, la direttrice mi consegnò una busta con il mio nome",
@@ -17650,7 +17652,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20270101-0000-it.jpg"
    },
    "source_key": "post:100070164069260_1502882112060577",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
