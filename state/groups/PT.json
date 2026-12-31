@@ -16,6 +16,7 @@
   "0c5fd1532280da626cad": "2026-12-18T21:09:14+00:00",
   "0c71ee79d08a2b4316fc": "2026-12-17T06:16:42+00:00",
   "0cf73c34370d5260bf06": "2026-12-25T05:30:13+00:00",
+  "0d4fe3d5d9e58934144a": "2026-12-31T07:15:47+00:00",
   "0e0eba48fef46baba4da": "2026-12-27T22:16:06+00:00",
   "0f330fd04862f24a102d": "2026-12-19T17:48:47+00:00",
   "0f72306a03676de963ff": "2026-12-19T17:48:47+00:00",
@@ -57,6 +58,7 @@
   "3552e8d81e9097c2ea2d": "2026-12-23T23:12:28+00:00",
   "38114b8dad3824531f03": "2026-12-29T01:27:44+00:00",
   "38512fb79b1819899eab": "2026-12-26T22:55:49+00:00",
+  "38ff434fd814f471df84": "2026-12-31T07:15:47+00:00",
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3c724cfdb1deafd837e8": "2026-12-17T06:16:42+00:00",
   "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
@@ -184,6 +186,7 @@
   "c0f14f0117476a610a67": "2026-12-27T21:58:14+00:00",
   "c1933e4859fccba481c2": "2026-12-17T06:06:59+00:00",
   "c79b8bccca69ed69ef31": "2026-12-29T01:33:45+00:00",
+  "c7aa74605d766af8de43": "2026-12-31T07:15:47+00:00",
   "c82fff86f067c6f922a0": "2026-12-27T22:04:19+00:00",
   "c9e9dd62916ac1951618": "2026-12-25T05:52:39+00:00",
   "ca80a2fdc53bfbfb8b21": "2026-12-25T22:37:40+00:00",
@@ -197,6 +200,7 @@
   "d7cc69d7bb618509b966": "2026-12-29T21:46:39+00:00",
   "d7fadf000c3e71d3c6f6": "2026-12-19T15:24:40+00:00",
   "d8b60fd55625e5df8978": "2026-12-17T06:22:44+00:00",
+  "d962526b1c795260cf4c": "2026-12-31T07:15:47+00:00",
   "da22da1b416b1a94853d": "2026-12-20T08:44:03+00:00",
   "da556f92ef68fa8c719c": "2026-12-23T23:18:40+00:00",
   "da5f830f88acac903bdd": "2026-12-17T06:10:39+00:00",
@@ -16937,7 +16941,93 @@
    }
   },
   "2026-12-31 12:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Mann, ein Frauenarzt, verlangte bei der Geburt unseres Enkels plötzlich die Adoption – dann sagte er, er wisse, wer der Vater ist",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41316,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi esposo, ginecólogo, vio a su nieto recién nacido y exigió que nuestra hija lo diera en adopción: lo que me confesó en el pasillo me dejó helada",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41318,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn man, gynaecoloog, zag onze pasgeboren kleinzoon en eiste meteen dat onze dochter hem zou afstaan voor adoptie",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41315,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu marido, obstetra, estava no parto da nossa filha, mas ao ver o neto recém-nascido exigiu que ela o desse para adoção",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41317,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T12:00:00+04:00",
    "source": {
     "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/989470676_1766213541564004_9060699986487651378_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XdVWnQxvCH8Q7kNvwH15CHR&_nc_oc=AdpNj-lACx4cN9FnQtxaeP9GXhrHQzUVesoSlo6wCru24Zqqyrr4kmQi_qI4P9UoSU0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mjFgCZlVvnddFCleRkTCLQ&_nc_tpa=Q5bMBQIg4zXuN4ghH5lInwOGuNLjhOU34gr2AoJAkD_CnxzfiaFpqUrNVNRd6rOfVUqRymixWQxJvV3kRA&oh=00_AQZaMK7X5q68rfj8hjhHSDY7pw_vlpgH4QSFxc0gFicpfA&oe=6B3BC5A8",
@@ -16949,7 +17039,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1200-pt.jpg"
    },
    "source_key": "post:100045261260562_1766213581564000",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17832,7 +17922,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2026-12-31 12:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",
