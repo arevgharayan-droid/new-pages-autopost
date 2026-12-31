@@ -1961,7 +1961,7 @@
   "522563040946534_122198617694740204": "2026-12-31T08:15:16+00:00",
   "522563040946534_122198619704740204": "2026-12-31T11:14:44+00:00",
   "522563040946534_122198620052740204": "2026-12-31T14:14:58+00:00",
-  "522563040946534_122198620490740204": "2026-12-31T07:43:37+00:00",
+  "522563040946534_122198620490740204": "2026-12-31T17:12:10+00:00",
   "522563040946534_122198621006740204": "2026-12-31T07:48:28+00:00"
  },
  "slots": {
@@ -17596,21 +17596,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132142777497242_1157264780549372",
        "error": null,
        "last_attempt": "2026-12-31T11:41:10+04:00",
        "mode": "schedule",
        "photo_id": "122132142747497242",
        "post_id": "1429453570242845_122132142777497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198620490740204_2276876350377800",
        "error": null,
        "last_attempt": "2026-12-31T11:43:36+04:00",
        "mode": "schedule",
        "photo_id": "122198620460740204",
        "post_id": "522563040946534_122198620490740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Per 61 giorni i suoceri ricchi hanno dato gli avanzi alla nipote di 7 anni mentre loro mangiavano costata di manzo: quando la madre è tornata, ha preso il posto a capotavola",
@@ -17661,7 +17665,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-2100-it.jpg"
    },
    "source_key": "post:61585117295331_122162666313170576",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
