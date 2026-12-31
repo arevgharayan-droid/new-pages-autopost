@@ -3,6 +3,7 @@
  "output_fps": {
   "03ce5a2f4ec23455cf3b": "2026-12-18T06:31:17+00:00",
   "0520615c90b3d43435d9": "2026-12-29T01:34:01+00:00",
+  "068746433b538480a4cc": "2026-12-31T22:34:23+00:00",
   "090e79c482aec6762fed": "2026-12-17T20:58:49+00:00",
   "1a471eb420f8874b82b0": "2026-12-19T15:24:26+00:00",
   "2317d16f1ae82a924000": "2026-12-23T23:11:38+00:00",
@@ -18484,7 +18485,72 @@
   },
   "2027-01-01 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vanno in affido, merito un nuovo inizio»: al funerale di Emily, suo marito abbandonò le tre figlie, ma loro nascondevano un segreto",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41456,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T22:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/930452280_122140597730734825_294014038227831962_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GtePm0gnxCkQ7kNvwEk_9ZJ&_nc_oc=AdrBFhhSbD0YZNcdwqop98ujnovn1ZgGnM7ZmWhd3DYHgdkqSJU7ZFLqusefUA4eIn0&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=bv2_leAKzHaL-uiPgfmHKw&_nc_tpa=Q5bMBQKcf0QtQ6OBCyT67fg80i_ZPHN6xXDcBqAUCshByIVaKbDbWHw8WzgbWHuoX4HQt93iNfuvGcTkUA&oh=00_AQayT6_ML-rolRvteYJkPwIVrJ6IIXAxIC2ALibi9vUlJg&oe=6B3CA1F5",
@@ -18496,7 +18562,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-2200-it.jpg"
    },
    "source_key": "post:61572044756992_122140597982734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20202,7 +20268,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2027-01-01 22:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61574301403224_122144247638810046": {
    "fingerprint": "90a6d3f52384fefab902",
