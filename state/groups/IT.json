@@ -18844,13 +18844,13 @@
    "slot": "2026-12-29 12:00",
    "status": "used"
   },
-  "post:100067526447776_1500479528879581": {
+  "post:100067526447776_1500479528879581#2026-12-31 18:00": {
    "fingerprint": "3ba09586078d438403b2",
    "link": "https://www.facebook.com/share/1EYTRiy8uJ/",
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 18:00",
-   "status": "used"
+   "status": "used_before"
   },
   "post:100070164069260_1483923023956486": {
    "fingerprint": "f6a55080161250fa906b",
