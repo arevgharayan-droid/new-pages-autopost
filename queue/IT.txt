@@ -370,7 +370,7 @@ https://www.facebook.com/share/1DfdzDr18P/
 # 01.01.2027: 00:00 (Ереван)
 https://www.facebook.com/share/1A2DMyX8Br/
 # 01.01.2027: 11:00 (Ереван)
-https://www.facebook.com/share/1A6BEAmpfF/
+# https://www.facebook.com/share/1A6BEAmpfF/ — тот же пост, что 1EYTRiy8uJ (31.12 18:00); повтор выйдет в 01.01 11:00 по той ссылке
 # 01.01.2027: 13:30 (Ереван)
 https://www.facebook.com/share/1Di2ueZKPW/
 # 01.01.2027: 16:00 (Ереван)
