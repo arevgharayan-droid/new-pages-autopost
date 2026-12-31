@@ -46,6 +46,7 @@
   "cac8517ea34fd9f3a95f": "2026-12-23T23:31:22+00:00",
   "d0cbf97deccc7151fb88": "2026-12-18T06:36:43+00:00",
   "d5fb35f4d76c1b9fb894": "2026-12-31T07:15:16+00:00",
+  "d75f856dfa11f55a785e": "2026-12-31T07:37:33+00:00",
   "d9c7e5472396855a83d0": "2026-12-29T21:46:23+00:00",
   "de65ee9f2dfcde286935": "2026-12-26T22:52:46+00:00",
   "e2d40b5907ff2ed47149": "2026-12-18T06:11:31+00:00",
@@ -17537,7 +17538,72 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Le matin de Noël, ma belle-mère a arraché le cadeau des mains de ma fille de 5 ans : ce que ma cadette a fait ensuite m'a fait quitter la maison",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41350,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/983675345_122157853419043653_7848864831637128230_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=2Qpx9DqrQvMQ7kNvwGWf74a&_nc_oc=AdrtazHQ-U7aa7tmrupHF4QP2mduVjeIchHSfb0aC1tUUSHr0caOIIG45WhwsjDAsh4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=-8UQFoX1Vt7CAdJqFE38FQ&_nc_tpa=Q5bMBQKy82A5GkUWCyiYFotwiOyn0MEJ6JxumX0Aqi4BAKJAivQEz3FUh5rl20_WS1QPGTVMjXhw6ukUKw&oh=00_AQZ8WRxiV52HkNOZHzkEG7AawTp1VBvzv60Y53HKx2zz7Q&oe=6B3BC8A0",
@@ -17549,7 +17615,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-2100-fr.jpg"
    },
    "source_key": "post:61581309613138_122157853515043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19548,7 +19614,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
