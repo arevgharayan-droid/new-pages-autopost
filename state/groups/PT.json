@@ -70,6 +70,7 @@
   "49890f96ce39c51c4bfe": "2026-12-27T22:04:19+00:00",
   "49ed5b535fc5c568f0a6": "2026-12-27T21:58:14+00:00",
   "4a7dfb9c425c93c9c7dc": "2026-12-29T01:27:44+00:00",
+  "4bb0fd95aea719f5269b": "2026-12-31T07:24:21+00:00",
   "4bf0f577e08d94201579": "2026-12-27T22:10:18+00:00",
   "4d116d989ca1ec7dd5a6": "2026-12-18T06:22:43+00:00",
   "4dc17b7eaef18a521e5c": "2026-12-25T22:43:49+00:00",
@@ -107,12 +108,14 @@
   "7605983e577cba1fba21": "2026-12-23T23:06:53+00:00",
   "7628e20efe6bfd3eaa67": "2026-12-29T01:45:11+00:00",
   "76b71cb5782e0fda17bb": "2026-12-26T22:50:48+00:00",
+  "783d022e82cb0aff8985": "2026-12-31T07:24:21+00:00",
   "78ef69e9a84556768e51": "2026-12-18T06:22:43+00:00",
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
   "7fbb6659eeaf2fa253a3": "2026-12-27T22:16:06+00:00",
   "83cf71d0aeb5fab59df1": "2026-12-29T21:52:59+00:00",
   "845159684c19155adde4": "2026-12-29T01:33:45+00:00",
+  "847313c90087bbb903b1": "2026-12-31T07:24:21+00:00",
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "8ba921aa9ba87731db78": "2026-12-29T21:52:59+00:00",
   "8c25109acfbe6653aeb4": "2026-12-27T22:16:06+00:00",
@@ -188,6 +191,7 @@
   "ea813f695ea4de621f79": "2026-12-19T19:20:37+00:00",
   "eab43a3ae2c29725e23c": "2026-12-29T01:39:25+00:00",
   "eba071ad761d643ce5c4": "2026-12-18T06:28:01+00:00",
+  "ec739fb342b20cb95cb7": "2026-12-31T07:24:21+00:00",
   "ecb0f10669b294576507": "2026-12-19T11:25:50+00:00",
   "ecd3a2fc74c2b1f3bc67": "2026-12-19T21:59:13+00:00",
   "ee9e479b9a7aa90b7ffb": "2026-12-25T05:52:39+00:00",
@@ -16814,7 +16818,93 @@
    }
   },
   "2026-12-31 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Auf meiner Hochzeit sah ich im Spiegel, wie mein Bruder etwas in mein Glas schüttete – ich tauschte die Gläser, und dann schrie seine Frau diesen einen Satz",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41327,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vi en el espejo cómo mi hermano echaba algo en mi copa el día de mi boda, y en silencio cambié las copas",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41329,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op mijn bruiloft zag ik mijn broer iets in mijn glas doen, dus ik verwisselde de glazen en een half uur later zakte hij in elkaar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41326,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Vi meu irmão colocar algo na minha taça no dia do casamento, troquei os copos em silêncio e, meia hora depois, ele desabou diante de 180 convidados",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41328,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/983784311_1498833999044134_6226919527791399764_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=LqvD2UrHoGcQ7kNvwFIV5L_&_nc_oc=AdqDgyQKC-kc_r0_VrHuiqbsNRd5RxXw3h49eHwBU_RaGWbt_4RIvemhIKwq3iinPyg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=Rj7mxkyBoSZYvphcK4j2Hw&_nc_tpa=Q5bMBQJB4tBiyEUQckwDiILG9Jsn5ibNrTM89lgdNXGKpIie7cjoSy2LOIrXUynEO8p-y_ZW1-fwtzOWkA&oh=00_AQbLOP0A--I81qdzEhvXw4ri0UCmyuv_ixYT1JS-PZKvnw&oe=6B3BE295",
@@ -16826,7 +16916,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1500-pt.jpg"
    },
    "source_key": "post:100067526447776_1500258635568337",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18200,7 +18290,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1484652827216839": {
    "fingerprint": "f39c97adbd13239798c2",
