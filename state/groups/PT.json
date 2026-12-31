@@ -31,6 +31,7 @@
   "1b8a710a5b68c06964cc": "2026-12-26T22:44:43+00:00",
   "1dece106ebb3414a3087": "2026-12-25T22:54:26+00:00",
   "1f226bc28e6534f4fee9": "2026-12-23T23:12:28+00:00",
+  "1f48836793abc6b65bbc": "2026-12-31T07:37:09+00:00",
   "1f674b7c7462805ab776": "2026-12-27T22:16:06+00:00",
   "1fa9f35f234c63a1907f": "2026-12-23T23:06:07+00:00",
   "21c5facba8630d02417e": "2026-12-26T22:55:49+00:00",
@@ -94,6 +95,7 @@
   "5b258118fe4fa25852d8": "2026-12-18T06:22:43+00:00",
   "5d27e9cf912d2bd238b9": "2026-12-25T05:30:13+00:00",
   "5d6a2d5d654bb2f8b69c": "2026-12-25T05:52:39+00:00",
+  "5f861337e6c02038a821": "2026-12-31T07:37:09+00:00",
   "5f9d76644ddebefcdca1": "2026-12-18T06:05:08+00:00",
   "614bc08f40c94cd27d9a": "2026-12-17T20:59:03+00:00",
   "629f6af4437a5be055c0": "2026-12-19T19:20:37+00:00",
@@ -104,6 +106,7 @@
   "68cbf41e80db357b306c": "2026-12-29T22:09:56+00:00",
   "6ce26d74ce313319655f": "2026-12-27T21:58:14+00:00",
   "6e6e7496d711d46608fb": "2026-12-27T22:10:18+00:00",
+  "72d949283bc54f52a4ab": "2026-12-31T07:37:09+00:00",
   "74075fa7834d6637dd4d": "2026-12-23T23:24:46+00:00",
   "7465c9f35d6e2306f3cd": "2026-12-29T22:04:19+00:00",
   "7605983e577cba1fba21": "2026-12-23T23:06:53+00:00",
@@ -155,6 +158,7 @@
   "ad0919cd80e03bf1c005": "2026-12-17T20:59:03+00:00",
   "adc797277e544014ea2d": "2026-12-19T11:19:45+00:00",
   "aef789dcdf0c479db321": "2026-12-25T22:49:20+00:00",
+  "af85ac92de63ce0b5d08": "2026-12-31T07:37:09+00:00",
   "afe37382aa4be9bd0ac5": "2026-12-19T15:24:40+00:00",
   "b071320feeba2edd17c0": "2026-12-25T05:48:04+00:00",
   "b336f63ba2c7c5bc2672": "2026-12-27T22:04:19+00:00",
@@ -17352,7 +17356,93 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drei Tage nach der Geburt nahm er beide Autoschlüssel, sperrte meine Karte und flog mit einer anderen in den Luxusurlaub – als unser Baby um Luft rang",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41347,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Tres días después de dar a luz, mi esposo se llevó las llaves, me bloqueó la tarjeta y se fue de viaje con otra mientras nuestro bebé luchaba por respirar",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41349,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drie dagen na de bevalling nam mijn man de autosleutels en mijn bankpas mee en vertrok met een andere vrouw, terwijl onze pasgeboren zoon naar adem snakte",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41346,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Três dias depois do parto, meu marido levou as chaves, bloqueou meu cartão e viajou com outra mulher, mas o que eu deixei sobre a mesa o fez empalidecer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41348,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/980951086_122157847149043653_3563568295477542588_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=fNL1QcbwEGkQ7kNvwF3evfd&_nc_oc=AdpGq_cWKb8m9J8qoMtxqKS1qzHB9Vqla_l-Xwxu1IYEC7g8fYr8acUoPx6STF9mvjc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=kiHbwuS40LTj7woAw9vOVw&_nc_tpa=Q5bMBQLdcy8M0t2bNKuLqhN9BfDaniGBcRKsyhmzl1-rlhwoty_EkM3IkgD5y32ehhPk1N_84Dy-Kf26-w&oh=00_AQbSfj4Zcr6o2XTmTRxNU38BIplIlpq9_1EYcaZFx1OdqQ&oe=6B3BD718",
@@ -17364,7 +17454,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-2100-pt.jpg"
    },
    "source_key": "post:61581309613138_122157847233043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19088,7 +19178,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122156953599170576": {
    "fingerprint": "64539d5d035ac998eb7a",
