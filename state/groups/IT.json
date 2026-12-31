@@ -20,6 +20,7 @@
   "61ef03192b984edf8138": "2026-12-27T22:04:33+00:00",
   "66fc56c9d56402c5f007": "2026-12-27T22:17:36+00:00",
   "6718193b1f08e5a295ff": "2026-12-25T22:44:11+00:00",
+  "738160c5869aa01ee4fa": "2026-12-31T07:37:36+00:00",
   "7caf9e5ff1d21245c7ea": "2026-12-25T22:37:34+00:00",
   "7fe59f146d227d23ad49": "2026-12-27T22:23:38+00:00",
   "91f4d7fa7f7741fde59e": "2026-12-18T06:05:03+00:00",
@@ -18122,7 +18123,72 @@
    }
   },
   "2026-12-31 21:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Per 61 giorni i suoceri ricchi hanno dato gli avanzi alla nipote di 7 anni mentre loro mangiavano costata di manzo: quando la madre è tornata, ha preso il posto a capotavola",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41351,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T21:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/990412092_122162666295170576_985639567681115847_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ks65JFmt3YsQ7kNvwFkRc8r&_nc_oc=AdoYg3hWv4iLOb56BxueTxlP6cE2CqdYwXg7aUDzm6ZZc5ugYx008gkiGL4zWWfl2qo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=coG8m1TmvvlhlxOMthvT1Q&_nc_tpa=Q5bMBQLudJvHOC4tdBgtJYfqaemcewW-zWkDnA6FwsM2CI7LBrU5AO4PhRwQu_uSKdJ1SuVGOZnNZkH85A&oh=00_AQZ9j9XX1Yd82sc3qwo3h9UFunkScbaG0PZT_gNftp-QAA&oe=6B3BF279",
@@ -18134,7 +18200,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-2100-it.jpg"
    },
    "source_key": "post:61585117295331_122162666313170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20272,7 +20338,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2026-12-31 21:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61586097333334_122144996601203244": {
    "fingerprint": "3d2a260a217f52692622",
