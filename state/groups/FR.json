@@ -18186,7 +18186,23 @@
   "2027-01-02 00:00": {
    "langs": {},
    "slot_iso": "2027-01-02T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925589386_122140489118734825_4282208674231446127_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PTnFHfk1ktEQ7kNvwEYa_hU&_nc_oc=AdoMtBj1x2xnK9rxQoaVajTXIK-K0TWUl4_gXd_1GcHXUxIWpx_pMBEBQ1wlYwNdq-g&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bYzv_4tNCSfLLV7-mDOm9Q&_nc_tpa=Q5bMBQK2Z7I27kDDm7EyYmZp1gwYTX7xYpOdsQ36_ZNfZHKbDQnjaUYLbk6r5wzO9rhqmdupDTtpqGfODA&oh=00_AQY1kDQOD0CdE_IyNlfpQ6nftbAixyNF-FkjJS9n15xixw&oe=6B3CAA8B",
+    "link": "https://www.facebook.com/share/1MfCyK7H43/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"When I was already ten centimeters dilated and preparing to give birth, my husband announced that his mistress had given him the baby boy he had always wanted—and that my child would never carry his last name. He threw a $250,000 bank check onto my hospital tray and demanded that I sign the custody papers, even as another agonizing contraction ripped through my body. But there was something on the monitor beside my bed that Cormac hadn't even bothered to notice... and it would completely change who would be waiting for him when he returned.\n\nPART 1\n\n\"\"Sign, Delaney! Take the $250,000, take the girl, and disappear from my life!\"\"\n\nGrant Holloway set the check on a medical tray while I was in labor. He straightened his suit and glanced at his watch, as if the birth of our daughter were an inconvenience on his calendar.\n\n\"\"Brooke had a baby boy two weeks ago,\"\" he announced. \"\"He's the real Holloway heir!\"\"\n\nBrooke was his marketing director. For months I had suspected how close they were, but Grant always ended up arguing with me instead.\n\n\"\"You don't even want to meet your daughter?\"\" I asked between contractions.\n\n\"\"Don't complicate things! Sign!\"\"\n\nI looked at the agreement and the check. To him, our marriage and the little girl who hadn't been born yet had a price.\n\nI didn't beg. I simply nodded.\n\n\"\"Good! You're finally being reasonable!\"\" Grant smiled, and walked out without asking how I was.\n\nWhen the door closed, I grabbed the doctor's sleeve.\n\n\"\"Please call Walter Ashford. Tell him his daughter is in labor.\"\"\n\nThe doctor froze.\n\n\"\"Walter Ashford, who owns a fifty-billion-dollar shipping empire, is your father?\"\"\n\n\"\"Yes. And tell him his grandchildren need him.\"\"\n\nGrant had never known the truth: I was not alone and defenseless, the way he believed.\n\nAt that moment, the sound of the monitor changed. The doctor leaned toward the screen and called for other staff.\n\n\"\"Is something wrong with my baby?\"\" I asked, terrified.\n\nHe looked at me with genuine astonishment.\n\n\"\"Delaney, I need you to listen to this very carefully...\"\"\n\nHe pointed to two separate rhythms on the monitor.\n\nAre you curious about what would happen next? If so, don’t forget to type “OK” and press LIKE to let us know, so we’ll update full story for you soon 😉👇\"",
+    "wp_media_id": 41459,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-fr.jpg"
+   },
+   "source_key": "post:61572044756992_122140489202734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -19999,6 +20015,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-28 18:00",
    "status": "used"
+  },
+  "post:61572044756992_122140489202734825": {
+   "fingerprint": "13c1e7f8d283d3830748",
+   "link": "https://www.facebook.com/share/1MfCyK7H43/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-02 00:00",
+   "status": "reserved"
   },
   "post:61572044756992_122140544144734825": {
    "fingerprint": "5a42e6cc12c9d163b488",
