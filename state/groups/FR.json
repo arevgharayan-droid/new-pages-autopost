@@ -23,6 +23,7 @@
   "5829714c989536165fbb": "2026-12-25T22:50:41+00:00",
   "61397460ed16bc6c0779": "2026-12-23T23:05:17+00:00",
   "6a52bbfc28dd2e094d87": "2026-12-29T21:52:53+00:00",
+  "78eafc4e5316e26918a5": "2026-12-31T07:24:02+00:00",
   "7c930a02e6257506ef34": "2026-12-19T19:20:26+00:00",
   "7fdd01c834d5501acd99": "2026-12-26T22:46:32+00:00",
   "85a5bcca804109549618": "2026-12-29T01:40:59+00:00",
@@ -16985,7 +16986,72 @@
    }
   },
   "2026-12-31 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a entendu son mari, capitaine des forces spéciales, préparer l'arrivée de sa maîtresse enceinte chez eux le jour de son accouchement, mais un ordre militaire a tout fait basculer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41324,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2026-12-31T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/944783196_1498834639044070_1002273964929281671_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6G-pDxUE0roQ7kNvwF-fOeG&_nc_oc=AdrMngesUaJWc5v0Z7DZT511Ch8276U0bhVrmZ-dW89C31rArulfMJAvkxPf498bh_w&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=PbAibkp3OmVQxOR76lyNAA&_nc_tpa=Q5bMBQKbYT-oXC9Db8JYL5tCfXijDERtzxSO-jIYzBmYdnaVSX8fizGZGUTC2e1VNE1n1hvtufnWZWmkQg&oh=00_AQY-JT7kjE4WdmysATK3hnwL00E3B00ZbPJxIrqpDz14SQ&oe=6B3BCF82",
@@ -16997,7 +17063,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1500-fr.jpg"
    },
    "source_key": "post:100067526447776_1500479528879581",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18550,7 +18616,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 15:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100070164069260_1487310270284428": {
    "fingerprint": "96e060f9665b170374d7",

@@ -13,6 +13,7 @@
   "37bff11fa95c9fa4ea19": "2026-12-25T22:51:24+00:00",
   "3d46b0a5662a08d6099a": "2026-12-18T21:09:14+00:00",
   "45370ee592a9bca5b032": "2026-12-25T05:42:42+00:00",
+  "4c1393aba3fd159cab01": "2026-12-31T07:24:03+00:00",
   "58ad5dc06228b329f1a0": "2026-12-29T01:52:27+00:00",
   "5e0c5dfb49f3fe7cc5aa": "2026-12-25T23:03:09+00:00",
   "5ec9da2a53bf1bc4dde7": "2026-12-25T05:36:20+00:00",
@@ -17572,7 +17573,68 @@
    }
   },
   "2026-12-31 15:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dopo il tumore mi vergognavo dei pannoloni, ma mio cognato ha fatto una cosa crudele senza sapere che mio marito leggeva tutto",
+     "warnings": []
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2026-12-31T15:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/992735096_1765938168258208_2988102340938775574_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xTpElnLvKOUQ7kNvwHv2oJN&_nc_oc=AdomoZhAjpCaYfKAF2H_RFqeOFiEcN92T84bktbsbzIQeOCQo8iLAx7nySpBYbxRStE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Z2XweHMSMItRG0lN_cgngA&_nc_tpa=Q5bMBQIlfIPYhh-KNZk0IggiQfoGMsPXTaGSYDh2rckRYhTd07A9d_SAp-SP1y4MxSWzIb6V6BHslYbJcw&oh=00_AQZ0CVCWQE4Nr0wTijewIZnBmo5HXqR-exjwLtrQqkuDPQ&oe=6B3BE61F",
