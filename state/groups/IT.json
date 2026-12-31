@@ -20,6 +20,7 @@
   "58ad5dc06228b329f1a0": "2026-12-29T01:52:27+00:00",
   "5e0c5dfb49f3fe7cc5aa": "2026-12-25T23:03:09+00:00",
   "5ec9da2a53bf1bc4dde7": "2026-12-25T05:36:20+00:00",
+  "612e9b92593a52919037": "2026-12-31T22:40:10+00:00",
   "61ef03192b984edf8138": "2026-12-27T22:04:33+00:00",
   "66fc56c9d56402c5f007": "2026-12-27T22:17:36+00:00",
   "6718193b1f08e5a295ff": "2026-12-25T22:44:11+00:00",
@@ -18759,7 +18760,72 @@
    }
   },
   "2027-01-02 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Due gemelli di sette anni si spegnevano in una villa da miliardari: quando la nuova tata ha sentito quell'odore nel corridoio, la governante ha iniziato a tremare",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41462,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/928255640_122140535822734825_4915693428222695998_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BRyZ10BCZi8Q7kNvwGRUv8X&_nc_oc=AdrQCgPrpRWw0SCT4xcPe17WWnTl0wWu-m1if3T-6oy_kqoGj6sR4Crz_54sM_cAYhM&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=W_TArb2P9nCNqOOYLwcqBw&_nc_tpa=Q5bMBQKww8rw0aU7QR4zwjmjs9qeXc8v-Hap0CTH35XSEeXTkZdq-oDV7cBiorznIKKEZ0KyzRpDehtrBw&oh=00_AQYl6zW8w2WuAPOYBtEmnxkneY7ImsnOboc-Lvmch8hdfg&oe=6B3CB7DB",
@@ -18771,7 +18837,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-it.jpg"
    },
    "source_key": "post:61572044756992_122140535906734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20472,7 +20538,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2027-01-02 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122140597982734825": {
    "fingerprint": "bcc9fe75aa639d8d644b",
