@@ -17085,7 +17085,23 @@
   "2026-12-31 18:00": {
    "langs": {},
    "slot_iso": "2026-12-31T18:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981385430_1498825212378346_2826423074621500950_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uok6A3jeidkQ7kNvwFPXs_F&_nc_oc=Adp7xSXbaHjcwqn0X5slVGdX43mw_vYXLjvuMxj-yQXiDxVEqbw_9UUx-GCpWKOgnYU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4JiIUI-UZmHDdfpSjyOX1w&_nc_tpa=Q5bMBQIiNsahabM1Ehg_l_jbxdEyqmpY4yBsUGTHW11SOIuS06rct3Y_I-sXaVj0qnWFJx3ISodcdtIfjw&oh=00_AQb2iPSHQv0MfCm5gYxtoXopC9i7ztGi87PFEvadN3kahQ&oe=6B3BE95F",
+    "link": "https://www.facebook.com/share/1DNfavtbJc/",
+    "origin": "manual",
+    "page_id": "100067526447776",
+    "text": "I caught my housekeeper’s three-year-old daughter sneaking bread and ham from my fridge because my fiancée refused to let her mother eat. When I checked my mansion’s security cameras that night, I discovered a dark family secret that destroyed my wedding and exposed my uncle’s multi-million-dollar betrayal.\n\n\"Shhh! Mommy is hungry, but they won't let her eat.\"\n\nI had just returned to my Chicago mansion when I found Mia, the three-year-old daughter of my housekeeper Elena, standing barefoot on a stool in front of the open fridge. She held a plate with two slices of bread and some ham.\n\n\"Who won't let your mommy eat?\" I asked.\n\n\"The pretty lady. She says Mommy is too fat.\"\n\nMia led me to the laundry room, where Elena sat on a small stool eating cold leftover soup. When I asked who told her she couldn't eat, she only apologized out of fear. I immediately ordered my chef to serve them a hot meal in the main dining room.\n\nThe next morning, my fiancée, Vanessa, returned from her trip. She found my written order guaranteeing Elena and Mia three meals a day. After smirking at the note, she leaned down and whispered something into Mia's ear. Suddenly, the usually chatty little girl ate breakfast in total silence.\n\nThat night, my right-hand man, Lucas, pulled up the mansion's security footage. On screen, Vanessa snatched a plate of chicken and rice straight from Elena’s hands and dumped it into the trash. Then, Lucas turned up the audio from that morning’s breakfast.\n\n\"If you tell Marcus anything again, your mommy will lose her job and you will sleep on the street. Do you understand?\"\n\nI dropped my pen and started toward the door, ready to throw Vanessa out, until Lucas stopped me.\n\n\"Wait. You need to see who opened your safe three weeks ago.\"\n\nThe hallway camera showed Vanessa opening my office door for my own uncle, Arthur. He walked out holding a blue folder.\n\n\"What if Elena recognizes her husband's documents someday?\" Vanessa asked.\n\n\"That is why I brought her here,\" Arthur replied. \"As long as she depends on us to feed her daughter, she will never open her mouth.\"\n\nLucas then placed a company audit index on my desk. I turned pale when I saw a single line: \"David Brooks. External financial auditor for the Vance Group.\" Nobody had ever told me Elena's late husband worked for my family and his final report was dated forty-eight hours before his fatal crash.\n\n👇 Comment \"NICE\" to read Part 2 and find out what was hidden inside those last forty-eight hours! 🔥📖",
+    "wp_media_id": 41331,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1800-pt.jpg"
+   },
+   "source_key": "post:100067526447776_1498825509044983",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2026-12-31 21:00": {
    "langs": {},
@@ -18441,6 +18457,14 @@
    "page_id": "100067526447776",
    "slot": "2026-12-29 12:00",
    "status": "used"
+  },
+  "post:100067526447776_1498825509044983": {
+   "fingerprint": "236d288f178f63443731",
+   "link": "https://www.facebook.com/share/1DNfavtbJc/",
+   "origin": "manual",
+   "page_id": "100067526447776",
+   "slot": "2026-12-31 18:00",
+   "status": "reserved"
   },
   "post:100067526447776_1500258635568337": {
    "fingerprint": "e545bdb57e74a2283f18",
