@@ -17117,7 +17117,10 @@
      "generated": true,
      "pages": {},
      "title": "Vi a la hija de mi empleada robando pan y jamón a escondidas porque mi prometida no dejaba comer a su madre; lo que descubrí en las cámaras destruyó mi boda",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41340,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -17148,7 +17151,10 @@
      "generated": true,
      "pages": {},
      "title": "Flagrei a filha de 3 anos da minha empregada roubando pão e presunto da geladeira — as câmeras revelaram um segredo que destruiu meu casamento",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41339,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -17167,6 +17173,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2026-12-31T18:00:00+04:00",
    "source": {
     "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981385430_1498825212378346_2826423074621500950_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uok6A3jeidkQ7kNvwFPXs_F&_nc_oc=Adp7xSXbaHjcwqn0X5slVGdX43mw_vYXLjvuMxj-yQXiDxVEqbw_9UUx-GCpWKOgnYU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=4JiIUI-UZmHDdfpSjyOX1w&_nc_tpa=Q5bMBQIiNsahabM1Ehg_l_jbxdEyqmpY4yBsUGTHW11SOIuS06rct3Y_I-sXaVj0qnWFJx3ISodcdtIfjw&oh=00_AQb2iPSHQv0MfCm5gYxtoXopC9i7ztGi87PFEvadN3kahQ&oe=6B3BE95F",
@@ -17178,7 +17185,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261231-1800-pt.jpg"
    },
    "source_key": "post:100067526447776_1498825509044983",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18547,7 +18554,7 @@
    "origin": "manual",
    "page_id": "100067526447776",
    "slot": "2026-12-31 18:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100067526447776_1500258635568337": {
    "fingerprint": "e545bdb57e74a2283f18",
