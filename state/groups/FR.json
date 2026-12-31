@@ -9,6 +9,7 @@
   "13d11ac9f8497860eb40": "2026-12-25T22:44:07+00:00",
   "14e279dacc049557995a": "2026-12-25T05:30:08+00:00",
   "1c633b287c4ece597c5f": "2026-12-19T17:15:10+00:00",
+  "2254a1b988dcf2e41dd5": "2026-12-31T22:39:49+00:00",
   "230c24b1d733b81409f4": "2026-12-19T15:24:40+00:00",
   "276415121ae6f7bf0e67": "2026-12-23T23:18:08+00:00",
   "28721bf8918ff54355df": "2026-12-27T22:11:17+00:00",
@@ -18184,7 +18185,74 @@
    }
   },
   "2027-01-02 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il a jeté un chèque de 250 000 $ sur mon plateau pendant l'accouchement, mais le moniteur révélait un secret qu'il n'avait pas vu",
+     "warnings": [
+      "длина статьи 959 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41461,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925589386_122140489118734825_4282208674231446127_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=PTnFHfk1ktEQ7kNvwEYa_hU&_nc_oc=AdoMtBj1x2xnK9rxQoaVajTXIK-K0TWUl4_gXd_1GcHXUxIWpx_pMBEBQ1wlYwNdq-g&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ADqbNqUEAAAA&_nc_gid=bYzv_4tNCSfLLV7-mDOm9Q&_nc_tpa=Q5bMBQK2Z7I27kDDm7EyYmZp1gwYTX7xYpOdsQ36_ZNfZHKbDQnjaUYLbk6r5wzO9rhqmdupDTtpqGfODA&oh=00_AQY1kDQOD0CdE_IyNlfpQ6nftbAixyNF-FkjJS9n15xixw&oe=6B3CAA8B",
@@ -18196,7 +18264,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-fr.jpg"
    },
    "source_key": "post:61572044756992_122140489202734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20022,7 +20090,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2027-01-02 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61572044756992_122140544144734825": {
    "fingerprint": "5a42e6cc12c9d163b488",

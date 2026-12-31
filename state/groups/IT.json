@@ -18761,7 +18761,23 @@
   "2027-01-02 00:00": {
    "langs": {},
    "slot_iso": "2027-01-02T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/928255640_122140535822734825_4915693428222695998_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BRyZ10BCZi8Q7kNvwGRUv8X&_nc_oc=AdrQCgPrpRWw0SCT4xcPe17WWnTl0wWu-m1if3T-6oy_kqoGj6sR4Crz_54sM_cAYhM&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=W_TArb2P9nCNqOOYLwcqBw&_nc_tpa=Q5bMBQKww8rw0aU7QR4zwjmjs9qeXc8v-Hap0CTH35XSEeXTkZdq-oDV7cBiorznIKKEZ0KyzRpDehtrBw&oh=00_AQYl6zW8w2WuAPOYBtEmnxkneY7ImsnOboc-Lvmch8hdfg&oe=6B3CB7DB",
+    "link": "https://www.facebook.com/share/1D8mcdzBhH/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"Three million dollars. Eighteen months of suffering. And two little boys slowly dying inside a billionaire's mansion.** Their father had hired the best doctors in America, but none could explain what was killing his seven-year-old twins. Then I arrived as their new nanny—and noticed something in their bedrooms that made the housekeeper tremble with fear.\n\nMy name is Naomi Prescott, and at 34, I'd seen plenty of heartbreaking cases during my eight years as a caregiver. But nothing prepared me for Gregory Ashworth's enormous estate in Bar Harbor, Maine, where security cameras watched my every move.\n\nGregory was a 40-year-old billionaire investor, yet the man sitting behind his desk looked utterly defeated. His bloodshot eyes and wrinkled shirt told me he hadn't slept properly in weeks.\n\n\"\"Have you cared for sick children before?\"\" he asked.\n\n\"\"Yes, sir. And I've learned that sometimes the smallest details reveal what doctors miss.\"\"\n\nHe handed me a thick folder filled with medical reports.\n\n\"\"My sons, Felix and Jasper, are seven,\"\" he whispered. \"\"Eighteen months ago, they were running around this house, laughing and fighting over toys. Now they can barely walk downstairs.\"\"\n\nMy stomach tightened as I read about their weight loss, exhaustion, poor concentration, and disappearing appetites. Gregory had spent over $3 million consulting specialists in Pittsburgh, Nashville, and Minneapolis, but nobody had found an explanation.\n\n\"\"And their mother?\"\" I asked gently.\n\n\"\"Josephine died in a car accident four years ago,\"\" he replied, clutching her photograph. \"\"I promised I'd protect our boys. Now I'm watching them fade away.\"\"\n\nBefore I could respond, a silver-haired man barged into the office. Gregory introduced him as Dr. Conrad Hollis, the twins' private physician.\n\n\"\"Another nanny?\"\" Conrad sneered. \"\"These children need medical expertise, not someone playing detective.\"\"\n\nI swallowed my anger and met his eyes. \"\"You've treated them for eleven months, Doctor. Have you discovered what's wrong?\"\"\n\nHis jaw tightened. \"\"Stay in your lane.\"\"\n\n\"\"Naomi is hired,\"\" Gregory interrupted, and Conrad stormed out.\n\nMinutes later, Gregory led me upstairs toward the boys' bedrooms. The marble hallway looked spotless, but halfway down, a strange, sweet odor caught my attention.\n\nIt smelled like flowers mixed with chemicals.\n\nAs I approached the twins' doors, the scent grew stronger. I leaned toward a decorative ventilation grille and realized the smell was coming directly from inside it.\n\n\"\"Mr. Ashworth, who controls your ventilation system?\"\"\n\nGregory frowned. \"\"It runs automatically. Why?\"\"\n\n\"\"Because something is coming through this vent, and I need to know how long your children have been breathing it.\"\"\n\nSuddenly, something crashed behind us.\n\nMrs. Pruitt, the housekeeper, had dropped a stack of clean towels. Her hands shook violently as she stared at the grille.\n\n\"\"Are you all right?\"\" Gregory asked.\n\nShe couldn't answer.\n\nI'd seen frightened people before, but her expression chilled me. She wasn't surprised by the smell—she was terrified I'd noticed it.\n\n\"\"Mrs. Pruitt,\"\" I asked quietly, \"\"have you smelled this before?\"\"\n\nHer eyes filled with tears. She glanced at Gregory, then toward the far end of the hallway.\n\n\"\"Mr. Ashworth,\"\" she whispered, \"\"there's something you don't know about your sons' bedrooms.\"\"\n\nGregory went pale. \"\"What are you talking about?\"\"\n\nMrs. Pruitt opened her mouth, but suddenly froze, staring past my shoulder.\n\nI turned to see what had frightened her—and my blood ran cold.\n\nEveryone, please type “YES” in the comments so Facebook can boost this post and we can share the FULL STORY in the comments. ⬇️💬 Thank you, everyone. ❤️ \"",
+    "wp_media_id": 41460,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-it.jpg"
+   },
+   "source_key": "post:61572044756992_122140535906734825",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20449,6 +20465,14 @@
    "page_id": "61572044756992",
    "slot": "2026-12-28 21:00",
    "status": "used"
+  },
+  "post:61572044756992_122140535906734825": {
+   "fingerprint": "eef95ba66a7c02947f47",
+   "link": "https://www.facebook.com/share/1D8mcdzBhH/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-02 00:00",
+   "status": "reserved"
   },
   "post:61572044756992_122140597982734825": {
    "fingerprint": "bcc9fe75aa639d8d644b",
