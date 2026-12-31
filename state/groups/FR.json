@@ -23,6 +23,7 @@
   "513505241d6124b8c3dc": "2026-12-31T22:20:50+00:00",
   "552bcef8b21cf90cf158": "2026-12-31T07:30:38+00:00",
   "5829714c989536165fbb": "2026-12-25T22:50:41+00:00",
+  "5f6f5510f3be134c0b94": "2026-12-31T22:27:26+00:00",
   "61397460ed16bc6c0779": "2026-12-23T23:05:17+00:00",
   "6a52bbfc28dd2e094d87": "2026-12-29T21:52:53+00:00",
   "78eafc4e5316e26918a5": "2026-12-31T07:24:02+00:00",
@@ -17626,7 +17627,72 @@
   },
   "2027-01-01 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle ne laissait jamais enlever les combinaisons de ses jumeaux de trois mois, mais la veille de Noël, ce que j'ai découvert m'a fait pleurer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41444,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939770835_1611645140986497_3338644087334343707_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k1FKCVtDU-kQ7kNvwGZJjHh&_nc_oc=Adr1xuZoevSpTgxOtTpcQ5Y1QuyxLXCsZUqJfcjkzCV7DxyTsLQK6s0JYWKXJOtbhF4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=hIglDKPZNaLq1TClcrUqzw&_nc_tpa=Q5bMBQK0sDVFQBkqVd6JkwLp9SQe5yJPg4NvFzNOzAFLHRK3Mkg6I4e1BMK-EcljTJVGkqc8DTWuYTZ6ag&oh=00_AQYelCmOOEPn7UNU5rpBPwz6FmEItW1Zgbk3kfNKddyOSg&oe=6B3CA9D5",
@@ -17638,7 +17704,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1900-fr.jpg"
    },
    "source_key": "post:100064230806326_1611645357653142",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18800,7 +18866,7 @@
    "origin": "manual",
    "page_id": "100064230806326",
    "slot": "2027-01-01 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",

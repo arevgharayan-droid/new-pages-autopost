@@ -18205,7 +18205,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2027-01-01T19:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939770835_1611645140986497_3338644087334343707_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k1FKCVtDU-kQ7kNvwGZJjHh&_nc_oc=Adr1xuZoevSpTgxOtTpcQ5Y1QuyxLXCsZUqJfcjkzCV7DxyTsLQK6s0JYWKXJOtbhF4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=WiMJXgGzD2Z-bgUB3P94Lw&_nc_tpa=Q5bMBQJNXwBwkm879luB_Yrn2Z9ZYbtE8Jo6kzPv5vekZb9-YcJBlebbLaZbxiqj8rZxPopRREAnqTXW8A&oh=00_AQbbVOiB_1cOvlux_XLYDb42Lol0oS13mycKK-scgZEsPA&oe=6B3CA9D5",
+    "link": "https://www.facebook.com/share/1ASLn9cCzw/",
+    "origin": "manual",
+    "page_id": "100064230806326",
+    "text": "My daughter-in-law insisted that her three-month-old twins remain bundled up from head to toe, even on warm days. She never allowed anyone else to change their diapers or bathe them. But on Christmas Eve, when she left the boys in my care, I finally removed their jumpsuits. What I discovered made me immediately call her and ask through tears, “Does my son know?”\n\nOn Christmas Eve, my daughter-in-law dropped her three-month-old twins outside my front door, rang the doorbell, and drove away before I could even greet her.\n\nOliver and Owen were secured in their infant car seats, wearing the same thick, full-length outfits they had been dressed in for months.\n\nA small folded note had been left beside them.\n\n“Mel, I'm so sorry! I have to make a quick trip to the store. Please don't remove their jumpsuits. I'll return within an hour. Love, Rachel.”\n\nI carried the babies inside, feeling increasingly confused.\n\nOur family had planned to celebrate Christmas at Rachel's and my son Daniel's house. Apparently, she had forgotten a few ingredients for her special holiday recipe and needed to reach the supermarket before it closed.\n\nA few minutes later, another message appeared on my phone.\n\n“Sorry I couldn't come inside! I'm running terribly late. Please don't change their clothes or remove their jumpsuits. I'm scared they'll catch a cold. I'll be back in an hour!”\n\nI couldn't help sighing.\n\nFor three months, Rachel had insisted that Oliver and Owen stay covered from their necks to their toes, regardless of the temperature. She wouldn't let anyone bathe them, change their diapers, or even take off their tiny mittens.\n\nI'd raised twins of my own, so I knew babies weren't nearly as fragile as she seemed to believe. Still, Rachel was a first-time mother, and I didn't want to interfere with her decisions.\n\nAbout twenty minutes later, both boys began crying.\n\nI tried feeding them, rocking them, and comforting them, but nothing seemed to help.\n\nTheir little faces were flushed, and their necks were damp with sweat.\n\n“Oh, sweetheart. You're absolutely overheated in those thick clothes!”\n\nFinally, I placed Oliver on the changing mat and carefully unzipped his jumpsuit.\n\nThen I froze.\n\nI leaned closer, struggling to believe what I was seeing.\n\nImmediately, I turned to Owen and gently opened his outfit as well.\n\nMy heart began pounding.\n\nI examined both babies again, trying to understand how something so unexpected could have remained hidden for three entire months.\n\nFive minutes later, I was on the phone with Rachel.\n\n“Mel? Is everything okay?” she answered.\n\nI struggled to hold back my tears.\n\n“Rachel, does Daniel know?”\n\nA long silence followed.\n\nThen she whispered, “You took their clothes off?”\n\nBefore I could ask what she meant, I heard her begin to cry. Full story in 1st comment 👇",
+    "wp_media_id": 41443,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1900-it.jpg"
+   },
+   "source_key": "post:100064230806326_1611645357653142",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-01 21:00": {
    "langs": {},
@@ -19373,6 +19389,14 @@
    "page_id": "100064230806326",
    "slot": "2027-01-01 16:00",
    "status": "used"
+  },
+  "post:100064230806326_1611645357653142": {
+   "fingerprint": "d3df8206d0910a1290ea",
+   "link": "https://www.facebook.com/share/1ASLn9cCzw/",
+   "origin": "manual",
+   "page_id": "100064230806326",
+   "slot": "2027-01-01 19:00",
+   "status": "reserved"
   },
   "post:100064502274900_1607502711409789": {
    "fingerprint": "ca41a00782ca47e5e3b9",
