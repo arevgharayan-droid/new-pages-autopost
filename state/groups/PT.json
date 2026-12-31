@@ -17010,7 +17010,9 @@
      "pages": {},
      "title": "Ze trok mijn stoel weg terwijl ik mijn dochtertje vasthield: iedereen lachte, behalve mijn driejarige Gracie",
      "warnings": [],
-     "wp_error": "POST posts: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+     "wp_error": null,
+     "wp_id": 41463,
+     "wp_status": "future"
     },
     "PL": {
      "pages": {},
@@ -17044,6 +17046,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-01T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/927341179_122140638266734825_4757252986471176608_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=eLUtNLsnpoEQ7kNvwGH2uej&_nc_oc=Adrt2HYO5GW0Njo3MxshHC3eiLq2A19ZZy6xNmUg3f1SJpOb2OSYzjrzWUSakYd2zko&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=fh8IoNJMyrE4tHweiGLAXw&_nc_tpa=Q5bMBQIdgw18Eo5TwM2mSnHQElBURxUr06wk1LkEbABAB59IdXCC2LZj0nOiwkGFQe_Q2ukKIbNCmM22oA&oh=00_AQZI7rXdgWkm2Udacca8Y9AEyiHbt9ye4dteLPfonTD5rQ&oe=6B3CAE8C",
@@ -17055,7 +17058,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1600-pt.jpg"
    },
    "source_key": "post:61572044756992_122140638320734825",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19409,7 +19412,7 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2027-01-01 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61576792898556_122132885702893096": {
    "fingerprint": "aea429beafadefe97978",
