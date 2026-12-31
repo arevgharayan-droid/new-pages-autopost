@@ -726,6 +726,63 @@ class ReworkSlotTests(unittest.TestCase):
         self.assertEqual(State(st_path).slots["2030-05-01 09:00"]["status"], "done")
 
 
+class ReplaceSourceTests(unittest.TestCase):
+    """The owner sends another link for a release that is already prepared: old scheduled posts and
+    articles go away, the release takes the new link and goes out with the new story."""
+
+    def test_prepared_release_takes_the_replacement_link(self):
+        from autopost.cli import replace_source
+        from autopost.config import group_view
+        cfg, tmp = temp_cfg()
+        cfg.settings["schedule_enabled"] = True
+        clock = {"now": datetime(2030, 5, 1, 6, 7, tzinfo=ZoneInfo(cfg.tz))}
+        graph, wp = FakeGraph(cfg, lambda: clock["now"]), FakeWP()
+        tokens = {p.page_id: f"PT-{p.page_id}" for p in cfg.pages}
+        _queue_story(graph, cfg, tmp, "NL", 931, "Story OLD.")
+        st_path = tmp / "state/groups/NL.json"
+        gcfg = group_view(cfg, "NL")
+        Pipeline(gcfg, State(st_path), graph, wp, Generator(gcfg, backend="mock"), tokens,
+                 now_fn=lambda: clock["now"], http=FakeHTTP()).tick()
+        key = "2030-05-01 09:00"
+        old_posts = set(graph.posts)
+        self.assertTrue(old_posts and wp.posts)
+        old_key = State(st_path).slots[key]["source_key"]
+        _queue_story(graph, cfg, tmp, "NL", 932, "Story NEW.")
+        res = replace_source(cfg, "NL", key, services=(graph, wp, FakeHTTP()), tokens=tokens,
+                             now=clock["now"])
+        self.assertIn(f"постов {len(old_posts)}", res)
+        self.assertEqual(set(graph.posts) & old_posts, set())        # старые отложенные посты удалены
+        self.assertEqual(wp.posts, {})                                # старые статьи удалены
+        self.assertFalse(list((tmp / "content").rglob("0900-*.json")))
+        st = State(st_path)
+        self.assertEqual(st.slots[key]["status"], "new")
+        self.assertEqual(st.sources[old_key]["status"], "used")      # старая ссылка не вернётся в очередь
+        for hh, mm in ((6, 20), (9, 7), (9, 37)):
+            clock["now"] = clock["now"].replace(hour=hh, minute=mm)
+            gcfg = group_view(cfg, "NL")
+            Pipeline(gcfg, State(st_path), graph, wp, Generator(gcfg, backend="mock"), tokens,
+                     now_fn=lambda: clock["now"], http=FakeHTTP()).tick()
+        st = State(st_path)
+        self.assertEqual(st.slots[key]["status"], "done")
+        self.assertIn("Story NEW.", st.slots[key]["source"]["text"])
+        self.assertEqual(len(graph.posts), len(old_posts))            # по одному посту на страницу, без дублей
+        self.assertTrue(all(p["published"] for p in graph.posts.values()))
+        self.assertEqual(len(wp.posts), len(cfg.group_langs("NL")))
+        msgs = [c["message"] for cs in graph.comments_by.values() for c in cs]
+        self.assertEqual(len(msgs), len(graph.posts))
+
+    def test_refuses_close_to_release(self):
+        from autopost.cli import replace_source
+        cfg, tmp = temp_cfg()
+        st = State(tmp / "state/groups/NL.json")
+        st.slots["2030-05-01 09:00"] = {"status": "in_progress", "langs": {}, "source_key": "post:x",
+                                        "slot_iso": "2030-05-01T09:00:00+04:00"}
+        st.save()
+        res = replace_source(cfg, "NL", "2030-05-01 09:00",
+                             now=datetime(2030, 5, 1, 8, 50, tzinfo=ZoneInfo(cfg.tz)))
+        self.assertIn("меньше 20 минут", res)
+
+
 class DropLangTests(unittest.TestCase):
     def test_drop_lang_then_rework_switches_pages_to_other_language(self):
         """Страницы DE в группе NL переходят на NL: посты DE удаляются, вместо них — NL, без дублей."""

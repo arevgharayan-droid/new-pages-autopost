@@ -1,1 +1,1 @@
-{"id":"check-queue-0101c","cmd":"check-queue","args":{}}
+{"id":"replace-0101-it-1100","cmd":"replace-source","args":{"group":"IT","slot":"2027-01-01 11:00"}}

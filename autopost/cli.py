@@ -884,6 +884,12 @@ def cmd_ops(cfg, args, req=None) -> int:
                 out.append(f"- {cfg.group_label(g)}: {redo_slot(cfg, g, a.get('slot', ''))}")
         summary("\n".join(out) + "\n", "previews/redo.md", cfg)
         return 0
+    if cmd == "replace-source":
+        # владелица заменила ссылку на ещё не вышедший выпуск: старая история убирается, слот берёт новую
+        g, key = a.get("group", ""), a.get("slot", "")
+        res = replace_source(cfg, g, key)
+        summary(f"## Замена истории: {cfg.group_label(g)} {key}\n\n- {res}\n", "previews/replace-source.md", cfg)
+        return 0
     if cmd == "publish-now":
         out = [f"## Опубликовать сейчас: выпуск {a.get('slot', '')}", ""]
         for g, st in _group_states(cfg).items():
@@ -1073,6 +1079,65 @@ def redo_slot(cfg, g: str, key: str, services=None, tokens=None) -> str:
     st.save()
     return (f"удалено отложенных постов {removed}" + (f"; ошибки: {'; '.join(errors[:4])}" if errors else "")
             + " — следующий запуск подготовит заново (фото, статьи, посты)")
+
+
+def replace_source(cfg, g: str, key: str, services=None, tokens=None, now=None) -> str:
+    """The owner replaced the story of a release that has not gone out yet: the old story's scheduled
+    posts, articles, photo and texts are deleted and the release is empty again, so the next run takes
+    the next link from the queue. The old story stays in the group's history as taken, so its link
+    is not picked up again."""
+    st = State(config_mod.group_state_path(cfg, g))
+    s = st.slots.get(key)
+    if not s:
+        return "выпуска нет"
+    if s.get("status") in ("done", "done_with_errors", "missed", "cancelled"):
+        return f"выпуск уже закрыт ({s.get('status')})"
+    now = now or datetime.now(timezone.utc)
+    if datetime.fromisoformat(s["slot_iso"]) <= now + timedelta(minutes=20):
+        return "до выхода меньше 20 минут — не трогаю"
+    tz = ZoneInfo(cfg.tz)
+    dt = datetime.fromisoformat(s["slot_iso"]).astimezone(tz)
+    errors, removed, arts = [], 0, 0
+    if s.get("source_key"):
+        if services is None:
+            gcfg = config_mod.group_view(cfg, g)
+            services = real_services(gcfg)
+            if s.get("wp_site"):
+                services = (services[0], real_wp(s["wp_site"]), services[2])
+        graph, wp, _http = services
+        tokens = tokens or load_tokens(cfg)
+        removed, errs = _delete_slot_posts(cfg, g, s, dt, graph, tokens)
+        errors += errs
+        for L in (s.get("langs") or {}).values():
+            if L.get("wp_id"):
+                try:
+                    wp.delete_post(L["wp_id"])
+                    arts += 1
+                except WordPressError as e:
+                    errors.append(f"статья {L['wp_id']}: {e}")
+        media = (s.get("source") or {}).get("wp_media_id")
+        if media:
+            try:
+                wp.delete_media(media)
+            except WordPressError as e:
+                errors.append(f"фото {media}: {e}")
+    files = 0
+    folder = cfg.path(f"content/{dt:%Y-%m-%d}/{g}")
+    if folder.exists():
+        for p in folder.glob(f"{dt:%H%M}-*.json"):
+            p.unlink()
+            files += 1
+    old = s.get("source_key")
+    if old and old in st.sources:
+        st.sources[old]["note"] = f"заменена владелицей в выпуске {key}"
+    fresh = {"status": "new", "langs": {}, "slot_iso": s["slot_iso"]}
+    if s.get("adhoc"):
+        fresh["adhoc"] = True
+    st.slots[key] = fresh
+    st.save()
+    return (f"удалено отложенных постов {removed}, статей {arts}, файлов текста {files}"
+            + (f"; ошибки: {'; '.join(errors[:4])}" if errors else "")
+            + " — следующий запуск возьмёт из очереди новую ссылку")
 
 
 def _delete_slot_posts(cfg, g, s, dt, graph, tokens) -> tuple:
