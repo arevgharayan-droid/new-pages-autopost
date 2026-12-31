@@ -152,10 +152,12 @@
   "982310e7846c2dff2431": "2026-12-18T06:05:08+00:00",
   "987b670b38a092aea7a1": "2026-12-27T22:10:18+00:00",
   "997288109285d7a1010a": "2026-12-23T23:12:28+00:00",
+  "9b64cde98f3c388adaf4": "2026-12-31T22:20:46+00:00",
   "9c57fa459dbca9de6e02": "2026-12-29T21:58:45+00:00",
   "a06115a1187ddd5a9c53": "2026-12-19T11:25:50+00:00",
   "a0c9da623cdc1af33166": "2026-12-23T23:06:07+00:00",
   "a1178171a5aa05074e70": "2026-12-29T01:39:25+00:00",
+  "a23b3a26f02f20727ad6": "2026-12-31T22:20:46+00:00",
   "a24c58678d1dbcaaa627": "2026-12-25T22:49:20+00:00",
   "a27455fcd80113033d70": "2026-12-23T20:51:17+00:00",
   "a5ed63265b9307a2b249": "2026-12-29T01:33:45+00:00",
@@ -187,6 +189,7 @@
   "bffdb5d4b5f3a742dc40": "2026-12-19T21:59:13+00:00",
   "c09506f4e981ca8dfdca": "2026-12-25T22:43:49+00:00",
   "c0f14f0117476a610a67": "2026-12-27T21:58:14+00:00",
+  "c10d401989add09b7bf9": "2026-12-31T22:20:46+00:00",
   "c79b8bccca69ed69ef31": "2026-12-29T01:33:45+00:00",
   "c7aa74605d766af8de43": "2026-12-31T07:15:47+00:00",
   "c82fff86f067c6f922a0": "2026-12-27T22:04:19+00:00",
@@ -200,6 +203,7 @@
   "d191d55a2265d119ab6f": "2026-12-29T21:58:45+00:00",
   "d1a9958992764ed86cf0": "2026-12-25T05:36:16+00:00",
   "d487cbf39d3c2f9eb746": "2026-12-18T06:05:08+00:00",
+  "d50243440bc08d5788ba": "2026-12-31T22:20:46+00:00",
   "d7cc69d7bb618509b966": "2026-12-29T21:46:39+00:00",
   "d7fadf000c3e71d3c6f6": "2026-12-19T15:24:40+00:00",
   "d962526b1c795260cf4c": "2026-12-31T07:15:47+00:00",
@@ -17278,7 +17282,89 @@
   },
   "2027-01-01 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Am Heiligabend nahm ich meinen Enkeln die Strampler ab – und rief sofort unter Tränen meine Schwiegertochter an",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41429,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi nuera dejó a sus gemelos en mi puerta en Nochebuena y me pidió que no les quitara los trajes, pero cuando lo hice, llamé llorando: «¿Daniel lo sabe?",
+     "warnings": []
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Op kerstavond deed ik de dikke pakjes van mijn kleinzoontjes uit en belde ik huilend mijn schoondochter: \"Weet Daniel dit?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41428,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Minha nora nunca deixava ninguém tirar a roupa dos gêmeos de três meses. Na véspera de Natal, abri os macacões e liguei chorando: \"O Daniel sabe?",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41430,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
    "slot_iso": "2027-01-01T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939770835_1611645140986497_3338644087334343707_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k1FKCVtDU-kQ7kNvwGZJjHh&_nc_oc=Adr1xuZoevSpTgxOtTpcQ5Y1QuyxLXCsZUqJfcjkzCV7DxyTsLQK6s0JYWKXJOtbhF4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=ADqbNqUEAAAA&_nc_gid=XjAymn3nXx7tmbWctx9JEA&_nc_tpa=Q5bMBQKNgRAnonMd08EeBSc2IuPqIKzQ6QKi9lU85pwJHwZGrbZk35W7BMRVfWd7erA9lJaRkLt4KCypJQ&oh=00_AQYt37SD_hlKOkhuUjP6JotoMt3a42LgwcZK1u0NjGGyNA&oe=6B3CA9D5",
