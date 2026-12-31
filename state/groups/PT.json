@@ -59,6 +59,7 @@
   "3b9c8d22ef2c046920e5": "2026-12-18T06:05:08+00:00",
   "3c2610f5de577d5e5066": "2026-12-31T22:13:57+00:00",
   "3c9998da1371e978bbb9": "2026-12-18T06:11:21+00:00",
+  "3d4bb8a9b8aab0a51c92": "2026-12-31T22:26:33+00:00",
   "3df5cdc69f7e55b2fd22": "2026-12-29T22:09:56+00:00",
   "3fb2bf61627a4c798b12": "2026-12-19T15:24:40+00:00",
   "403b3b00c33a4e8b5878": "2026-12-25T22:37:40+00:00",
@@ -155,6 +156,7 @@
   "9b64cde98f3c388adaf4": "2026-12-31T22:20:46+00:00",
   "9c57fa459dbca9de6e02": "2026-12-29T21:58:45+00:00",
   "a06115a1187ddd5a9c53": "2026-12-19T11:25:50+00:00",
+  "a0ae5d31a00c4e93d565": "2026-12-31T22:26:33+00:00",
   "a0c9da623cdc1af33166": "2026-12-23T23:06:07+00:00",
   "a1178171a5aa05074e70": "2026-12-29T01:39:25+00:00",
   "a23b3a26f02f20727ad6": "2026-12-31T22:20:46+00:00",
@@ -170,6 +172,7 @@
   "aaa83988a666584256ed": "2026-12-23T23:06:07+00:00",
   "ac90f9eab158d339c32c": "2026-12-29T22:09:56+00:00",
   "ad0919cd80e03bf1c005": "2026-12-17T20:59:03+00:00",
+  "ada85133df4bce44ca0e": "2026-12-31T22:26:33+00:00",
   "adc797277e544014ea2d": "2026-12-19T11:19:45+00:00",
   "aef789dcdf0c479db321": "2026-12-25T22:49:20+00:00",
   "af85ac92de63ce0b5d08": "2026-12-31T07:37:09+00:00",
@@ -233,6 +236,7 @@
   "f6d7e682e400099827da": "2026-12-19T19:20:37+00:00",
   "f70f1b345fa3ceec78d2": "2026-12-29T01:50:55+00:00",
   "f7caf6edf734b2adc377": "2026-12-29T01:50:55+00:00",
+  "f85721db9787ba144699": "2026-12-31T22:26:33+00:00",
   "fa4b3d42b13ffc30b47a": "2026-12-31T22:08:19+00:00",
   "fb0dbcbd62300dabb8e3": "2026-12-29T21:46:39+00:00",
   "fccbd537e4a2655081d5": "2026-12-31T07:42:51+00:00",
@@ -17553,9 +17557,111 @@
   },
   "2027-01-01 22:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drei Jahre lachten alle über mein Mittagessen mit dem Hausmeister – dann übergab mir ein Anwalt bei seiner Beerdigung einen Schuhkarton",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41439,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Se burlaron de ella por almorzar con el conserje de la escuela, pero en su funeral un abogado le entregó una caja de zapatos que lo cambió todo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41441,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Drie jaar lachten ze me uit omdat ik at met de oude conciërge, maar op zijn begrafenis fluisterde een advocaat iets dat alles veranderde",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41438,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Durante três anos zombaram dela por almoçar com o velho zelador da escola, mas no funeral dele um advogado lhe entregou uma caixa de sapatos com um segredo",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41440,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-01T22:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/923948186_122140544090734825_5337356158300447397_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=RnhDf5QEo5cQ7kNvwFjVlji&_nc_oc=AdqRHlBETHPeB-x78Kj0Tf1pNY6KoMh6uHqfUNQA6MMEYSpD8beMHEjexuJE3IoKr7U&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=NYfQNg8lgEq_wdrpq_Btpg&_nc_tpa=Q5bMBQIVnA8wySOTO9domw8gBzD_S1c_7h518-RaO2d-dcN7P-KWIxoVtunTr6KxPvyKsBaUxAXGgwuzPQ&oh=00_AQbZ_4IzUUb8Bf-ee1Aj0V38PK9opKvnxas9nxJDGoniHg&oe=6B3CAD2E",
+    "link": "https://www.facebook.com/share/1Du9PRjVSh/",
+    "origin": "manual",
+    "page_id": "61572044756992",
+    "text": "\"For three years, my classmates laughed at me for eating lunch with the elderly school janitor everyone treated like he was invisible. They called him my grandpa, mocked his dirty uniform, and told me I belonged with the cleaning crew. But at his funeral, a mysterious lawyer approached me with an old shoebox and whispered, \"\"Harold left strict instructions that only you can have this.\"\" What happened next made my hands tremble.\n\nMy name is Ellie Parker, and I was eleven years old when I learned that kindness could make you an outcast. I'd been attending Lincoln Elementary School in Chicago since third grade, and my closest friend wasn't another student.\n\nIt was Mr. Harold Whitaker, our elderly school janitor.\n\nI met Harold on my first day of third grade, when I was eight and terrified of starting at a new school. During lunch, I stood alone in the cafeteria, clutching my tray while every table seemed filled with children who already had friends.\n\nThen I heard a gentle voice beside me. \"\"Hey, sweetheart, there's an empty seat over here if you need one.\"\"\n\nI turned and saw an elderly man in a faded blue maintenance uniform, sitting near the cafeteria's back window. His kind smile reminded me of my grandfather, and I nearly cried with relief.\n\nThat afternoon, I told Harold about my new classroom and how frightened I'd been. He listened as though my little problems were the most important things in the world.\n\nSoon, eating lunch together became our daily tradition. Every school day at 12:15, I'd find Harold at our little table, where we'd share stories about homework, family, and ordinary things that somehow felt special.\n\nHe told me about his childhood, his late wife, and the beautiful garden he'd once grown behind his house. Whenever I struggled with school or missed my grandmother, he reminded me that difficult days never lasted forever.\n\nBut my classmates didn't understand our friendship.\n\n\"\"Ellie, going on another lunch date with your janitor boyfriend?\"\" a boy named Tyler shouted one afternoon. Several children burst into laughter while I stood frozen, my cheeks burning.\n\nAnother girl wrinkled her nose and said, \"\"Keep sitting with him, and you'll end up scrubbing toilets!\"\"\n\nI wanted to disappear, but Harold simply smiled and asked whether I'd finished my science project. Somehow, his kindness made their cruelty hurt even more.\n\nFor three years, I endured those jokes because abandoning Harold would have felt worse. He'd welcomed me when nobody else would, and I refused to make him feel ashamed of the work he did.\n\nThen one Monday morning in October, his chair was empty.\n\nI waited through lunch, staring at the untouched seat across from me. When Tuesday passed without him, a terrible feeling settled in my stomach.\n\nOn Wednesday, my teacher quietly told me Harold had died.\n\nI cried so hard that the school counselor called my mother. The thought of never hearing his gentle voice again made the cafeteria feel unbearably lonely.\n\nWhen I learned about his funeral that Saturday, I begged Mom to take me. None of my classmates wanted to attend, and even the children who'd mocked him seemed completely unaffected.\n\nThe chapel was quiet, filled with unfamiliar faces and soft music. I sat beside Mom, remembering the first time Harold had offered me a seat when I had nowhere to belong.\n\nAfter the service, a well-dressed man approached us.\n\n\"\"Excuse me, are you Ellie Parker?\"\"\n\nI nodded, wiping my swollen eyes.\n\n\"\"My name is Sheldon Brooks. I'm Mr. Whitaker's attorney.\"\"\n\nHe reached beneath his chair and lifted an old, worn shoebox. \"\"Harold left very specific instructions that this belongs to you, Ellie, and nobody else.\"\"\n\nMy mother looked stunned as I accepted it. The box felt surprisingly heavy, and my name was written across the lid in Harold's familiar handwriting.\n\nThen Sheldon leaned closer and whispered, \"\"Before you open it, there's something you need to know about who Harold really was...\"\"\n\nEveryone, please type “YES” in the comments so Facebook can boost this post and we can share the FULL STORY in the comments. ⬇️💬 Thank you, everyone. ❤️\"",
+    "wp_media_id": 41437,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-2200-pt.jpg"
+   },
+   "source_key": "post:61572044756992_122140544144734825",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 00:00": {
    "langs": {},
@@ -19161,6 +19267,14 @@
    "origin": "manual",
    "page_id": "61572044756992",
    "slot": "2026-12-30 00:00",
+   "status": "used"
+  },
+  "post:61572044756992_122140544144734825": {
+   "fingerprint": "5a42e6cc12c9d163b488",
+   "link": "https://www.facebook.com/share/1Du9PRjVSh/",
+   "origin": "manual",
+   "page_id": "61572044756992",
+   "slot": "2027-01-01 22:00",
    "status": "used"
   },
   "post:61572044756992_122140638320734825": {
