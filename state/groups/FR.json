@@ -17838,7 +17838,15 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "error": "публикация: FB 1/99: An unknown error occurred",
+       "last_attempt": "2026-12-31T11:44:21+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Le soir de Noël, ma belle-mère a giflé ma fille de deux ans et mon mari a ri : quatorze minutes plus tard, une vidéo de 19 secondes l'a laissé sans voix",
      "warnings": [
       "длина статьи 992 слов"
