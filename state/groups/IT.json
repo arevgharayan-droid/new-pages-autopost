@@ -2009,7 +2009,7 @@
   "522563040946534_122198621006740204": "2026-12-31T20:14:27+00:00",
   "522563040946534_122198675048740204": "2026-12-31T22:14:50+00:00",
   "522563040946534_122198675444740204": "2027-01-01T09:43:51+00:00",
-  "522563040946534_122198675942740204": "2026-12-31T22:27:12+00:00",
+  "522563040946534_122198675942740204": "2027-01-01T12:13:49+00:00",
   "522563040946534_122198676458740204": "2026-12-31T22:33:38+00:00",
   "522563040946534_122198676806740204": "2026-12-31T22:39:40+00:00",
   "522563040946534_122198677346740204": "2026-12-31T22:43:06+00:00",
@@ -17369,21 +17369,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132294493497242_1726324845883637",
        "error": null,
        "last_attempt": "2027-01-01T02:24:57+04:00",
        "mode": "schedule",
        "photo_id": "122132294439497242",
        "post_id": "1429453570242845_122132294493497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198675942740204_1532822605412551",
        "error": null,
        "last_attempt": "2027-01-01T02:27:10+04:00",
        "mode": "schedule",
        "photo_id": "122198675888740204",
        "post_id": "522563040946534_122198675942740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Nel giorno della Festa della Mamma mio figlio ha speso 50.000 dollari dal mio conto per la suocera, ma quando la direttrice ha parlato, a tavola sono diventati tutti pallidi",
@@ -17434,7 +17438,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1600-it.jpg"
    },
    "source_key": "post:100064230806326_1609612054523139",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
