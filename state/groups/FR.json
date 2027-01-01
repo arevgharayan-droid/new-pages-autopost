@@ -14,6 +14,7 @@
   "230c24b1d733b81409f4": "2026-12-19T15:24:40+00:00",
   "276415121ae6f7bf0e67": "2026-12-23T23:18:08+00:00",
   "28721bf8918ff54355df": "2026-12-27T22:11:17+00:00",
+  "2a8de02fe144d627142c": "2027-01-01T22:42:23+00:00",
   "2d6e42e49ddbe4d40f32": "2026-12-23T23:24:43+00:00",
   "31f085dbe283ab6444c3": "2026-12-19T21:59:12+00:00",
   "397ccfa0418b3b32788e": "2026-12-31T22:33:52+00:00",
@@ -17874,7 +17875,72 @@
    }
   },
   "2027-01-03 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Je suis entré dans la mauvaise chambre avec des roses pour ma fiancée, et le petit garçon aux yeux gris m'a regardé comme mon propre reflet",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41566,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-03T00:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/982573446_122157997521043653_6459244771378490356_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=erme0s1Z0MUQ7kNvwFNFtEi&_nc_oc=AdpU5gFyMKJA1yGLPu58R0-WgWgeHuOs-v1yNaztsIjspa8I4n3UK3L1_3ProKn_laY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=klQj78kYcieFnqLFWqMOhw&_nc_tpa=Q5bMBQKXP8vs0EZXguBv6vMM9CvxpQyP6Hb2oIcAuwW7pOVr0u6s42peSAVvXB6nfmih7JwVB1svJJ3u7g&oh=00_AQaDxZYLFUflNnYQyfztCie2hRsL0zCoabaFmKSbFqgabQ&oe=6B3DF271",
@@ -17886,7 +17952,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270103-0000-fr.jpg"
    },
    "source_key": "post:61581309613138_122157997629043653",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -20032,7 +20098,7 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2027-01-03 00:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
