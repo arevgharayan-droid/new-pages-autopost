@@ -17191,7 +17191,10 @@
      "generated": true,
      "pages": {},
      "title": "Fui a interrumpir mi embarazo antes de divorciarme de mi esposo multimillonario, pero la doctora era su hermana y lo que él descubrió después lo destrozó",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41547,
+     "wp_status": "future"
     },
     "FR": {
      "pages": {},
@@ -17222,7 +17225,10 @@
      "generated": true,
      "pages": {},
      "title": "Fui interromper a gravidez antes de me divorciar do marido bilionário, mas a médica era a irmã dele e o que ele descobriu depois me deixou sem palavras",
-     "warnings": []
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41546,
+     "wp_status": "future"
     },
     "RO": {
      "pages": {},
@@ -17241,6 +17247,7 @@
      "skipped": "нет подключённых страниц"
     }
    },
+   "prepared": true,
    "slot_iso": "2027-01-02T21:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/989163165_122162921463170576_2325246898458011537_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=VhI3AjNYTcYQ7kNvwEyADqm&_nc_oc=AdrA5g_Im8DKAfkplIwoTGozqEs01Ps5g1j30qeBS9VuuumT4z8jVLheYndZEFFemOo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=xv1se700bcEqLRkkp6il7Q&_nc_tpa=Q5bMBQKJJWbBlzIbFtNbo6RQu4mnVbl2-8LzHx-RItsOncctGMKP3fd1Fo9fcyTHLwl_4b4P1jrszYjBIQ&oh=00_AQa0LI2cxk7ZcdfChPRgom9oj6GkQ0RgpqdtWnlC3d7Tlg&oe=6B3DE45C",
@@ -17252,7 +17259,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-2130-pt.jpg"
    },
    "source_key": "post:61585117295331_122162921499170576",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -19248,7 +19255,7 @@
    "origin": "manual",
    "page_id": "61585117295331",
    "slot": "2027-01-02 21:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:61587321322233_122141984397244044": {
    "fingerprint": "6cf5c225f54fa65a7877",
