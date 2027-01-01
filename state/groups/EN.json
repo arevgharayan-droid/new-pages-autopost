@@ -1767,7 +1767,7 @@
   "1332465683280302_122132179557419554": "2027-01-01T09:43:28+00:00",
   "1332465683280302_122132180601419554": "2027-01-01T12:13:29+00:00",
   "1332465683280302_122132181363419554": "2027-01-01T15:13:23+00:00",
-  "1332465683280302_122132182083419554": "2026-12-31T22:30:16+00:00",
+  "1332465683280302_122132182083419554": "2027-01-01T18:13:56+00:00",
   "1332465683280302_122132182719419554": "2026-12-31T22:35:44+00:00"
  },
  "slots": {
@@ -15990,21 +15990,24 @@
       "1305129636009664": {
        "attempts": 1,
        "comment_attempts": 1,
+       "comment_id": "122150583771384397_2136516640364709",
        "error": null,
        "last_attempt": "2027-01-01T02:33:41+04:00",
        "mode": "schedule",
        "photo_id": "122150583705384397",
        "post_id": "1305129636009664_122150583771384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132182083419554_2395382574614692",
        "error": null,
        "last_attempt": "2027-01-01T02:30:13+04:00",
        "mode": "schedule",
        "photo_id": "122132182029419554",
        "post_id": "1332465683280302_122132182083419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "He Told Mourners His Three Daughters Were Going Into Foster Care at Their Mother's Funeral, Not Knowing the Girls Had Hidden Her Final Secret",
@@ -16067,7 +16070,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-2200-en.jpg"
    },
    "source_key": "post:61572044756992_122140597982734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
