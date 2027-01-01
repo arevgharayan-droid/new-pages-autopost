@@ -17566,6 +17566,12 @@
        "photo_id": "122132502531497242",
        "post_id": "1429453570242845_122132502561497242",
        "status": "scheduled"
+      },
+      "522563040946534": {
+       "attempts": 1,
+       "last_attempt": "2027-01-02T02:23:32+04:00",
+       "mode": "schedule",
+       "status": "sending"
       }
      },
      "title": "Mia sorella di 12 anni mi ha chiamata a mezzanotte da una tavola calda: «Mamma e papà mi hanno lasciata qui». La mattina dopo, il capo di mio padre ha letto quel messaggio",
