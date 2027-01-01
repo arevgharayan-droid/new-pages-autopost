@@ -16495,7 +16495,14 @@
      "backend": "subscription",
      "gen_error": null,
      "generated": true,
-     "pages": {},
+     "pages": {
+      "1173998629131613": {
+       "attempts": 1,
+       "last_attempt": "2027-01-02T02:10:45+04:00",
+       "mode": "schedule",
+       "status": "sending"
+      }
+     },
      "title": "Elle a saccagé notre maison pour le Nouvel An, mais quand mon mari a invité Brooke à dîner, personne ne s'attendait à ce qui l'attendait derrière la porte",
      "warnings": [
       "длина текста FB 614 слов (исходник 533, цель ±10%)"

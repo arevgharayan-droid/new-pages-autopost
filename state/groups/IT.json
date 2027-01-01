@@ -19,6 +19,7 @@
   "5ec9da2a53bf1bc4dde7": "2026-12-25T05:36:20+00:00",
   "612e9b92593a52919037": "2026-12-31T22:40:10+00:00",
   "61ef03192b984edf8138": "2026-12-27T22:04:33+00:00",
+  "6399d39aafa6e68377a8": "2027-01-01T22:10:46+00:00",
   "66fc56c9d56402c5f007": "2026-12-27T22:17:36+00:00",
   "6718193b1f08e5a295ff": "2026-12-25T22:44:11+00:00",
   "738160c5869aa01ee4fa": "2026-12-31T07:37:36+00:00",
@@ -17079,7 +17080,72 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il giorno del mio matrimonio mio fratello ha affondato in un lago l'auto d'epoca di mio nonno da 150.000 dollari, ma non aveva controllato il bagagliaio",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41514,
+     "wp_status": "future"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/939771297_1768623817989643_3704741582922290763_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HXj96HgpChYQ7kNvwE6yHlc&_nc_oc=AdrEc-c9tobCMNUJf1rg5ex7ETwpXMqCaqczpoienYD8zxvZUtxlbkRVshdd92P8pB8&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=b_F1dnVxIbYKKcsQdfaVyQ&_nc_tpa=Q5bMBQLiPZpWh8th0Nl762zykXoycyeIZXiRoD-Ip1X7DzRx9A1zyHl2_egIlqhSXVJs3CEo1_kpi7TMdw&oh=00_AQaW0IB83yj8sGsIOn3m0voHX_8yAV-wyuN_9G90lumEbg&oe=6B3DE9E6",
@@ -17091,7 +17157,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1768623874656304",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18181,7 +18247,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1693449445782417": {
    "fingerprint": "e9a7b4914c9d8bc8bdea",
