@@ -16695,12 +16695,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142785523478092_1535662715415631",
        "error": null,
        "last_attempt": "2027-01-01T02:40:12+04:00",
        "mode": "schedule",
        "photo_id": "122142785469478092",
        "post_id": "1359229170603183_122142785523478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Il a jeté un chèque de 250 000 $ sur mon plateau pendant l'accouchement, mais le moniteur révélait un secret qu'il n'avait pas vu",
@@ -16757,7 +16759,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-fr.jpg"
    },
    "source_key": "post:61572044756992_122140489202734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
