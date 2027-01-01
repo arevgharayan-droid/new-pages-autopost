@@ -55,7 +55,8 @@
   "de65ee9f2dfcde286935": "2026-12-26T22:52:46+00:00",
   "ead04d2615a8a7c00661": "2026-12-26T22:40:01+00:00",
   "f21bebfa325733442eb7": "2026-12-23T20:51:12+00:00",
-  "f598d640d0725eda43d0": "2026-12-25T05:42:53+00:00"
+  "f598d640d0725eda43d0": "2026-12-25T05:42:53+00:00",
+  "fed6373d64e11587f5bf": "2027-01-01T22:23:27+00:00"
  },
  "outputs": {
   "1005151039357476_122118119768633559": "2026-12-18T21:27:29+00:00",
@@ -17035,7 +17036,74 @@
   },
   "2027-01-02 16:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Il m'a versé une bière glacée sur la tête en riant, mais quand il a agrippé mon poignet, sa femme s'est mise à hurler",
+     "warnings": [
+      "длина статьи 1009 слов"
+     ],
+     "wp_error": null,
+     "wp_id": 41534,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T16:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/981277687_1718401326329948_8678000300342269054_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5joQRmj3Fk4Q7kNvwH-ayyz&_nc_oc=AdqtltSlGUfPhAzAtaxMs6iEJnHQMuSK6QIQDaUJpZMuwRHoHuZY14TBfWMbhvfMHmQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=60bq3D964pvVkOZGAH4VvA&_nc_tpa=Q5bMBQKqMDWKrvwST-SihViHmID672VzzEPRusFCm3PRsNNbWQfqjQE6Mji20HZByTAC7ESR5kpeAvcFIA&oh=00_AQYWi32qmjQMgdFxZiqNHBfPGL65S15x3mNNWD17njwG-A&oe=6B3E044B",
@@ -17047,7 +17115,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1600-fr.jpg"
    },
    "source_key": "post:100044802900629_1724581709045243",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17900,7 +17968,7 @@
    "origin": "manual",
    "page_id": "100044802900629",
    "slot": "2027-01-02 16:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1730125208506171": {
    "fingerprint": "a018fd5abc9cf3282fcc",

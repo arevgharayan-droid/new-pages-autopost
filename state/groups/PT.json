@@ -16859,7 +16859,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2027-01-02T16:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938871533_1717386506431430_7307003395085454242_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=liQJPDWPFgkQ7kNvwFvWfND&_nc_oc=AdqRMAY-sqGMkgmc2xUWJ-n_Lt0KhZonxt8CBKyKP4O-NQIAxlHr2paaFLdwiZKTM5c&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Pf_-MeYVc_k-G41VKYO40Q&_nc_tpa=Q5bMBQJIqDklqdsoeFX69EEkS5KMWXilrRcrsfP1ICB7boOhdYnWFCNqxZwisSxWPiZf0vLXoeLJoAmPIQ&oh=00_AQZE4iMKWigQ0NRLRySTdNHhFTKxpm04AR1uV7_QzOjt4g&oe=6B3E0EDC",
+    "link": "https://www.facebook.com/share/15135ThAVA5/",
+    "origin": "manual",
+    "page_id": "100044802900629",
+    "text": "My Boss Married A Heiress Three Days After I Resigned—Then Called Me 328 Times\n\nWhen Owen Parker announced that he had married the heiress of a powerful company that night, I didn't send him any complaints.\n\nAll I did was like his post before turning off my phone.\n\nBy the next morning, I had 328 missed calls waiting for me.\n\nNearly every call had come from him.\n\n\"Grace! Did you really resign?\" Megan, my best friend, had asked the afternoon before. \"I thought you'd just taken a few days off.\"\n\nI had just finished bringing the last box into my new apartment.\n\n\"Yes, I resigned.\"\n\n\"But why? Owen trusts you so much. You get excellent bonuses, and there are dozens of people who would kill for your position at Crestview Group.\"\n\nBefore I had a chance to explain, Megan forwarded a screenshot.\n\nIt was a post Owen had shared.\n\nIn the photo, his marriage certificate was displayed beside a woman I knew immediately: Brooke Bennett, the daughter of the chairman of one of our partner companies.\n\n\"I look forward to sharing the rest of my life with you.\"\n\nI stared at the sentence until my eyes started to sting.\n\n\"Have you seen it yet?\" Megan asked.\n\n\"Yes. They make a lovely couple.\"\n\nI went to Owen's profile, tapped the small red heart underneath the post, and closed the application.\n\n\"I've already congratulated him. I'm going to bed.\"\n\n\"Grace, wait!\"\n\nI hung up.\n\nFor four years, I had stood beside Owen professionally, from his early days as a project manager to his promotion as general manager of one of the group's most important divisions.\n\nWe had shared endless late nights at the office, business journeys, spontaneous dinners, and conversations that I had naively thought were different from ordinary workplace interactions.\n\nBut we had never been together.\n\nNow, he was married to someone else.\n\nI turned off my phone and went to sleep.\n\nWhen I switched it on the following morning, notifications immediately poured in from every direction.\n\n328 missed calls.\n\nOwen had begun trying to reach me at half past one in the morning and kept calling until seven.\n\nWas he out of his mind?\n\nWhy was a man who had just gotten married spending his wedding night trying to contact me?\n\nMegan called me almost immediately.\n\n\"You're finally answering! Owen spent the entire night calling me, asking where you were!\"\n\n\"And what did he want?\"\n\n\"That's exactly what I want to know! What did you do last night?\"\n\n\"I liked his post and went to sleep.\"\n\n\"Nobody makes more than three hundred calls over a little heart!\"\n\nAt that exact moment, my screen lit up with another incoming call.\n\nOwen Parker.\n\nI declined the call.\n\nHe tried again.\n\nI rejected it again, then blocked his number.\n\n\"Did you just block him?\" Megan asked in disbelief.\n\n\"Yes. He has a wife now. Whatever personal emergency he's dealing with, he should work it out with her.\"\n\nNot long afterward, Lauren Davis, who used to work with me in the design department, called.\n\n\"Grace, did you really leave? Owen is furious. He says nobody can find the international project documents.\"\n\nI frowned.\n\n\"I handed over all the files before resigning. Human Resources confirmed they received everything.\"\n\nLauren spoke more quietly.\n\n\"That's not all. Brooke came in this morning to take over your old position. And during the meeting with the investors, they discovered something.\"\n\n\"What?\"\n\n\"The eighty-million-dollar project Owen presented as his greatest achievement depends on a design registered under your name.\"\n\nI didn't say anything.\n\n\"Grace, the investors want to speak with you directly. Brooke claimed she could replace you, but she couldn't answer a single question.\"\n\nJust then, I received an email from Owen.\n\nIts subject read:\n\n\"Come Back. We Can Talk About Us.\"\n\nA soft laugh escaped my lips.\n\nFor four years, I had been waiting for that man to say those words.\n\nBut he had waited until immediately after marrying another woman to finally say them.\n\nI opened the folder where I had stored my documents on the computer.\n\nOwen had absolutely no idea that, before handing in my resignation, I had already received a professional offer from the very company he feared most.\n\nAnd that morning, I was finally going to accept it.\n\npart 2 👇👇",
+    "wp_media_id": 41533,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1600-pt.jpg"
+   },
+   "source_key": "post:100044802900629_1723701759133238",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 18:00": {
    "langs": {},
@@ -17616,6 +17632,14 @@
    "page_id": "100044802900629",
    "slot": "2026-12-18 23:00",
    "status": "used"
+  },
+  "post:100044802900629_1723701759133238": {
+   "fingerprint": "4ce06d348d7baeff4417",
+   "link": "https://www.facebook.com/share/15135ThAVA5/",
+   "origin": "manual",
+   "page_id": "100044802900629",
+   "slot": "2027-01-02 16:00",
+   "status": "reserved"
   },
   "post:100045261260562_1729013045284054": {
    "fingerprint": "40b342bc63e895fea3b5",
