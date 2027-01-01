@@ -16471,7 +16471,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2027-01-02T11:00:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/989100009_1768433134675378_9218178653164502591_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yJ-nAeeHlSEQ7kNvwG6kx7-&_nc_oc=Adpp4j9lFzQKsYYg5VCy_hgdj2iEu9E0N0817fmEnM3VwfaLJCyU3M8YZHNESwPDhEg&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ijwLqQEZ9ra_G_tbyziecw&_nc_tpa=Q5bMBQLjHEuGzMlhG2vJnOOvX0FCpcpbPz7rxsrdWuePPrC4D2EjQ2w8ntG6Mvi2cPblBG0Mp3Ssqemb2Q&oh=00_AQb-So3yrjr-Qsn-Lypt3RUFxuUqs6RbdGKxLXdo3TPFeg&oe=6B3E12ED",
+    "link": "https://www.facebook.com/share/1A6P1i93Ty/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "My SIL threw a New Year's Eve party at our house while we were away on vacation, leaving the place completely trashed — so my husband decided to prepare a little surprise for her.\n\nWhen my husband, Patrick, our children, and I returned from vacation, I nearly burst into tears upon opening the front door.\n\nGarbage was everywhere, and the smell was unbearable.\n\nEmpty bottles, crushed cups, pizza boxes, and snack wrappers covered the kitchen floor. Spoiled food, more bottles, and piles of dirty dishes cluttered the countertops.\n\nOur light-colored sofa was stained, several chairs were damaged, and a huge sticky stain covered the carpet.\n\nPatrick stood behind me, speechless.\n\nThe children wouldn't even enter their bedrooms after realizing strangers had slept there.\n\nWe'd spent a week in Florida celebrating Christmas with Patrick's parents. Before leaving, we'd entrusted his younger sister, Brooke, with a spare key so she could feed our cat.\n\nI'd been hesitant because Brooke was incredibly irresponsible, but she'd promised to look after him.\n\nApparently, she'd also decided to host an enormous New Year's Eve party.\n\nI immediately called her.\n\n\"Brooke, what happened to our house? How could you throw a party here?\"\n\nShe sounded annoyed that I'd disturbed her sleep.\n\n\"Oh, relax! What did you expect me to do, invite 50 people into my tiny apartment? So I used your house.\"\n\nI tried to remain calm.\n\n\"There's more trash here than I've ever seen in my life. The furniture is damaged and covered in stains. We need to hire professional cleaners!\"\n\nShe sighed.\n\n\"God, why are you being so dramatic? It's not like I burned the house down.\"\n\nThen she hung up.\n\nPatrick and I spent several days clearing away garbage before realizing we needed professional help.\n\nThe cleaning bill alone came to nearly $1,000, not including the damaged items we had to throw away.\n\nWhen Patrick called Brooke to discuss reimbursing us, he put her on speakerphone.\n\nShe laughed.\n\n\"God, don't make such a huge deal out of this! You both have jobs, so you can afford the cleaning.\"\n\nSurprisingly, Patrick smiled.\n\n\"Okay, little sis. Whatever you say. Listen, we're having a family dinner on Saturday. You should come too.\"\n\nBrooke immediately sounded delighted.\n\n\"Of course I'll be there. You two can even apologize to me when I come over, because I really didn't appreciate being attacked like that.\"\n\nI stared at Patrick in disbelief.\n\nWhy would we invite her to dinner after everything she'd done?\n\nBut he smiled reassuringly and promised to handle it.\n\nOn Saturday, our entire family gathered at the house. Brooke arrived in high spirits, acting as though nothing had happened.\n\nShe even reminded us:\n\n\"I'm still waiting for both of you to apologize, by the way.\"\n\nAt that exact moment, the doorbell rang.\n\nPatrick glanced at the time and smiled.\n\n\"Actually, I ordered a belated Christmas present for you.\"\n\nHe stood up and motioned for her to follow him.\n\nThen he opened the front door.\n\nThe moment Brooke saw what was waiting outside, her face turned bright red.\n\nHer smug smile disappeared instantly.",
+    "wp_media_id": 41511,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1100-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1768433334675358",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 12:00": {
    "langs": {},
@@ -17517,6 +17533,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-31 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1768433334675358": {
+   "fingerprint": "8aab773fd8bad52c7d33",
+   "link": "https://www.facebook.com/share/1A6P1i93Ty/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2027-01-02 11:00",
+   "status": "reserved"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
