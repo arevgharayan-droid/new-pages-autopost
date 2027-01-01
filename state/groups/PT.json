@@ -42,6 +42,7 @@
   "283625d5703afed9cbee": "2026-12-29T01:27:44+00:00",
   "28c8cc6db2536d961ca0": "2026-12-20T08:44:03+00:00",
   "2ad769e03cb7a1d6e0de": "2026-12-31T22:19:53+00:00",
+  "2d3ae785d62c68bf3d96": "2027-01-01T22:47:26+00:00",
   "2d6184ab42242e3206c6": "2026-12-25T05:52:39+00:00",
   "2d9909ae86ce39c5ba54": "2026-12-26T22:44:43+00:00",
   "2f5617cb6e651fe95f83": "2026-12-26T22:33:28+00:00",
@@ -111,6 +112,7 @@
   "76b71cb5782e0fda17bb": "2026-12-26T22:50:48+00:00",
   "783d022e82cb0aff8985": "2026-12-31T07:24:21+00:00",
   "7961b4c02e4ff33463aa": "2026-12-31T07:30:42+00:00",
+  "7b2986207a94e8e02b0e": "2027-01-01T22:47:26+00:00",
   "7c611cebe3c5f38e5c13": "2026-12-31T07:42:51+00:00",
   "7ccbca129f25413dcd98": "2026-12-23T23:06:53+00:00",
   "7e8bfa623416da503d90": "2026-12-25T22:43:49+00:00",
@@ -121,6 +123,7 @@
   "845a03d43b95048945ea": "2026-12-31T22:19:53+00:00",
   "847313c90087bbb903b1": "2026-12-31T07:24:21+00:00",
   "84cb49c4c66552c75a58": "2026-12-31T22:08:19+00:00",
+  "8672d140e62acce91927": "2027-01-01T22:47:26+00:00",
   "877db8069cd78a7f87bf": "2026-12-31T22:13:57+00:00",
   "880e0681a0acf1178424": "2026-12-19T21:59:13+00:00",
   "8ba921aa9ba87731db78": "2026-12-29T21:52:59+00:00",
@@ -202,6 +205,7 @@
   "d50243440bc08d5788ba": "2026-12-31T22:20:46+00:00",
   "d7cc69d7bb618509b966": "2026-12-29T21:46:39+00:00",
   "d7fadf000c3e71d3c6f6": "2026-12-19T15:24:40+00:00",
+  "d92bcdcbc07a682a7533": "2027-01-01T22:47:26+00:00",
   "d962526b1c795260cf4c": "2026-12-31T07:15:47+00:00",
   "d9c69720b7e74108fc8a": "2026-12-31T07:30:42+00:00",
   "da22da1b416b1a94853d": "2026-12-20T08:44:03+00:00",
@@ -16894,7 +16898,93 @@
   },
   "2027-01-02 19:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Dein Vater hat mich gefeuert, und dein Bruder hat uns rausgeworfen\" – Was Maren in dieser eiskalten Nacht tat, änderte alles",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41571,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi padre lo despidió, mi hermano nos echó a la calle y yo le dije a mi esposo: \"Ven conmigo, es hora de que sepan con quién se metieron",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41573,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn vader ontsloeg mijn man, mijn broer zette hem met ons kindje op straat in de vrieskou, maar ze hadden geen idee wie ze hadden uitgedaagd",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41570,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "O pai o demitiu, o irmão trocou as fechaduras e os deixou na rua com um bebê no frio, mas ela tinha um plano para o amanhecer",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41572,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T19:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939768011_1656743019819091_8221813327803175561_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gHJ1LdqSpYYQ7kNvwFxoijF&_nc_oc=AdpvJscZnbAqauTEWDmM5V7_eHI7SabBIVSr6sFpogOoOAoO05ZIn47ZLObHrExojsw&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=5oRnbbhC0m1hNjBCIOLGyA&_nc_tpa=Q5bMBQKeAAIgZ4SxzeV-G0BIkf6iSsSyDaXnwtPgbYcQ6muXfNP_FOsGHZeLA0e_SZN7Yb8JH3TovfrX0w&oh=00_AQYMVgH-xSWAWP_u8CVujujDNZUjZhcrb48NEM2Q3HsoPQ&oe=6B3E0FB2",
@@ -16906,7 +16996,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1900-pt.jpg"
    },
    "source_key": "post:100064502274900_1658673982959328",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -18583,7 +18673,7 @@
    "origin": "manual",
    "page_id": "100064502274900",
    "slot": "2027-01-02 19:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100066730531753_1465274115706926": {
    "fingerprint": "a52214b9ba7e23b29031",
