@@ -383,3 +383,15 @@ https://www.facebook.com/share/1H9BAp3Mgv/
 https://www.facebook.com/share/1D8mcdzBhH/
 # 01.01.2027: 11:00 (Ереван) — замена (вместо повтора 31.12 18:00)
 https://www.facebook.com/share/1ARPBWtaN1/
+# 02.01.2027: 11:00 (Ереван)
+https://www.facebook.com/share/1HQ92mK88Q/
+# 02.01.2027: 13:30 (Ереван)
+https://www.facebook.com/share/1JL8cU86yQ/
+# 02.01.2027: 16:00 (Ереван)
+https://www.facebook.com/share/19Crr6zCZ2/
+# 02.01.2027: 19:00 (Ереван)
+https://www.facebook.com/share/1NZAZn4ipS/
+# 02.01.2027: 21:30 (Ереван)
+https://www.facebook.com/share/1DWk3rpNrM/
+# 03.01.2027: 00:00 (Ереван)
+https://www.facebook.com/share/1ALeTYLxe3/
