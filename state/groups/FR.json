@@ -16779,12 +16779,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142782019478092_1707596251095691",
        "error": null,
        "last_attempt": "2027-01-01T02:15:54+04:00",
        "mode": "schedule",
        "photo_id": "122142781965478092",
        "post_id": "1359229170603183_122142782019478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Ma fille de huit ans tremblait de douleur deux heures avant son récital, et ma femme ne pensait qu'à sa robe",
@@ -16839,7 +16841,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1330-fr.jpg"
    },
    "source_key": "post:61581309613138_122157971745043653",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
