@@ -183,12 +183,18 @@
 - ⏭ уже взята (used, 2026-12-31 18:00): https://www.facebook.com/share/1DYVqJfQ4C/
 - ⏭ уже взята (used, 2026-12-31 21:00): https://www.facebook.com/share/1GPwctNRJD/
 - ⏭ уже взята (used, 2027-01-01 00:00): https://www.facebook.com/share/1DJXcMbCMa/
-- ✅ чужая страница · 4297 знаков, фото есть · «I went to the hospital to ter:mina:te my pregnancy before divorcing my billionaire husband. The doct…»
-- ✅ чужая страница · 5164 знаков, фото есть · «My eight-year-old daughter was trembling in pain just two hours before her piano recital, yet my wif…»
-- ✅ чужая страница · 3054 знаков, фото есть · «My husband, an OB-GYN, helped deliver our daughter's baby. But the moment he saw our newborn grandso…»
-- ✅ чужая страница · 2811 знаков, фото есть · «My daughter-in-law insisted that her three-month-old twins remain bundled up from head to toe, even …»
-- ✅ чужая страница · 4117 знаков, фото есть · «"For three years, my classmates laughed at me for eating lunch with the elderly school janitor every…»
-- ✅ чужая страница · 2270 знаков, фото есть · «"When I was already ten centimeters dilated and preparing to give birth, my husband announced that h…»
+- ⏭ уже взята (used, 2027-01-01 11:00): https://www.facebook.com/share/1NXbq3v29C/
+- ⏭ уже взята (used, 2027-01-01 13:30): https://www.facebook.com/share/16YC6RZ5ayf/
+- ⏭ уже взята (used, 2027-01-01 16:00): https://www.facebook.com/share/1G2VpDyw22/
+- ⏭ уже взята (used, 2027-01-01 19:00): https://www.facebook.com/share/1ASLn9cCzw/
+- ⏭ уже взята (used, 2027-01-01 22:00): https://www.facebook.com/share/1Du9PRjVSh/
+- ⏭ уже взята (used, 2027-01-02 00:00): https://www.facebook.com/share/1MfCyK7H43/
+- ✅ чужая страница · 3092 знаков, фото есть · «My SIL threw a New Year's Eve party at our house while we were away on vacation, leaving the place c…»
+- ✅ чужая страница · 2430 знаков, фото есть · «I married a woman with five children, only for her to walk out on us the very next morning — five ye…»
+- ✅ чужая страница · 5301 знаков, фото есть · «At a family barbecue, my brother-in-law poured an ice-cold beer over my head and burst out laughing,…»
+- ✅ чужая страница · 4527 знаков, фото есть · «"Where's my son?" Ethan Carter shouted that in an empty house. He had just come home from a night wi…»
+- ✅ чужая страница · 4587 знаков, фото есть · «“If you can't take both of us, please take my little sister. I can take care of myself.” Barefoot an…»
+- ✅ чужая страница · 4659 знаков, фото есть · «I walked into the wrong hospital room carrying white roses for my fiancée, only to find the beautifu…»
 
 ### IT (17 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1Ct55kS3sb/
@@ -370,14 +376,21 @@
 - ⏭ уже взята (used, 2026-12-31 00:00): https://www.facebook.com/share/19EpJvEQDY/
 - ⏭ уже взята (used, 2026-12-31 12:00): https://www.facebook.com/share/1AT6F9keD9/
 - ⏭ уже взята (used, 2026-12-31 15:00): https://www.facebook.com/share/1D1Zyrp1DA/
-- ✅ чужая страница · 4372 знаков, фото есть · «One month before giving birth, I overheard my husband, a special forces captain, confess that he pla…»
+- ⏭ уже взята (used, 2027-01-01 11:00): https://www.facebook.com/share/1EYTRiy8uJ/
 - ⏭ уже взята (used, 2026-12-31 21:00): https://www.facebook.com/share/1DfdzDr18P/
 - ⏭ уже взята (used, 2027-01-01 00:00): https://www.facebook.com/share/1A2DMyX8Br/
-- ✅ чужая страница · 4111 знаков, фото есть · «After Seven Months of Suspecting My Wife of Infidelity, I Walked Into Her Bedroom and Threw Divorce …»
-- ✅ чужая страница · 5043 знаков, фото есть · «On Mother’s Day, my son threw a lavish $38,000 party for his mother-in-law while deliberately ignori…»
-- ✅ чужая страница · 2811 знаков, фото есть · «My daughter-in-law insisted that her three-month-old twins remain bundled up from head to toe, even …»
-- ✅ чужая страница · 4428 знаков, фото есть · «"At my daughter's funeral, my son-in-law pointed at his three daughters and declared, “They're going…»
-- ✅ чужая страница · 3706 знаков, фото есть · «"Three million dollars. Eighteen months of suffering. And two little boys slowly dying inside a bill…»
+- ⏭ уже взята (used, 2027-01-01 13:30): https://www.facebook.com/share/1Di2ueZKPW/
+- ⏭ уже взята (used, 2027-01-01 16:00): https://www.facebook.com/share/1JHJPA436B/
+- ⏭ уже взята (used, 2027-01-01 19:00): https://www.facebook.com/share/1ASLn9cCzw/
+- ⏭ уже взята (used, 2027-01-01 22:00): https://www.facebook.com/share/1H9BAp3Mgv/
+- ⏭ уже взята (used, 2027-01-02 00:00): https://www.facebook.com/share/1D8mcdzBhH/
+- ⏭ уже взята (used, 2027-01-01 11:00): https://www.facebook.com/share/1ARPBWtaN1/
+- ✅ чужая страница · 5595 знаков, фото есть · «"On my wedding day, my brother sank my $150K classic car in a lake. He tossed me the keys and laughe…»
+- ✅ чужая страница · 10530 знаков, фото есть · «"My twelve-year-old sister called me from a diner at midnight, crying, ""Please come get me. Mom and…»
+- ✅ чужая страница · 3925 знаков, фото есть · «My Husband Secretly Took My Best Friend on a Luxury Caribbean Vacation, So I Froze His Access to My …»
+- ✅ чужая страница · 5009 знаков, фото есть · «"I stopped telling Dad I was hurting because he always says I'm lying." My fifteen-year-old daughter…»
+- ✅ чужая страница · 5256 знаков, фото есть · «AFTER 365 DAYS OF SEARCHING FOR HIS MISSING SON, A MILLIONAIRE WAS PUTTING UP A POSTER WHEN A BAREFO…»
+- ✅ чужая страница · 4297 знаков, фото есть · «I went to the hospital to ter:mina:te my pregnancy before divorcing my billionaire husband. The doct…»
 
 ### EN (16 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-24 12:00): https://www.facebook.com/share/1CPLG5Houw/
@@ -561,12 +574,18 @@
 - ⏭ уже взята (used, 2026-12-31 18:00): https://www.facebook.com/share/1GQN4nhW2z/
 - ⏭ уже взята (used, 2026-12-31 21:00): https://www.facebook.com/share/1FDMekszMw/
 - ⏭ уже взята (used, 2027-01-01 00:00): https://www.facebook.com/share/1AR4ShVWmP/
-- ✅ чужая страница · 5615 знаков, фото есть · «During Breakfast, My Mother Announced That My Sister's Twins Would Be Taking Over My Bedroom and Tha…»
-- ✅ чужая страница · 4204 знаков, фото есть · «When I was eighteen, my parents announced that the $20,000 I'd saved would be given to my twenty-fiv…»
-- ✅ чужая страница · 3381 знаков, фото есть · «One year after my divorce, my former mother-in-law encountered me at the hospital. Wearing a triumph…»
-- ✅ чужая страница · 2811 знаков, фото есть · «My daughter-in-law insisted that her three-month-old twins remain bundled up from head to toe, even …»
-- ✅ чужая страница · 4428 знаков, фото есть · «"At my daughter's funeral, my son-in-law pointed at his three daughters and declared, “They're going…»
-- ✅ чужая страница · 2270 знаков, фото есть · «"When I was already ten centimeters dilated and preparing to give birth, my husband announced that h…»
+- ⏭ уже взята (used, 2027-01-01 11:00): https://www.facebook.com/share/1CnA21czMW/
+- ⏭ уже взята (used, 2027-01-01 13:30): https://www.facebook.com/share/1G17ZpqHB5/
+- ⏭ уже взята (used, 2027-01-01 16:00): https://www.facebook.com/share/1G7r5rNo5f/
+- ⏭ уже взята (used, 2027-01-01 19:00): https://www.facebook.com/share/1ASLn9cCzw/
+- ⏭ уже взята (used, 2027-01-01 22:00): https://www.facebook.com/share/1H9BAp3Mgv/
+- ⏭ уже взята (used, 2027-01-02 00:00): https://www.facebook.com/share/1MfCyK7H43/
+- ✅ чужая страница · 3184 знаков, фото есть · «I secretly moved our retirement savings into a new bank account, leaving only $96 behind. The next m…»
+- ✅ чужая страница · 3100 знаков, фото есть · «My son (45M) "forgot" to collect me (73F) from the airport on Christmas Eve. After spending 6 hours …»
+- ✅ чужая страница · 4709 знаков, фото есть · «The day we finalized our divorce, my husband hurled $28 at my face and demanded that I disappear. A …»
+- ✅ чужая страница · 5929 знаков, фото есть · «"Call the police now!" The doctor shouted that at me with my newborn son in front of her. He was sev…»
+- ✅ чужая страница · 4411 знаков, фото есть · «“We used to have a house with a door that locked,” a seven-year-old girl told the millionaire. After…»
+- ✅ чужая страница · 4754 знаков, фото есть · «I moved our pension into a new account and left exactly $96 behind. The next morning, my son came th…»
 
 ### NL+DE+PT+ES (14 стр.) — ждут публикации: 6
 - ⏭ уже взята (used, 2026-11-28 12:00): https://www.facebook.com/share/p/1KuzhenbEh/
@@ -729,10 +748,16 @@
 - ⏭ уже взята (used, 2026-12-31 18:00): https://www.facebook.com/share/1DNfavtbJc/
 - ⏭ уже взята (used, 2026-12-31 21:00): https://www.facebook.com/share/1ChMajMCoX/
 - ⏭ уже взята (used, 2027-01-01 00:00): https://www.facebook.com/share/1Ker4WcUE9/
-- ✅ чужая страница · 4994 знаков, фото есть · «My husband had a vasectomy, yet two months later, I got pregnant. He called me a traitor, left me fo…»
-- ✅ чужая страница · 3054 знаков, фото есть · «My husband, an OB-GYN, helped deliver our daughter's baby. But the moment he saw our newborn grandso…»
-- ✅ чужая страница · 5466 знаков, фото есть · «"While I was holding my three-year-old daughter, my husband's friend pulled my chair out from under …»
-- ✅ чужая страница · 2811 знаков, фото есть · «My daughter-in-law insisted that her three-month-old twins remain bundled up from head to toe, even …»
-- ✅ чужая страница · 4117 знаков, фото есть · «"For three years, my classmates laughed at me for eating lunch with the elderly school janitor every…»
-- ✅ чужая страница · 3726 знаков, фото есть · «"The most powerful man in Chicago was turned away from a restaurant he secretly owned on New Year's …»
+- ⏭ уже взята (used, 2027-01-01 11:00): https://www.facebook.com/share/1FPVW7oA6Q/
+- ⏭ уже взята (used, 2027-01-01 13:30): https://www.facebook.com/share/1G2VpDyw22/
+- ⏭ уже взята (used, 2027-01-01 16:00): https://www.facebook.com/share/1Ctku89Gx4/
+- ⏭ уже взята (used, 2027-01-01 19:00): https://www.facebook.com/share/1ASLn9cCzw/
+- ⏭ уже взята (used, 2027-01-01 22:00): https://www.facebook.com/share/1Du9PRjVSh/
+- ⏭ уже взята (used, 2027-01-02 00:00): https://www.facebook.com/share/1JWrp2LZBf/
+- ✅ чужая страница · 7322 знаков, фото есть · «My Son Wanted My $68,400 Truck for Free. When I Said No, He Told Me to “Get Your Own Place Like a Gr…»
+- ✅ чужая страница · 4897 знаков, фото есть · «"My Daughter-in-Law Said There Was No Room for Me in the Beach House I'd Bought After 38 Years Behin…»
+- ✅ чужая страница · 4205 знаков, фото есть · «My Boss Married A Heiress Three Days After I Resigned—Then Called Me 328 Times When Owen Parker anno…»
+- ✅ чужая страница · 5323 знаков, фото есть · «"Your father fired me, and your brother kicked us out." My husband whispered that to me at midnight,…»
+- ✅ чужая страница · 4297 знаков, фото есть · «I went to the hospital to ter:mina:te my pregnancy before divorcing my billionaire husband. The doct…»
+- ✅ чужая страница · 2093 знаков, фото есть · «I Came Home From My Mistress’s Hotel Expecting My Wife To Be Waiting For Me, Just As She Always Had.…»
 
