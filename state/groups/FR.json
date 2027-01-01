@@ -17876,7 +17876,23 @@
   "2027-01-03 00:00": {
    "langs": {},
    "slot_iso": "2027-01-03T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/982573446_122157997521043653_6459244771378490356_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=erme0s1Z0MUQ7kNvwFNFtEi&_nc_oc=AdpU5gFyMKJA1yGLPu58R0-WgWgeHuOs-v1yNaztsIjspa8I4n3UK3L1_3ProKn_laY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=klQj78kYcieFnqLFWqMOhw&_nc_tpa=Q5bMBQKXP8vs0EZXguBv6vMM9CvxpQyP6Hb2oIcAuwW7pOVr0u6s42peSAVvXB6nfmih7JwVB1svJJ3u7g&oh=00_AQaDxZYLFUflNnYQyfztCie2hRsL0zCoabaFmKSbFqgabQ&oe=6B3DF271",
+    "link": "https://www.facebook.com/share/1AFRFh1Zam/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "I walked into the wrong hospital room carrying white roses for my fiancée, only to find the beautiful wife I had divorced three years earlier sitting beside a sick little boy. I was one of Seattle's wealthiest businessmen, but the moment that child looked at me with my unmistakable gray eyes, the flowers slipped from my hands. I hadn't even known she was pregnant when she left me — and when she finally showed me the document that had kept her silent for three years, I recognized my own initials on an agreement I had never approved.\nThe Little Boy in Room 407\n\nOn a rainy Wednesday afternoon in Seattle, I walked into a hospital carrying a bouquet of white roses for the woman I was supposed to marry, never imagining that a simple mistake in reading a room number would lead me back to the woman I had spent three years trying to forget.\n\nMy name is Harrison Bennett, and at forty-one, I was the founder and chief executive of Bennett Industries, a multibillion-dollar corporation specializing in renewable energy, advanced manufacturing, and commercial development. I owned homes in places most people dreamed of visiting, employed thousands of people across the country, and had grown accustomed to being recognized wherever I went, yet beneath the carefully maintained appearance of a successful life, there was an emptiness I had learned to disguise with an increasingly demanding schedule.\n\nMy fiancée, Audrey Kensington, was the daughter of a prominent industrial investor, and although we respected each other, neither of us pretended that our engagement was the culmination of some extraordinary love story. Our families had been discussing a major corporate partnership for nearly a year, and our marriage seemed to everyone around us like a natural extension of that arrangement.\n\nAudrey had injured her wrist during a horseback riding lesson that morning, and although her doctor assured me that she would recover without complications, I promised to stop by the hospital before returning to my office.\n\nAs I stepped out of the elevator at Evergreen Memorial Hospital, my phone rang with an urgent question concerning a manufacturing acquisition, and while discussing the matter with my chief financial officer, I glanced distractedly at the numbers beside the doors.\n\nI entered Room 407 instead of Room 470.\n\n“Audrey, I'm sorry I'm running a little—”\n\nThe rest of my sentence disappeared when the woman sitting beside the hospital bed turned toward me.\n\nIt was Natalie.\n\nMy former wife was wearing an inexpensive cream-colored cardigan over a faded blue shirt, and her chestnut hair was gathered into a loose ponytail. She looked thinner than I remembered, and there were faint shadows beneath her beautiful green eyes, but there was no mistaking the woman whose photograph I had once carried inside my wallet.\n\n“Natalie?”\n\nShe rose so quickly that the chair scraped against the floor.\n\n“Harrison, what are you doing here?”\n\nBefore I could answer, a little boy lying beneath a pale yellow hospital blanket began coughing, and Natalie immediately turned toward him, placing her hand against his forehead with the instinctive tenderness of a mother.\n\nHe couldn't have been more than three years old. His dark brown hair curled slightly around his ears, a small oxygen tube rested beneath his nose, and he was holding a stuffed blue elephant against his chest.\n\nWhen he opened his eyes and looked directly at me, the bouquet slipped from my fingers.\n\nHis eyes were the same unusual shade of slate gray as mine, with the same darker ring around the iris that had appeared in photographs of my father and grandfather.\n\nI looked from the child to Natalie, suddenly aware of how little I understood about the life she had lived since leaving me.\n\n“How old is he?” I asked.\n\nNatalie moved closer to the bed.\n\n“You shouldn't be here.”\n\n“Please, Natalie. How old is your little boy?”\n\nHer lips trembled, and although she tried to maintain her composure, the expression on her face answered my question before she spoke.\n\n“He's two years and eight months.”\n\nI calculated the dates almost immediately.\n\nThree years and three months had passed since she had walked out of our marriage.\n\n“Is he my son?”\n\nNatalie closed her eyes briefly, then nodded.\n\nIn that moment, every accomplishment I had spent my adult life pursuing seemed strangely insignificant beside the little boy watching me from his hospital bed.\n(I know you’re curious to discover what happens next, so please continue reading the story in the comments below. Thank you for your patience and understanding. Please leave a “Entire” comment and give us a “Like” to receive the full story.) 👇",
+    "wp_media_id": 41565,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270103-0000-fr.jpg"
+   },
+   "source_key": "post:61581309613138_122157997629043653",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-23T22:25:41+00:00",
@@ -20009,6 +20025,14 @@
    "page_id": "61581309613138",
    "slot": "2027-01-01 13:30",
    "status": "used"
+  },
+  "post:61581309613138_122157997629043653": {
+   "fingerprint": "0dc798d2c7ce1cb96496",
+   "link": "https://www.facebook.com/share/1AFRFh1Zam/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2027-01-03 00:00",
+   "status": "reserved"
   },
   "post:61585117295331_122157355461170576": {
    "fingerprint": "f225297a62354863a1c8",
