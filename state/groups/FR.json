@@ -48,6 +48,7 @@
   "ca2a6d7657e9863d5e36": "2026-12-26T22:33:21+00:00",
   "cac8517ea34fd9f3a95f": "2026-12-23T23:31:22+00:00",
   "d5fb35f4d76c1b9fb894": "2026-12-31T07:15:16+00:00",
+  "d7176b488e0a8fd38d3d": "2027-01-01T22:10:35+00:00",
   "d75f856dfa11f55a785e": "2026-12-31T07:37:33+00:00",
   "d9c7e5472396855a83d0": "2026-12-29T21:46:23+00:00",
   "de65ee9f2dfcde286935": "2026-12-26T22:52:46+00:00",
@@ -16469,7 +16470,74 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle a saccagé notre maison pour le Nouvel An, mais quand mon mari a invité Brooke à dîner, personne ne s'attendait à ce qui l'attendait derrière la porte",
+     "warnings": [
+      "длина текста FB 614 слов (исходник 533, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41513,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/989100009_1768433134675378_9218178653164502591_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yJ-nAeeHlSEQ7kNvwG6kx7-&_nc_oc=Adpp4j9lFzQKsYYg5VCy_hgdj2iEu9E0N0817fmEnM3VwfaLJCyU3M8YZHNESwPDhEg&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ADqbNqUEAAAA&_nc_gid=ijwLqQEZ9ra_G_tbyziecw&_nc_tpa=Q5bMBQLjHEuGzMlhG2vJnOOvX0FCpcpbPz7rxsrdWuePPrC4D2EjQ2w8ntG6Mvi2cPblBG0Mp3Ssqemb2Q&oh=00_AQb-So3yrjr-Qsn-Lypt3RUFxuUqs6RbdGKxLXdo3TPFeg&oe=6B3E12ED",
@@ -16481,7 +16549,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1100-fr.jpg"
    },
    "source_key": "post:100045261260562_1768433334675358",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17540,7 +17608,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1687262506401111": {
    "fingerprint": "4b4200f3761bc61f94a0",
