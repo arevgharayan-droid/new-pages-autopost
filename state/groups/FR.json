@@ -16754,7 +16754,23 @@
    "adhoc": true,
    "langs": {},
    "slot_iso": "2027-01-02T13:30:00+04:00",
-   "status": "new"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939768447_1767696301415728_901986529957422432_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Yngk3_AaJ_wQ7kNvwEHfVRT&_nc_oc=AdoqCYEeTJQSLskGbubrVsrZKTLAhY1gMTTon7hCval2mgulPCE1Kd8OFBD61PAEiSE&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mBOJkBhkSR57eW9vEnj7tg&_nc_tpa=Q5bMBQJaPhcanx-8vYKdLsk_dpiuJ0-UypD_U3vUNdHEdsvnmkzlxx1-esZymy9RDLBQnLgvMn3zNJ8tKA&oh=00_AQbFer7VeH9bSeSKC7etllJMEvRCr-g9iCfTX3pw2R3mRA&oe=6B3E0BD2",
+    "link": "https://www.facebook.com/share/1EWJUj5VZY/",
+    "origin": "manual",
+    "page_id": "100045261260562",
+    "text": "I married a woman with five children, only for her to walk out on us the very next morning — five years later, she showed up at our new home with an unbelievable demand.\n\nI was 39 when I unexpectedly ran into my high school sweetheart, Laurel, at a supermarket.\n\nShe was struggling with a shopping cart while keeping an eye on five children, the youngest barely a year old.\n\nHer husband had walked out, leaving her to raise them alone.\n\nI started helping whenever possible. Before long, I was fixing bicycles, attending school performances, and making Sunday morning pancakes for five hungry kids.\n\nIn my twenties, I'd learned I couldn't have biological children. Yet these five little ones had welcomed me into their lives.\n\nI fell in love with Laurel again. Within a year, I proposed and promised to adopt all five children.\n\nAt our wedding, her eldest son hugged me tightly and whispered,\n\n\"Does this mean we finally get to keep you, Dad?\"\n\nGood Lord, I nearly cried.\n\nBut the following morning, I woke to find Laurel dragging a suitcase downstairs.\n\n\"Sweetheart, where are you going?\" I asked, still half asleep.\n\nShe turned toward me, slipped off her wedding ring, and placed it on the hallway table.\n\n\"You wanted children so badly, didn’t you? Well, they’re all yours now. I’ve wasted enough of my life raising them. It’s my turn to be happy.\"\n\nI rushed after her, begging her not to leave.\n\n\"Oh, don’t be pathetic,\" she snapped. \"Do you honestly think I would’ve married you if I hadn’t needed someone to take those kids off my hands?\"\n\nBefore I could respond, she slammed the car door and drove away.\n\nInside, her little daughter came downstairs in her pajamas, dragging her blanket.\n\n\"Daddy, can you make pancakes?\"\n\nI swallowed my tears and grabbed the frying pan.\n\nFor months, I tried locating Laurel, but she'd disappeared.\n\nEventually, with help from a family law attorney, I legally adopted all five children.\n\nThe following five years weren't easy.\n\nPeople called me foolish for raising another man's children.\n\nBut they were my children.\n\nAnd I'd never been happier.\n\nAfter years of working overtime and saving every possible dollar, I finally bought us a modest four-bedroom house.\n\nYesterday, we enjoyed our first family dinner in our new home, eating from paper plates because most of our belongings were still packed.\n\nThen the doorbell rang.\n\nRead the rest of this story in the comment section of THIS post. 👇",
+    "wp_media_id": 41522,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1330-fr.jpg"
+   },
+   "source_key": "post:100045261260562_1767696448082380",
+   "status": "preparing",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   },
   "2027-01-02 15:00": {
    "langs": {},
@@ -17789,6 +17805,14 @@
    "page_id": "100045261260562",
    "slot": "2026-12-31 12:00",
    "status": "used"
+  },
+  "post:100045261260562_1767696448082380": {
+   "fingerprint": "5aafaa114988e2ab5185",
+   "link": "https://www.facebook.com/share/1EWJUj5VZY/",
+   "origin": "manual",
+   "page_id": "100045261260562",
+   "slot": "2027-01-02 13:30",
+   "status": "reserved"
   },
   "post:100045261260562_1768433334675358": {
    "fingerprint": "8aab773fd8bad52c7d33",
