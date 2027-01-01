@@ -16762,12 +16762,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142782763478092_1648844600376466",
        "error": null,
        "last_attempt": "2027-01-01T02:22:13+04:00",
        "mode": "schedule",
        "photo_id": "122142782709478092",
        "post_id": "1359229170603183_122142782763478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Mon mari, gynécologue, a mis notre petit-fils au monde, puis il a exigé que notre fille le confie à l'adoption : « Je sais qui est le père",
@@ -16822,7 +16824,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1600-fr.jpg"
    },
    "source_key": "post:100064230806326_1610955601055451",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
