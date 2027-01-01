@@ -16264,12 +16264,14 @@
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132182719419554_1910660923277981",
        "error": null,
        "last_attempt": "2027-01-01T02:35:41+04:00",
        "mode": "schedule",
        "photo_id": "122132182665419554",
        "post_id": "1332465683280302_122132182719419554",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "He Dropped a $250,000 Check on My Hospital Tray While I Was in Labor, But He Never Noticed What the Monitor Was Showing",
@@ -16332,7 +16334,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-en.jpg"
    },
    "source_key": "post:61572044756992_122140489202734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
