@@ -27,6 +27,7 @@
   "18c14bc79727cf1f1052": "2026-12-29T21:58:45+00:00",
   "18c3b4c95150cb83aa6c": "2026-12-19T11:25:50+00:00",
   "1a43f685da7928646082": "2026-12-25T22:54:26+00:00",
+  "1abc963d53ba2b786954": "2027-01-01T22:34:50+00:00",
   "1b6618a094dbb533d157": "2026-12-26T22:33:28+00:00",
   "1b8a710a5b68c06964cc": "2026-12-26T22:44:43+00:00",
   "1dece106ebb3414a3087": "2026-12-25T22:54:26+00:00",
@@ -64,6 +65,7 @@
   "42a2114dbba602aeda5b": "2026-12-19T11:19:45+00:00",
   "42c3afcf21a06936adcc": "2026-12-26T22:50:48+00:00",
   "43ecc0a9606f2bc59772": "2026-12-23T23:18:40+00:00",
+  "444c04f3b17a8f4c2b54": "2027-01-01T22:34:50+00:00",
   "44ed5658b87776ab72f5": "2026-12-19T21:59:13+00:00",
   "45b03dfdaad70d23b31d": "2026-12-29T01:45:11+00:00",
   "481ddcc15fd93d489590": "2026-12-31T22:13:57+00:00",
@@ -154,6 +156,7 @@
   "a24c58678d1dbcaaa627": "2026-12-25T22:49:20+00:00",
   "a27455fcd80113033d70": "2026-12-23T20:51:17+00:00",
   "a315f8b8635be2e8d7cb": "2026-12-31T22:32:27+00:00",
+  "a45ae89fc69c63c24961": "2027-01-01T22:34:50+00:00",
   "a5ed63265b9307a2b249": "2026-12-29T01:33:45+00:00",
   "a68b4f0f283bb24ba78f": "2026-12-27T22:10:18+00:00",
   "a6939800793dfeba57cc": "2026-12-19T17:48:47+00:00",
@@ -169,6 +172,7 @@
   "af85ac92de63ce0b5d08": "2026-12-31T07:37:09+00:00",
   "afe37382aa4be9bd0ac5": "2026-12-19T15:24:40+00:00",
   "b071320feeba2edd17c0": "2026-12-25T05:48:04+00:00",
+  "b1cc4ac3ee2db870691d": "2027-01-01T22:34:50+00:00",
   "b336f63ba2c7c5bc2672": "2026-12-27T22:04:19+00:00",
   "b3931d686c27f022ba4e": "2026-12-25T05:42:23+00:00",
   "b4085c3f7dffeccfe46b": "2026-12-27T22:21:39+00:00",
@@ -17426,9 +17430,117 @@
    }
   },
   "2027-01-03 00:00": {
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Als er aus dem Hotel seiner Geliebten nach Hause kam, war das Babybett leer – nur der Ehering seiner Frau lag noch da",
+     "warnings": [
+      "длина текста FB 246 слов (исходник 375, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41556,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Volví del hotel de mi amante y encontré la cuna de mi bebé vacía y el anillo de mi esposa junto a una nota",
+     "warnings": [
+      "длина текста FB 310 слов (исходник 375, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41558,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Ik kwam thuis van het hotel van mijn minnares en vond de wieg van mijn baby leeg, met alleen de trouwring van mijn vrouw en een briefje",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41555,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Voltei do hotel da amante e encontrei o berço do meu filho vazio, a aliança da minha esposa e um bilhete que dizia tudo",
+     "warnings": [
+      "длина текста FB 300 слов (исходник 375, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41557,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-03T00:00:00+04:00",
-   "status": "no_source"
+   "source": {
+    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/984633071_122158121043043653_4842777083584583393_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ZLS90BvXhBAQ7kNvwGDVRhH&_nc_oc=AdopPuYW3dfXe5OnWsgjqZOqgzlDz3sV4n6hNO27Cml4BhT04itm6sZ1IyJ1-DXSyqM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=vlDB8arnFkeg9aT_3XInbA&_nc_tpa=Q5bMBQJAlLl8008xBhyD2FkqoaT04tc6Xnq_l_tu_nsoADFBm5L1rTfJTkJBehmtxS1a2_-03uz_w-tmiw&oh=00_AQYYMzEpnqHTGLQ9I41JFrK8pWy9rAqG9-_qEFNbevWlsQ&oe=6B3E1196",
+    "link": "https://www.facebook.com/share/1CpQkJcjgL/",
+    "origin": "manual",
+    "page_id": "61581309613138",
+    "text": "I Came Home From My Mistress’s Hotel Expecting My Wife To Be Waiting For Me, Just As She Always Had. Instead, My Three-Month-Old Son’s Crib Was Empty, And Her Wedding Ring Lay Beside A Note: “Don’t Come Looking For The Family You Chose To Neglect.” I Called My Lawyer, Demanding My Son Back, Still Believing I Could Keep The House, The Money, And Everything We Had Built Together. But My Wife Hadn’t Spent Those Sleepless Nights Just Caring For Our Baby. When My Lawyer Opened Her File, I Finally Understood Why She Had Left Without Asking Me For A Single Penny\n\nI Returned From a Night With Another Woman and Found My Baby’s Crib Empty\n\n“Where is my little boy? Where did you take him?”\n\nMy voice echoed through the upstairs hallway of our beautiful home in Westport, Connecticut, but nobody answered.\n\nI stood in the nursery, staring at an empty crib. The baby clothes were gone, the shelves had been cleared, and the little stuffed elephant my wife had purchased before our son was born had disappeared.\n\nEven the diaper bag was missing.\n\nOnly a few hours earlier, I had been waking up beside another woman in a luxurious Manhattan hotel. Now, with the scent of her perfume still on my shirt, I was discovering that my wife had left with our three-month-old baby.\n\nMy name is Nolan Whitaker. Until that morning, I believed I had everything a man could possibly want: a successful consulting business, a beautiful home, a devoted wife, and a woman who made me feel young and important whenever I wanted to escape my responsibilities.\n\nI never imagined that the person I had underestimated most would be the one who finally brought my comfortable world crashing down.\n\nI hurried downstairs and noticed something shining on the kitchen counter.\n\nIt was my wife's wedding ring.\n\n------------------------\n\n❤️ A heartfelt thank you to all our wonderful readers for your continued love and support!\n\nReady to find out how the story ends? Part 2 is waiting for you in the first c0mment. If you don’t see it, simply tap “All C0mments.”\n\n[Type “L00k” and tap LI:ke if you’re ready to keep reading!] 👇",
+    "wp_media_id": 41554,
+    "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270103-0000-pt.jpg"
+   },
+   "source_key": "post:61581309613138_122158121193043653",
+   "status": "prepared",
+   "wp_site": {
+    "comment_link_format": "https://1tari.ru/?p={wp_id}",
+    "key_secret": "WP_API_KEY",
+    "url": "https://1tari.ru",
+    "wp_auth": "make_connector"
+   }
   }
  },
  "source_cutoff": "2026-11-27T23:15:49+00:00",
@@ -19269,6 +19381,14 @@
    "origin": "manual",
    "page_id": "61581309613138",
    "slot": "2026-12-31 21:00",
+   "status": "used"
+  },
+  "post:61581309613138_122158121193043653": {
+   "fingerprint": "b6a50f2ffd06e21b9b8b",
+   "link": "https://www.facebook.com/share/1CpQkJcjgL/",
+   "origin": "manual",
+   "page_id": "61581309613138",
+   "slot": "2027-01-03 00:00",
    "status": "used"
   },
   "post:61585117295331_122156953599170576": {
