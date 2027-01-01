@@ -1,6 +1,7 @@
 {
  "enabled_since": "2026-11-24T02:25:41+04:00",
  "output_fps": {
+  "0276c698c469bcb32077": "2027-01-01T22:17:08+00:00",
   "0941a3417d2dc40735f2": "2026-12-27T22:17:51+00:00",
   "0a1da25062731b126228": "2026-12-27T22:23:46+00:00",
   "0e07bc7b40da14ce1db1": "2026-12-19T11:26:25+00:00",
@@ -16752,7 +16753,74 @@
   },
   "2027-01-02 13:30": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "FR": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Elle m'a épousé, puis est partie dès le lendemain en me laissant ses cinq enfants — cinq ans plus tard, elle a sonné à notre nouvelle porte avec une exigence incroyable",
+     "warnings": [
+      "длина текста FB 502 слов (исходник 427, цель ±10%)"
+     ],
+     "wp_error": null,
+     "wp_id": 41524,
+     "wp_status": "future"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T13:30:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939768447_1767696301415728_901986529957422432_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Yngk3_AaJ_wQ7kNvwEHfVRT&_nc_oc=AdoqCYEeTJQSLskGbubrVsrZKTLAhY1gMTTon7hCval2mgulPCE1Kd8OFBD61PAEiSE&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=mBOJkBhkSR57eW9vEnj7tg&_nc_tpa=Q5bMBQJaPhcanx-8vYKdLsk_dpiuJ0-UypD_U3vUNdHEdsvnmkzlxx1-esZymy9RDLBQnLgvMn3zNJ8tKA&oh=00_AQbFer7VeH9bSeSKC7etllJMEvRCr-g9iCfTX3pw2R3mRA&oe=6B3E0BD2",
@@ -16764,7 +16832,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1330-fr.jpg"
    },
    "source_key": "post:100045261260562_1767696448082380",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17812,7 +17880,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 13:30",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100045261260562_1768433334675358": {
    "fingerprint": "8aab773fd8bad52c7d33",
