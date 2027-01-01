@@ -35,6 +35,7 @@
   "21c5facba8630d02417e": "2026-12-26T22:55:49+00:00",
   "21e7ff580f3c744f27ca": "2026-12-25T05:36:16+00:00",
   "223fa665c865f9f09bdf": "2026-12-29T01:45:11+00:00",
+  "22984c985da75c04cd71": "2027-01-01T22:10:55+00:00",
   "2442ae8a59651b047f5e": "2026-12-29T22:09:56+00:00",
   "27e8cf2f9c8abf06c725": "2026-12-26T22:44:43+00:00",
   "283625d5703afed9cbee": "2026-12-29T01:27:44+00:00",
@@ -92,6 +93,7 @@
   "629f6af4437a5be055c0": "2026-12-19T19:20:37+00:00",
   "65c146afbe2d2df3ebb8": "2026-12-23T23:24:46+00:00",
   "662d9b84132a37691868": "2026-12-25T05:42:23+00:00",
+  "67fa073fef339b7ba3dd": "2027-01-01T22:10:55+00:00",
   "68cbf41e80db357b306c": "2026-12-29T22:09:56+00:00",
   "6ce26d74ce313319655f": "2026-12-27T21:58:14+00:00",
   "6e6e7496d711d46608fb": "2026-12-27T22:10:18+00:00",
@@ -136,6 +138,7 @@
   "9b64cde98f3c388adaf4": "2026-12-31T22:20:46+00:00",
   "9c57fa459dbca9de6e02": "2026-12-29T21:58:45+00:00",
   "a06115a1187ddd5a9c53": "2026-12-19T11:25:50+00:00",
+  "a0611f3c8713a386b651": "2027-01-01T22:10:55+00:00",
   "a0ae5d31a00c4e93d565": "2026-12-31T22:26:33+00:00",
   "a0c9da623cdc1af33166": "2026-12-23T23:06:07+00:00",
   "a1178171a5aa05074e70": "2026-12-29T01:39:25+00:00",
@@ -163,6 +166,7 @@
   "b3931d686c27f022ba4e": "2026-12-25T05:42:23+00:00",
   "b4085c3f7dffeccfe46b": "2026-12-27T22:21:39+00:00",
   "b5f2bb12c7410c3dfd4e": "2026-12-26T22:55:49+00:00",
+  "ba4f0a670955d858a57b": "2027-01-01T22:10:55+00:00",
   "ba5a2dd8292c0b53c923": "2026-12-29T01:39:25+00:00",
   "ba7d24d9376b65f45228": "2026-12-31T22:32:27+00:00",
   "bb72c95e7e69f2e06af0": "2026-12-29T22:04:19+00:00",
@@ -16307,7 +16311,93 @@
   },
   "2027-01-02 11:00": {
    "adhoc": true,
-   "langs": {},
+   "langs": {
+    "AR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "CS": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "DE": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mein Sohn wollte meinen Truck für 68.400 Dollar umsonst – ich ging in 12 Minuten, und elf Jahre später stand er vor meinem Haus in Montana und sagte: „Wir sind endlich zu Hause",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41516,
+     "wp_status": "future"
+    },
+    "EN": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "ES": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mi hijo me echó por negarme a darle mi camioneta de $68,400. Once años después llegó a mi casa en Montana y dijo: «Por fin estamos en casa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41518,
+     "wp_status": "future"
+    },
+    "FR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "IT": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "NL": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Mijn zoon wilde mijn truck van $68.400 gratis hebben en stuurde me weg. Elf jaar later stond hij voor mijn lodge in Montana en zei: \"Eindelijk thuis.",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41515,
+     "wp_status": "future"
+    },
+    "PL": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "PT": {
+     "backend": "subscription",
+     "gen_error": null,
+     "generated": true,
+     "pages": {},
+     "title": "Meu Filho Exigiu Minha Caminhonete de Graça e Mandou Eu “Arrumar Meu Canto Como Homem Adulto”. Onze Anos Depois, Ele Apareceu na Minha Casa em Montana e Disse: “Finalmente Chegamos em Casa",
+     "warnings": [],
+     "wp_error": null,
+     "wp_id": 41517,
+     "wp_status": "future"
+    },
+    "RO": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "RU": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "TR": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    },
+    "UK": {
+     "pages": {},
+     "skipped": "нет подключённых страниц"
+    }
+   },
+   "prepared": true,
    "slot_iso": "2027-01-02T11:00:00+04:00",
    "source": {
     "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/989385077_1767701258081899_1441354339970267965_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Y4rUnWW-lQcQ7kNvwHeYgqG&_nc_oc=AdqTP7c0gCVHWhR-62SnR9DB3KmAH3iEDF-CP9ksSv_nHPTmlxZc_SOEjOAe6AmemZY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=Px6OST0MBHRR5amu_VO2Sg&_nc_tpa=Q5bMBQLThkB0SBr9uU2Czsz32jXHTGdmElyx_CKn69qIKjzHj8GuLLCufWlJ2zveTGAZAnTuZNWIANcLdw&oh=00_AQZCWMO5L6GHunnzXrJeKqEdv1ReZUinTLGVOYp-jYcdKA&oe=6B3DF499",
@@ -16319,7 +16409,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1100-pt.jpg"
    },
    "source_key": "post:100045261260562_1767701394748552",
-   "status": "preparing",
+   "status": "prepared",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
@@ -17303,7 +17393,7 @@
    "origin": "manual",
    "page_id": "100045261260562",
    "slot": "2027-01-02 11:00",
-   "status": "reserved"
+   "status": "used"
   },
   "post:100053521322779_1705965254530836": {
    "fingerprint": "31d3963b0752613db311",
