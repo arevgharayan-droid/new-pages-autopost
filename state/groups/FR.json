@@ -16745,12 +16745,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122142783627478092_1983567109755810",
        "error": null,
        "last_attempt": "2027-01-01T02:28:42+04:00",
        "mode": "schedule",
        "photo_id": "122142783597478092",
        "post_id": "1359229170603183_122142783627478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle ne laissait jamais enlever les combinaisons de ses jumeaux de trois mois, mais la veille de Noël, ce que j'ai découvert m'a fait pleurer",
@@ -16805,7 +16807,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270101-1900-fr.jpg"
    },
    "source_key": "post:100064230806326_1611645357653142",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
