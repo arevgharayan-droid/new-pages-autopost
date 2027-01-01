@@ -1944,7 +1944,7 @@
   "522563040946534_122198675942740204": "2027-01-01T12:13:49+00:00",
   "522563040946534_122198676458740204": "2027-01-01T15:13:41+00:00",
   "522563040946534_122198676806740204": "2027-01-01T18:14:19+00:00",
-  "522563040946534_122198677346740204": "2026-12-31T22:43:06+00:00",
+  "522563040946534_122198677346740204": "2027-01-01T20:13:49+00:00",
   "522563040946534_122198678372740204": "2027-01-01T07:13:49+00:00"
  },
  "slots": {
@@ -17298,21 +17298,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132296617497242_1693395699183483",
        "error": null,
        "last_attempt": "2027-01-01T02:42:01+04:00",
        "mode": "schedule",
        "photo_id": "122132296557497242",
        "post_id": "1429453570242845_122132296617497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198677346740204_2216610935634985",
        "error": null,
        "last_attempt": "2027-01-01T02:43:04+04:00",
        "mode": "schedule",
        "photo_id": "122198677292740204",
        "post_id": "522563040946534_122198677346740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Due gemelli di sette anni si spegnevano in una villa da miliardari: quando la nuova tata ha sentito quell'odore nel corridoio, la governante ha iniziato a tremare",
@@ -17363,7 +17367,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-0000-it.jpg"
    },
    "source_key": "post:61572044756992_122140535906734825",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
