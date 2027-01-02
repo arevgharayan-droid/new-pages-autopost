@@ -1817,7 +1817,7 @@
   "1332465683280302_122132344257419554": "2027-01-02T09:43:23+00:00",
   "1332465683280302_122132344899419554": "2027-01-02T12:13:26+00:00",
   "1332465683280302_122132345793419554": "2027-01-02T15:13:24+00:00",
-  "1332465683280302_122132346669419554": "2027-01-01T22:32:53+00:00",
+  "1332465683280302_122132346669419554": "2027-01-02T17:43:47+00:00",
   "1332465683280302_122132347233419554": "2027-01-01T22:38:55+00:00"
  },
  "slots": {
@@ -16299,21 +16299,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150804043384397_3435636516825361",
        "error": null,
        "last_attempt": "2027-01-02T02:36:39+04:00",
        "mode": "schedule",
        "photo_id": "122150803989384397",
        "post_id": "1305129636009664_122150804043384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132346669419554_2178795809410360",
        "error": null,
        "last_attempt": "2027-01-02T02:32:50+04:00",
        "mode": "schedule",
        "photo_id": "122132346615419554",
        "post_id": "1332465683280302_122132346669419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "A Millionaire Followed His Collapsed Housekeeper Home and Found Her Living Under a Bridge With Three Children",
@@ -16378,7 +16382,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-2130-en.jpg"
    },
    "source_key": "post:100067526447776_1501559092104958",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
