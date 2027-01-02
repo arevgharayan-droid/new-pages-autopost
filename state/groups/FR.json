@@ -16748,12 +16748,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143027959478092_1709987174496459",
        "error": null,
        "last_attempt": "2027-01-02T02:37:41+04:00",
        "mode": "schedule",
        "photo_id": "122143027905478092",
        "post_id": "1359229170603183_122143027959478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Prenez ma petite sœur, moi je me débrouillerai » : une fillette de 8 ans, pieds nus, supplie un millionnaire, qui découvre alors que son entreprise est responsable du drame de sa famille",
@@ -16808,7 +16810,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-2130-fr.jpg"
    },
    "source_key": "post:100067526447776_1501643018763232",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
