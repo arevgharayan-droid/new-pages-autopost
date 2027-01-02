@@ -2098,7 +2098,7 @@
   "522563040946534_122198676806740204": "2027-01-01T18:14:19+00:00",
   "522563040946534_122198677346740204": "2027-01-01T20:13:49+00:00",
   "522563040946534_122198678372740204": "2027-01-01T07:13:49+00:00",
-  "522563040946534_122198767160740204": "2027-01-01T22:16:46+00:00",
+  "522563040946534_122198767160740204": "2027-01-02T07:13:45+00:00",
   "522563040946534_122198767658740204": "2027-01-01T22:23:35+00:00",
   "522563040946534_122198768192740204": "2027-01-01T22:30:07+00:00",
   "522563040946534_122198768810740204": "2027-01-01T22:36:30+00:00",
@@ -17175,21 +17175,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132501835497242_1811043136624335",
        "error": null,
        "last_attempt": "2027-01-02T02:14:19+04:00",
        "mode": "schedule",
        "photo_id": "122132501799497242",
        "post_id": "1429453570242845_122132501835497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198767160740204_1637571438128490",
        "error": null,
        "last_attempt": "2027-01-02T02:16:43+04:00",
        "mode": "schedule",
        "photo_id": "122198767130740204",
        "post_id": "522563040946534_122198767160740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Il giorno del mio matrimonio mio fratello ha affondato in un lago l'auto d'epoca di mio nonno da 150.000 dollari, ma non aveva controllato il bagagliaio",
@@ -17240,7 +17244,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1100-it.jpg"
    },
    "source_key": "post:100045261260562_1768623874656304",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
