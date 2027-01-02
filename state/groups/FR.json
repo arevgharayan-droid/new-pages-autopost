@@ -16569,12 +16569,14 @@
       },
       "1359229170603183": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122143024077478092_1735829061508800",
        "error": null,
        "last_attempt": "2027-01-02T02:11:50+04:00",
        "mode": "schedule",
        "photo_id": "122143024023478092",
        "post_id": "1359229170603183_122143024077478092",
-       "status": "published"
+       "status": "done"
       }
      },
      "title": "Elle a saccagé notre maison pour le Nouvel An, mais quand mon mari a invité Brooke à dîner, personne ne s'attendait à ce qui l'attendait derrière la porte",
@@ -16631,7 +16633,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1100-fr.jpg"
    },
    "source_key": "post:100045261260562_1768433334675358",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
