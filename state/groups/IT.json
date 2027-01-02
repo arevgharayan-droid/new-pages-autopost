@@ -6,7 +6,6 @@
   "1a471eb420f8874b82b0": "2026-12-19T15:24:26+00:00",
   "2317d16f1ae82a924000": "2026-12-23T23:11:38+00:00",
   "249b5b351631825c5765": "2026-12-31T22:08:55+00:00",
-  "28ab5429edade302822a": "2026-12-19T11:26:14+00:00",
   "29a0bc45384d6d0b92f5": "2026-12-31T22:27:50+00:00",
   "2b9f667b5cb2fc493a04": "2026-12-29T21:46:37+00:00",
   "371a87db33a209f2a376": "2026-12-29T22:12:39+00:00",
@@ -59,7 +58,6 @@
   "e2241e2f066ee2179c04": "2026-12-27T22:11:08+00:00",
   "e785e26caddc82ac889d": "2026-12-26T22:59:17+00:00",
   "eb6ff5b3ae89d0ff156e": "2026-12-31T07:15:16+00:00",
-  "eda80859c4287a247e78": "2026-12-19T11:19:37+00:00",
   "f415c913f540cad8def4": "2026-12-23T23:25:08+00:00",
   "fe09641ff155aa681da4": "2026-12-26T22:52:51+00:00"
  },
@@ -604,8 +602,6 @@
   "1217618344768420_122169345969389381": "2027-01-01T22:33:10+00:00",
   "1217618344768420_122169346995389381": "2027-01-01T22:39:35+00:00",
   "1217618344768420_122169348231389381": "2027-01-01T22:44:24+00:00",
-  "122114596046586586": "2026-12-19T11:20:56+00:00",
-  "122114596478586586": "2026-12-19T11:27:38+00:00",
   "122114610410586586": "2026-12-19T15:25:36+00:00",
   "122114614664586586": "2026-12-19T17:50:09+00:00",
   "122114616764586586": "2026-12-19T19:21:56+00:00",
@@ -664,8 +660,6 @@
   "122115348110586586": "2027-01-01T22:32:13+00:00",
   "122115348488586586": "2027-01-01T22:38:32+00:00",
   "122115348788586586": "2027-01-01T22:43:49+00:00",
-  "122120548028628580": "2026-12-19T11:21:41+00:00",
-  "122120548712628580": "2026-12-19T11:28:24+00:00",
   "122120565068628580": "2026-12-19T15:26:21+00:00",
   "122120573666628580": "2026-12-19T17:50:57+00:00",
   "122120576906628580": "2026-12-19T19:22:43+00:00",
@@ -724,8 +718,6 @@
   "122121358580628580": "2027-01-01T22:32:48+00:00",
   "122121358994628580": "2027-01-01T22:39:11+00:00",
   "122121359294628580": "2027-01-01T22:44:12+00:00",
-  "122121982934456031": "2026-12-19T11:20:08+00:00",
-  "122121983240456031": "2026-12-19T11:26:53+00:00",
   "122121991826456031": "2026-12-19T15:24:51+00:00",
   "122121998048456031": "2026-12-19T17:49:24+00:00",
   "122122004024456031": "2026-12-19T19:21:10+00:00",
@@ -784,8 +776,6 @@
   "122122714118456031": "2027-01-01T22:31:26+00:00",
   "122122714616456031": "2027-01-01T22:37:49+00:00",
   "122122714976456031": "2027-01-01T22:43:25+00:00",
-  "122125812327509673": "2026-12-19T11:22:29+00:00",
-  "122125813359509673": "2026-12-19T11:29:10+00:00",
   "122125864671509673": "2026-12-19T15:27:04+00:00",
   "122125897803509673": "2026-12-19T17:51:42+00:00",
   "122125912671509673": "2026-12-19T19:23:29+00:00",
@@ -844,20 +834,14 @@
   "122128565361509673": "2027-01-01T22:33:32+00:00",
   "122128566267509673": "2027-01-01T22:39:57+00:00",
   "122128566807509673": "2027-01-01T22:44:35+00:00",
-  "122128735569497242": "2026-12-19T11:23:14+00:00",
-  "122128738971497242": "2026-12-19T11:29:56+00:00",
   "122128804953497242": "2026-12-19T15:27:48+00:00",
   "122128843995497242": "2026-12-19T17:52:28+00:00",
   "122128860129497242": "2026-12-19T19:24:15+00:00",
   "122128902225497242": "2026-12-19T22:02:51+00:00",
-  "122129298015305013": "2026-12-19T11:23:39+00:00",
-  "122129298621305013": "2026-12-19T11:30:20+00:00",
   "122129314905305013": "2026-12-19T15:28:10+00:00",
   "122129326635305013": "2026-12-19T17:52:51+00:00",
   "122129331087305013": "2026-12-19T19:24:38+00:00",
   "122129341263305013": "2026-12-19T22:03:15+00:00",
-  "122129592579490936": "2026-12-19T11:19:51+00:00",
-  "122129593635490936": "2026-12-19T11:26:30+00:00",
   "122129624613490936": "2026-12-19T15:24:40+00:00",
   "122129643849490936": "2026-12-19T17:49:00+00:00",
   "122129653779490936": "2026-12-19T19:20:46+00:00",
@@ -915,8 +899,6 @@
   "122130498819305013": "2026-12-31T07:34:48+00:00",
   "122130499227305013": "2026-12-31T07:41:35+00:00",
   "122130499863305013": "2026-12-31T07:47:17+00:00",
-  "122130549507502871": "2026-12-19T11:22:52+00:00",
-  "122130551181502871": "2026-12-19T11:29:33+00:00",
   "122130568377305013": "2026-12-31T22:13:03+00:00",
   "122130568707305013": "2026-12-31T22:19:17+00:00",
   "122130569127305013": "2026-12-31T22:25:23+00:00",
@@ -954,8 +936,6 @@
   "122130834831490936": "2026-12-25T22:51:47+00:00",
   "122130835857490936": "2026-12-25T22:58:19+00:00",
   "122130836589490936": "2026-12-25T23:03:19+00:00",
-  "122130870477431627": "2026-12-19T11:20:33+00:00",
-  "122130871347431627": "2026-12-19T11:27:16+00:00",
   "122130898071431627": "2026-12-19T15:25:15+00:00",
   "122130915273431627": "2026-12-19T17:49:47+00:00",
   "122130923895431627": "2026-12-19T19:21:34+00:00",
@@ -1099,8 +1079,6 @@
   "122132457327431627": "2026-12-31T22:35:27+00:00",
   "122132457855431627": "2026-12-31T22:40:43+00:00",
   "122132458659431627": "2026-12-31T22:52:13+00:00",
-  "122132489631310300": "2026-12-19T11:25:09+00:00",
-  "122132490453310300": "2026-12-19T11:31:26+00:00",
   "122132501799497242": "2027-01-01T22:14:24+00:00",
   "122132502531497242": "2027-01-01T22:21:20+00:00",
   "122132503563497242": "2027-01-01T22:27:52+00:00",
@@ -1127,8 +1105,6 @@
   "122132745603502871": "2026-12-29T01:43:23+00:00",
   "122132746773502871": "2026-12-29T01:49:46+00:00",
   "122132747589502871": "2026-12-29T01:55:08+00:00",
-  "122132838855500430": "2026-12-19T11:24:47+00:00",
-  "122132840187500430": "2026-12-19T11:31:15+00:00",
   "122132891355500430": "2026-12-19T15:29:17+00:00",
   "122132921799500430": "2026-12-19T17:53:50+00:00",
   "122132945295500430": "2026-12-19T19:25:48+00:00",
@@ -1197,8 +1173,6 @@
   "122133806781310300": "2026-12-31T07:36:16+00:00",
   "122133807465310300": "2026-12-31T07:42:56+00:00",
   "122133808539310300": "2026-12-31T07:48:05+00:00",
-  "122133844815485578": "2026-12-19T11:24:23+00:00",
-  "122133845661485578": "2026-12-19T11:31:05+00:00",
   "122133881181310300": "2026-12-31T22:14:15+00:00",
   "122133881787310300": "2026-12-31T22:20:27+00:00",
   "122133882291310300": "2026-12-31T22:26:36+00:00",
@@ -1324,8 +1298,6 @@
   "122136548139485578": "2027-01-01T22:35:11+00:00",
   "122136548907485578": "2027-01-01T22:41:23+00:00",
   "122136549663485578": "2027-01-01T22:45:32+00:00",
-  "122138570223375368": "2026-12-19T11:24:02+00:00",
-  "122138571195375368": "2026-12-19T11:30:42+00:00",
   "122138599455375368": "2026-12-19T15:28:35+00:00",
   "122138624115375368": "2026-12-19T17:53:17+00:00",
   "122138639457375368": "2026-12-19T19:25:01+00:00",
@@ -1384,8 +1356,6 @@
   "122141073759375368": "2027-01-01T22:34:53+00:00",
   "122141074617375368": "2027-01-01T22:41:08+00:00",
   "122141075355375368": "2027-01-01T22:45:21+00:00",
-  "122144542052737943": "2026-12-19T11:21:20+00:00",
-  "122144542664737943": "2026-12-19T11:28:01+00:00",
   "122144577428737943": "2026-12-19T15:26:00+00:00",
   "122144591234737943": "2026-12-19T17:50:32+00:00",
   "122144598476737943": "2026-12-19T19:22:18+00:00",
@@ -1444,8 +1414,6 @@
   "122146216238737943": "2027-01-01T22:32:31+00:00",
   "122146216832737943": "2027-01-01T22:38:49+00:00",
   "122146217372737943": "2027-01-01T22:44:02+00:00",
-  "122155150857389043": "2026-12-19T11:25:32+00:00",
-  "122155151811389043": "2026-12-19T11:31:40+00:00",
   "122155196853389043": "2026-12-19T15:29:54+00:00",
   "122155233237389043": "2026-12-19T17:54:08+00:00",
   "122155269465389043": "2026-12-19T19:26:21+00:00",
@@ -1504,8 +1472,6 @@
   "122158669173389043": "2027-01-01T22:36:14+00:00",
   "122158670127389043": "2027-01-01T22:42:10+00:00",
   "122158670889389043": "2027-01-01T22:45:56+00:00",
-  "122163981711389381": "2026-12-19T11:22:04+00:00",
-  "122163983751389381": "2026-12-19T11:28:48+00:00",
   "122164156197389381": "2026-12-19T15:26:42+00:00",
   "122164182225389381": "2026-12-19T17:51:19+00:00",
   "122164193019389381": "2026-12-19T19:23:06+00:00",
@@ -1564,8 +1530,6 @@
   "122169345915389381": "2027-01-01T22:33:10+00:00",
   "122169346941389381": "2027-01-01T22:39:35+00:00",
   "122169348177389381": "2027-01-01T22:44:24+00:00",
-  "122197374980740204": "2026-12-19T11:25:44+00:00",
-  "122197375424740204": "2026-12-19T11:31:52+00:00",
   "122197388162740204": "2026-12-19T15:30:04+00:00",
   "122197396934740204": "2026-12-19T17:54:15+00:00",
   "122197404566740204": "2026-12-19T19:26:33+00:00",
@@ -2106,289 +2070,6 @@
   "522563040946534_122198770004740204": "2027-01-01T22:46:01+00:00"
  },
  "slots": {
-  "2026-12-19 15:00": {
-   "langs": {},
-   "slot_iso": "2026-12-19T15:00:00+04:00",
-   "status": "cancelled"
-  },
-  "2026-12-19 15:45": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1035164619687310": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122144542082737943_3535138006672250",
-       "error": null,
-       "last_attempt": "2026-12-19T15:21:16+04:00",
-       "mode": "schedule",
-       "photo_id": "122144542052737943",
-       "post_id": "1035164619687310_122144542082737943",
-       "status": "done"
-      },
-      "1075563472306859": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122114596076586586_1803922755066576",
-       "error": null,
-       "last_attempt": "2026-12-19T15:20:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122114596046586586",
-       "post_id": "1075563472306859_122114596076586586",
-       "status": "done"
-      },
-      "1082025904991944": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122120548058628580_996147323289998",
-       "error": null,
-       "last_attempt": "2026-12-19T15:21:39+04:00",
-       "mode": "schedule",
-       "photo_id": "122120548028628580",
-       "post_id": "1082025904991944_122120548058628580",
-       "status": "done"
-      },
-      "1085252044675686": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129298045305013_29684224271266060",
-       "error": null,
-       "last_attempt": "2026-12-19T15:23:36+04:00",
-       "mode": "schedule",
-       "photo_id": "122129298015305013",
-       "post_id": "1085252044675686_122129298045305013",
-       "status": "done"
-      },
-      "1096862213506417": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122121982964456031_41150703057876322",
-       "error": null,
-       "last_attempt": "2026-12-19T15:20:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122121982934456031",
-       "post_id": "1096862213506417_122121982964456031",
-       "status": "done"
-      },
-      "1116669934861292": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132489661310300_1671186663903314",
-       "error": null,
-       "last_attempt": "2026-12-19T15:25:06+04:00",
-       "mode": "schedule",
-       "photo_id": "122132489631310300",
-       "post_id": "1116669934861292_122132489661310300",
-       "status": "done"
-      },
-      "1177245925475914": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138570271375368_2676856106168623",
-       "error": null,
-       "last_attempt": "2026-12-19T15:23:58+04:00",
-       "mode": "schedule",
-       "photo_id": "122138570223375368",
-       "post_id": "1177245925475914_122138570271375368",
-       "status": "done"
-      },
-      "1183130064891004": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130870507431627_1669559751569472",
-       "error": null,
-       "last_attempt": "2026-12-19T15:20:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122130870477431627",
-       "post_id": "1183130064891004_122130870507431627",
-       "status": "done"
-      },
-      "1217618344768420": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122163981741389381_4662265744041331",
-       "error": null,
-       "last_attempt": "2026-12-19T15:22:01+04:00",
-       "mode": "schedule",
-       "photo_id": "122163981711389381",
-       "post_id": "1217618344768420_122163981741389381",
-       "status": "done"
-      },
-      "1257144714139972": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122155150887389043_1914886342860359",
-       "error": null,
-       "last_attempt": "2026-12-19T15:25:29+04:00",
-       "mode": "schedule",
-       "photo_id": "122155150857389043",
-       "post_id": "1257144714139972_122155150887389043",
-       "status": "done"
-      },
-      "1278654352005636": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129592609490936_1704694491030220",
-       "error": null,
-       "last_attempt": "2026-12-19T15:19:47+04:00",
-       "mode": "schedule",
-       "photo_id": "122129592579490936",
-       "post_id": "1278654352005636_122129592609490936",
-       "status": "done"
-      },
-      "1296226203580428": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122133844845485578_2660946510983892",
-       "error": null,
-       "last_attempt": "2026-12-19T15:24:21+04:00",
-       "mode": "schedule",
-       "photo_id": "122133844815485578",
-       "post_id": "1296226203580428_122133844845485578",
-       "status": "done"
-      },
-      "1325095617363023": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122125812357509673_1108440078916496",
-       "error": null,
-       "last_attempt": "2026-12-19T15:22:26+04:00",
-       "mode": "schedule",
-       "photo_id": "122125812327509673",
-       "post_id": "1325095617363023_122125812357509673",
-       "status": "done"
-      },
-      "1361001437097700": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130549543502871_1038972515262694",
-       "error": null,
-       "last_attempt": "2026-12-19T15:22:49+04:00",
-       "mode": "schedule",
-       "photo_id": "122130549507502871",
-       "post_id": "1361001437097700_122130549543502871",
-       "status": "done"
-      },
-      "1414792101710154": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122132838885500430_1532174052092676",
-       "error": null,
-       "last_attempt": "2026-12-19T15:24:44+04:00",
-       "mode": "schedule",
-       "photo_id": "122132838855500430",
-       "post_id": "1414792101710154_122132838885500430",
-       "status": "done"
-      },
-      "1429453570242845": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122128735605497242_1024099023579016",
-       "error": null,
-       "last_attempt": "2026-12-19T15:23:12+04:00",
-       "mode": "schedule",
-       "photo_id": "122128735569497242",
-       "post_id": "1429453570242845_122128735605497242",
-       "status": "done"
-      },
-      "522563040946534": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122197375010740204_2732099573892879",
-       "error": null,
-       "last_attempt": "2026-12-19T15:25:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122197374980740204",
-       "post_id": "522563040946534_122197375010740204",
-       "status": "done"
-      }
-     },
-     "title": "Dopo tre anni lontano, mio marito ha iniziato ad abbracciarmi nel sonno. Quando gli ho chiesto chi gli avesse insegnato, la sua risposta mi ha gelato il sangue",
-     "warnings": [
-      "длина текста FB 644 слов (исходник 879, цель ±10%)"
-     ],
-     "wp_error": null,
-     "wp_id": 40557,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-19T15:45:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939721977_1489205136761608_8549479391162594210_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wjLIT8mh0P0Q7kNvwG0N27c&_nc_oc=Ado5ZU_aMmSZmqgMoqjD1IhW0HpxMQJmnGrRq3zoDdpl9NgPLBIpmxdArBJNgDsRLxk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=GuO-YMXpn41PlnA7fKIpJA&_nc_tpa=Q5bMBQKW4VEl2FVLNimQfnYf5P2oEYL0ujwuZ65tQOGH6XNiY8yoHr7m2WnNg6WkwsVZA8M_CXXrUsXGNw&oh=00_AQWKr1KdTKXTT6ALTWyLtIN3JmIBC5tmf11iUOPf3GRYEA&oe=6B2C326F",
-    "link": "https://www.facebook.com/share/p/1ERR4cvTEi/",
-    "origin": "manual",
-    "page_id": "100070164069260",
-    "text": "After three years of working out of town, my husband returned with a bizarre new routine: every single night while we slept, he would wrap his arms tightly around my waist from behind, a gesture he had never done before. I finally asked him, “Who taught you to sleep like that?” He let out a heavy sigh and replied, “If you just pretend you don’t know, you can continue being my wife.” I chose not to argue; the very next morning, I contacted my attorney, because I already possessed the evidence from those three years.\n\nPART 1\n\n\"If you act like you don't know a thing, you can remain my wife.\"\n\nTrevor stated this in the dark, with a coldness that chilled my bones more than any actual confession could have.\n\nI had just questioned him about why, after three years stationed away from Chicago, he had returned with this new custom of grabbing my waist in his sleep. He had never acted like that before.\n\n\"Who taught you to sleep that way?\" I inquired.\n\nHis arm instantly retreated from my skin.\n\nHe stood up, stepped out onto the terrace, and lit a cigarette.\n\n\"Paige, there are details I keep from you because you have no need to know them. Kendall is not like the rest of them. If you refrain from making a scene, she will never have any cause to bother you.\"\n\nJust like that.\n\nNot a single ounce of remorse.\n\nAs though I were the one intruding on them.\n\n\"Then make a choice,\" I demanded. \"Her or me.\"\n\nTrevor's jaw tightened visibly.\n\nFor three entire years, I had patiently awaited his return while he spearheaded the growth of Sterling Hale Group across Central America. We had discussed starting a family the moment he got back, finally throwing the massive wedding we never got to have, and reclaiming all our lost time.\n\nBut from the very first evening, my intuition told me something was terribly off.\n\nTrevor always arrived home freshly bathed.\n\nAlways.\n\nHe managed to scrub off the scent of another woman's perfume, yet he completely failed to realize that I would catch the sugary aroma of a shower gel he never purchased for himself.\n\nThat morning, I had unearthed something far worse.\n\nKendall Pierce, twenty-seven years of age, serving as his assistant in the international branch.\n\nTrevor had bankrolled her brother's startup, covered the costs to remodel her parents' residence down in Savannah, and even booked a trip exclusively to attend Kendall's mother's sixtieth birthday celebration.\n\nIn stark contrast, over the span of three years, he had not once flown back for my own birthday.\n\nWhen I brought it up to him, his gaze dropped to the floor.\n\nFor a brief second, I imagined I witnessed guilt.\n\nThen he wrapped his arms around me.\n\n\"Just give me a little time. I will break it off with her.\"\n\nHis voice still held the exact cadence of the man I had fallen in love with. But deep down, I was already aware that version of him no longer truly existed.\n\nThat night, Trevor decided to sleep in the spare bedroom.\n\nAt two in the morning, I headed downstairs to grab a glass of water and caught the sound of his voice.\n\nHe was on a video chat.\n\n\"Why did you even tell her about me?\" Kendall whined in a babyish tone. \"Now she is probably going to despise me.\"\n\nTrevor let out a genuine chuckle I hadn't heard from his lips in years.\n\n\"As long as I am standing here, nobody is going to hurt you.\"\n\nA short silence followed.\n\n\"Come over early tomorrow morning. I want to eat a breakfast cooked by you.\"\n\nI remained entirely frozen in place.\n\nThe following morning, I descended the staircase still dressed in my pajamas.\n\nKendall was already standing in my home.\n\nYouthful, fully styled, beaming, and clinging to the arm of the man who was legally still my husband.\n\nThe moment she spotted me, she ducked behind his back.\n\n\"Oh... I am so sorry. I am terrified she might get mad.\"\n\nTrevor instantly glared at me as though I were a dangerous threat.\n\nHe then made the introductions:\n\n\"Paige, meet Kendall.\"\n\nI stepped down one more step.\n\nKendall approached me, carrying a dish in her grasp.\n\nAnd before my hand could even brush against her, she purposefully threw herself down to the floor.\n\nTrevor scrambled to lift her up.\n\n\"Paige! I explicitly told you not to hurt her!\"\n\nI merely gazed at him blankly.\n\n\"I did not push her.\"\n\n\"Kendall is incredibly delicate. You cannot act this way.\"\n\nI stated it once more:\n\n\"I did not push her. Look into my eyes and tell me you actually believe me.\"\n\nTrevor wavered.\n\nBut only for a brief moment.\n\nThen Kendall shoved her face into his chest, weeping dramatically.\n\nAnd he completely averted his eyes from me.\n\nIn that exact second, I fully realized that my marriage hadn't just crumbled.\n\nIt had been dead for three whole years.\n\nAnd the move I made next was something neither of them could have ever possibly anticipated.\n\nType “BED” if you’re ready for the next part and I’ll send it right away. 👇👇",
-    "wp_media_id": 40554,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-it.jpg"
-   },
-   "source_key": "post:100070164069260_1489205223428266",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-19 16:30": {
    "adhoc": true,
    "langs": {
