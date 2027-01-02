@@ -1881,7 +1881,7 @@
   "1332465683280302_122132343579419554": "2027-01-02T07:13:25+00:00",
   "1332465683280302_122132344257419554": "2027-01-02T09:43:23+00:00",
   "1332465683280302_122132344899419554": "2027-01-02T12:13:26+00:00",
-  "1332465683280302_122132345793419554": "2027-01-01T22:27:02+00:00",
+  "1332465683280302_122132345793419554": "2027-01-02T15:13:24+00:00",
   "1332465683280302_122132346669419554": "2027-01-01T22:32:53+00:00",
   "1332465683280302_122132347233419554": "2027-01-01T22:38:55+00:00"
  },
@@ -16633,21 +16633,25 @@
       },
       "1305129636009664": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122150802873384397_1590694789779543",
        "error": null,
        "last_attempt": "2027-01-02T02:30:36+04:00",
        "mode": "schedule",
        "photo_id": "122150802819384397",
        "post_id": "1305129636009664_122150802873384397",
-       "status": "published"
+       "status": "done"
       },
       "1332465683280302": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132345793419554_1026745747177152",
        "error": null,
        "last_attempt": "2027-01-02T02:26:59+04:00",
        "mode": "schedule",
        "photo_id": "122132345739419554",
        "post_id": "1332465683280302_122132345793419554",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "I Left My Wife and 7-Day-Old Son With My Family for Four Days. When I Came Home Early, the Doctor Screamed, \"Call the Police Now!",
@@ -16710,7 +16714,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1900-en.jpg"
    },
    "source_key": "post:100064502274900_1659246309568762",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
