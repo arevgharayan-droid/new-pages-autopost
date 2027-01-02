@@ -2099,7 +2099,7 @@
   "522563040946534_122198677346740204": "2027-01-01T20:13:49+00:00",
   "522563040946534_122198678372740204": "2027-01-01T07:13:49+00:00",
   "522563040946534_122198767160740204": "2027-01-02T07:13:45+00:00",
-  "522563040946534_122198767658740204": "2027-01-01T22:23:35+00:00",
+  "522563040946534_122198767658740204": "2027-01-02T09:43:43+00:00",
   "522563040946534_122198768192740204": "2027-01-01T22:30:07+00:00",
   "522563040946534_122198768810740204": "2027-01-01T22:36:30+00:00",
   "522563040946534_122198769356740204": "2027-01-01T22:42:21+00:00",
@@ -17456,21 +17456,25 @@
       },
       "1429453570242845": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122132502561497242_1072188805918983",
        "error": null,
        "last_attempt": "2027-01-02T02:21:16+04:00",
        "mode": "schedule",
        "photo_id": "122132502531497242",
        "post_id": "1429453570242845_122132502561497242",
-       "status": "published"
+       "status": "done"
       },
       "522563040946534": {
        "attempts": 1,
+       "comment_attempts": 1,
+       "comment_id": "122198767658740204_1693281875908314",
        "error": null,
        "last_attempt": "2027-01-02T02:23:32+04:00",
        "mode": "schedule",
        "photo_id": "122198767628740204",
        "post_id": "522563040946534_122198767658740204",
-       "status": "scheduled"
+       "status": "done"
       }
      },
      "title": "Mia sorella di 12 anni mi ha chiamata a mezzanotte da una tavola calda: «Mamma e papà mi hanno lasciata qui». La mattina dopo, il capo di mio padre ha letto quel messaggio",
@@ -17521,7 +17525,7 @@
     "wp_media_url": "https://1tari.ru/wp-content/uploads/2027/01/interes-20270102-1330-it.jpg"
    },
    "source_key": "post:100045261260562_1767338104784881",
-   "status": "in_progress",
+   "status": "done",
    "wp_site": {
     "comment_link_format": "https://1tari.ru/?p={wp_id}",
     "key_secret": "WP_API_KEY",
