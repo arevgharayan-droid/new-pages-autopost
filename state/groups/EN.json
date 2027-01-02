@@ -20,9 +20,7 @@
   "519b8495191275f87d71": "2026-12-25T05:29:53+00:00",
   "52a3a6564e5609ef0020": "2026-12-25T05:48:13+00:00",
   "5666f6c6a91e4e7447f1": "2026-12-23T23:05:12+00:00",
-  "5884d5b0eaff42f4ff11": "2026-12-19T11:19:32+00:00",
   "5add87041534655de908": "2026-12-31T22:29:54+00:00",
-  "5c9f4acad24070aa013b": "2026-12-19T11:25:46+00:00",
   "60f36afd5d6340e3dda2": "2026-12-31T07:35:02+00:00",
   "670534b7a277352983a9": "2026-12-29T21:46:20+00:00",
   "67729ed57c64a7a1f13b": "2026-12-29T01:33:10+00:00",
@@ -816,8 +814,6 @@
   "1214063815112570_122145813837363243": "2027-01-01T22:30:56+00:00",
   "1214063815112570_122145814455363243": "2027-01-01T22:36:59+00:00",
   "1214063815112570_122145815079363243": "2027-01-01T22:42:27+00:00",
-  "122129409219302166": "2026-12-19T11:24:36+00:00",
-  "122129409789302166": "2026-12-19T11:30:09+00:00",
   "122129428443302166": "2026-12-19T15:28:45+00:00",
   "122129436297302166": "2026-12-19T17:17:36+00:00",
   "122129443227302166": "2026-12-19T19:25:14+00:00",
@@ -832,8 +828,6 @@
   "122130053157302166": "2026-12-25T05:41:23+00:00",
   "122130053859302166": "2026-12-25T05:47:05+00:00",
   "122130055395302166": "2026-12-25T05:52:16+00:00",
-  "122130072627413913": "2026-12-19T11:19:56+00:00",
-  "122130073527413913": "2026-12-19T11:26:00+00:00",
   "122130098757413913": "2026-12-19T15:24:34+00:00",
   "122130107775413913": "2026-12-19T17:15:17+00:00",
   "122130110067302166": "2026-12-25T22:42:32+00:00",
@@ -848,8 +842,6 @@
   "122130229749302166": "2026-12-26T22:51:00+00:00",
   "122130230169302166": "2026-12-26T22:56:38+00:00",
   "122130285285302166": "2026-12-27T11:37:21+00:00",
-  "122130310227419554": "2026-12-19T11:19:44+00:00",
-  "122130310749419554": "2026-12-19T11:25:54+00:00",
   "122130329661302166": "2026-12-27T22:02:58+00:00",
   "122130330261302166": "2026-12-27T22:08:52+00:00",
   "122130330531302166": "2026-12-27T22:14:40+00:00",
@@ -990,8 +982,6 @@
   "122132345739419554": "2027-01-01T22:27:02+00:00",
   "122132346615419554": "2027-01-01T22:32:53+00:00",
   "122132347203419554": "2027-01-01T22:38:55+00:00",
-  "122134839501370067": "2026-12-19T11:21:52+00:00",
-  "122134840401370067": "2026-12-19T11:27:26+00:00",
   "122134868139370067": "2026-12-19T15:26:10+00:00",
   "122134878885370067": "2026-12-19T17:16:15+00:00",
   "122134895247370067": "2026-12-19T19:22:30+00:00",
@@ -1048,14 +1038,10 @@
   "122136660243370067": "2027-01-01T22:29:09+00:00",
   "122136661173370067": "2027-01-01T22:34:59+00:00",
   "122136662265370067": "2027-01-01T22:40:55+00:00",
-  "122138028585339015": "2026-12-19T11:23:03+00:00",
-  "122138029527339015": "2026-12-19T11:28:36+00:00",
   "122138058819339015": "2026-12-19T15:27:15+00:00",
   "122138071395339015": "2026-12-19T17:16:48+00:00",
   "122138082327339015": "2026-12-19T19:23:39+00:00",
   "122138094861339015": "2026-12-19T22:02:18+00:00",
-  "122138534013433990": "2026-12-19T11:24:58+00:00",
-  "122138534955433990": "2026-12-19T11:30:31+00:00",
   "122138574585433990": "2026-12-19T15:29:08+00:00",
   "122138592339433990": "2026-12-19T17:17:48+00:00",
   "122138597175339015": "2026-12-23T20:54:17+00:00",
@@ -1082,10 +1068,8 @@
   "122139043431339015": "2026-12-27T11:36:59+00:00",
   "122139154089339015": "2026-12-27T22:01:29+00:00",
   "122139154629339015": "2026-12-27T22:07:19+00:00",
-  "122139154893364036": "2026-12-19T11:21:30+00:00",
   "122139155373339015": "2026-12-27T22:13:06+00:00",
   "122139155955339015": "2026-12-27T22:18:54+00:00",
-  "122139156165364036": "2026-12-19T11:27:04+00:00",
   "122139157047339015": "2026-12-27T22:29:40+00:00",
   "122139189177364036": "2026-12-19T15:25:48+00:00",
   "122139204621364036": "2026-12-19T17:16:02+00:00",
@@ -1172,8 +1156,6 @@
   "122140338711364036": "2026-12-26T22:42:11+00:00",
   "122140339389364036": "2026-12-26T22:48:28+00:00",
   "122140339857364036": "2026-12-26T22:53:48+00:00",
-  "122140375041372596": "2026-12-19T11:20:43+00:00",
-  "122140376253372596": "2026-12-19T11:26:25+00:00",
   "122140404093372596": "2026-12-19T15:25:01+00:00",
   "122140415577364036": "2026-12-27T11:36:35+00:00",
   "122140418217372596": "2026-12-19T17:15:40+00:00",
@@ -1280,13 +1262,9 @@
   "122142522783372596": "2027-01-01T22:28:11+00:00",
   "122142523455372596": "2027-01-01T22:34:02+00:00",
   "122142523941372596": "2027-01-01T22:40:03+00:00",
-  "122143640901363243": "2026-12-19T11:24:13+00:00",
-  "122143641843363243": "2026-12-19T11:29:44+00:00",
   "122143672809363243": "2026-12-19T15:28:21+00:00",
   "122143688667363243": "2026-12-19T17:17:23+00:00",
   "122143713315363243": "2026-12-19T19:24:50+00:00",
-  "122143725363374395": "2026-12-19T11:20:21+00:00",
-  "122143726293374395": "2026-12-19T11:26:12+00:00",
   "122143727751363243": "2026-12-19T22:03:27+00:00",
   "122143792311374395": "2026-12-19T15:24:45+00:00",
   "122143808037374395": "2026-12-19T17:15:28+00:00",
@@ -1396,8 +1374,6 @@
   "122146235007374395": "2027-01-01T22:27:48+00:00",
   "122146235811374395": "2027-01-01T22:33:38+00:00",
   "122146236495374395": "2027-01-01T22:39:40+00:00",
-  "122147811579384397": "2026-12-19T11:23:49+00:00",
-  "122147813049384397": "2026-12-19T11:29:20+00:00",
   "122147851839384397": "2026-12-19T15:28:00+00:00",
   "122147866521384397": "2026-12-19T17:17:11+00:00",
   "122147884917384397": "2026-12-19T19:24:27+00:00",
@@ -1448,8 +1424,6 @@
   "122150582235384397": "2026-12-31T22:27:53+00:00",
   "122150583705384397": "2026-12-31T22:33:44+00:00",
   "122150584797384397": "2026-12-31T22:39:11+00:00",
-  "122150587365383294": "2026-12-19T11:23:27+00:00",
-  "122150588631383294": "2026-12-19T11:28:57+00:00",
   "122150626713383294": "2026-12-19T15:27:39+00:00",
   "122150646255383294": "2026-12-19T17:17:00+00:00",
   "122150668689383294": "2026-12-19T19:24:03+00:00",
@@ -1470,8 +1444,6 @@
   "122151737247383294": "2026-12-25T05:40:15+00:00",
   "122151738189383294": "2026-12-25T05:45:55+00:00",
   "122151738747383294": "2026-12-25T05:51:25+00:00",
-  "122151854151359314": "2026-12-19T11:21:08+00:00",
-  "122151854937359314": "2026-12-19T11:26:42+00:00",
   "122151886719359314": "2026-12-19T15:25:26+00:00",
   "122151903189359314": "2026-12-19T17:15:51+00:00",
   "122151913407383294": "2026-12-25T22:41:24+00:00",
@@ -1570,8 +1542,6 @@
   "122154441423359314": "2027-01-01T22:28:34+00:00",
   "122154443001359314": "2027-01-01T22:34:24+00:00",
   "122154444087359314": "2027-01-01T22:40:21+00:00",
-  "122158182309355481": "2026-12-19T11:22:16+00:00",
-  "122158183593355481": "2026-12-19T11:27:50+00:00",
   "122158221975355481": "2026-12-19T15:26:32+00:00",
   "122158237953355481": "2026-12-19T17:16:25+00:00",
   "122158258029355481": "2026-12-19T19:22:54+00:00",
@@ -1628,8 +1598,6 @@
   "122161090515355481": "2027-01-01T22:29:25+00:00",
   "122161091847355481": "2027-01-01T22:35:21+00:00",
   "122161092747355481": "2027-01-01T22:41:12+00:00",
-  "122166884907348009": "2026-12-19T11:22:41+00:00",
-  "122166886533348009": "2026-12-19T11:28:13+00:00",
   "122166933603348009": "2026-12-19T15:26:54+00:00",
   "122166951789348009": "2026-12-19T17:16:36+00:00",
   "122166971505348009": "2026-12-19T19:23:18+00:00",
@@ -1686,8 +1654,6 @@
   "122170298925348009": "2027-01-01T22:29:43+00:00",
   "122170299831348009": "2027-01-01T22:35:46+00:00",
   "122170300953348009": "2027-01-01T22:41:28+00:00",
-  "122302156898088860": "2026-12-19T11:25:23+00:00",
-  "122302157648088860": "2026-12-19T11:30:53+00:00",
   "122302175192088860": "2026-12-19T15:29:28+00:00",
   "122302182530088860": "2026-12-19T17:17:58+00:00",
   "122302192754088860": "2026-12-19T19:25:59+00:00",
@@ -1920,276 +1886,6 @@
   "1332465683280302_122132347233419554": "2027-01-01T22:38:55+00:00"
  },
  "slots": {
-  "2026-12-19 15:00": {
-   "langs": {},
-   "slot_iso": "2026-12-19T15:00:00+04:00",
-   "status": "cancelled"
-  },
-  "2026-12-19 15:45": {
-   "adhoc": true,
-   "langs": {
-    "AR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "CS": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "DE": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "EN": {
-     "backend": "subscription",
-     "gen_error": null,
-     "generated": true,
-     "pages": {
-      "1062496713623518": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138028639339015_2252608111963011",
-       "error": null,
-       "last_attempt": "2026-12-19T15:23:00+04:00",
-       "mode": "schedule",
-       "photo_id": "122138028585339015",
-       "post_id": "1062496713623518_122138028639339015",
-       "status": "done"
-      },
-      "1103608806180416": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122143725477374395_2270061933947697",
-       "error": null,
-       "last_attempt": "2026-12-19T15:20:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122143725363374395",
-       "post_id": "1103608806180416_122143725477374395",
-       "status": "done"
-      },
-      "1115677061637169": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122139154959364036_2079318516043446",
-       "error": null,
-       "last_attempt": "2026-12-19T15:21:27+04:00",
-       "mode": "schedule",
-       "photo_id": "122139154893364036",
-       "post_id": "1115677061637169_122139154959364036",
-       "status": "done"
-      },
-      "1126049690596224": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122166884961348009_2255639784994544",
-       "error": null,
-       "last_attempt": "2026-12-19T15:22:37+04:00",
-       "mode": "schedule",
-       "photo_id": "122166884907348009",
-       "post_id": "1126049690596224_122166884961348009",
-       "status": "done"
-      },
-      "113000141906246": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122302156952088860_1463130592702266",
-       "error": null,
-       "last_attempt": "2026-12-19T15:25:18+04:00",
-       "mode": "schedule",
-       "photo_id": "122302156898088860",
-       "post_id": "113000141906246_122302156952088860",
-       "status": "done"
-      },
-      "1136304276242298": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122150587419383294_1647716768414101",
-       "error": null,
-       "last_attempt": "2026-12-19T15:23:24+04:00",
-       "mode": "schedule",
-       "photo_id": "122150587365383294",
-       "post_id": "1136304276242298_122150587419383294",
-       "status": "done"
-      },
-      "1146073351919490": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122129409279302166_1563074209204627",
-       "error": null,
-       "last_attempt": "2026-12-19T15:24:32+04:00",
-       "mode": "schedule",
-       "photo_id": "122129409219302166",
-       "post_id": "1146073351919490_122129409279302166",
-       "status": "done"
-      },
-      "1185639434640591": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122138534067433990_1688251730012128",
-       "error": null,
-       "last_attempt": "2026-12-19T15:24:55+04:00",
-       "mode": "schedule",
-       "photo_id": "122138534013433990",
-       "post_id": "1185639434640591_122138534067433990",
-       "status": "done"
-      },
-      "1204255429433483": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122158182363355481_1181512697726026",
-       "error": null,
-       "last_attempt": "2026-12-19T15:22:14+04:00",
-       "mode": "schedule",
-       "photo_id": "122158182309355481",
-       "post_id": "1204255429433483_122158182363355481",
-       "status": "done"
-      },
-      "1205426852659213": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130072681413913_1675153903681845",
-       "error": null,
-       "last_attempt": "2026-12-19T15:19:53+04:00",
-       "mode": "schedule",
-       "photo_id": "122130072627413913",
-       "post_id": "1205426852659213_122130072681413913",
-       "status": "done"
-      },
-      "1209704262226975": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122134839555370067_1504756041812996",
-       "error": null,
-       "last_attempt": "2026-12-19T15:21:50+04:00",
-       "mode": "schedule",
-       "photo_id": "122134839501370067",
-       "post_id": "1209704262226975_122134839555370067",
-       "status": "done"
-      },
-      "1213920861800041": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122151854205359314_1874175693685337",
-       "error": null,
-       "last_attempt": "2026-12-19T15:21:05+04:00",
-       "mode": "schedule",
-       "photo_id": "122151854151359314",
-       "post_id": "1213920861800041_122151854205359314",
-       "status": "done"
-      },
-      "1214063815112570": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122143640955363243_1528109322590732",
-       "error": null,
-       "last_attempt": "2026-12-19T15:24:08+04:00",
-       "mode": "schedule",
-       "photo_id": "122143640901363243",
-       "post_id": "1214063815112570_122143640955363243",
-       "status": "done"
-      },
-      "1230681516788381": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122140375095372596_1440982198111138",
-       "error": null,
-       "last_attempt": "2026-12-19T15:20:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122140375041372596",
-       "post_id": "1230681516788381_122140375095372596",
-       "status": "done"
-      },
-      "1305129636009664": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122147811633384397_1450745233486194",
-       "error": null,
-       "last_attempt": "2026-12-19T15:23:46+04:00",
-       "mode": "schedule",
-       "photo_id": "122147811579384397",
-       "post_id": "1305129636009664_122147811633384397",
-       "status": "done"
-      },
-      "1332465683280302": {
-       "attempts": 1,
-       "comment_attempts": 1,
-       "comment_id": "122130310281419554_3975058785968581",
-       "error": null,
-       "last_attempt": "2026-12-19T15:19:40+04:00",
-       "mode": "schedule",
-       "photo_id": "122130310227419554",
-       "post_id": "1332465683280302_122130310281419554",
-       "status": "done"
-      }
-     },
-     "title": "I Was Fired for Performing CPR on a Millionaire's Grandmother After Boarding the Wrong Plane, but Two Days Later His Car Was Waiting Outside My Mother's Care Home",
-     "warnings": [],
-     "wp_error": null,
-     "wp_id": 40556,
-     "wp_live": true,
-     "wp_status": "future"
-    },
-    "ES": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "FR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "IT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "NL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PL": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "PT": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RO": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "RU": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "TR": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    },
-    "UK": {
-     "pages": {},
-     "skipped": "нет подключённых страниц"
-    }
-   },
-   "prepared": true,
-   "slot_iso": "2026-12-19T15:45:00+04:00",
-   "source": {
-    "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/943701924_1488097040205751_6325956917325621071_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=yRKTCP91p9QQ7kNvwE0zNLK&_nc_oc=AdqBWnCN9xkD5PN51Dpi0FArjvQgckM3glRigpblrigHGrAgC4cvLn57Ly-VrgYcbHs&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ADqbNqUEAAAA&_nc_gid=2RoMMoVRH-5KBWNtz9XcSw&_nc_tpa=Q5bMBQJ4bZduVXi4uSHxixCIuugh8e1WEI9YfL7o4teBP5HlxPhr1QMUoP7A6tOnOXYNNpKPVbEkoTrvkw&oh=00_AQWFdazWoj9Tv_aRp5Ebco3k4pryueCi1bGzOAXWLr53rg&oe=6B2C44D7",
-    "link": "https://www.facebook.com/share/18aQXWPChv/",
-    "origin": "manual",
-    "page_id": "100070164069260",
-    "text": "After being awake for 22 hours, I accidentally boarded a millionaire's private jet. He was a man who never smiled. Before anyone could throw me off the plane, his grandmother collapsed and lost her pulse, forcing me to perform CPR on the floor of the aircraft. Hours later, my boss fired me for taking the wrong flight. I didn't argue. Two days later, a chauffeur-driven car pulled up outside my mother's care home, and the millionaire was waiting inside.\n\nI was fired for saving someone's life on the wrong plane.\n\nAt 6:20 in the morning, I had been awake for twenty-two hours and was still wearing my blue uniform from the medical transportation company. Outside the regional airport in Duluth, a cold front had dropped the temperature to almost freezing. My coworker Jenna had sent me a message: “White jet, platform 4. Get on and get some sleep. I'll wake you up in Minneapolis.”\n\nI spotted a white jet, an open set of stairs, and an assistant talking on the phone. I climbed aboard without asking any questions. I left my backpack beside the seat, took off my shoes, and fell asleep before the door even closed.\n\nI woke up to an angry voice.\n\n“Who let this woman in?”\n\nStanding in front of me was an elegant woman in her thirties, wearing an ivory-colored coat. Her expression made me feel as though I'd dirtied the carpet just by breathing.\n\n“I'm sorry. I'm a medical transport nurse. I got on the wrong plane.”\n\n“We've already figured that out. And your belongings smell like a hospital.”\n\nA tall man turned around from the back of the cabin. Dark suit, tired eyes, tense jaw. I recognized him immediately: Gabriel Callahan, chairman of a major resort group in the upper Midwest. He appeared in business magazines, and he almost always wore the same expression, as though smiling were a debt he had no intention of paying.\n\n“Camille, that's enough,” he said.\n\nHe didn't get the chance to say anything else.\n\nThe elderly woman sitting beside the window dropped her teacup and collapsed.\n\nI dropped to my knees before I even had time to think.\n\n“Ma'am, can you hear me?”\n\nNothing.\n\nI checked for a pulse. There wasn't one.\n\n“I need the defibrillator. Now.”\n\nCamille took a step backward.\n\n“Don't touch her. We don't even know who you are.”\n\n“I'm the only person here who knows what to do. Get the defibrillator.”\n\nGabriel reacted immediately. He opened a cabinet, pulled out the equipment, and knelt beside me. I began chest compressions. The cabin filled with urgent instructions, held breaths, and the sharp, rhythmic sound of my hands pressing against the woman's chest.\n\nAfter the shock, her pulse returned.\n\nIt was weak, but it was there.\n\nGabriel stared at me as though he couldn't understand what had just happened.\n\n“My grandmother's name is Margaret,” he said.\n\n“Then tell Mrs. Margaret she doesn't have permission to leave us just yet.”\n\nThe elderly woman barely opened her eyes.\n\n“Bossy,” she whispered.\n\n“Very much so.”\n\nIt was the first time I'd ever seen Gabriel look as though he might smile.\n\nThe jet never took off. An ambulance arrived at the platform and transported Mrs. Margaret to a private hospital. I tried to return to work, but my phone already showed eleven missed calls.\n\nMy boss refused to listen.\n\n“You abandoned a scheduled transport. Jenna had to leave without you.”\n\n“I saved a patient who had gone into cardiac arrest.”\n\n“On a plane that wasn't even yours. Pack your things, Nora.”\n\nBy ten in the morning, I was unemployed.\n\nAnd that wasn't even the worst part.\n\nI was two months behind on payments for the care home where my mother, Linda, lived. She had cognitive decline, and I had been taking extra shifts precisely so she wouldn't lose her place.\n\nWhen I went to visit her, she looked at the light snow falling outside the window and asked if I was the new nurse.\n\nI smiled so she wouldn't notice how badly my heart was breaking.\n\n“Yes, Mom. I'm the new one.”\n\nTwo days later, a chauffeur arrived at the care home.\n\nGabriel was waiting for me inside the car.\n\n“My grandmother wants to hire you for three weeks,” he said. “We're spending Christmas in the mountains of Bozeman. Her cardiologist doesn't want her left alone.”\n\n“I can't leave my mother.”\n\n“Her care home is paid through June.”\n\nI felt my face burn.\n\n“I don't accept charity.”\n\n“I'm not offering charity. It's my grandmother's condition. She says that if you're worried about your mother, you won't be able to care for her peacefully.”\n\nI refused twice.\n\nOn the third attempt, Mrs. Margaret called me from Gabriel's phone.\n\n“Child, you brought me back to life without charging me a cent. At least let me pay you for your work.”\n\nI accepted.\n\nThe Callahan estate stood among pine trees, stone walls, and rooftops covered in ice. It was enormous, far too elegant to feel warm. Camille was there.\n\nSo was a man named Lucas, Gabriel's cousin and the group's chief financial officer.\n\nDuring our first dinner, Mrs. Margaret pointed to an old photograph. Gabriel was embracing a nineteen-year-old boy, both of them covered in snow and laughing.\n\n“My grandson Owen,” she told me. “He died twelve years ago on a road in these mountains. Gabriel was driving.”\n\nMy fork slipped from my fingers.\n\nI looked at the photograph again.\n\nOwen was wearing a red beanie.\n\nThat same night, while I was checking Mrs. Margaret's blood pressure, Gabriel appeared in the doorway.\n\n“My grandmother says you hate the snow.”\n\nI couldn't answer.\n\nBecause for twelve years, I had also been dreaming about an icy road, an overturned car, and a young man in a red beanie squeezing my hand as he begged me for just one thing.\n\nAnd I had just discovered who I was supposed to deliver those words to.\n\nPart 2 is already in the first comment 😉 Type “PLANE” and press LIKE if you want to continue reading till the end of this story 👇",
-    "wp_media_id": 40555,
-    "wp_media_url": "https://1tari.ru/wp-content/uploads/2026/12/interes-20261219-1545-en.jpg"
-   },
-   "source_key": "post:100070164069260_1488097110205744",
-   "status": "done",
-   "wp_site": {
-    "comment_link_format": "https://1tari.ru/?p={wp_id}",
-    "key_secret": "WP_API_KEY",
-    "url": "https://1tari.ru",
-    "wp_auth": "make_connector"
-   }
-  },
   "2026-12-19 16:30": {
    "adhoc": true,
    "langs": {
